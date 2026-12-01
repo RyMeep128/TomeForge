@@ -1,0 +1,145 @@
+{
+  "kind": "creature",
+  "id": "androsphinx-srd51-2014",
+  "name": "Androsphinx",
+  "edition": "2014",
+  "source": {
+    "book": "SRD 5.1"
+  },
+  "provenance": {
+    "provider": "Open5e",
+    "upstreamId": "srd_androsphinx",
+    "url": "https://github.com/open5e/open5e-api/tree/7d21c969d9290259a04ab678addc6c758f4ffa03/data/v2/wizards-of-the-coast/srd-2014",
+    "revision": "7d21c969d9290259a04ab678addc6c758f4ffa03",
+    "license": "CC-BY-4.0",
+    "corrections": []
+  },
+  "size": "Large",
+  "type": "Monstrosity (Sphinxes)",
+  "alignment": "lawful neutral",
+  "cr": 17,
+  "armorClass": 17,
+  "armorDetail": "natural armor",
+  "hitPoints": 199,
+  "hitDice": "19d10+95",
+  "speed": {
+    "walk": 40,
+    "fly": 60
+  },
+  "hover": false,
+  "swarm": false,
+  "abilities": {
+    "strength": 22,
+    "dexterity": 10,
+    "constitution": 20,
+    "intelligence": 16,
+    "wisdom": 18,
+    "charisma": 23
+  },
+  "saves": {
+    "Dexterity": 6,
+    "Constitution": 11,
+    "Intelligence": 9,
+    "Wisdom": 10
+  },
+  "skills": {
+    "Arcana": 9,
+    "Perception": 10,
+    "Religion": 15
+  },
+  "defenses": [
+    {
+      "label": "Damage Immunities",
+      "text": "psychic; bludgeoning, piercing, and slashing from nonmagical attacks"
+    },
+    {
+      "label": "Condition Immunities",
+      "text": "charmed, frightened"
+    }
+  ],
+  "senses": "truesight 120 ft., passive Perception 20",
+  "languages": "Common, Sphinx",
+  "description": "",
+  "legendaryDescription": "The sphinx can take 3 legendary actions, choosing from the options below. Only one legendary action option can be used at a time and only at the end of another creature's turn. The sphinx regains spent legendary actions at the start of its turn.",
+  "traits": [
+    {
+      "name": "Inscrutable",
+      "description": "The sphinx is immune to any effect that would sense its emotions or read its thoughts, as well as any divination spell that it refuses. Wisdom (Insight) checks made to ascertain the sphinx's intentions or sincerity have disadvantage."
+    },
+    {
+      "name": "Magic Weapons",
+      "description": "The sphinx's weapon attacks are magical."
+    },
+    {
+      "name": "Spellcasting",
+      "description": "The sphinx is a 12th-level spellcaster. Its spellcasting ability is Wisdom (spell save DC 18, +10 to hit with spell attacks). It requires no material components to cast its spells. The sphinx has the following cleric spells prepared:\n\n* Cantrips (at will): sacred flame, spare the dying, thaumaturgy\n* 1st level (4 slots): command, detect evil and good, detect magic\n* 2nd level (3 slots): lesser restoration, zone of truth\n* 3rd level (3 slots): dispel magic, tongues\n* 4th level (3 slots): banishment, freedom of movement\n* 5th level (2 slots): flame strike, greater restoration\n* 6th level (1 slot): heroes' feast"
+    }
+  ],
+  "actions": [
+    {
+      "name": "Claw Attack",
+      "description": "The sphinx makes one claw attack.",
+      "section": "LEGENDARY_ACTION",
+      "order": 0,
+      "cost": 1,
+      "attacks": []
+    },
+    {
+      "name": "Multiattack",
+      "description": "The sphinx makes two claw attacks.",
+      "section": "ACTION",
+      "order": 0,
+      "attacks": []
+    },
+    {
+      "name": "Claw",
+      "description": "Melee Weapon Attack: +12 to hit, reach 5 ft., one target. Hit: 17 (2d10 + 6) slashing damage.",
+      "section": "ACTION",
+      "order": 1,
+      "attacks": [
+        {
+          "attack_type": "WEAPON",
+          "damage_bonus": null,
+          "damage_die_count": 2,
+          "damage_die_type": "D10",
+          "damage_type": "slashing",
+          "distance_unit": null,
+          "extra_damage_bonus": null,
+          "extra_damage_die_count": null,
+          "extra_damage_die_type": null,
+          "extra_damage_type": null,
+          "long_range": null,
+          "name": "Claw attack",
+          "parent": "srd_androsphinx_claw",
+          "range": null,
+          "reach": 5,
+          "target_creature_only": false,
+          "to_hit_mod": 12
+        }
+      ]
+    },
+    {
+      "name": "Teleport",
+      "description": "The sphinx magically teleports, along with any equipment it is wearing or carrying, up to 120 feet to an unoccupied space it can see.",
+      "section": "LEGENDARY_ACTION",
+      "order": 1,
+      "cost": 2,
+      "attacks": []
+    },
+    {
+      "name": "Cast a Spell",
+      "description": "The sphinx casts a spell from its list of prepared spells, using a spell slot as normal.",
+      "section": "LEGENDARY_ACTION",
+      "order": 2,
+      "cost": 3,
+      "attacks": []
+    },
+    {
+      "name": "Roar",
+      "description": "The sphinx emits a magical roar. Each time it roars before finishing a long rest, the roar is louder and the effect is different, as detailed below. Each creature within 500 feet of the sphinx and able to hear the roar must make a saving throw.\n**First Roar.** Each creature that fails a DC 18 Wisdom saving throw is frightened for 1 minute. A frightened creature can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success.\n**Second Roar.** Each creature that fails a DC 18 Wisdom saving throw is deafened and frightened for 1 minute. A frightened creature is paralyzed and can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success.\n**Third Roar.** Each creature makes a DC 18 Constitution saving throw. On a failed save, a creature takes 44 (8d10) thunder damage and is knocked prone. On a successful save, the creature takes half as much damage and isn't knocked prone.",
+      "section": "ACTION",
+      "order": 2,
+      "attacks": []
+    }
+  ]
+}

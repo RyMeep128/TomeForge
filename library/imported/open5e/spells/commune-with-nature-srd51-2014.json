@@ -1,0 +1,56 @@
+{
+  "id": "commune-with-nature-srd51-2014",
+  "name": "Commune with Nature",
+  "edition": "2014",
+  "level": 5,
+  "school": "Divination",
+  "classes": [
+    "Druid",
+    "Ranger"
+  ],
+  "castingTime": "1 minute",
+  "range": "Self",
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "material": false,
+    "description": ""
+  },
+  "duration": "Instantaneous",
+  "concentration": false,
+  "ritual": true,
+  "description": "You briefly become one with nature and gain knowledge of the surrounding territory. In the outdoors, the spell gives you knowledge of the land within 3 miles of you. In caves and other natural underground settings, the radius is limited to 300 feet. The spell doesn't function where nature has been replaced by construction, such as in dungeons and towns. You instantly gain knowledge of up to three facts of your choice about any of the following subjects as they relate to the area: \n- terrain and bodies of water \n- prevalent plants, minerals, animals, or peoples \n- powerful celestials, fey, fiends, elementals, or undead \n- influence from other planes of existence \n- buildings For example, you could determine the location of powerful undead in the area, the location of major sources of safe drinking water, and the location of any nearby towns.",
+  "higherLevel": "",
+  "source": {
+    "book": "SRD 5.1"
+  },
+  "provenance": {
+    "provider": "Open5e",
+    "upstreamId": "srd_commune-with-nature",
+    "url": "https://github.com/open5e/open5e-api/blob/7d21c969d9290259a04ab678addc6c758f4ffa03/data/v2/wizards-of-the-coast/srd-2014/Spell.json",
+    "revision": "7d21c969d9290259a04ab678addc6c758f4ffa03",
+    "license": "CC-BY-4.0",
+    "corrections": []
+  },
+  "kind": "spell",
+  "availability": [
+    {
+      "class": "Druid",
+      "kind": "base"
+    },
+    {
+      "class": "Ranger",
+      "kind": "base"
+    },
+    {
+      "class": "Druid",
+      "kind": "subclass",
+      "grant": "Circle of the Land: Arctic"
+    },
+    {
+      "class": "Druid",
+      "kind": "subclass",
+      "grant": "Circle of the Land: Forest"
+    }
+  ]
+}

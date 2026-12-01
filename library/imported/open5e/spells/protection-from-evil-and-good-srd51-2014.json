@@ -1,0 +1,61 @@
+{
+  "id": "protection-from-evil-and-good-srd51-2014",
+  "name": "Protection from Evil and Good",
+  "edition": "2014",
+  "level": 1,
+  "school": "Abjuration",
+  "classes": [
+    "Cleric",
+    "Paladin",
+    "Warlock",
+    "Wizard"
+  ],
+  "castingTime": "1 action",
+  "range": "Touch",
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "material": true,
+    "description": "Holy water or powdered silver and iron, which the spell consumes."
+  },
+  "duration": "10 minutes",
+  "concentration": true,
+  "ritual": false,
+  "description": "Until the spell ends, one willing creature you touch is protected against certain types of creatures: aberrations, celestials, elementals, fey, fiends, and undead. The protection grants several benefits. Creatures of those types have disadvantage on attack rolls against the target. The target also can't be charmed, frightened, or possessed by them. If the target is already charmed, frightened, or possessed by such a creature, the target has advantage on any new saving throw against the relevant effect.",
+  "higherLevel": "",
+  "source": {
+    "book": "SRD 5.1"
+  },
+  "provenance": {
+    "provider": "Open5e",
+    "upstreamId": "srd_protection-from-evil-and-good",
+    "url": "https://github.com/open5e/open5e-api/blob/7d21c969d9290259a04ab678addc6c758f4ffa03/data/v2/wizards-of-the-coast/srd-2014/Spell.json",
+    "revision": "7d21c969d9290259a04ab678addc6c758f4ffa03",
+    "license": "CC-BY-4.0",
+    "corrections": []
+  },
+  "kind": "spell",
+  "availability": [
+    {
+      "class": "Cleric",
+      "kind": "base"
+    },
+    {
+      "class": "Paladin",
+      "kind": "base"
+    },
+    {
+      "class": "Warlock",
+      "kind": "base"
+    },
+    {
+      "class": "Wizard",
+      "kind": "base"
+    },
+    {
+      "class": "Druid",
+      "kind": "optional",
+      "grant": "Tasha's Additional Druid Spells"
+    }
+  ]
+}

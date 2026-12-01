@@ -1,0 +1,56 @@
+{
+  "id": "remove-curse-srd51-2014",
+  "name": "Remove Curse",
+  "edition": "2014",
+  "level": 3,
+  "school": "Abjuration",
+  "classes": [
+    "Cleric",
+    "Paladin",
+    "Warlock",
+    "Wizard"
+  ],
+  "castingTime": "1 action",
+  "range": "Touch",
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "material": false,
+    "description": ""
+  },
+  "duration": "Instantaneous",
+  "concentration": false,
+  "ritual": false,
+  "description": "At your touch, all curses affecting one creature or object end. If the object is a cursed magic item, its curse remains, but the spell breaks its owner's attunement to the object so it can be removed or discarded.",
+  "higherLevel": "",
+  "source": {
+    "book": "SRD 5.1"
+  },
+  "provenance": {
+    "provider": "Open5e",
+    "upstreamId": "srd_remove-curse",
+    "url": "https://github.com/open5e/open5e-api/blob/7d21c969d9290259a04ab678addc6c758f4ffa03/data/v2/wizards-of-the-coast/srd-2014/Spell.json",
+    "revision": "7d21c969d9290259a04ab678addc6c758f4ffa03",
+    "license": "CC-BY-4.0",
+    "corrections": []
+  },
+  "kind": "spell",
+  "availability": [
+    {
+      "class": "Cleric",
+      "kind": "base"
+    },
+    {
+      "class": "Paladin",
+      "kind": "base"
+    },
+    {
+      "class": "Warlock",
+      "kind": "base"
+    },
+    {
+      "class": "Wizard",
+      "kind": "base"
+    }
+  ]
+}

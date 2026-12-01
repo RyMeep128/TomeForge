@@ -1,0 +1,98 @@
+{
+  "kind": "creature",
+  "id": "swarm-of-bats-srd51-2014",
+  "name": "Swarm of Bats",
+  "edition": "2014",
+  "source": {
+    "book": "SRD 5.1"
+  },
+  "provenance": {
+    "provider": "Open5e",
+    "upstreamId": "srd_swarm-of-bats",
+    "url": "https://github.com/open5e/open5e-api/tree/7d21c969d9290259a04ab678addc6c758f4ffa03/data/v2/wizards-of-the-coast/srd-2014",
+    "revision": "7d21c969d9290259a04ab678addc6c758f4ffa03",
+    "license": "CC-BY-4.0",
+    "corrections": []
+  },
+  "size": "Medium",
+  "type": "Beast",
+  "alignment": "unaligned",
+  "cr": 0.25,
+  "armorClass": 12,
+  "armorDetail": "",
+  "hitPoints": 22,
+  "hitDice": "5d8",
+  "speed": {
+    "walk": 0,
+    "fly": 30
+  },
+  "hover": false,
+  "swarm": true,
+  "abilities": {
+    "strength": 5,
+    "dexterity": 15,
+    "constitution": 10,
+    "intelligence": 2,
+    "wisdom": 12,
+    "charisma": 4
+  },
+  "saves": {},
+  "skills": {},
+  "defenses": [
+    {
+      "label": "Damage Resistances",
+      "text": "bludgeoning, piercing, slashing"
+    },
+    {
+      "label": "Condition Immunities",
+      "text": "charmed, frightened, grappled, paralyzed, petrified, prone, restrained, stunned"
+    }
+  ],
+  "senses": "blindsight 60 ft., passive Perception 11",
+  "languages": "—",
+  "description": "",
+  "legendaryDescription": "",
+  "traits": [
+    {
+      "name": "Echolocation",
+      "description": "The swarm can't use its blindsight while deafened."
+    },
+    {
+      "name": "Keen Hearing",
+      "description": "The swarm has advantage on Wisdom (Perception) checks that rely on hearing."
+    },
+    {
+      "name": "Swarm",
+      "description": "The swarm can occupy another creature's space and vice versa, and the swarm can move through any opening large enough for a Tiny bat. The swarm can't regain hit points or gain temporary hit points."
+    }
+  ],
+  "actions": [
+    {
+      "name": "Bites",
+      "description": "Melee Weapon Attack: +4 to hit, reach 0 ft., one creature in the swarm's space. Hit: 5 (2d4) piercing damage, or 2 (1d4) piercing damage if the swarm has half of its hit points or fewer.",
+      "section": "ACTION",
+      "order": 0,
+      "attacks": [
+        {
+          "attack_type": "WEAPON",
+          "damage_bonus": null,
+          "damage_die_count": null,
+          "damage_die_type": null,
+          "damage_type": "piercing",
+          "distance_unit": null,
+          "extra_damage_bonus": null,
+          "extra_damage_die_count": null,
+          "extra_damage_die_type": null,
+          "extra_damage_type": null,
+          "long_range": null,
+          "name": "Bites attack",
+          "parent": "srd_swarm-of-bats_bites",
+          "range": null,
+          "reach": 0,
+          "target_creature_only": true,
+          "to_hit_mod": 4
+        }
+      ]
+    }
+  ]
+}

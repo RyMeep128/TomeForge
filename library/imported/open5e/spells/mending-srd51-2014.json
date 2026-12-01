@@ -1,0 +1,61 @@
+{
+  "id": "mending-srd51-2014",
+  "name": "Mending",
+  "edition": "2014",
+  "level": 0,
+  "school": "Transmutation",
+  "classes": [
+    "Bard",
+    "Cleric",
+    "Druid",
+    "Sorcerer",
+    "Wizard"
+  ],
+  "castingTime": "1 minute",
+  "range": "Touch",
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "material": true,
+    "description": "Two lodestones."
+  },
+  "duration": "Instantaneous",
+  "concentration": false,
+  "ritual": false,
+  "description": "This spell repairs a single break or tear in an object you touch, such as a broken key, a torn cloak, or a leaking wineskin. As long as the break or tear is no longer than 1 foot in any dimension, you mend it, leaving no trace of the former damage. This spell can physically repair a magic item or construct, but the spell can't restore magic to such an object.",
+  "higherLevel": "",
+  "source": {
+    "book": "SRD 5.1"
+  },
+  "provenance": {
+    "provider": "Open5e",
+    "upstreamId": "srd_mending",
+    "url": "https://github.com/open5e/open5e-api/blob/7d21c969d9290259a04ab678addc6c758f4ffa03/data/v2/wizards-of-the-coast/srd-2014/Spell.json",
+    "revision": "7d21c969d9290259a04ab678addc6c758f4ffa03",
+    "license": "CC-BY-4.0",
+    "corrections": []
+  },
+  "kind": "spell",
+  "availability": [
+    {
+      "class": "Bard",
+      "kind": "base"
+    },
+    {
+      "class": "Cleric",
+      "kind": "base"
+    },
+    {
+      "class": "Druid",
+      "kind": "base"
+    },
+    {
+      "class": "Sorcerer",
+      "kind": "base"
+    },
+    {
+      "class": "Wizard",
+      "kind": "base"
+    }
+  ]
+}

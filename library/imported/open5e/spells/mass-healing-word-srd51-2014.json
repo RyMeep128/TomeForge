@@ -1,0 +1,41 @@
+{
+  "id": "mass-healing-word-srd51-2014",
+  "name": "Mass Healing Word",
+  "edition": "2014",
+  "level": 3,
+  "school": "Evocation",
+  "classes": [
+    "Cleric"
+  ],
+  "castingTime": "1 bonus action",
+  "range": "60 feet",
+  "components": {
+    "verbal": true,
+    "somatic": false,
+    "material": false,
+    "description": ""
+  },
+  "duration": "Instantaneous",
+  "concentration": false,
+  "ritual": false,
+  "description": "As you call out words of restoration, up to six creatures of your choice that you can see within range regain hit points equal to 1d4 + your spellcasting ability modifier. This spell has no effect on undead or constructs.",
+  "higherLevel": "When you cast this spell using a spell slot of 4th level or higher, the healing increases by 1d4 for each slot level above 3rd.",
+  "source": {
+    "book": "SRD 5.1"
+  },
+  "provenance": {
+    "provider": "Open5e",
+    "upstreamId": "srd_mass-healing-word",
+    "url": "https://github.com/open5e/open5e-api/blob/7d21c969d9290259a04ab678addc6c758f4ffa03/data/v2/wizards-of-the-coast/srd-2014/Spell.json",
+    "revision": "7d21c969d9290259a04ab678addc6c758f4ffa03",
+    "license": "CC-BY-4.0",
+    "corrections": []
+  },
+  "kind": "spell",
+  "availability": [
+    {
+      "class": "Cleric",
+      "kind": "base"
+    }
+  ]
+}

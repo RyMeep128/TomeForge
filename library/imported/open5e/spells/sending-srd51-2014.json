@@ -1,0 +1,51 @@
+{
+  "id": "sending-srd51-2014",
+  "name": "Sending",
+  "edition": "2014",
+  "level": 3,
+  "school": "Evocation",
+  "classes": [
+    "Bard",
+    "Cleric",
+    "Wizard"
+  ],
+  "castingTime": "1 action",
+  "range": "Unlimited",
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "material": true,
+    "description": "A short piece of fine copper wire."
+  },
+  "duration": "1 round",
+  "concentration": false,
+  "ritual": false,
+  "description": "You send a short message of twenty-five words or less to a creature with which you are familiar. The creature hears the message in its mind, recognizes you as the sender if it knows you, and can answer in a like manner immediately. The spell enables creatures with Intelligence scores of at least 1 to understand the meaning of your message. You can send the message across any distance and even to other planes of existence, but if the target is on a different plane than you, there is a 5 percent chance that the message doesn't arrive.",
+  "higherLevel": "",
+  "source": {
+    "book": "SRD 5.1"
+  },
+  "provenance": {
+    "provider": "Open5e",
+    "upstreamId": "srd_sending",
+    "url": "https://github.com/open5e/open5e-api/blob/7d21c969d9290259a04ab678addc6c758f4ffa03/data/v2/wizards-of-the-coast/srd-2014/Spell.json",
+    "revision": "7d21c969d9290259a04ab678addc6c758f4ffa03",
+    "license": "CC-BY-4.0",
+    "corrections": []
+  },
+  "kind": "spell",
+  "availability": [
+    {
+      "class": "Bard",
+      "kind": "base"
+    },
+    {
+      "class": "Cleric",
+      "kind": "base"
+    },
+    {
+      "class": "Wizard",
+      "kind": "base"
+    }
+  ]
+}

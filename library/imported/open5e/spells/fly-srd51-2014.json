@@ -1,0 +1,51 @@
+{
+  "id": "fly-srd51-2014",
+  "name": "Fly",
+  "edition": "2014",
+  "level": 3,
+  "school": "Transmutation",
+  "classes": [
+    "Sorcerer",
+    "Warlock",
+    "Wizard"
+  ],
+  "castingTime": "1 action",
+  "range": "Touch",
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "material": true,
+    "description": "A wing feather from any bird."
+  },
+  "duration": "10 minutes",
+  "concentration": true,
+  "ritual": false,
+  "description": "You touch a willing creature. The target gains a flying speed of 60 feet for the duration. When the spell ends, the target falls if it is still aloft, unless it can stop the fall.",
+  "higherLevel": "When you cast this spell using a spell slot of 4th level or higher, you can target one additional creature for each slot level above 3rd.",
+  "source": {
+    "book": "SRD 5.1"
+  },
+  "provenance": {
+    "provider": "Open5e",
+    "upstreamId": "srd_fly",
+    "url": "https://github.com/open5e/open5e-api/blob/7d21c969d9290259a04ab678addc6c758f4ffa03/data/v2/wizards-of-the-coast/srd-2014/Spell.json",
+    "revision": "7d21c969d9290259a04ab678addc6c758f4ffa03",
+    "license": "CC-BY-4.0",
+    "corrections": []
+  },
+  "kind": "spell",
+  "availability": [
+    {
+      "class": "Sorcerer",
+      "kind": "base"
+    },
+    {
+      "class": "Warlock",
+      "kind": "base"
+    },
+    {
+      "class": "Wizard",
+      "kind": "base"
+    }
+  ]
+}

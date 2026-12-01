@@ -1,0 +1,108 @@
+{
+  "kind": "creature",
+  "id": "mummy-srd51-2014",
+  "name": "Mummy",
+  "edition": "2014",
+  "source": {
+    "book": "SRD 5.1"
+  },
+  "provenance": {
+    "provider": "Open5e",
+    "upstreamId": "srd_mummy",
+    "url": "https://github.com/open5e/open5e-api/tree/7d21c969d9290259a04ab678addc6c758f4ffa03/data/v2/wizards-of-the-coast/srd-2014",
+    "revision": "7d21c969d9290259a04ab678addc6c758f4ffa03",
+    "license": "CC-BY-4.0",
+    "corrections": []
+  },
+  "size": "Medium",
+  "type": "Undead (Mummies)",
+  "alignment": "lawful evil",
+  "cr": 3,
+  "armorClass": 11,
+  "armorDetail": "natural armor",
+  "hitPoints": 58,
+  "hitDice": "9d8+18",
+  "speed": {
+    "walk": 20
+  },
+  "hover": false,
+  "swarm": false,
+  "abilities": {
+    "strength": 16,
+    "dexterity": 8,
+    "constitution": 15,
+    "intelligence": 6,
+    "wisdom": 10,
+    "charisma": 12
+  },
+  "saves": {
+    "Wisdom": 2
+  },
+  "skills": {},
+  "defenses": [
+    {
+      "label": "Damage Vulnerabilities",
+      "text": "fire"
+    },
+    {
+      "label": "Damage Resistances",
+      "text": "bludgeoning, piercing, and slashing from nonmagical attacks"
+    },
+    {
+      "label": "Damage Immunities",
+      "text": "necrotic, poison"
+    },
+    {
+      "label": "Condition Immunities",
+      "text": "charmed, exhaustion, frightened, paralyzed, poisoned"
+    }
+  ],
+  "senses": "darkvision 60 ft., passive Perception 10",
+  "languages": "the languages it knew in life",
+  "description": "",
+  "legendaryDescription": "",
+  "traits": [],
+  "actions": [
+    {
+      "name": "Multiattack",
+      "description": "The mummy can use its Dreadful Glare and makes one attack with its rotting fist.",
+      "section": "ACTION",
+      "order": 0,
+      "attacks": []
+    },
+    {
+      "name": "Rotting Fist",
+      "description": "Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 10 (2d6 + 3) bludgeoning damage plus 10 (3d6) necrotic damage. If the target is a creature, it must succeed on a DC 12 Constitution saving throw or be cursed with mummy rot. The cursed target can't regain hit points, and its hit point maximum decreases by 10 (3d6) for every 24 hours that elapse. If the curse reduces the target's hit point maximum to 0, the target dies, and its body turns to dust. The curse lasts until removed by the remove curse spell or other magic.",
+      "section": "ACTION",
+      "order": 1,
+      "attacks": [
+        {
+          "attack_type": "WEAPON",
+          "damage_bonus": null,
+          "damage_die_count": 2,
+          "damage_die_type": "D6",
+          "damage_type": "bludgeoning",
+          "distance_unit": null,
+          "extra_damage_bonus": null,
+          "extra_damage_die_count": null,
+          "extra_damage_die_type": null,
+          "extra_damage_type": "necrotic",
+          "long_range": null,
+          "name": "Rotting Fist attack",
+          "parent": "srd_mummy_rotting-fist",
+          "range": null,
+          "reach": 5,
+          "target_creature_only": false,
+          "to_hit_mod": 5
+        }
+      ]
+    },
+    {
+      "name": "Dreadful Glare",
+      "description": "The mummy targets one creature it can see within 60 ft. of it. If the target can see the mummy, it must succeed on a DC 11 Wisdom saving throw against this magic or become frightened until the end of the mummy's next turn. If the target fails the saving throw by 5 or more, it is also paralyzed for the same duration. A target that succeeds on the saving throw is immune to the Dreadful Glare of all mummies (but not mummy lords) for the next 24 hours.",
+      "section": "ACTION",
+      "order": 2,
+      "attacks": []
+    }
+  ]
+}

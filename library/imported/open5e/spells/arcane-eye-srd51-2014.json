@@ -1,0 +1,41 @@
+{
+  "id": "arcane-eye-srd51-2014",
+  "name": "Arcane Eye",
+  "edition": "2014",
+  "level": 4,
+  "school": "Divination",
+  "classes": [
+    "Wizard"
+  ],
+  "castingTime": "1 action",
+  "range": "30 feet",
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "material": true,
+    "description": "A bit of bat fur."
+  },
+  "duration": "1 hour",
+  "concentration": true,
+  "ritual": false,
+  "description": "You create an invisible, magical eye within range that hovers in the air for the duration. You mentally receive visual information from the eye, which has normal vision and darkvision out to 30 feet. The eye can look in every direction. As an action, you can move the eye up to 30 feet in any direction. There is no limit to how far away from you the eye can move, but it can't enter another plane of existence. A solid barrier blocks the eye's movement, but the eye can pass through an opening as small as 1 inch in diameter.",
+  "higherLevel": "",
+  "source": {
+    "book": "SRD 5.1"
+  },
+  "provenance": {
+    "provider": "Open5e",
+    "upstreamId": "srd_arcane-eye",
+    "url": "https://github.com/open5e/open5e-api/blob/7d21c969d9290259a04ab678addc6c758f4ffa03/data/v2/wizards-of-the-coast/srd-2014/Spell.json",
+    "revision": "7d21c969d9290259a04ab678addc6c758f4ffa03",
+    "license": "CC-BY-4.0",
+    "corrections": []
+  },
+  "kind": "spell",
+  "availability": [
+    {
+      "class": "Wizard",
+      "kind": "base"
+    }
+  ]
+}

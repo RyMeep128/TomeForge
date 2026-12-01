@@ -1,0 +1,46 @@
+{
+  "id": "ray-of-enfeeblement-srd51-2014",
+  "name": "Ray of Enfeeblement",
+  "edition": "2014",
+  "level": 2,
+  "school": "Necromancy",
+  "classes": [
+    "Warlock",
+    "Wizard"
+  ],
+  "castingTime": "1 action",
+  "range": "60 feet",
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "material": false,
+    "description": ""
+  },
+  "duration": "1 minute",
+  "concentration": true,
+  "ritual": false,
+  "description": "A black beam of enervating energy springs from your finger toward a creature within range. Make a ranged spell attack against the target. On a hit, the target deals only half damage with weapon attacks that use Strength until the spell ends. At the end of each of the target's turns, it can make a constitution saving throw against the spell. On a success, the spell ends.",
+  "higherLevel": "",
+  "source": {
+    "book": "SRD 5.1"
+  },
+  "provenance": {
+    "provider": "Open5e",
+    "upstreamId": "srd_ray-of-enfeeblement",
+    "url": "https://github.com/open5e/open5e-api/blob/7d21c969d9290259a04ab678addc6c758f4ffa03/data/v2/wizards-of-the-coast/srd-2014/Spell.json",
+    "revision": "7d21c969d9290259a04ab678addc6c758f4ffa03",
+    "license": "CC-BY-4.0",
+    "corrections": []
+  },
+  "kind": "spell",
+  "availability": [
+    {
+      "class": "Warlock",
+      "kind": "base"
+    },
+    {
+      "class": "Wizard",
+      "kind": "base"
+    }
+  ]
+}

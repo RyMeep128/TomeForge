@@ -1,0 +1,89 @@
+{
+  "kind": "creature",
+  "id": "awakened-tree-srd51-2014",
+  "name": "Awakened Tree",
+  "edition": "2014",
+  "source": {
+    "book": "SRD 5.1"
+  },
+  "provenance": {
+    "provider": "Open5e",
+    "upstreamId": "srd_awakened-tree",
+    "url": "https://github.com/open5e/open5e-api/tree/7d21c969d9290259a04ab678addc6c758f4ffa03/data/v2/wizards-of-the-coast/srd-2014",
+    "revision": "7d21c969d9290259a04ab678addc6c758f4ffa03",
+    "license": "CC-BY-4.0",
+    "corrections": []
+  },
+  "size": "Huge",
+  "type": "Plant",
+  "alignment": "unaligned",
+  "cr": 2,
+  "armorClass": 13,
+  "armorDetail": "natural armor",
+  "hitPoints": 59,
+  "hitDice": "7d12+14",
+  "speed": {
+    "walk": 20
+  },
+  "hover": false,
+  "swarm": false,
+  "abilities": {
+    "strength": 19,
+    "dexterity": 6,
+    "constitution": 15,
+    "intelligence": 10,
+    "wisdom": 10,
+    "charisma": 7
+  },
+  "saves": {},
+  "skills": {},
+  "defenses": [
+    {
+      "label": "Damage Vulnerabilities",
+      "text": "fire"
+    },
+    {
+      "label": "Damage Resistances",
+      "text": "bludgeoning, piercing"
+    }
+  ],
+  "senses": "passive Perception 10",
+  "languages": "one language known by its creator",
+  "description": "An **awakened tree** is an ordinary tree given sentience and mobility by the awaken spell or similar magic.",
+  "legendaryDescription": "",
+  "traits": [
+    {
+      "name": "False Appearance",
+      "description": "While the tree remains motionless, it is indistinguishable from a normal tree."
+    }
+  ],
+  "actions": [
+    {
+      "name": "Slam",
+      "description": "Melee Weapon Attack: +6 to hit, reach 10 ft., one target. Hit: 14 (3d6 + 4) bludgeoning damage.",
+      "section": "ACTION",
+      "order": 0,
+      "attacks": [
+        {
+          "attack_type": "WEAPON",
+          "damage_bonus": null,
+          "damage_die_count": 3,
+          "damage_die_type": "D6",
+          "damage_type": "bludgeoning",
+          "distance_unit": null,
+          "extra_damage_bonus": null,
+          "extra_damage_die_count": null,
+          "extra_damage_die_type": null,
+          "extra_damage_type": null,
+          "long_range": null,
+          "name": "Slam attack",
+          "parent": "srd_awakened-tree_slam",
+          "range": null,
+          "reach": 10,
+          "target_creature_only": false,
+          "to_hit_mod": 6
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "id": "longstrider-srd51-2014",
+  "name": "Longstrider",
+  "edition": "2014",
+  "level": 1,
+  "school": "Transmutation",
+  "classes": [
+    "Bard",
+    "Druid",
+    "Ranger",
+    "Wizard"
+  ],
+  "castingTime": "1 action",
+  "range": "Touch",
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "material": true,
+    "description": "A pinch of dirt."
+  },
+  "duration": "1 hour",
+  "concentration": false,
+  "ritual": false,
+  "description": "You touch a creature. The target's speed increases by 10 feet until the spell ends.",
+  "higherLevel": "When you cast this spell using a spell slot of 2nd level or higher, you can target one additional creature for each spell slot above 1st.",
+  "source": {
+    "book": "SRD 5.1"
+  },
+  "provenance": {
+    "provider": "Open5e",
+    "upstreamId": "srd_longstrider",
+    "url": "https://github.com/open5e/open5e-api/blob/7d21c969d9290259a04ab678addc6c758f4ffa03/data/v2/wizards-of-the-coast/srd-2014/Spell.json",
+    "revision": "7d21c969d9290259a04ab678addc6c758f4ffa03",
+    "license": "CC-BY-4.0",
+    "corrections": []
+  },
+  "kind": "spell",
+  "availability": [
+    {
+      "class": "Bard",
+      "kind": "base"
+    },
+    {
+      "class": "Druid",
+      "kind": "base"
+    },
+    {
+      "class": "Ranger",
+      "kind": "base"
+    },
+    {
+      "class": "Wizard",
+      "kind": "base"
+    }
+  ]
+}

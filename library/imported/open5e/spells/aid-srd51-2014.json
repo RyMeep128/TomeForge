@@ -1,0 +1,46 @@
+{
+  "id": "aid-srd51-2014",
+  "name": "Aid",
+  "edition": "2014",
+  "level": 2,
+  "school": "Abjuration",
+  "classes": [
+    "Cleric",
+    "Paladin"
+  ],
+  "castingTime": "1 action",
+  "range": "30 feet",
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "material": true,
+    "description": "A tiny strip of white cloth."
+  },
+  "duration": "8 hours",
+  "concentration": false,
+  "ritual": false,
+  "description": "Your spell bolsters your allies with toughness and resolve. Choose up to three creatures within range. Each target's hit point maximum and current hit points increase by 5 for the duration.",
+  "higherLevel": "When you cast this spell using a spell slot of 3rd level or higher, a target's hit points increase by an additional 5 for each slot level above 2nd.",
+  "source": {
+    "book": "SRD 5.1"
+  },
+  "provenance": {
+    "provider": "Open5e",
+    "upstreamId": "srd_aid",
+    "url": "https://github.com/open5e/open5e-api/blob/7d21c969d9290259a04ab678addc6c758f4ffa03/data/v2/wizards-of-the-coast/srd-2014/Spell.json",
+    "revision": "7d21c969d9290259a04ab678addc6c758f4ffa03",
+    "license": "CC-BY-4.0",
+    "corrections": []
+  },
+  "kind": "spell",
+  "availability": [
+    {
+      "class": "Cleric",
+      "kind": "base"
+    },
+    {
+      "class": "Paladin",
+      "kind": "base"
+    }
+  ]
+}

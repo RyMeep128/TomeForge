@@ -1,0 +1,56 @@
+{
+  "id": "darkvision-srd51-2014",
+  "name": "Darkvision",
+  "edition": "2014",
+  "level": 2,
+  "school": "Transmutation",
+  "classes": [
+    "Druid",
+    "Ranger",
+    "Sorcerer",
+    "Wizard"
+  ],
+  "castingTime": "1 action",
+  "range": "Touch",
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "material": true,
+    "description": "Either a pinch of dried carrot or an agate."
+  },
+  "duration": "8 hours",
+  "concentration": false,
+  "ritual": false,
+  "description": "You touch a willing creature to grant it the ability to see in the dark. For the duration, that creature has darkvision out to a range of 60 feet.",
+  "higherLevel": "",
+  "source": {
+    "book": "SRD 5.1"
+  },
+  "provenance": {
+    "provider": "Open5e",
+    "upstreamId": "srd_darkvision",
+    "url": "https://github.com/open5e/open5e-api/blob/7d21c969d9290259a04ab678addc6c758f4ffa03/data/v2/wizards-of-the-coast/srd-2014/Spell.json",
+    "revision": "7d21c969d9290259a04ab678addc6c758f4ffa03",
+    "license": "CC-BY-4.0",
+    "corrections": []
+  },
+  "kind": "spell",
+  "availability": [
+    {
+      "class": "Druid",
+      "kind": "base"
+    },
+    {
+      "class": "Ranger",
+      "kind": "base"
+    },
+    {
+      "class": "Sorcerer",
+      "kind": "base"
+    },
+    {
+      "class": "Wizard",
+      "kind": "base"
+    }
+  ]
+}

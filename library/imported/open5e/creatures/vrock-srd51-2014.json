@@ -1,0 +1,146 @@
+{
+  "kind": "creature",
+  "id": "vrock-srd51-2014",
+  "name": "Vrock",
+  "edition": "2014",
+  "source": {
+    "book": "SRD 5.1"
+  },
+  "provenance": {
+    "provider": "Open5e",
+    "upstreamId": "srd_vrock",
+    "url": "https://github.com/open5e/open5e-api/tree/7d21c969d9290259a04ab678addc6c758f4ffa03/data/v2/wizards-of-the-coast/srd-2014",
+    "revision": "7d21c969d9290259a04ab678addc6c758f4ffa03",
+    "license": "CC-BY-4.0",
+    "corrections": []
+  },
+  "size": "Large",
+  "type": "Fiend (Demons)",
+  "alignment": "chaotic evil",
+  "cr": 6,
+  "armorClass": 15,
+  "armorDetail": "natural armor",
+  "hitPoints": 104,
+  "hitDice": "11d10+44",
+  "speed": {
+    "walk": 40,
+    "fly": 60
+  },
+  "hover": false,
+  "swarm": false,
+  "abilities": {
+    "strength": 17,
+    "dexterity": 15,
+    "constitution": 18,
+    "intelligence": 8,
+    "wisdom": 13,
+    "charisma": 8
+  },
+  "saves": {
+    "Dexterity": 5,
+    "Wisdom": 4,
+    "Charisma": 2
+  },
+  "skills": {},
+  "defenses": [
+    {
+      "label": "Damage Resistances",
+      "text": "cold, fire, lightning; bludgeoning, piercing, and slashing from nonmagical attacks"
+    },
+    {
+      "label": "Damage Immunities",
+      "text": "poison"
+    },
+    {
+      "label": "Condition Immunities",
+      "text": "poisoned"
+    }
+  ],
+  "senses": "darkvision 120 ft., passive Perception 11",
+  "languages": "Abyssal, telepathy 120 ft.",
+  "description": "",
+  "legendaryDescription": "",
+  "traits": [
+    {
+      "name": "Magic Resistance",
+      "description": "The vrock has advantage on saving throws against spells and other magical effects."
+    }
+  ],
+  "actions": [
+    {
+      "name": "Multiattack",
+      "description": "The vrock makes two attacks: one with its beak and one with its talons.",
+      "section": "ACTION",
+      "order": 0,
+      "attacks": []
+    },
+    {
+      "name": "Beak",
+      "description": "Melee Weapon Attack: +6 to hit, reach 5 ft., one target. Hit: 10 (2d6 + 3) piercing damage.",
+      "section": "ACTION",
+      "order": 1,
+      "attacks": [
+        {
+          "attack_type": "WEAPON",
+          "damage_bonus": null,
+          "damage_die_count": 2,
+          "damage_die_type": "D6",
+          "damage_type": "piercing",
+          "distance_unit": null,
+          "extra_damage_bonus": null,
+          "extra_damage_die_count": null,
+          "extra_damage_die_type": null,
+          "extra_damage_type": null,
+          "long_range": null,
+          "name": "Beak attack",
+          "parent": "srd_vrock_beak",
+          "range": null,
+          "reach": 5,
+          "target_creature_only": false,
+          "to_hit_mod": 6
+        }
+      ]
+    },
+    {
+      "name": "Talons",
+      "description": "Melee Weapon Attack: +6 to hit, reach 5 ft., one target. Hit: 14 (2d10 + 3) slashing damage.",
+      "section": "ACTION",
+      "order": 2,
+      "attacks": [
+        {
+          "attack_type": "WEAPON",
+          "damage_bonus": null,
+          "damage_die_count": 2,
+          "damage_die_type": "D10",
+          "damage_type": "slashing",
+          "distance_unit": null,
+          "extra_damage_bonus": null,
+          "extra_damage_die_count": null,
+          "extra_damage_die_type": null,
+          "extra_damage_type": null,
+          "long_range": null,
+          "name": "Talons attack",
+          "parent": "srd_vrock_talons",
+          "range": null,
+          "reach": 5,
+          "target_creature_only": false,
+          "to_hit_mod": 6
+        }
+      ]
+    },
+    {
+      "name": "Spores",
+      "description": "A 15-foot-radius cloud of toxic spores extends out from the vrock. The spores spread around corners. Each creature in that area must succeed on a DC 14 Constitution saving throw or become poisoned. While poisoned in this way, a target takes 5 (1d10) poison damage at the start of each of its turns. A target can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success. Emptying a vial of holy water on the target also ends the effect on it.",
+      "section": "ACTION",
+      "order": 3,
+      "attacks": []
+    },
+    {
+      "name": "Stunning Screech",
+      "description": "The vrock emits a horrific screech. Each creature within 20 feet of it that can hear it and that isn't a demon must succeed on a DC 14 Constitution saving throw or be stunned until the end of the vrock's next turn.",
+      "section": "ACTION",
+      "order": 4,
+      "attacks": []
+    }
+  ]
+}

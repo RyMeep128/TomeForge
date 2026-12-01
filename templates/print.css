@@ -1,0 +1,123 @@
+/* Tomeforge overrides; upstream Homebrewery files remain unchanged. */
+@page { size: letter; margin: 0; }
+html, body { margin: 0; padding: 0; background: #c7bc9e; }
+* { box-sizing: border-box; }
+body { color: #2a231b; }
+.page {
+  width: 8.5in;
+  height: 11in;
+  padding: 0.6in 0.65in 0.65in 0.8in;
+  margin: 0;
+  columns: auto;
+  contain: none;
+  content-visibility: visible;
+  /* Fragment geometry remains measurable even when clipped. This also stops
+     upstream's empty column terminator from changing Chromium's print scale. */
+  overflow: clip;
+  break-after: page;
+  font-size: 10pt;
+}
+.page .page-inner { height: 100%; display: flex; flex-direction: column; }
+.page .page-header { flex: none; padding-top: 0.04in; }
+.page .page-header:empty { display: none; }
+.page .columns { flex: 1; min-height: 0; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 0.32in; }
+.page .column { min-width: 0; min-height: 0; }
+.page .column-content { display: flow-root; padding-top: 0.04in; }
+.page[data-wide="true"] .columns { grid-template-columns: minmax(0, 1fr); }
+.page[data-wide="true"] .column + .column { display: none; }
+.page .page-header .wide { display: block; column-count: auto; }
+.page h2 { margin: 0.03in 0 0.12in; font-size: 23pt; color: #34452f; }
+.page p { text-indent: 0; }
+.page .creature { display: flow-root; break-inside: avoid; padding: 0.08in; margin-bottom: 0.15in; background: #eee4c7; border-top: 2px solid #8b7954; border-bottom: 1px solid #8b7954; }
+.page .creature h3 { font-size: 19pt; line-height: 1.1; border: 0; color: #34452f; margin: 0 0 0.03in; }
+.page .creature h4 { color: #34452f; font-size: 14pt; border-bottom: 1px solid #b3a77b; margin: 0.12in 0 0.06in; line-height: 1.15; }
+.page .creature p { line-height: 1.24; margin: 0 0 0.075in; text-indent: 0; }
+.page .creature table { margin: 0.08in 0; font-size: 8.5pt; }
+.page .creature table th, .page .creature table td { padding: 3px 0; text-align: center; }
+.page .creature ul, .page .creature ol { margin: 0.05in 0 0.08in; }
+.page .continuation-label { font-style: italic; color: #73654e; }
+.page .navigation-row { font-family: 'ScalySansRemake'; font-size: 9pt; margin: 0 0 0.075in; line-height: 1.3; }
+.page .navigation-row a { display: flex; justify-content: space-between; gap: 0.1in; text-decoration: none; color: #34452f; }
+.page .navigation-row.nested { padding-left: 0.12in; }
+.page .navigation-row .page-number { text-align: right; min-width: 3em; }
+.page .cross-reference { margin: 0 0 0.09in; font-size: 9pt; line-height: 1.25; }
+.page .cross-reference a { color: #34452f; }
+.page .credits p { margin: 0.15in 0; line-height: 1.4; }
+.page .credits { overflow-wrap: anywhere; }
+.page .credits h1 + p::first-letter {
+  float: none; padding: 0; margin: 0; font-family: inherit; font-size: inherit;
+  line-height: inherit; color: inherit; background: none;
+}
+.page .credits h1 + p::first-line { font-variant: normal; }
+.page .access-note, .page .form-note { font-family: 'ScalySansRemake'; font-size: 8.5pt; color: #63583f; }
+.page .source-placeholder { margin-top: 2in; text-align: center; color: #63583f; font-style: italic; }
+.official-placeholder { background-image: none; background-color: #f6f3e8; }
+#flow-source { display: none !important; }
+.page:last-child { break-after: auto; }
+.page:nth-child(even) { padding-left: 0.65in; padding-right: 0.8in; }
+.page::after { display: none; }
+.page .columnWrapper {
+  height: 100%;
+  /* Leave room for the upstream heading font's glyphs above its line box. */
+  padding-top: 0.04in;
+  max-height: none;
+  column-count: 2;
+  column-width: auto;
+  column-fill: auto;
+  column-gap: 0.32in;
+}
+.page .eyebrow, .page .deck, .page h1 { column-span: all; display: block; }
+.page .eyebrow p, .page .deck p, .page .section-label p { margin: 0; line-height: inherit; }
+.page .eyebrow {
+  font-family: 'ScalySansRemake';
+  font-size: 8pt;
+  letter-spacing: 0.18em;
+  color: #6a7047;
+  margin-bottom: 0.1in;
+}
+.page h1 { font-size: 32pt; line-height: 1; color: #34452f; margin: 0 0 0.07in; }
+.page .deck { font-style: italic; color: #73654e; margin: 0 0 0.23in; font-size: 11pt; }
+.page .section-label {
+  display: block;
+  font-family: 'ScalySansRemake';
+  font-size: 7.5pt;
+  letter-spacing: 0.13em;
+  color: #6a7047;
+  margin: 0 0 0.13in;
+  padding-bottom: 0.045in;
+  border-bottom: 1px solid #b3a77b;
+  break-after: avoid;
+}
+.page .spell { break-inside: avoid; display: flow-root; margin: 0 0 0.12in; }
+.page .spell h3 { color: #34452f; font-size: 19pt; border-bottom: none; margin: 0 0 0.03in; line-height: 1; }
+.page .spell h3 + p { margin: 0 0 0.07in; }
+.page .spell p { line-height: 1.24; margin: 0 0 0.075in; text-indent: 0; }
+.page .spell p + p, .page .spell ul + p { text-indent: 0; }
+.page .spell ul { padding-left: 1.15em; margin: 0.04in 0 0.075in; line-height: 1.24; }
+.page .spell li { margin: 0 0 0.035in; }
+.page .spell strong { color: #433a2c; }
+.page .publication-footer {
+  position: absolute;
+  left: 0.8in;
+  right: 0.65in;
+  bottom: 0.34in;
+  font-family: 'ScalySansRemake';
+  font-size: 6.8pt;
+  line-height: 1.2;
+  color: #63583f;
+  border-top: 1px solid #b3a77b;
+  padding-top: 0.08in;
+}
+.page:nth-child(even) .publication-footer { left: 0.65in; right: 0.8in; }
+.page .publication-footer p { margin: 0; line-height: 1.2; text-indent: 0; }
+.page .publication-footer .folio {
+  display: flex;
+  justify-content: space-between;
+  font-size: 7pt;
+  letter-spacing: 0.1em;
+  margin-top: 0.06in;
+}
+@media screen {
+  body { padding: 24px; }
+  .page { margin: 0 auto 24px; box-shadow: 0 4px 20px #0003; }
+}

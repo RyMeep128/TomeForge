@@ -1,0 +1,90 @@
+{
+  "kind": "creature",
+  "id": "bulette-srd51-2014",
+  "name": "Bulette",
+  "edition": "2014",
+  "source": {
+    "book": "SRD 5.1"
+  },
+  "provenance": {
+    "provider": "Open5e",
+    "upstreamId": "srd_bulette",
+    "url": "https://github.com/open5e/open5e-api/tree/7d21c969d9290259a04ab678addc6c758f4ffa03/data/v2/wizards-of-the-coast/srd-2014",
+    "revision": "7d21c969d9290259a04ab678addc6c758f4ffa03",
+    "license": "CC-BY-4.0",
+    "corrections": []
+  },
+  "size": "Large",
+  "type": "Monstrosity",
+  "alignment": "unaligned",
+  "cr": 5,
+  "armorClass": 17,
+  "armorDetail": "natural armor",
+  "hitPoints": 94,
+  "hitDice": "9d10+45",
+  "speed": {
+    "walk": 40,
+    "burrow": 40
+  },
+  "hover": false,
+  "swarm": false,
+  "abilities": {
+    "strength": 19,
+    "dexterity": 11,
+    "constitution": 21,
+    "intelligence": 2,
+    "wisdom": 10,
+    "charisma": 5
+  },
+  "saves": {},
+  "skills": {
+    "Perception": 6
+  },
+  "defenses": [],
+  "senses": "darkvision 60 ft., tremorsense 60 ft., passive Perception 16",
+  "languages": "—",
+  "description": "",
+  "legendaryDescription": "",
+  "traits": [
+    {
+      "name": "Standing Leap",
+      "description": "The bulette's long jump is up to 30 ft. and its high jump is up to 15 ft., with or without a running start."
+    }
+  ],
+  "actions": [
+    {
+      "name": "Bite",
+      "description": "Melee Weapon Attack: +7 to hit, reach 5 ft., one target. Hit: 30 (4d12 + 4) piercing damage.",
+      "section": "ACTION",
+      "order": 0,
+      "attacks": [
+        {
+          "attack_type": "WEAPON",
+          "damage_bonus": null,
+          "damage_die_count": 4,
+          "damage_die_type": "D12",
+          "damage_type": "piercing",
+          "distance_unit": null,
+          "extra_damage_bonus": null,
+          "extra_damage_die_count": null,
+          "extra_damage_die_type": null,
+          "extra_damage_type": null,
+          "long_range": null,
+          "name": "Bite attack",
+          "parent": "srd_bulette_bite",
+          "range": null,
+          "reach": 5,
+          "target_creature_only": false,
+          "to_hit_mod": 7
+        }
+      ]
+    },
+    {
+      "name": "Deadly Leap",
+      "description": "If the bulette jumps at least 15 ft. as part of its movement, it can then use this action to land on its ft. in a space that contains one or more other creatures. Each of those creatures must succeed on a DC 16 Strength or Dexterity saving throw (target's choice) or be knocked prone and take 14 (3d6 + 4) bludgeoning damage plus 14 (3d6 + 4) slashing damage. On a successful save, the creature takes only half the damage, isn't knocked prone, and is pushed 5 ft. out of the bulette's space into an unoccupied space of the creature's choice. If no unoccupied space is within range, the creature instead falls prone in the bulette's space.",
+      "section": "ACTION",
+      "order": 1,
+      "attacks": []
+    }
+  ]
+}

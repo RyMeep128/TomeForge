@@ -1,0 +1,51 @@
+{
+  "id": "greater-restoration-srd51-2014",
+  "name": "Greater Restoration",
+  "edition": "2014",
+  "level": 5,
+  "school": "Abjuration",
+  "classes": [
+    "Bard",
+    "Cleric",
+    "Druid"
+  ],
+  "castingTime": "1 action",
+  "range": "Touch",
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "material": true,
+    "description": "Diamond dust worth at least 100gp, which the spell consumes."
+  },
+  "duration": "Instantaneous",
+  "concentration": false,
+  "ritual": false,
+  "description": "You imbue a creature you touch with positive energy to undo a debilitating effect. You can reduce the target's exhaustion level by one, or end one of the following effects on the target: \n- One effect that charmed or petrified the target \n- One curse, including the target's attunement to a cursed magic item \n- Any reduction to one of the target's ability scores \n- One effect reducing the target's hit point maximum",
+  "higherLevel": "",
+  "source": {
+    "book": "SRD 5.1"
+  },
+  "provenance": {
+    "provider": "Open5e",
+    "upstreamId": "srd_greater-restoration",
+    "url": "https://github.com/open5e/open5e-api/blob/7d21c969d9290259a04ab678addc6c758f4ffa03/data/v2/wizards-of-the-coast/srd-2014/Spell.json",
+    "revision": "7d21c969d9290259a04ab678addc6c758f4ffa03",
+    "license": "CC-BY-4.0",
+    "corrections": []
+  },
+  "kind": "spell",
+  "availability": [
+    {
+      "class": "Bard",
+      "kind": "base"
+    },
+    {
+      "class": "Cleric",
+      "kind": "base"
+    },
+    {
+      "class": "Druid",
+      "kind": "base"
+    }
+  ]
+}

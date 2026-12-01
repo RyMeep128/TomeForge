@@ -1,0 +1,145 @@
+{
+  "kind": "creature",
+  "id": "lamia-srd51-2014",
+  "name": "Lamia",
+  "edition": "2014",
+  "source": {
+    "book": "SRD 5.1"
+  },
+  "provenance": {
+    "provider": "Open5e",
+    "upstreamId": "srd_lamia",
+    "url": "https://github.com/open5e/open5e-api/tree/7d21c969d9290259a04ab678addc6c758f4ffa03/data/v2/wizards-of-the-coast/srd-2014",
+    "revision": "7d21c969d9290259a04ab678addc6c758f4ffa03",
+    "license": "CC-BY-4.0",
+    "corrections": []
+  },
+  "size": "Large",
+  "type": "Monstrosity",
+  "alignment": "chaotic evil",
+  "cr": 4,
+  "armorClass": 13,
+  "armorDetail": "natural armor",
+  "hitPoints": 97,
+  "hitDice": "13d10+26",
+  "speed": {
+    "walk": 30
+  },
+  "hover": false,
+  "swarm": false,
+  "abilities": {
+    "strength": 16,
+    "dexterity": 13,
+    "constitution": 15,
+    "intelligence": 14,
+    "wisdom": 15,
+    "charisma": 16
+  },
+  "saves": {},
+  "skills": {
+    "Deception": 7,
+    "Insight": 4,
+    "Stealth": 3
+  },
+  "defenses": [],
+  "senses": "darkvision 60 ft., passive Perception 12",
+  "languages": "Abyssal, Common",
+  "description": "",
+  "legendaryDescription": "",
+  "traits": [
+    {
+      "name": "Innate Spellcasting",
+      "description": "The lamia's innate spellcasting ability is Charisma (spell save DC 13). It can innately cast the following spells, requiring no material components.\n\nAt will: disguise self (any humanoid form), major image\n3/day each: charm person, mirror image, scrying, suggestion\n1/day: geas"
+    }
+  ],
+  "actions": [
+    {
+      "name": "Multiattack",
+      "description": "The lamia makes two attacks: one with its claws and one with its dagger or Intoxicating Touch.",
+      "section": "ACTION",
+      "order": 0,
+      "attacks": []
+    },
+    {
+      "name": "Claws",
+      "description": "Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 14 (2d10 + 3) slashing damage.",
+      "section": "ACTION",
+      "order": 1,
+      "attacks": [
+        {
+          "attack_type": "WEAPON",
+          "damage_bonus": null,
+          "damage_die_count": 2,
+          "damage_die_type": "D10",
+          "damage_type": "slashing",
+          "distance_unit": null,
+          "extra_damage_bonus": null,
+          "extra_damage_die_count": null,
+          "extra_damage_die_type": null,
+          "extra_damage_type": null,
+          "long_range": null,
+          "name": "Claws attack",
+          "parent": "srd_lamia_claws",
+          "range": null,
+          "reach": 5,
+          "target_creature_only": false,
+          "to_hit_mod": 5
+        }
+      ]
+    },
+    {
+      "name": "Dagger",
+      "description": "Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 5 (1d4 + 3) piercing damage.",
+      "section": "ACTION",
+      "order": 2,
+      "attacks": [
+        {
+          "attack_type": "WEAPON",
+          "damage_bonus": null,
+          "damage_die_count": 1,
+          "damage_die_type": "D4",
+          "damage_type": "piercing",
+          "distance_unit": null,
+          "extra_damage_bonus": null,
+          "extra_damage_die_count": null,
+          "extra_damage_die_type": null,
+          "extra_damage_type": null,
+          "long_range": null,
+          "name": "Dagger attack",
+          "parent": "srd_lamia_dagger",
+          "range": null,
+          "reach": 5,
+          "target_creature_only": false,
+          "to_hit_mod": 5
+        }
+      ]
+    },
+    {
+      "name": "Intoxicating Touch",
+      "description": "Melee Spell Attack: +5 to hit, reach 5 ft., one creature. Hit: The target is magically cursed for 1 hour. Until the curse ends, the target has disadvantage on Wisdom saving throws and all ability checks.",
+      "section": "ACTION",
+      "order": 3,
+      "attacks": [
+        {
+          "attack_type": "SPELL",
+          "damage_bonus": null,
+          "damage_die_count": null,
+          "damage_die_type": null,
+          "damage_type": null,
+          "distance_unit": null,
+          "extra_damage_bonus": null,
+          "extra_damage_die_count": null,
+          "extra_damage_die_type": null,
+          "extra_damage_type": null,
+          "long_range": null,
+          "name": "Intoxicating Touch attack",
+          "parent": "srd_lamia_intoxicating-touch",
+          "range": null,
+          "reach": 5,
+          "target_creature_only": true,
+          "to_hit_mod": 5
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "id": "darkness-srd51-2014",
+  "name": "Darkness",
+  "edition": "2014",
+  "level": 2,
+  "school": "Evocation",
+  "classes": [
+    "Sorcerer",
+    "Warlock",
+    "Wizard"
+  ],
+  "castingTime": "1 action",
+  "range": "60 feet",
+  "components": {
+    "verbal": true,
+    "somatic": false,
+    "material": true,
+    "description": "Bat fur and a drop of pitch or piece of coal."
+  },
+  "duration": "10 minutes",
+  "concentration": true,
+  "ritual": false,
+  "description": "Magical darkness spreads from a point you choose within range to fill a 15-foot-radius sphere for the duration. The darkness spreads around corners. A creature with darkvision can't see through this darkness, and nonmagical light can't illuminate it. If the point you choose is on an object you are holding or one that isn't being worn or carried, the darkness emanates from the object and moves with it. Completely covering the source of the darkness with an opaque object, such as a bowl or a helm, blocks the darkness. If any of this spell's area overlaps with an area of light created by a spell of 2nd level or lower, the spell that created the light is dispelled.",
+  "higherLevel": "",
+  "source": {
+    "book": "SRD 5.1"
+  },
+  "provenance": {
+    "provider": "Open5e",
+    "upstreamId": "srd_darkness",
+    "url": "https://github.com/open5e/open5e-api/blob/7d21c969d9290259a04ab678addc6c758f4ffa03/data/v2/wizards-of-the-coast/srd-2014/Spell.json",
+    "revision": "7d21c969d9290259a04ab678addc6c758f4ffa03",
+    "license": "CC-BY-4.0",
+    "corrections": []
+  },
+  "kind": "spell",
+  "availability": [
+    {
+      "class": "Sorcerer",
+      "kind": "base"
+    },
+    {
+      "class": "Warlock",
+      "kind": "base"
+    },
+    {
+      "class": "Wizard",
+      "kind": "base"
+    },
+    {
+      "class": "Druid",
+      "kind": "subclass",
+      "grant": "Circle of the Land: Swamp"
+    }
+  ]
+}

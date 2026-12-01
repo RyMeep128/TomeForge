@@ -1,0 +1,83 @@
+{
+  "kind": "creature",
+  "id": "acolyte-srd51-2014",
+  "name": "Acolyte",
+  "edition": "2014",
+  "source": {
+    "book": "SRD 5.1"
+  },
+  "provenance": {
+    "provider": "Open5e",
+    "upstreamId": "srd_acolyte",
+    "url": "https://github.com/open5e/open5e-api/tree/7d21c969d9290259a04ab678addc6c758f4ffa03/data/v2/wizards-of-the-coast/srd-2014",
+    "revision": "7d21c969d9290259a04ab678addc6c758f4ffa03",
+    "license": "CC-BY-4.0",
+    "corrections": []
+  },
+  "size": "Medium",
+  "type": "Humanoid",
+  "alignment": "any alignment",
+  "cr": 0.25,
+  "armorClass": 10,
+  "armorDetail": "",
+  "hitPoints": 9,
+  "hitDice": "2d8",
+  "speed": {
+    "walk": 30
+  },
+  "hover": false,
+  "swarm": false,
+  "abilities": {
+    "strength": 10,
+    "dexterity": 10,
+    "constitution": 10,
+    "intelligence": 10,
+    "wisdom": 14,
+    "charisma": 11
+  },
+  "saves": {},
+  "skills": {
+    "Medicine": 4,
+    "Religion": 2
+  },
+  "defenses": [],
+  "senses": "passive Perception 12",
+  "languages": "any one language (usually Common)",
+  "description": "**Acolytes** are junior members of a clergy, usually answerable to a priest. They perform a variety of functions in a temple and are granted minor spellcasting power by their deities.",
+  "legendaryDescription": "",
+  "traits": [
+    {
+      "name": "Spellcasting",
+      "description": "The acolyte is a 1st-level spellcaster. Its spellcasting ability is Wisdom (spell save DC 12, +4 to hit with spell attacks). The acolyte has following cleric spells prepared:\n\n* Cantrips (at will): light, sacred flame, thaumaturgy\n* 1st level (3 slots): bless, cure wounds, sanctuary"
+    }
+  ],
+  "actions": [
+    {
+      "name": "Club",
+      "description": "Melee Weapon Attack: +2 to hit, reach 5 ft., one target. Hit: 2 (1d4) bludgeoning damage.",
+      "section": "ACTION",
+      "order": 0,
+      "attacks": [
+        {
+          "attack_type": "WEAPON",
+          "damage_bonus": null,
+          "damage_die_count": null,
+          "damage_die_type": null,
+          "damage_type": "bludgeoning",
+          "distance_unit": null,
+          "extra_damage_bonus": null,
+          "extra_damage_die_count": null,
+          "extra_damage_die_type": null,
+          "extra_damage_type": null,
+          "long_range": null,
+          "name": "Club attack",
+          "parent": "srd_acolyte_club",
+          "range": null,
+          "reach": 5,
+          "target_creature_only": false,
+          "to_hit_mod": 2
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,145 @@
+{
+  "kind": "creature",
+  "id": "storm-giant-srd51-2014",
+  "name": "Storm Giant",
+  "edition": "2014",
+  "source": {
+    "book": "SRD 5.1"
+  },
+  "provenance": {
+    "provider": "Open5e",
+    "upstreamId": "srd_storm-giant",
+    "url": "https://github.com/open5e/open5e-api/tree/7d21c969d9290259a04ab678addc6c758f4ffa03/data/v2/wizards-of-the-coast/srd-2014",
+    "revision": "7d21c969d9290259a04ab678addc6c758f4ffa03",
+    "license": "CC-BY-4.0",
+    "corrections": []
+  },
+  "size": "Huge",
+  "type": "Giant (Giants)",
+  "alignment": "chaotic good",
+  "cr": 13,
+  "armorClass": 16,
+  "armorDetail": "scale mail",
+  "hitPoints": 230,
+  "hitDice": "20d12+100",
+  "speed": {
+    "walk": 50,
+    "swim": 50
+  },
+  "hover": false,
+  "swarm": false,
+  "abilities": {
+    "strength": 29,
+    "dexterity": 14,
+    "constitution": 20,
+    "intelligence": 16,
+    "wisdom": 18,
+    "charisma": 18
+  },
+  "saves": {
+    "Strength": 14,
+    "Constitution": 10,
+    "Wisdom": 9,
+    "Charisma": 9
+  },
+  "skills": {
+    "Arcana": 8,
+    "Athletics": 14,
+    "History": 8,
+    "Perception": 9
+  },
+  "defenses": [
+    {
+      "label": "Damage Resistances",
+      "text": "cold"
+    },
+    {
+      "label": "Damage Immunities",
+      "text": "lightning, thunder"
+    }
+  ],
+  "senses": "passive Perception 19",
+  "languages": "Common, Giant",
+  "description": "",
+  "legendaryDescription": "",
+  "traits": [
+    {
+      "name": "Amphibious",
+      "description": "The giant can breathe air and water."
+    },
+    {
+      "name": "Innate Spellcasting",
+      "description": "The giant's innate spellcasting ability is Charisma (spell save DC 17). It can innately cast the following spells, requiring no material components:\n\nAt will: detect magic, feather fall, levitate, light\n3/day each: control weather, water breathing"
+    }
+  ],
+  "actions": [
+    {
+      "name": "Multiattack",
+      "description": "The giant makes two greatsword attacks.",
+      "section": "ACTION",
+      "order": 0,
+      "attacks": []
+    },
+    {
+      "name": "Greatsword",
+      "description": "Melee Weapon Attack: +14 to hit, reach 10 ft., one target. Hit: 30 (6d6 + 9) slashing damage.",
+      "section": "ACTION",
+      "order": 1,
+      "attacks": [
+        {
+          "attack_type": "WEAPON",
+          "damage_bonus": null,
+          "damage_die_count": 6,
+          "damage_die_type": "D6",
+          "damage_type": "slashing",
+          "distance_unit": null,
+          "extra_damage_bonus": null,
+          "extra_damage_die_count": null,
+          "extra_damage_die_type": null,
+          "extra_damage_type": null,
+          "long_range": null,
+          "name": "Greatsword attack",
+          "parent": "srd_storm-giant_greatsword",
+          "range": null,
+          "reach": 10,
+          "target_creature_only": false,
+          "to_hit_mod": 14
+        }
+      ]
+    },
+    {
+      "name": "Rock",
+      "description": "Ranged Weapon Attack: +14 to hit, range 60/240 ft., one target. Hit: 35 (4d12 + 9) bludgeoning damage.",
+      "section": "ACTION",
+      "order": 2,
+      "attacks": [
+        {
+          "attack_type": "WEAPON",
+          "damage_bonus": null,
+          "damage_die_count": 4,
+          "damage_die_type": "D12",
+          "damage_type": "bludgeoning",
+          "distance_unit": null,
+          "extra_damage_bonus": null,
+          "extra_damage_die_count": null,
+          "extra_damage_die_type": null,
+          "extra_damage_type": null,
+          "long_range": 240,
+          "name": "Rock attack",
+          "parent": "srd_storm-giant_rock",
+          "range": 60,
+          "reach": null,
+          "target_creature_only": false,
+          "to_hit_mod": 14
+        }
+      ]
+    },
+    {
+      "name": "Lightning Strike",
+      "description": "The giant hurls a magical lightning bolt at a point it can see within 500 feet of it. Each creature within 10 feet of that point must make a DC 17 Dexterity saving throw, taking 54 (12d8) lightning damage on a failed save, or half as much damage on a successful one.",
+      "section": "ACTION",
+      "order": 3,
+      "attacks": []
+    }
+  ]
+}

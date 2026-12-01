@@ -1,0 +1,46 @@
+{
+  "id": "false-life-srd51-2014",
+  "name": "False Life",
+  "edition": "2014",
+  "level": 1,
+  "school": "Necromancy",
+  "classes": [
+    "Sorcerer",
+    "Wizard"
+  ],
+  "castingTime": "1 action",
+  "range": "Self",
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "material": true,
+    "description": "A small amount of alcohol or distilled spirits."
+  },
+  "duration": "1 hour",
+  "concentration": false,
+  "ritual": false,
+  "description": "Bolstering yourself with a necromantic facsimile of life, you gain 1d4 + 4 temporary hit points for the duration.",
+  "higherLevel": "When you cast this spell using a spell slot of 2nd level or higher, you gain 5 additional temporary hit points for each slot level above 1st.",
+  "source": {
+    "book": "SRD 5.1"
+  },
+  "provenance": {
+    "provider": "Open5e",
+    "upstreamId": "srd_false-life",
+    "url": "https://github.com/open5e/open5e-api/blob/7d21c969d9290259a04ab678addc6c758f4ffa03/data/v2/wizards-of-the-coast/srd-2014/Spell.json",
+    "revision": "7d21c969d9290259a04ab678addc6c758f4ffa03",
+    "license": "CC-BY-4.0",
+    "corrections": []
+  },
+  "kind": "spell",
+  "availability": [
+    {
+      "class": "Sorcerer",
+      "kind": "base"
+    },
+    {
+      "class": "Wizard",
+      "kind": "base"
+    }
+  ]
+}

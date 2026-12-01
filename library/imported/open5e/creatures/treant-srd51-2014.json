@@ -1,0 +1,134 @@
+{
+  "kind": "creature",
+  "id": "treant-srd51-2014",
+  "name": "Treant",
+  "edition": "2014",
+  "source": {
+    "book": "SRD 5.1"
+  },
+  "provenance": {
+    "provider": "Open5e",
+    "upstreamId": "srd_treant",
+    "url": "https://github.com/open5e/open5e-api/tree/7d21c969d9290259a04ab678addc6c758f4ffa03/data/v2/wizards-of-the-coast/srd-2014",
+    "revision": "7d21c969d9290259a04ab678addc6c758f4ffa03",
+    "license": "CC-BY-4.0",
+    "corrections": []
+  },
+  "size": "Huge",
+  "type": "Plant",
+  "alignment": "chaotic good",
+  "cr": 9,
+  "armorClass": 16,
+  "armorDetail": "natural armor",
+  "hitPoints": 138,
+  "hitDice": "12d12+60",
+  "speed": {
+    "walk": 30
+  },
+  "hover": false,
+  "swarm": false,
+  "abilities": {
+    "strength": 23,
+    "dexterity": 8,
+    "constitution": 21,
+    "intelligence": 12,
+    "wisdom": 16,
+    "charisma": 12
+  },
+  "saves": {},
+  "skills": {},
+  "defenses": [
+    {
+      "label": "Damage Vulnerabilities",
+      "text": "fire"
+    },
+    {
+      "label": "Damage Resistances",
+      "text": "bludgeoning, piercing"
+    }
+  ],
+  "senses": "passive Perception 13",
+  "languages": "Common, Druidic, Elvish, Sylvan",
+  "description": "",
+  "legendaryDescription": "",
+  "traits": [
+    {
+      "name": "False Appearance",
+      "description": "While the treant remains motionless, it is indistinguishable from a normal tree."
+    },
+    {
+      "name": "Siege Monster",
+      "description": "The treant deals double damage to objects and structures."
+    }
+  ],
+  "actions": [
+    {
+      "name": "Multiattack",
+      "description": "The treant makes two slam attacks.",
+      "section": "ACTION",
+      "order": 0,
+      "attacks": []
+    },
+    {
+      "name": "Slam",
+      "description": "Melee Weapon Attack: +10 to hit, reach 5 ft., one target. Hit: 16 (3d6 + 6) bludgeoning damage.",
+      "section": "ACTION",
+      "order": 1,
+      "attacks": [
+        {
+          "attack_type": "WEAPON",
+          "damage_bonus": null,
+          "damage_die_count": 3,
+          "damage_die_type": "D6",
+          "damage_type": "bludgeoning",
+          "distance_unit": null,
+          "extra_damage_bonus": null,
+          "extra_damage_die_count": null,
+          "extra_damage_die_type": null,
+          "extra_damage_type": null,
+          "long_range": null,
+          "name": "Slam attack",
+          "parent": "srd_treant_slam",
+          "range": null,
+          "reach": 5,
+          "target_creature_only": false,
+          "to_hit_mod": 10
+        }
+      ]
+    },
+    {
+      "name": "Rock",
+      "description": "Ranged Weapon Attack: +10 to hit, range 60/180 ft., one target. Hit: 28 (4d10 + 6) bludgeoning damage.",
+      "section": "ACTION",
+      "order": 2,
+      "attacks": [
+        {
+          "attack_type": "WEAPON",
+          "damage_bonus": null,
+          "damage_die_count": 4,
+          "damage_die_type": "D10",
+          "damage_type": "bludgeoning",
+          "distance_unit": null,
+          "extra_damage_bonus": null,
+          "extra_damage_die_count": null,
+          "extra_damage_die_type": null,
+          "extra_damage_type": null,
+          "long_range": 180,
+          "name": "Rock attack",
+          "parent": "srd_treant_rock",
+          "range": 60,
+          "reach": null,
+          "target_creature_only": false,
+          "to_hit_mod": 10
+        }
+      ]
+    },
+    {
+      "name": "Animate Trees",
+      "description": "The treant magically animates one or two trees it can see within 60 feet of it. These trees have the same statistics as a treant, except they have Intelligence and Charisma scores of 1, they can't speak, and they have only the Slam action option. An animated tree acts as an ally of the treant. The tree remains animate for 1 day or until it dies; until the treant dies or is more than 120 feet from the tree; or until the treant takes a bonus action to turn it back into an inanimate tree. The tree then takes root if possible.",
+      "section": "ACTION",
+      "order": 3,
+      "attacks": []
+    }
+  ]
+}

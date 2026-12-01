@@ -1,0 +1,56 @@
+{
+  "id": "silence-srd51-2014",
+  "name": "Silence",
+  "edition": "2014",
+  "level": 2,
+  "school": "Illusion",
+  "classes": [
+    "Bard",
+    "Cleric",
+    "Ranger"
+  ],
+  "castingTime": "1 action",
+  "range": "120 feet",
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "material": false,
+    "description": ""
+  },
+  "duration": "10 minutes",
+  "concentration": true,
+  "ritual": true,
+  "description": "For the duration, no sound can be created within or pass through a 20-foot-radius sphere centered on a point you choose within range. Any creature or object entirely inside the sphere is immune to thunder damage, and creatures are deafened while entirely inside it. Casting a spell that includes a verbal component is impossible there.",
+  "higherLevel": "",
+  "source": {
+    "book": "SRD 5.1"
+  },
+  "provenance": {
+    "provider": "Open5e",
+    "upstreamId": "srd_silence",
+    "url": "https://github.com/open5e/open5e-api/blob/7d21c969d9290259a04ab678addc6c758f4ffa03/data/v2/wizards-of-the-coast/srd-2014/Spell.json",
+    "revision": "7d21c969d9290259a04ab678addc6c758f4ffa03",
+    "license": "CC-BY-4.0",
+    "corrections": []
+  },
+  "kind": "spell",
+  "availability": [
+    {
+      "class": "Bard",
+      "kind": "base"
+    },
+    {
+      "class": "Cleric",
+      "kind": "base"
+    },
+    {
+      "class": "Ranger",
+      "kind": "base"
+    },
+    {
+      "class": "Druid",
+      "kind": "subclass",
+      "grant": "Circle of the Land: Desert"
+    }
+  ]
+}

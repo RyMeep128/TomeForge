@@ -1,0 +1,107 @@
+{
+  "kind": "creature",
+  "id": "green-hag-srd51-2014",
+  "name": "Green Hag",
+  "edition": "2014",
+  "source": {
+    "book": "SRD 5.1"
+  },
+  "provenance": {
+    "provider": "Open5e",
+    "upstreamId": "srd_green-hag",
+    "url": "https://github.com/open5e/open5e-api/tree/7d21c969d9290259a04ab678addc6c758f4ffa03/data/v2/wizards-of-the-coast/srd-2014",
+    "revision": "7d21c969d9290259a04ab678addc6c758f4ffa03",
+    "license": "CC-BY-4.0",
+    "corrections": []
+  },
+  "size": "Medium",
+  "type": "Fey (Hags)",
+  "alignment": "neutral evil",
+  "cr": 3,
+  "armorClass": 17,
+  "armorDetail": "natural armor",
+  "hitPoints": 82,
+  "hitDice": "11d8+33",
+  "speed": {
+    "walk": 30
+  },
+  "hover": false,
+  "swarm": false,
+  "abilities": {
+    "strength": 18,
+    "dexterity": 12,
+    "constitution": 16,
+    "intelligence": 13,
+    "wisdom": 14,
+    "charisma": 14
+  },
+  "saves": {},
+  "skills": {
+    "Arcana": 3,
+    "Deception": 4,
+    "Perception": 4,
+    "Stealth": 3
+  },
+  "defenses": [],
+  "senses": "darkvision 60 ft., passive Perception 14",
+  "languages": "Common, Draconic, Sylvan",
+  "description": "",
+  "legendaryDescription": "",
+  "traits": [
+    {
+      "name": "Amphibious",
+      "description": "The hag can breathe air and water."
+    },
+    {
+      "name": "Innate Spellcasting",
+      "description": "The hag's innate spellcasting ability is Charisma (spell save DC 12). She can innately cast the following spells, requiring no material components:\n\nAt will: dancing lights, minor illusion, vicious mockery"
+    },
+    {
+      "name": "Mimicry",
+      "description": "The hag can mimic animal sounds and humanoid voices. A creature that hears the sounds can tell they are imitations with a successful DC 14 Wisdom (Insight) check."
+    }
+  ],
+  "actions": [
+    {
+      "name": "Claws",
+      "description": "Melee Weapon Attack: +6 to hit, reach 5 ft., one target. Hit: 13 (2d8 + 4) slashing damage.",
+      "section": "ACTION",
+      "order": 0,
+      "attacks": [
+        {
+          "attack_type": "WEAPON",
+          "damage_bonus": null,
+          "damage_die_count": 2,
+          "damage_die_type": "D8",
+          "damage_type": "slashing",
+          "distance_unit": null,
+          "extra_damage_bonus": null,
+          "extra_damage_die_count": null,
+          "extra_damage_die_type": null,
+          "extra_damage_type": null,
+          "long_range": null,
+          "name": "Claws attack",
+          "parent": "srd_green-hag_claws",
+          "range": null,
+          "reach": 5,
+          "target_creature_only": false,
+          "to_hit_mod": 6
+        }
+      ]
+    },
+    {
+      "name": "Illusory Appearance",
+      "description": "The hag covers herself and anything she is wearing or carrying with a magical illusion that makes her look like another creature of her general size and humanoid shape. The illusion ends if the hag takes a bonus action to end it or if she dies.\nThe changes wrought by this effect fail to hold up to physical inspection. For example, the hag could appear to have smooth skin, but someone touching her would feel her rough flesh. Otherwise, a creature must take an action to visually inspect the illusion and succeed on a DC 20 Intelligence (Investigation) check to discern that the hag is disguised.",
+      "section": "ACTION",
+      "order": 1,
+      "attacks": []
+    },
+    {
+      "name": "Invisible Passage",
+      "description": "The hag magically turns invisible until she attacks or casts a spell, or until her concentration ends (as if concentrating on a spell). While invisible, she leaves no physical evidence of her passage, so she can be tracked only by magic. Any equipment she wears or carries is invisible with her.",
+      "section": "ACTION",
+      "order": 2,
+      "attacks": []
+    }
+  ]
+}

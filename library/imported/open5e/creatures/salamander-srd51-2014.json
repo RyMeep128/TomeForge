@@ -1,0 +1,150 @@
+{
+  "kind": "creature",
+  "id": "salamander-srd51-2014",
+  "name": "Salamander",
+  "edition": "2014",
+  "source": {
+    "book": "SRD 5.1"
+  },
+  "provenance": {
+    "provider": "Open5e",
+    "upstreamId": "srd_salamander",
+    "url": "https://github.com/open5e/open5e-api/tree/7d21c969d9290259a04ab678addc6c758f4ffa03/data/v2/wizards-of-the-coast/srd-2014",
+    "revision": "7d21c969d9290259a04ab678addc6c758f4ffa03",
+    "license": "CC-BY-4.0",
+    "corrections": []
+  },
+  "size": "Large",
+  "type": "Elemental",
+  "alignment": "neutral evil",
+  "cr": 5,
+  "armorClass": 15,
+  "armorDetail": "natural armor",
+  "hitPoints": 90,
+  "hitDice": "12d10+24",
+  "speed": {
+    "walk": 30
+  },
+  "hover": false,
+  "swarm": false,
+  "abilities": {
+    "strength": 18,
+    "dexterity": 14,
+    "constitution": 15,
+    "intelligence": 11,
+    "wisdom": 10,
+    "charisma": 12
+  },
+  "saves": {},
+  "skills": {},
+  "defenses": [
+    {
+      "label": "Damage Vulnerabilities",
+      "text": "cold"
+    },
+    {
+      "label": "Damage Resistances",
+      "text": "bludgeoning, piercing, and slashing from nonmagical attacks"
+    },
+    {
+      "label": "Damage Immunities",
+      "text": "fire"
+    }
+  ],
+  "senses": "darkvision 60 ft., passive Perception 10",
+  "languages": "Ignan",
+  "description": "",
+  "legendaryDescription": "",
+  "traits": [
+    {
+      "name": "Heated Body",
+      "description": "A creature that touches the salamander or hits it with a melee attack while within 5 ft. of it takes 7 (2d6) fire damage."
+    },
+    {
+      "name": "Heated Weapons",
+      "description": "Any metal melee weapon the salamander wields deals an extra 3 (1d6) fire damage on a hit (included in the attack)."
+    }
+  ],
+  "actions": [
+    {
+      "name": "Multiattack",
+      "description": "The salamander makes two attacks: one with its spear and one with its tail.",
+      "section": "ACTION",
+      "order": 0,
+      "attacks": []
+    },
+    {
+      "name": "Spear",
+      "description": "Melee or Ranged Weapon Attack: +7 to hit, reach 5 ft. or range 20/60 ft., one target. Hit: 11 (2d6 + 4) piercing damage, or 13 (2d8 + 4) piercing damage if used with two hands to make a melee attack, plus 3 (1d6) fire damage.",
+      "section": "ACTION",
+      "order": 1,
+      "attacks": [
+        {
+          "attack_type": "WEAPON",
+          "damage_bonus": null,
+          "damage_die_count": 2,
+          "damage_die_type": "D8",
+          "damage_type": "piercing",
+          "distance_unit": null,
+          "extra_damage_bonus": null,
+          "extra_damage_die_count": null,
+          "extra_damage_die_type": null,
+          "extra_damage_type": "fire",
+          "long_range": 60,
+          "name": "Spear Melee attack",
+          "parent": "srd_salamander_spear",
+          "range": 20,
+          "reach": 5,
+          "target_creature_only": false,
+          "to_hit_mod": 7
+        },
+        {
+          "attack_type": "WEAPON",
+          "damage_bonus": null,
+          "damage_die_count": 2,
+          "damage_die_type": "D6",
+          "damage_type": "piercing",
+          "distance_unit": null,
+          "extra_damage_bonus": null,
+          "extra_damage_die_count": null,
+          "extra_damage_die_type": null,
+          "extra_damage_type": "fire",
+          "long_range": 60,
+          "name": "Spear Ranged attack",
+          "parent": "srd_salamander_spear",
+          "range": 20,
+          "reach": null,
+          "target_creature_only": false,
+          "to_hit_mod": 7
+        }
+      ]
+    },
+    {
+      "name": "Tail",
+      "description": "Melee Weapon Attack: +7 to hit, reach 10 ft., one target. Hit: 11 (2d6 + 4) bludgeoning damage plus 7 (2d6) fire damage, and the target is grappled (escape DC 14). Until this grapple ends, the target is restrained, the salamander can automatically hit the target with its tail, and the salamander can't make tail attacks against other targets.",
+      "section": "ACTION",
+      "order": 2,
+      "attacks": [
+        {
+          "attack_type": "WEAPON",
+          "damage_bonus": null,
+          "damage_die_count": 2,
+          "damage_die_type": "D6",
+          "damage_type": "bludgeoning",
+          "distance_unit": null,
+          "extra_damage_bonus": null,
+          "extra_damage_die_count": null,
+          "extra_damage_die_type": null,
+          "extra_damage_type": "fire",
+          "long_range": null,
+          "name": "Tail attack",
+          "parent": "srd_salamander_tail",
+          "range": null,
+          "reach": 10,
+          "target_creature_only": false,
+          "to_hit_mod": 7
+        }
+      ]
+    }
+  ]
+}

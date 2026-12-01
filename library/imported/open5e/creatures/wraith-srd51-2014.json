@@ -1,0 +1,105 @@
+{
+  "kind": "creature",
+  "id": "wraith-srd51-2014",
+  "name": "Wraith",
+  "edition": "2014",
+  "source": {
+    "book": "SRD 5.1"
+  },
+  "provenance": {
+    "provider": "Open5e",
+    "upstreamId": "srd_wraith",
+    "url": "https://github.com/open5e/open5e-api/tree/7d21c969d9290259a04ab678addc6c758f4ffa03/data/v2/wizards-of-the-coast/srd-2014",
+    "revision": "7d21c969d9290259a04ab678addc6c758f4ffa03",
+    "license": "CC-BY-4.0",
+    "corrections": []
+  },
+  "size": "Medium",
+  "type": "Undead",
+  "alignment": "neutral evil",
+  "cr": 5,
+  "armorClass": 13,
+  "armorDetail": "",
+  "hitPoints": 67,
+  "hitDice": "9d8+27",
+  "speed": {
+    "walk": 0,
+    "fly": 60
+  },
+  "hover": true,
+  "swarm": false,
+  "abilities": {
+    "strength": 6,
+    "dexterity": 16,
+    "constitution": 16,
+    "intelligence": 12,
+    "wisdom": 14,
+    "charisma": 15
+  },
+  "saves": {},
+  "skills": {},
+  "defenses": [
+    {
+      "label": "Damage Resistances",
+      "text": "acid, cold, fire, lightning, thunder; bludgeoning, piercing, and slashing from nonmagical attacks not made with silvered weapons"
+    },
+    {
+      "label": "Damage Immunities",
+      "text": "necrotic, poison"
+    },
+    {
+      "label": "Condition Immunities",
+      "text": "charmed, exhaustion, grappled, paralyzed, petrified, poisoned, prone, restrained"
+    }
+  ],
+  "senses": "darkvision 60 ft., passive Perception 12",
+  "languages": "the languages it knew in life",
+  "description": "",
+  "legendaryDescription": "",
+  "traits": [
+    {
+      "name": "Incorporeal Movement",
+      "description": "The wraith can move through other creatures and objects as if they were difficult terrain. It takes 5 (1d10) force damage if it ends its turn inside an object."
+    },
+    {
+      "name": "Sunlight Sensitivity",
+      "description": "While in sunlight, the wraith has disadvantage on attack rolls, as well as on Wisdom (Perception) checks that rely on sight."
+    }
+  ],
+  "actions": [
+    {
+      "name": "Life Drain",
+      "description": "Melee Weapon Attack: +6 to hit, reach 5 ft., one creature. Hit: 21 (4d8 + 3) necrotic damage. The target must succeed on a DC 14 Constitution saving throw or its hit point maximum is reduced by an amount equal to the damage taken. This reduction lasts until the target finishes a long rest. The target dies if this effect reduces its hit point maximum to 0.",
+      "section": "ACTION",
+      "order": 0,
+      "attacks": [
+        {
+          "attack_type": "WEAPON",
+          "damage_bonus": null,
+          "damage_die_count": 4,
+          "damage_die_type": "D8",
+          "damage_type": "necrotic",
+          "distance_unit": null,
+          "extra_damage_bonus": null,
+          "extra_damage_die_count": null,
+          "extra_damage_die_type": null,
+          "extra_damage_type": null,
+          "long_range": null,
+          "name": "Life Drain attack",
+          "parent": "srd_wraith_life-drain",
+          "range": null,
+          "reach": 5,
+          "target_creature_only": true,
+          "to_hit_mod": 6
+        }
+      ]
+    },
+    {
+      "name": "Create Specter",
+      "description": "The wraith targets a humanoid within 10 feet of it that has been dead for no longer than 1 minute and died violently. The target's spirit rises as a specter in the space of its corpse or in the nearest unoccupied space. The specter is under the wraith's control. The wraith can have no more than seven specters under its control at one time.",
+      "section": "ACTION",
+      "order": 1,
+      "attacks": []
+    }
+  ]
+}

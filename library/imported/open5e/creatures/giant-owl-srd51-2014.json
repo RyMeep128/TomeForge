@@ -1,0 +1,88 @@
+{
+  "kind": "creature",
+  "id": "giant-owl-srd51-2014",
+  "name": "Giant Owl",
+  "edition": "2014",
+  "source": {
+    "book": "SRD 5.1"
+  },
+  "provenance": {
+    "provider": "Open5e",
+    "upstreamId": "srd_giant-owl",
+    "url": "https://github.com/open5e/open5e-api/tree/7d21c969d9290259a04ab678addc6c758f4ffa03/data/v2/wizards-of-the-coast/srd-2014",
+    "revision": "7d21c969d9290259a04ab678addc6c758f4ffa03",
+    "license": "CC-BY-4.0",
+    "corrections": []
+  },
+  "size": "Large",
+  "type": "Beast",
+  "alignment": "neutral",
+  "cr": 0.25,
+  "armorClass": 12,
+  "armorDetail": "",
+  "hitPoints": 19,
+  "hitDice": "3d10+3",
+  "speed": {
+    "walk": 5,
+    "fly": 60
+  },
+  "hover": false,
+  "swarm": false,
+  "abilities": {
+    "strength": 13,
+    "dexterity": 15,
+    "constitution": 12,
+    "intelligence": 8,
+    "wisdom": 13,
+    "charisma": 10
+  },
+  "saves": {},
+  "skills": {
+    "Perception": 5,
+    "Stealth": 4
+  },
+  "defenses": [],
+  "senses": "darkvision 120 ft., passive Perception 15",
+  "languages": "Giant Owl, understands Common, Elvish, and Sylvan but can't speak",
+  "description": "**Giant owls** often befriend fey and other sylvan creatures and are guardians of their woodland realms.",
+  "legendaryDescription": "",
+  "traits": [
+    {
+      "name": "Flyby",
+      "description": "The owl doesn't provoke opportunity attacks when it flies out of an enemy's reach."
+    },
+    {
+      "name": "Keen Hearing and Sight",
+      "description": "The owl has advantage on Wisdom (Perception) checks that rely on hearing or sight."
+    }
+  ],
+  "actions": [
+    {
+      "name": "Talons",
+      "description": "Melee Weapon Attack: +3 to hit, reach 5 ft., one target. Hit: 8 (2d6 + 1) slashing damage.",
+      "section": "ACTION",
+      "order": 0,
+      "attacks": [
+        {
+          "attack_type": "WEAPON",
+          "damage_bonus": null,
+          "damage_die_count": 2,
+          "damage_die_type": "D6",
+          "damage_type": "slashing",
+          "distance_unit": null,
+          "extra_damage_bonus": null,
+          "extra_damage_die_count": null,
+          "extra_damage_die_type": null,
+          "extra_damage_type": null,
+          "long_range": null,
+          "name": "Talons attack",
+          "parent": "srd_giant-owl_talons",
+          "range": null,
+          "reach": 5,
+          "target_creature_only": false,
+          "to_hit_mod": 3
+        }
+      ]
+    }
+  ]
+}

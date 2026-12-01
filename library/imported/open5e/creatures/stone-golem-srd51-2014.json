@@ -1,0 +1,111 @@
+{
+  "kind": "creature",
+  "id": "stone-golem-srd51-2014",
+  "name": "Stone Golem",
+  "edition": "2014",
+  "source": {
+    "book": "SRD 5.1"
+  },
+  "provenance": {
+    "provider": "Open5e",
+    "upstreamId": "srd_stone-golem",
+    "url": "https://github.com/open5e/open5e-api/tree/7d21c969d9290259a04ab678addc6c758f4ffa03/data/v2/wizards-of-the-coast/srd-2014",
+    "revision": "7d21c969d9290259a04ab678addc6c758f4ffa03",
+    "license": "CC-BY-4.0",
+    "corrections": []
+  },
+  "size": "Large",
+  "type": "Construct (Golems)",
+  "alignment": "unaligned",
+  "cr": 10,
+  "armorClass": 17,
+  "armorDetail": "natural armor",
+  "hitPoints": 178,
+  "hitDice": "17d10+85",
+  "speed": {
+    "walk": 30
+  },
+  "hover": false,
+  "swarm": false,
+  "abilities": {
+    "strength": 22,
+    "dexterity": 9,
+    "constitution": 20,
+    "intelligence": 3,
+    "wisdom": 11,
+    "charisma": 1
+  },
+  "saves": {},
+  "skills": {},
+  "defenses": [
+    {
+      "label": "Damage Immunities",
+      "text": "poison, psychic; bludgeoning, piercing, and slashing from nonmagical attacks not made with adamantine weapons"
+    },
+    {
+      "label": "Condition Immunities",
+      "text": "charmed, exhaustion, frightened, paralyzed, petrified, poisoned"
+    }
+  ],
+  "senses": "darkvision 120 ft., passive Perception 10",
+  "languages": "understands the languages of its creator but can't speak",
+  "description": "",
+  "legendaryDescription": "",
+  "traits": [
+    {
+      "name": "Immutable Form",
+      "description": "The golem is immune to any spell or effect that would alter its form."
+    },
+    {
+      "name": "Magic Resistance",
+      "description": "The golem has advantage on saving throws against spells and other magical effects."
+    },
+    {
+      "name": "Magic Weapons",
+      "description": "The golem's weapon attacks are magical."
+    }
+  ],
+  "actions": [
+    {
+      "name": "Multiattack",
+      "description": "The golem makes two slam attacks.",
+      "section": "ACTION",
+      "order": 0,
+      "attacks": []
+    },
+    {
+      "name": "Slam",
+      "description": "Melee Weapon Attack: +10 to hit, reach 5 ft., one target. Hit: 19 (3d8 + 6) bludgeoning damage.",
+      "section": "ACTION",
+      "order": 1,
+      "attacks": [
+        {
+          "attack_type": "WEAPON",
+          "damage_bonus": null,
+          "damage_die_count": 3,
+          "damage_die_type": "D8",
+          "damage_type": "bludgeoning",
+          "distance_unit": null,
+          "extra_damage_bonus": null,
+          "extra_damage_die_count": null,
+          "extra_damage_die_type": null,
+          "extra_damage_type": null,
+          "long_range": null,
+          "name": "Slam attack",
+          "parent": "srd_stone-golem_slam",
+          "range": null,
+          "reach": 5,
+          "target_creature_only": false,
+          "to_hit_mod": 10
+        }
+      ]
+    },
+    {
+      "name": "Slow",
+      "description": "The golem targets one or more creatures it can see within 10 ft. of it. Each target must make a DC 17 Wisdom saving throw against this magic. On a failed save, a target can't use reactions, its speed is halved, and it can't make more than one attack on its turn. In addition, the target can take either an action or a bonus action on its turn, not both. These effects last for 1 minute. A target can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success.",
+      "section": "ACTION",
+      "order": 2,
+      "attacks": []
+    }
+  ]
+}

@@ -1,0 +1,119 @@
+{
+  "kind": "creature",
+  "id": "pseudodragon-srd51-2014",
+  "name": "Pseudodragon",
+  "edition": "2014",
+  "source": {
+    "book": "SRD 5.1"
+  },
+  "provenance": {
+    "provider": "Open5e",
+    "upstreamId": "srd_pseudodragon",
+    "url": "https://github.com/open5e/open5e-api/tree/7d21c969d9290259a04ab678addc6c758f4ffa03/data/v2/wizards-of-the-coast/srd-2014",
+    "revision": "7d21c969d9290259a04ab678addc6c758f4ffa03",
+    "license": "CC-BY-4.0",
+    "corrections": []
+  },
+  "size": "Tiny",
+  "type": "Dragon",
+  "alignment": "neutral good",
+  "cr": 0.25,
+  "armorClass": 13,
+  "armorDetail": "natural armor",
+  "hitPoints": 7,
+  "hitDice": "2d4+2",
+  "speed": {
+    "walk": 15,
+    "fly": 60
+  },
+  "hover": false,
+  "swarm": false,
+  "abilities": {
+    "strength": 6,
+    "dexterity": 15,
+    "constitution": 13,
+    "intelligence": 10,
+    "wisdom": 12,
+    "charisma": 10
+  },
+  "saves": {},
+  "skills": {
+    "Perception": 3,
+    "Stealth": 4
+  },
+  "defenses": [],
+  "senses": "blindsight 10 ft., darkvision 60 ft., passive Perception 13",
+  "languages": "understands Common and Draconic but can't speak",
+  "description": "",
+  "legendaryDescription": "",
+  "traits": [
+    {
+      "name": "Keen Senses",
+      "description": "The pseudodragon has advantage on Wisdom (Perception) checks that rely on sight, hearing, or smell."
+    },
+    {
+      "name": "Limited Telepathy",
+      "description": "The pseudodragon can magically communicate simple ideas, emotions, and images telepathically with any creature within 100 ft. of it that can understand a language."
+    },
+    {
+      "name": "Magic Resistance",
+      "description": "The pseudodragon has advantage on saving throws against spells and other magical effects."
+    }
+  ],
+  "actions": [
+    {
+      "name": "Bite",
+      "description": "Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 4 (1d4 + 2) piercing damage.",
+      "section": "ACTION",
+      "order": 0,
+      "attacks": [
+        {
+          "attack_type": "WEAPON",
+          "damage_bonus": null,
+          "damage_die_count": 1,
+          "damage_die_type": "D4",
+          "damage_type": "piercing",
+          "distance_unit": null,
+          "extra_damage_bonus": null,
+          "extra_damage_die_count": null,
+          "extra_damage_die_type": null,
+          "extra_damage_type": null,
+          "long_range": null,
+          "name": "Bite attack",
+          "parent": "srd_pseudodragon_bite",
+          "range": null,
+          "reach": 5,
+          "target_creature_only": false,
+          "to_hit_mod": 4
+        }
+      ]
+    },
+    {
+      "name": "Sting",
+      "description": "Melee Weapon Attack: +4 to hit, reach 5 ft., one creature. Hit: 4 (1d4 + 2) piercing damage, and the target must succeed on a DC 11 Constitution saving throw or become poisoned for 1 hour. If the saving throw fails by 5 or more, the target falls unconscious for the same duration, or until it takes damage or another creature uses an action to shake it awake.",
+      "section": "ACTION",
+      "order": 1,
+      "attacks": [
+        {
+          "attack_type": "WEAPON",
+          "damage_bonus": null,
+          "damage_die_count": null,
+          "damage_die_type": null,
+          "damage_type": "piercing",
+          "distance_unit": null,
+          "extra_damage_bonus": null,
+          "extra_damage_die_count": null,
+          "extra_damage_die_type": null,
+          "extra_damage_type": null,
+          "long_range": null,
+          "name": "Sting attack",
+          "parent": "srd_pseudodragon_sting",
+          "range": null,
+          "reach": 5,
+          "target_creature_only": true,
+          "to_hit_mod": 4
+        }
+      ]
+    }
+  ]
+}

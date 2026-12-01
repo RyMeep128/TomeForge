@@ -1,0 +1,131 @@
+{
+  "kind": "creature",
+  "id": "young-blue-dragon-srd51-2014",
+  "name": "Young Blue Dragon",
+  "edition": "2014",
+  "source": {
+    "book": "SRD 5.1"
+  },
+  "provenance": {
+    "provider": "Open5e",
+    "upstreamId": "srd_young-blue-dragon",
+    "url": "https://github.com/open5e/open5e-api/tree/7d21c969d9290259a04ab678addc6c758f4ffa03/data/v2/wizards-of-the-coast/srd-2014",
+    "revision": "7d21c969d9290259a04ab678addc6c758f4ffa03",
+    "license": "CC-BY-4.0",
+    "corrections": []
+  },
+  "size": "Large",
+  "type": "Dragon (Dragons, Chromatic)",
+  "alignment": "lawful evil",
+  "cr": 9,
+  "armorClass": 18,
+  "armorDetail": "natural armor",
+  "hitPoints": 152,
+  "hitDice": "16d10+64",
+  "speed": {
+    "walk": 40,
+    "burrow": 40,
+    "fly": 80
+  },
+  "hover": false,
+  "swarm": false,
+  "abilities": {
+    "strength": 21,
+    "dexterity": 10,
+    "constitution": 19,
+    "intelligence": 14,
+    "wisdom": 13,
+    "charisma": 17
+  },
+  "saves": {
+    "Dexterity": 4,
+    "Constitution": 8,
+    "Wisdom": 5,
+    "Charisma": 7
+  },
+  "skills": {
+    "Perception": 9,
+    "Stealth": 4
+  },
+  "defenses": [
+    {
+      "label": "Damage Immunities",
+      "text": "lightning"
+    }
+  ],
+  "senses": "blindsight 30 ft., darkvision 120 ft., passive Perception 19",
+  "languages": "Common, Draconic",
+  "description": "",
+  "legendaryDescription": "",
+  "traits": [],
+  "actions": [
+    {
+      "name": "Multiattack",
+      "description": "The dragon makes three attacks: one with its bite and two with its claws.",
+      "section": "ACTION",
+      "order": 0,
+      "attacks": []
+    },
+    {
+      "name": "Bite",
+      "description": "Melee Weapon Attack: +9 to hit, reach 10 ft., one target. Hit: 16 (2d10 + 5) piercing damage plus 5 (1d10) lightning damage.",
+      "section": "ACTION",
+      "order": 1,
+      "attacks": [
+        {
+          "attack_type": "WEAPON",
+          "damage_bonus": null,
+          "damage_die_count": 2,
+          "damage_die_type": "D10",
+          "damage_type": "piercing",
+          "distance_unit": null,
+          "extra_damage_bonus": null,
+          "extra_damage_die_count": null,
+          "extra_damage_die_type": null,
+          "extra_damage_type": "lightning",
+          "long_range": null,
+          "name": "Bite attack",
+          "parent": "srd_young-blue-dragon_bite",
+          "range": null,
+          "reach": 10,
+          "target_creature_only": false,
+          "to_hit_mod": 9
+        }
+      ]
+    },
+    {
+      "name": "Claw",
+      "description": "Melee Weapon Attack: +9 to hit, reach 5 ft., one target. Hit: 12 (2d6 + 5) slashing damage.",
+      "section": "ACTION",
+      "order": 2,
+      "attacks": [
+        {
+          "attack_type": "WEAPON",
+          "damage_bonus": null,
+          "damage_die_count": 2,
+          "damage_die_type": "D6",
+          "damage_type": "slashing",
+          "distance_unit": null,
+          "extra_damage_bonus": null,
+          "extra_damage_die_count": null,
+          "extra_damage_die_type": null,
+          "extra_damage_type": null,
+          "long_range": null,
+          "name": "Claw attack",
+          "parent": "srd_young-blue-dragon_claw",
+          "range": null,
+          "reach": 5,
+          "target_creature_only": false,
+          "to_hit_mod": 9
+        }
+      ]
+    },
+    {
+      "name": "Lightning Breath",
+      "description": "The dragon exhales lightning in an 60-foot line that is 5 feet wide. Each creature in that line must make a DC 16 Dexterity saving throw, taking 55 (10d10) lightning damage on a failed save, or half as much damage on a successful one.",
+      "section": "ACTION",
+      "order": 3,
+      "attacks": []
+    }
+  ]
+}

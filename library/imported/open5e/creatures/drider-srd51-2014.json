@@ -1,0 +1,161 @@
+{
+  "kind": "creature",
+  "id": "drider-srd51-2014",
+  "name": "Drider",
+  "edition": "2014",
+  "source": {
+    "book": "SRD 5.1"
+  },
+  "provenance": {
+    "provider": "Open5e",
+    "upstreamId": "srd_drider",
+    "url": "https://github.com/open5e/open5e-api/tree/7d21c969d9290259a04ab678addc6c758f4ffa03/data/v2/wizards-of-the-coast/srd-2014",
+    "revision": "7d21c969d9290259a04ab678addc6c758f4ffa03",
+    "license": "CC-BY-4.0",
+    "corrections": []
+  },
+  "size": "Large",
+  "type": "Monstrosity",
+  "alignment": "chaotic evil",
+  "cr": 6,
+  "armorClass": 19,
+  "armorDetail": "natural armor",
+  "hitPoints": 123,
+  "hitDice": "13d10+52",
+  "speed": {
+    "walk": 30,
+    "climb": 30
+  },
+  "hover": false,
+  "swarm": false,
+  "abilities": {
+    "strength": 16,
+    "dexterity": 16,
+    "constitution": 18,
+    "intelligence": 13,
+    "wisdom": 14,
+    "charisma": 12
+  },
+  "saves": {},
+  "skills": {
+    "Perception": 5,
+    "Stealth": 9
+  },
+  "defenses": [],
+  "senses": "darkvision 120 ft., passive Perception 15",
+  "languages": "Elvish, Undercommon",
+  "description": "",
+  "legendaryDescription": "",
+  "traits": [
+    {
+      "name": "Fey Ancestry",
+      "description": "The drider has advantage on saving throws against being charmed, and magic can't put the drider to sleep."
+    },
+    {
+      "name": "Innate Spellcasting",
+      "description": "The drider's innate spellcasting ability is Wisdom (spell save DC 13). The drider can innately cast the following spells, requiring no material components:\nAt will: dancing lights\n1/day each: darkness, faerie fire"
+    },
+    {
+      "name": "Spider Climb",
+      "description": "The drider can climb difficult surfaces, including upside down on ceilings, without needing to make an ability check."
+    },
+    {
+      "name": "Sunlight Sensitivity",
+      "description": "While in sunlight, the drider has disadvantage on attack rolls, as well as on Wisdom (Perception) checks that rely on sight."
+    },
+    {
+      "name": "Web Walker",
+      "description": "The drider ignores movement restrictions caused by webbing."
+    }
+  ],
+  "actions": [
+    {
+      "name": "Multiattack",
+      "description": "The drider makes three attacks, either with its longsword or its longbow. It can replace one of those attacks with a bite attack.",
+      "section": "ACTION",
+      "order": 0,
+      "attacks": []
+    },
+    {
+      "name": "Bite",
+      "description": "Melee Weapon Attack: +6 to hit, reach 5 ft., one creature. Hit: 2 (1d4) piercing damage plus 9 (2d8) poison damage.",
+      "section": "ACTION",
+      "order": 1,
+      "attacks": [
+        {
+          "attack_type": "WEAPON",
+          "damage_bonus": null,
+          "damage_die_count": null,
+          "damage_die_type": null,
+          "damage_type": "piercing",
+          "distance_unit": null,
+          "extra_damage_bonus": null,
+          "extra_damage_die_count": null,
+          "extra_damage_die_type": null,
+          "extra_damage_type": "poison",
+          "long_range": null,
+          "name": "Bite attack",
+          "parent": "srd_drider_bite",
+          "range": null,
+          "reach": 5,
+          "target_creature_only": true,
+          "to_hit_mod": 6
+        }
+      ]
+    },
+    {
+      "name": "Longsword",
+      "description": "Melee Weapon Attack: +6 to hit, reach 5 ft., one target. Hit: 7 (1d8 + 3) slashing damage, or 8 (1d10 + 3) slashing damage if used with two hands.",
+      "section": "ACTION",
+      "order": 2,
+      "attacks": [
+        {
+          "attack_type": "WEAPON",
+          "damage_bonus": null,
+          "damage_die_count": 1,
+          "damage_die_type": "D10",
+          "damage_type": "slashing",
+          "distance_unit": null,
+          "extra_damage_bonus": null,
+          "extra_damage_die_count": null,
+          "extra_damage_die_type": null,
+          "extra_damage_type": null,
+          "long_range": null,
+          "name": "Longsword attack",
+          "parent": "srd_drider_longsword",
+          "range": null,
+          "reach": 5,
+          "target_creature_only": false,
+          "to_hit_mod": 6
+        }
+      ]
+    },
+    {
+      "name": "Longbow",
+      "description": "Ranged Weapon Attack: +6 to hit, range 150/600 ft., one target. Hit: 7 (1d8 + 3) piercing damage plus 4 (1d8) poison damage.",
+      "section": "ACTION",
+      "order": 3,
+      "attacks": [
+        {
+          "attack_type": "WEAPON",
+          "damage_bonus": null,
+          "damage_die_count": 1,
+          "damage_die_type": "D8",
+          "damage_type": "piercing",
+          "distance_unit": null,
+          "extra_damage_bonus": null,
+          "extra_damage_die_count": null,
+          "extra_damage_die_type": null,
+          "extra_damage_type": "poison",
+          "long_range": 600,
+          "name": "Longbow attack",
+          "parent": "srd_drider_longbow",
+          "range": 150,
+          "reach": null,
+          "target_creature_only": false,
+          "to_hit_mod": 6
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+node_modules/
+output/
+tmp/
+private/
+sourcebooks/
+*.tsbuildinfo
+.env
+.env.*
+!.env.example

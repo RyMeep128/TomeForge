@@ -1,0 +1,133 @@
+{
+  "kind": "creature",
+  "id": "roper-srd51-2014",
+  "name": "Roper",
+  "edition": "2014",
+  "source": {
+    "book": "SRD 5.1"
+  },
+  "provenance": {
+    "provider": "Open5e",
+    "upstreamId": "srd_roper",
+    "url": "https://github.com/open5e/open5e-api/tree/7d21c969d9290259a04ab678addc6c758f4ffa03/data/v2/wizards-of-the-coast/srd-2014",
+    "revision": "7d21c969d9290259a04ab678addc6c758f4ffa03",
+    "license": "CC-BY-4.0",
+    "corrections": []
+  },
+  "size": "Large",
+  "type": "Monstrosity",
+  "alignment": "neutral evil",
+  "cr": 5,
+  "armorClass": 20,
+  "armorDetail": "natural armor",
+  "hitPoints": 93,
+  "hitDice": "11d10+33",
+  "speed": {
+    "walk": 10,
+    "climb": 10
+  },
+  "hover": false,
+  "swarm": false,
+  "abilities": {
+    "strength": 18,
+    "dexterity": 8,
+    "constitution": 17,
+    "intelligence": 7,
+    "wisdom": 16,
+    "charisma": 6
+  },
+  "saves": {},
+  "skills": {
+    "Perception": 6,
+    "Stealth": 5
+  },
+  "defenses": [],
+  "senses": "darkvision 60 ft., passive Perception 16",
+  "languages": "—",
+  "description": "",
+  "legendaryDescription": "",
+  "traits": [
+    {
+      "name": "False Appearance",
+      "description": "While the roper remains motionless, it is indistinguishable from a normal cave formation, such as a stalagmite."
+    },
+    {
+      "name": "Grasping Tendrils",
+      "description": "The roper can have up to six tendrils at a time. Each tendril can be attacked (AC 20; 10 hit points; immunity to poison and psychic damage). Destroying a tendril deals no damage to the roper, which can extrude a replacement tendril on its next turn. A tendril can also be broken if a creature takes an action and succeeds on a DC 15 Strength check against it."
+    },
+    {
+      "name": "Spider Climb",
+      "description": "The roper can climb difficult surfaces, including upside down on ceilings, without needing to make an ability check."
+    }
+  ],
+  "actions": [
+    {
+      "name": "Multiattack",
+      "description": "The roper makes four attacks with its tendrils, uses Reel, and makes one attack with its bite.",
+      "section": "ACTION",
+      "order": 0,
+      "attacks": []
+    },
+    {
+      "name": "Bite",
+      "description": "Melee Weapon Attack: +7 to hit, reach 5 ft., one target. Hit: 22 (4d8 + 4) piercing damage.",
+      "section": "ACTION",
+      "order": 1,
+      "attacks": [
+        {
+          "attack_type": "WEAPON",
+          "damage_bonus": null,
+          "damage_die_count": 4,
+          "damage_die_type": "D8",
+          "damage_type": "piercing",
+          "distance_unit": null,
+          "extra_damage_bonus": null,
+          "extra_damage_die_count": null,
+          "extra_damage_die_type": null,
+          "extra_damage_type": null,
+          "long_range": null,
+          "name": "Bite attack",
+          "parent": "srd_roper_bite",
+          "range": null,
+          "reach": 5,
+          "target_creature_only": false,
+          "to_hit_mod": 7
+        }
+      ]
+    },
+    {
+      "name": "Tendril",
+      "description": "Melee Weapon Attack: +7 to hit, reach 50 ft., one creature. Hit: The target is grappled (escape DC 15). Until the grapple ends, the target is restrained and has disadvantage on Strength checks and Strength saving throws, and the roper can't use the same tendril on another target.",
+      "section": "ACTION",
+      "order": 2,
+      "attacks": [
+        {
+          "attack_type": "WEAPON",
+          "damage_bonus": null,
+          "damage_die_count": null,
+          "damage_die_type": null,
+          "damage_type": null,
+          "distance_unit": null,
+          "extra_damage_bonus": null,
+          "extra_damage_die_count": null,
+          "extra_damage_die_type": null,
+          "extra_damage_type": null,
+          "long_range": null,
+          "name": "Tendril attack",
+          "parent": "srd_roper_tendril",
+          "range": null,
+          "reach": 50,
+          "target_creature_only": true,
+          "to_hit_mod": 7
+        }
+      ]
+    },
+    {
+      "name": "Reel",
+      "description": "The roper pulls each creature grappled by it up to 25 ft. straight toward it.",
+      "section": "ACTION",
+      "order": 3,
+      "attacks": []
+    }
+  ]
+}

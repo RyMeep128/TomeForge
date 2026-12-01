@@ -1,0 +1,128 @@
+{
+  "kind": "creature",
+  "id": "efreeti-srd51-2014",
+  "name": "Efreeti",
+  "edition": "2014",
+  "source": {
+    "book": "SRD 5.1"
+  },
+  "provenance": {
+    "provider": "Open5e",
+    "upstreamId": "srd_efreeti",
+    "url": "https://github.com/open5e/open5e-api/tree/7d21c969d9290259a04ab678addc6c758f4ffa03/data/v2/wizards-of-the-coast/srd-2014",
+    "revision": "7d21c969d9290259a04ab678addc6c758f4ffa03",
+    "license": "CC-BY-4.0",
+    "corrections": []
+  },
+  "size": "Large",
+  "type": "Elemental (Genies)",
+  "alignment": "lawful evil",
+  "cr": 11,
+  "armorClass": 17,
+  "armorDetail": "natural armor",
+  "hitPoints": 200,
+  "hitDice": "16d10+112",
+  "speed": {
+    "walk": 40,
+    "fly": 60
+  },
+  "hover": false,
+  "swarm": false,
+  "abilities": {
+    "strength": 22,
+    "dexterity": 12,
+    "constitution": 24,
+    "intelligence": 16,
+    "wisdom": 15,
+    "charisma": 16
+  },
+  "saves": {
+    "Intelligence": 7,
+    "Wisdom": 6,
+    "Charisma": 7
+  },
+  "skills": {},
+  "defenses": [
+    {
+      "label": "Damage Immunities",
+      "text": "fire"
+    }
+  ],
+  "senses": "darkvision 120 ft., passive Perception 12",
+  "languages": "Ignan",
+  "description": "",
+  "legendaryDescription": "",
+  "traits": [
+    {
+      "name": "Elemental Demise",
+      "description": "If the efreeti dies, its body disintegrates in a flash of fire and puff of smoke, leaving behind only equipment the djinni was wearing or carrying."
+    },
+    {
+      "name": "Innate Spellcasting",
+      "description": "The efreeti's innate spell casting ability is Charisma (spell save DC 15, +7 to hit with spell attacks). It can innately cast the following spells, requiring no material components:\n\nAt will: detect magic\n3/day each: enlarge/reduce, tongues\n1/day each: conjure elemental (fire elemental only), gaseous form, invisibility, major image, plane shift, wall of fire"
+    }
+  ],
+  "actions": [
+    {
+      "name": "Multiattack",
+      "description": "The efreeti makes two scimitar attacks or uses its Hurl Flame twice.",
+      "section": "ACTION",
+      "order": 0,
+      "attacks": []
+    },
+    {
+      "name": "Scimitar",
+      "description": "Melee Weapon Attack: +10 to hit, reach 5 ft., one target. Hit: 13 (2d6 + 6) slashing damage plus 7 (2d6) fire damage.",
+      "section": "ACTION",
+      "order": 1,
+      "attacks": [
+        {
+          "attack_type": "WEAPON",
+          "damage_bonus": null,
+          "damage_die_count": 2,
+          "damage_die_type": "D6",
+          "damage_type": "slashing",
+          "distance_unit": null,
+          "extra_damage_bonus": null,
+          "extra_damage_die_count": null,
+          "extra_damage_die_type": null,
+          "extra_damage_type": "fire",
+          "long_range": null,
+          "name": "Scimitar attack",
+          "parent": "srd_efreeti_scimitar",
+          "range": null,
+          "reach": 5,
+          "target_creature_only": false,
+          "to_hit_mod": 10
+        }
+      ]
+    },
+    {
+      "name": "Hurl Flame",
+      "description": "Ranged Spell Attack: +7 to hit, range 120 ft., one target. Hit: 17 (5d6) fire damage.",
+      "section": "ACTION",
+      "order": 2,
+      "attacks": [
+        {
+          "attack_type": "SPELL",
+          "damage_bonus": null,
+          "damage_die_count": null,
+          "damage_die_type": null,
+          "damage_type": "fire",
+          "distance_unit": null,
+          "extra_damage_bonus": null,
+          "extra_damage_die_count": null,
+          "extra_damage_die_type": null,
+          "extra_damage_type": null,
+          "long_range": null,
+          "name": "Hurl Flame attack",
+          "parent": "srd_efreeti_hurl-flame",
+          "range": 120,
+          "reach": null,
+          "target_creature_only": false,
+          "to_hit_mod": 7
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2256 @@
+{
+  "title": "Druid Handbook — 2014 Coverage Inventory",
+  "edition": "2014",
+  "evidence": [
+    {
+      "name": "User-supplied Druid Compendium Printing Guide — D&D 5e 2014 Rules",
+      "note": "Original retained privately. Embedded chat citation IDs are not independently resolvable. Guide page claims remain provisional until checked."
+    },
+    {
+      "url": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf",
+      "pages": "105-113"
+    },
+    {
+      "book": "PHB-2014",
+      "pages": "216,237",
+      "note": "Additional circle/optional grant names checked directly in the supplied local PHB; no proprietary descriptions copied into the public inventory."
+    }
+  ],
+  "research": {
+    "spells": "PHB/XGtE guide inventory and SRD base list; other supplements and optional grants require ongoing review.",
+    "subclasses": "Seven-circle inventory; page claims from guide, checked against supplied PDFs when assembled.",
+    "wild-shape": "Incomplete across publications; no claim that imported Beast coverage is exhaustive.",
+    "summoning": "Incomplete all-publication Fey/Elemental and upcast inventory; spirit spells listed separately."
+  },
+  "entries": [
+    {
+      "kind": "spell",
+      "name": "Druidcraft",
+      "level": 0,
+      "source": {
+        "book": "PHB-2014",
+        "page": 236
+      },
+      "status": "guide-listed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Guidance",
+      "level": 0,
+      "source": {
+        "book": "PHB-2014",
+        "page": 248
+      },
+      "status": "guide-listed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Mending",
+      "level": 0,
+      "source": {
+        "book": "PHB-2014",
+        "page": 259
+      },
+      "status": "guide-listed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Poison Spray",
+      "level": 0,
+      "source": {
+        "book": "PHB-2014",
+        "page": 266
+      },
+      "status": "guide-listed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Produce Flame",
+      "level": 0,
+      "source": {
+        "book": "PHB-2014",
+        "page": 269
+      },
+      "status": "guide-listed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Resistance",
+      "level": 0,
+      "source": {
+        "book": "PHB-2014",
+        "page": 272
+      },
+      "status": "guide-listed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Shillelagh",
+      "level": 0,
+      "source": {
+        "book": "PHB-2014",
+        "page": 275
+      },
+      "status": "guide-listed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Thorn Whip",
+      "level": 0,
+      "source": {
+        "book": "PHB-2014",
+        "page": 282
+      },
+      "status": "guide-listed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Animal Friendship",
+      "level": 1,
+      "source": {
+        "book": "PHB-2014",
+        "page": 212
+      },
+      "status": "guide-listed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Charm Person",
+      "level": 1,
+      "source": {
+        "book": "PHB-2014",
+        "page": 221
+      },
+      "status": "guide-listed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Create or Destroy Water",
+      "level": 1,
+      "source": {
+        "book": "PHB-2014",
+        "page": 229
+      },
+      "status": "guide-listed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Cure Wounds",
+      "level": 1,
+      "source": {
+        "book": "PHB-2014",
+        "page": 230
+      },
+      "status": "guide-listed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Detect Magic",
+      "level": 1,
+      "source": {
+        "book": "PHB-2014",
+        "page": 231
+      },
+      "status": "guide-listed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Detect Poison and Disease",
+      "level": 1,
+      "source": {
+        "book": "PHB-2014",
+        "page": 231
+      },
+      "status": "guide-listed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Entangle",
+      "level": 1,
+      "source": {
+        "book": "PHB-2014",
+        "page": 238
+      },
+      "status": "guide-listed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Faerie Fire",
+      "level": 1,
+      "source": {
+        "book": "PHB-2014",
+        "page": 239
+      },
+      "status": "guide-listed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Fog Cloud",
+      "level": 1,
+      "source": {
+        "book": "PHB-2014",
+        "page": 243
+      },
+      "status": "guide-listed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Goodberry",
+      "level": 1,
+      "source": {
+        "book": "PHB-2014",
+        "page": 246
+      },
+      "status": "guide-listed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Healing Word",
+      "level": 1,
+      "source": {
+        "book": "PHB-2014",
+        "page": 250
+      },
+      "status": "guide-listed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Jump",
+      "level": 1,
+      "source": {
+        "book": "PHB-2014",
+        "page": 254
+      },
+      "status": "guide-listed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Longstrider",
+      "level": 1,
+      "source": {
+        "book": "PHB-2014",
+        "page": 256
+      },
+      "status": "guide-listed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Purify Food and Drink",
+      "level": 1,
+      "source": {
+        "book": "PHB-2014",
+        "page": 270
+      },
+      "status": "guide-listed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Speak with Animals",
+      "level": 1,
+      "source": {
+        "book": "PHB-2014",
+        "page": 277
+      },
+      "status": "guide-listed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Thunderwave",
+      "level": 1,
+      "source": {
+        "book": "PHB-2014",
+        "page": 282
+      },
+      "status": "guide-listed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Animal Messenger",
+      "level": 2,
+      "source": {
+        "book": "PHB-2014",
+        "page": 212
+      },
+      "status": "guide-listed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Barkskin",
+      "level": 2,
+      "source": {
+        "book": "PHB-2014",
+        "page": 217
+      },
+      "status": "guide-listed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Beast Sense",
+      "level": 2,
+      "source": {
+        "book": "PHB-2014",
+        "page": 217
+      },
+      "status": "guide-listed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Darkvision",
+      "level": 2,
+      "source": {
+        "book": "PHB-2014",
+        "page": 230
+      },
+      "status": "guide-listed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Enhance Ability",
+      "level": 2,
+      "source": {
+        "book": "PHB-2014",
+        "page": 237
+      },
+      "status": "guide-listed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Find Traps",
+      "level": 2,
+      "source": {
+        "book": "PHB-2014",
+        "page": 241
+      },
+      "status": "guide-listed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Flame Blade",
+      "level": 2,
+      "source": {
+        "book": "PHB-2014",
+        "page": 242
+      },
+      "status": "guide-listed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Flaming Sphere",
+      "level": 2,
+      "source": {
+        "book": "PHB-2014",
+        "page": 242
+      },
+      "status": "guide-listed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Gust of Wind",
+      "level": 2,
+      "source": {
+        "book": "PHB-2014",
+        "page": 248
+      },
+      "status": "guide-listed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Heat Metal",
+      "level": 2,
+      "source": {
+        "book": "PHB-2014",
+        "page": 250
+      },
+      "status": "guide-listed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Hold Person",
+      "level": 2,
+      "source": {
+        "book": "PHB-2014",
+        "page": 251
+      },
+      "status": "guide-listed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Lesser Restoration",
+      "level": 2,
+      "source": {
+        "book": "PHB-2014",
+        "page": 255
+      },
+      "status": "guide-listed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Locate Animals or Plants",
+      "level": 2,
+      "source": {
+        "book": "PHB-2014",
+        "page": 256
+      },
+      "status": "guide-listed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Locate Object",
+      "level": 2,
+      "source": {
+        "book": "PHB-2014",
+        "page": 256
+      },
+      "status": "guide-listed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Moonbeam",
+      "level": 2,
+      "source": {
+        "book": "PHB-2014",
+        "page": 261
+      },
+      "status": "guide-listed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Pass without Trace",
+      "level": 2,
+      "source": {
+        "book": "PHB-2014",
+        "page": 264
+      },
+      "status": "guide-listed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Protection from Poison",
+      "level": 2,
+      "source": {
+        "book": "PHB-2014",
+        "page": 270
+      },
+      "status": "guide-listed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Spike Growth",
+      "level": 2,
+      "source": {
+        "book": "PHB-2014",
+        "page": 277
+      },
+      "status": "guide-listed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Call Lightning",
+      "level": 3,
+      "source": {
+        "book": "PHB-2014",
+        "page": 220
+      },
+      "status": "guide-listed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Conjure Animals",
+      "level": 3,
+      "source": {
+        "book": "PHB-2014",
+        "page": 225
+      },
+      "status": "guide-listed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Daylight",
+      "level": 3,
+      "source": {
+        "book": "PHB-2014",
+        "page": 230
+      },
+      "status": "guide-listed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Dispel Magic",
+      "level": 3,
+      "source": {
+        "book": "PHB-2014",
+        "page": 234
+      },
+      "status": "guide-listed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Feign Death",
+      "level": 3,
+      "source": {
+        "book": "PHB-2014",
+        "page": 240
+      },
+      "status": "guide-listed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Meld into Stone",
+      "level": 3,
+      "source": {
+        "book": "PHB-2014",
+        "page": 259
+      },
+      "status": "guide-listed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Plant Growth",
+      "level": 3,
+      "source": {
+        "book": "PHB-2014",
+        "page": 266
+      },
+      "status": "guide-listed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Protection from Energy",
+      "level": 3,
+      "source": {
+        "book": "PHB-2014",
+        "page": 270
+      },
+      "status": "guide-listed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Sleet Storm",
+      "level": 3,
+      "source": {
+        "book": "PHB-2014",
+        "page": 276
+      },
+      "status": "guide-listed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Speak with Plants",
+      "level": 3,
+      "source": {
+        "book": "PHB-2014",
+        "page": 277
+      },
+      "status": "guide-listed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Water Breathing",
+      "level": 3,
+      "source": {
+        "book": "PHB-2014",
+        "page": 287
+      },
+      "status": "guide-listed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Water Walk",
+      "level": 3,
+      "source": {
+        "book": "PHB-2014",
+        "page": 287
+      },
+      "status": "guide-listed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Wind Wall",
+      "level": 3,
+      "source": {
+        "book": "PHB-2014",
+        "page": 288
+      },
+      "status": "guide-listed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Blight",
+      "level": 4,
+      "source": {
+        "book": "PHB-2014",
+        "page": 219
+      },
+      "status": "guide-listed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Confusion",
+      "level": 4,
+      "source": {
+        "book": "PHB-2014",
+        "page": 224
+      },
+      "status": "guide-listed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Conjure Minor Elementals",
+      "level": 4,
+      "source": {
+        "book": "PHB-2014",
+        "page": 226
+      },
+      "status": "guide-listed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Conjure Woodland Beings",
+      "level": 4,
+      "source": {
+        "book": "PHB-2014",
+        "page": 226
+      },
+      "status": "guide-listed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Control Water",
+      "level": 4,
+      "source": {
+        "book": "PHB-2014",
+        "page": 227
+      },
+      "status": "guide-listed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Dominate Beast",
+      "level": 4,
+      "source": {
+        "book": "PHB-2014",
+        "page": 234
+      },
+      "status": "guide-listed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Freedom of Movement",
+      "level": 4,
+      "source": {
+        "book": "PHB-2014",
+        "page": 244
+      },
+      "status": "guide-listed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Giant Insect",
+      "level": 4,
+      "source": {
+        "book": "PHB-2014",
+        "page": 245
+      },
+      "status": "guide-listed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Grasping Vine",
+      "level": 4,
+      "source": {
+        "book": "PHB-2014",
+        "page": 246
+      },
+      "status": "guide-listed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Hallucinatory Terrain",
+      "level": 4,
+      "source": {
+        "book": "PHB-2014",
+        "page": 249
+      },
+      "status": "guide-listed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Ice Storm",
+      "level": 4,
+      "source": {
+        "book": "PHB-2014",
+        "page": 252
+      },
+      "status": "guide-listed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Locate Creature",
+      "level": 4,
+      "source": {
+        "book": "PHB-2014",
+        "page": 256
+      },
+      "status": "guide-listed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Polymorph",
+      "level": 4,
+      "source": {
+        "book": "PHB-2014",
+        "page": 266
+      },
+      "status": "guide-listed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Stone Shape",
+      "level": 4,
+      "source": {
+        "book": "PHB-2014",
+        "page": 278
+      },
+      "status": "guide-listed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Stoneskin",
+      "level": 4,
+      "source": {
+        "book": "PHB-2014",
+        "page": 278
+      },
+      "status": "guide-listed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Wall of Fire",
+      "level": 4,
+      "source": {
+        "book": "PHB-2014",
+        "page": 285
+      },
+      "status": "guide-listed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Antilife Shell",
+      "level": 5,
+      "source": {
+        "book": "PHB-2014",
+        "page": 213
+      },
+      "status": "guide-listed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Awaken",
+      "level": 5,
+      "source": {
+        "book": "PHB-2014",
+        "page": 216
+      },
+      "status": "guide-listed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Commune with Nature",
+      "level": 5,
+      "source": {
+        "book": "PHB-2014",
+        "page": 224
+      },
+      "status": "guide-listed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Conjure Elemental",
+      "level": 5,
+      "source": {
+        "book": "PHB-2014",
+        "page": 225
+      },
+      "status": "guide-listed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Contagion",
+      "level": 5,
+      "source": {
+        "book": "PHB-2014",
+        "page": 227
+      },
+      "status": "guide-listed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Geas",
+      "level": 5,
+      "source": {
+        "book": "PHB-2014",
+        "page": 244
+      },
+      "status": "guide-listed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Greater Restoration",
+      "level": 5,
+      "source": {
+        "book": "PHB-2014",
+        "page": 246
+      },
+      "status": "guide-listed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Insect Plague",
+      "level": 5,
+      "source": {
+        "book": "PHB-2014",
+        "page": 254
+      },
+      "status": "guide-listed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Mass Cure Wounds",
+      "level": 5,
+      "source": {
+        "book": "PHB-2014",
+        "page": 258
+      },
+      "status": "guide-listed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Planar Binding",
+      "level": 5,
+      "source": {
+        "book": "PHB-2014",
+        "page": 265
+      },
+      "status": "guide-listed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Reincarnate",
+      "level": 5,
+      "source": {
+        "book": "PHB-2014",
+        "page": 271
+      },
+      "status": "guide-listed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Scrying",
+      "level": 5,
+      "source": {
+        "book": "PHB-2014",
+        "page": 273
+      },
+      "status": "guide-listed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Tree Stride",
+      "level": 5,
+      "source": {
+        "book": "PHB-2014",
+        "page": 283
+      },
+      "status": "guide-listed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Wall of Stone",
+      "level": 5,
+      "source": {
+        "book": "PHB-2014",
+        "page": 287
+      },
+      "status": "guide-listed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Conjure Fey",
+      "level": 6,
+      "source": {
+        "book": "PHB-2014",
+        "page": 226
+      },
+      "status": "guide-listed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Find the Path",
+      "level": 6,
+      "source": {
+        "book": "PHB-2014",
+        "page": 240
+      },
+      "status": "guide-listed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Heal",
+      "level": 6,
+      "source": {
+        "book": "PHB-2014",
+        "page": 250
+      },
+      "status": "guide-listed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Heroes’ Feast",
+      "level": 6,
+      "source": {
+        "book": "PHB-2014",
+        "page": 250
+      },
+      "status": "guide-listed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Move Earth",
+      "level": 6,
+      "source": {
+        "book": "PHB-2014",
+        "page": 263
+      },
+      "status": "guide-listed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Sunbeam",
+      "level": 6,
+      "source": {
+        "book": "PHB-2014",
+        "page": 279
+      },
+      "status": "guide-listed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Transport via Plants",
+      "level": 6,
+      "source": {
+        "book": "PHB-2014",
+        "page": 283
+      },
+      "status": "guide-listed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Wall of Thorns",
+      "level": 6,
+      "source": {
+        "book": "PHB-2014",
+        "page": 287
+      },
+      "status": "guide-listed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Wind Walk",
+      "level": 6,
+      "source": {
+        "book": "PHB-2014",
+        "page": 288
+      },
+      "status": "guide-listed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Fire Storm",
+      "level": 7,
+      "source": {
+        "book": "PHB-2014",
+        "page": 242
+      },
+      "status": "guide-listed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Mirage Arcane",
+      "level": 7,
+      "source": {
+        "book": "PHB-2014",
+        "page": 260
+      },
+      "status": "guide-listed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Plane Shift",
+      "level": 7,
+      "source": {
+        "book": "PHB-2014",
+        "page": 266
+      },
+      "status": "guide-listed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Regenerate",
+      "level": 7,
+      "source": {
+        "book": "PHB-2014",
+        "page": 271
+      },
+      "status": "guide-listed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Reverse Gravity",
+      "level": 7,
+      "source": {
+        "book": "PHB-2014",
+        "page": 272
+      },
+      "status": "guide-listed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Animal Shapes",
+      "level": 8,
+      "source": {
+        "book": "PHB-2014",
+        "page": 212
+      },
+      "status": "guide-listed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Antipathy/Sympathy",
+      "level": 8,
+      "source": {
+        "book": "PHB-2014",
+        "page": 214
+      },
+      "status": "guide-listed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Control Weather",
+      "level": 8,
+      "source": {
+        "book": "PHB-2014",
+        "page": 228
+      },
+      "status": "guide-listed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Earthquake",
+      "level": 8,
+      "source": {
+        "book": "PHB-2014",
+        "page": 236
+      },
+      "status": "guide-listed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Feeblemind",
+      "level": 8,
+      "source": {
+        "book": "PHB-2014",
+        "page": 239
+      },
+      "status": "guide-listed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Sunburst",
+      "level": 8,
+      "source": {
+        "book": "PHB-2014",
+        "page": 279
+      },
+      "status": "guide-listed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Tsunami",
+      "level": 8,
+      "source": {
+        "book": "PHB-2014",
+        "page": 284
+      },
+      "status": "guide-listed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Foresight",
+      "level": 9,
+      "source": {
+        "book": "PHB-2014",
+        "page": 244
+      },
+      "status": "guide-listed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Shapechange",
+      "level": 9,
+      "source": {
+        "book": "PHB-2014",
+        "page": 274
+      },
+      "status": "guide-listed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Storm of Vengeance",
+      "level": 9,
+      "source": {
+        "book": "PHB-2014",
+        "page": 279
+      },
+      "status": "guide-listed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "True Resurrection",
+      "level": 9,
+      "source": {
+        "book": "PHB-2014",
+        "page": 284
+      },
+      "status": "guide-listed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Control Flames",
+      "level": 0,
+      "source": {
+        "book": "XGtE",
+        "page": 152
+      },
+      "status": "guide-listed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Create Bonfire",
+      "level": 0,
+      "source": {
+        "book": "XGtE",
+        "page": 152
+      },
+      "status": "guide-listed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Frostbite",
+      "level": 0,
+      "source": {
+        "book": "XGtE",
+        "page": 156
+      },
+      "status": "guide-listed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Gust",
+      "level": 0,
+      "source": {
+        "book": "XGtE",
+        "page": 157
+      },
+      "status": "guide-listed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Infestation",
+      "level": 0,
+      "source": {
+        "book": "XGtE",
+        "page": 158
+      },
+      "status": "guide-listed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Magic Stone",
+      "level": 0,
+      "source": {
+        "book": "XGtE",
+        "page": 160
+      },
+      "status": "guide-listed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Mold Earth",
+      "level": 0,
+      "source": {
+        "book": "XGtE",
+        "page": 162
+      },
+      "status": "guide-listed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Primal Savagery",
+      "level": 0,
+      "source": {
+        "book": "XGtE",
+        "page": 163
+      },
+      "status": "guide-listed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Shape Water",
+      "level": 0,
+      "source": {
+        "book": "XGtE",
+        "page": 164
+      },
+      "status": "guide-listed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Thunderclap",
+      "level": 0,
+      "source": {
+        "book": "XGtE",
+        "page": 168
+      },
+      "status": "guide-listed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Absorb Elements",
+      "level": 1,
+      "source": {
+        "book": "XGtE",
+        "page": 150
+      },
+      "status": "guide-listed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Beast Bond",
+      "level": 1,
+      "source": {
+        "book": "XGtE",
+        "page": 150
+      },
+      "status": "guide-listed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Earth Tremor",
+      "level": 1,
+      "source": {
+        "book": "XGtE",
+        "page": 155
+      },
+      "status": "guide-listed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Ice Knife",
+      "level": 1,
+      "source": {
+        "book": "XGtE",
+        "page": 157
+      },
+      "status": "guide-listed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Snare",
+      "level": 1,
+      "source": {
+        "book": "XGtE",
+        "page": 165
+      },
+      "status": "guide-listed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Dust Devil",
+      "level": 2,
+      "source": {
+        "book": "XGtE",
+        "page": 154
+      },
+      "status": "guide-listed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Earthbind",
+      "level": 2,
+      "source": {
+        "book": "XGtE",
+        "page": 154
+      },
+      "status": "guide-listed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Healing Spirit",
+      "level": 2,
+      "source": {
+        "book": "XGtE",
+        "page": 157
+      },
+      "status": "guide-listed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Skywrite",
+      "level": 2,
+      "source": {
+        "book": "XGtE",
+        "page": 165
+      },
+      "status": "guide-listed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Warding Wind",
+      "level": 2,
+      "source": {
+        "book": "XGtE",
+        "page": 170
+      },
+      "status": "guide-listed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Erupting Earth",
+      "level": 3,
+      "source": {
+        "book": "XGtE",
+        "page": 155
+      },
+      "status": "guide-listed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Flame Arrows",
+      "level": 3,
+      "source": {
+        "book": "XGtE",
+        "page": 156
+      },
+      "status": "guide-listed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Tidal Wave",
+      "level": 3,
+      "source": {
+        "book": "XGtE",
+        "page": 168
+      },
+      "status": "guide-listed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Wall of Water",
+      "level": 3,
+      "source": {
+        "book": "XGtE",
+        "page": 170
+      },
+      "status": "guide-listed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Charm Monster",
+      "level": 4,
+      "source": {
+        "book": "XGtE",
+        "page": 151
+      },
+      "status": "guide-listed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Elemental Bane",
+      "level": 4,
+      "source": {
+        "book": "XGtE",
+        "page": 155
+      },
+      "status": "guide-listed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Guardian of Nature",
+      "level": 4,
+      "source": {
+        "book": "XGtE",
+        "page": 157
+      },
+      "status": "guide-listed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Watery Sphere",
+      "level": 4,
+      "source": {
+        "book": "XGtE",
+        "page": 170
+      },
+      "status": "guide-listed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Control Winds",
+      "level": 5,
+      "source": {
+        "book": "XGtE",
+        "page": 152
+      },
+      "status": "guide-listed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Maelstrom",
+      "level": 5,
+      "source": {
+        "book": "XGtE",
+        "page": 160
+      },
+      "status": "guide-listed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Transmute Rock",
+      "level": 5,
+      "source": {
+        "book": "XGtE",
+        "page": 169
+      },
+      "status": "guide-listed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Wrath of Nature",
+      "level": 5,
+      "source": {
+        "book": "XGtE",
+        "page": 171
+      },
+      "status": "guide-listed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Bones of the Earth",
+      "level": 6,
+      "source": {
+        "book": "XGtE",
+        "page": 152
+      },
+      "status": "guide-listed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Druid Grove",
+      "level": 6,
+      "source": {
+        "book": "XGtE",
+        "page": 154
+      },
+      "status": "guide-listed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Investiture of Flame",
+      "level": 6,
+      "source": {
+        "book": "XGtE",
+        "page": 159
+      },
+      "status": "guide-listed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Investiture of Ice",
+      "level": 6,
+      "source": {
+        "book": "XGtE",
+        "page": 159
+      },
+      "status": "guide-listed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Investiture of Stone",
+      "level": 6,
+      "source": {
+        "book": "XGtE",
+        "page": 159
+      },
+      "status": "guide-listed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Investiture of Wind",
+      "level": 6,
+      "source": {
+        "book": "XGtE",
+        "page": 159
+      },
+      "status": "guide-listed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Primordial Ward",
+      "level": 6,
+      "source": {
+        "book": "XGtE",
+        "page": 163
+      },
+      "status": "guide-listed",
+      "category": "spells"
+    },
+    {
+      "kind": "subclass",
+      "name": "Circle of the Land",
+      "source": {
+        "book": "PHB-2014",
+        "page": 68,
+        "pages": "68-69"
+      },
+      "category": "subclasses",
+      "status": "guide-listed"
+    },
+    {
+      "kind": "subclass",
+      "name": "Circle of the Moon",
+      "source": {
+        "book": "PHB-2014",
+        "page": 69,
+        "pages": "69"
+      },
+      "category": "subclasses",
+      "status": "guide-listed"
+    },
+    {
+      "kind": "subclass",
+      "name": "Circle of Dreams",
+      "source": {
+        "book": "XGtE",
+        "page": 22,
+        "pages": "22"
+      },
+      "category": "subclasses",
+      "status": "guide-listed"
+    },
+    {
+      "kind": "subclass",
+      "name": "Circle of the Shepherd",
+      "source": {
+        "book": "XGtE",
+        "page": 23,
+        "pages": "23"
+      },
+      "category": "subclasses",
+      "status": "guide-listed"
+    },
+    {
+      "kind": "subclass",
+      "name": "Circle of Spores",
+      "source": {
+        "book": "TCoE",
+        "page": 36,
+        "pages": "36-37"
+      },
+      "category": "subclasses",
+      "status": "guide-listed"
+    },
+    {
+      "kind": "subclass",
+      "name": "Circle of Stars",
+      "source": {
+        "book": "TCoE",
+        "page": 38,
+        "pages": "38-39"
+      },
+      "category": "subclasses",
+      "status": "guide-listed"
+    },
+    {
+      "kind": "subclass",
+      "name": "Circle of Wildfire",
+      "source": {
+        "book": "TCoE",
+        "page": 39,
+        "pages": "39-40"
+      },
+      "category": "subclasses",
+      "status": "guide-listed"
+    },
+    {
+      "kind": "spell",
+      "name": "Summon Beast",
+      "source": {
+        "book": "TCoE",
+        "page": 109,
+        "pages": "109-110"
+      },
+      "category": "summoning",
+      "status": "guide-listed"
+    },
+    {
+      "kind": "spell",
+      "name": "Summon Elemental",
+      "source": {
+        "book": "TCoE",
+        "page": 111
+      },
+      "category": "summoning",
+      "status": "guide-listed"
+    },
+    {
+      "kind": "spell",
+      "name": "Summon Fey",
+      "source": {
+        "book": "TCoE",
+        "page": 112
+      },
+      "category": "summoning",
+      "status": "guide-listed"
+    },
+    {
+      "kind": "spell",
+      "name": "Summon Draconic Spirit",
+      "source": {
+        "book": "FToD",
+        "page": 21
+      },
+      "category": "summoning",
+      "status": "guide-listed"
+    },
+    {
+      "kind": "creature",
+      "name": "Clawfoot",
+      "source": {
+        "book": "ERLW",
+        "page": 289
+      },
+      "category": "wild-shape",
+      "status": "guide-listed"
+    },
+    {
+      "kind": "creature",
+      "name": "Fastieth",
+      "source": {
+        "book": "ERLW",
+        "page": 289
+      },
+      "category": "wild-shape",
+      "status": "guide-listed"
+    },
+    {
+      "kind": "creature",
+      "name": "Almiraj",
+      "source": {
+        "book": "ToA",
+        "page": 211
+      },
+      "category": "wild-shape",
+      "status": "guide-listed"
+    },
+    {
+      "kind": "creature",
+      "name": "Flying Monkey",
+      "source": {
+        "book": "ToA",
+        "page": 220
+      },
+      "category": "wild-shape",
+      "status": "guide-listed"
+    },
+    {
+      "kind": "creature",
+      "name": "Giant Snapping Turtle",
+      "source": {
+        "book": "ToA",
+        "page": 222
+      },
+      "category": "wild-shape",
+      "status": "guide-listed"
+    },
+    {
+      "kind": "creature",
+      "name": "Jaculi",
+      "source": {
+        "book": "ToA",
+        "page": 225
+      },
+      "category": "wild-shape",
+      "status": "guide-listed"
+    },
+    {
+      "kind": "creature",
+      "name": "Giant Crayfish",
+      "source": {
+        "book": "TftYP",
+        "page": 235
+      },
+      "category": "wild-shape",
+      "status": "guide-listed"
+    },
+    {
+      "kind": "creature",
+      "name": "Giant Lightning Eel",
+      "source": {
+        "book": "TftYP",
+        "page": 236
+      },
+      "category": "wild-shape",
+      "status": "guide-listed"
+    },
+    {
+      "kind": "creature",
+      "name": "Giant Subterranean Lizard",
+      "source": {
+        "book": "TftYP",
+        "page": 236
+      },
+      "category": "wild-shape",
+      "status": "guide-listed"
+    },
+    {
+      "kind": "creature",
+      "name": "Giant Coral Snake",
+      "source": {
+        "book": "GoS",
+        "page": 236
+      },
+      "category": "wild-shape",
+      "status": "guide-listed"
+    },
+    {
+      "kind": "creature",
+      "name": "Giant Sea Eel",
+      "source": {
+        "book": "GoS",
+        "page": 237
+      },
+      "category": "wild-shape",
+      "status": "guide-listed"
+    },
+    {
+      "kind": "creature",
+      "name": "Sea Lion",
+      "source": {
+        "book": "GoS",
+        "page": 252
+      },
+      "category": "wild-shape",
+      "status": "guide-listed"
+    },
+    {
+      "kind": "creature",
+      "name": "Fox",
+      "source": {
+        "book": "IDRotF",
+        "page": 288
+      },
+      "category": "wild-shape",
+      "status": "guide-listed"
+    },
+    {
+      "kind": "creature",
+      "name": "Hare",
+      "source": {
+        "book": "IDRotF",
+        "page": 294
+      },
+      "category": "wild-shape",
+      "status": "unverified"
+    },
+    {
+      "kind": "creature",
+      "name": "Mountain Goat",
+      "source": {
+        "book": "IDRotF",
+        "page": 305
+      },
+      "category": "wild-shape",
+      "status": "guide-listed"
+    },
+    {
+      "kind": "creature",
+      "name": "Reindeer",
+      "source": {
+        "book": "IDRotF",
+        "page": 307
+      },
+      "category": "wild-shape",
+      "status": "guide-listed"
+    },
+    {
+      "kind": "creature",
+      "name": "Seal",
+      "source": {
+        "book": "IDRotF",
+        "page": 308
+      },
+      "category": "wild-shape",
+      "status": "guide-listed"
+    },
+    {
+      "kind": "creature",
+      "name": "Giant Dragonfly",
+      "source": {
+        "book": "WBtW",
+        "page": 234
+      },
+      "category": "wild-shape",
+      "status": "guide-listed"
+    },
+    {
+      "kind": "creature",
+      "name": "Giant Snail",
+      "source": {
+        "book": "WBtW",
+        "page": 234
+      },
+      "category": "wild-shape",
+      "status": "guide-listed"
+    },
+    {
+      "kind": "creature",
+      "name": "Relic Sloth",
+      "source": {
+        "book": "SCC",
+        "page": 210
+      },
+      "category": "wild-shape",
+      "status": "guide-listed"
+    },
+    {
+      "kind": "creature",
+      "name": "Giant Rocktopus",
+      "source": {
+        "book": "OotA",
+        "page": 28
+      },
+      "category": "wild-shape",
+      "status": "guide-listed"
+    },
+    {
+      "kind": "creature",
+      "name": "Giant White Moray Eel",
+      "source": {
+        "book": "GoS"
+      },
+      "category": "wild-shape",
+      "status": "unverified"
+    },
+    {
+      "kind": "creature",
+      "name": "Giant Crane",
+      "source": {
+        "book": "WBtW"
+      },
+      "category": "wild-shape",
+      "status": "unverified"
+    },
+    {
+      "kind": "creature",
+      "name": "Giant Swan",
+      "source": {
+        "book": "WBtW"
+      },
+      "category": "wild-shape",
+      "status": "unverified"
+    },
+    {
+      "kind": "creature",
+      "name": "Female Steeder",
+      "source": {
+        "book": "OotA"
+      },
+      "category": "wild-shape",
+      "status": "unverified"
+    },
+    {
+      "kind": "creature",
+      "name": "Giant Space Hamster",
+      "source": {
+        "book": "BAM"
+      },
+      "category": "wild-shape",
+      "status": "unverified"
+    },
+    {
+      "kind": "creature",
+      "name": "Space Eel",
+      "source": {
+        "book": "BAM"
+      },
+      "category": "wild-shape",
+      "status": "unverified"
+    },
+    {
+      "kind": "creature",
+      "name": "Space Guppy",
+      "source": {
+        "book": "BAM"
+      },
+      "category": "wild-shape",
+      "status": "unverified"
+    },
+    {
+      "kind": "creature",
+      "name": "Space Mollymawk",
+      "source": {
+        "book": "BAM"
+      },
+      "category": "wild-shape",
+      "status": "unverified"
+    },
+    {
+      "kind": "creature",
+      "name": "Space Swine",
+      "source": {
+        "book": "BAM"
+      },
+      "category": "wild-shape",
+      "status": "unverified"
+    },
+    {
+      "kind": "creature",
+      "name": "Giant Coyote",
+      "source": {
+        "book": "JttRC"
+      },
+      "category": "wild-shape",
+      "status": "unverified"
+    },
+    {
+      "kind": "creature",
+      "name": "Jagged Koi Prawn",
+      "source": {
+        "book": "JttRC"
+      },
+      "category": "wild-shape",
+      "status": "unverified"
+    },
+    {
+      "kind": "creature",
+      "name": "Macaw",
+      "source": {
+        "book": "JttRC"
+      },
+      "category": "wild-shape",
+      "status": "unverified"
+    },
+    {
+      "kind": "creature",
+      "name": "Pangolin",
+      "source": {
+        "book": "JttRC"
+      },
+      "category": "wild-shape",
+      "status": "unverified"
+    },
+    {
+      "kind": "creature",
+      "name": "Saltwater Salamander",
+      "source": {
+        "book": "JttRC"
+      },
+      "category": "wild-shape",
+      "status": "unverified"
+    },
+    {
+      "kind": "creature",
+      "name": "Sword Spider",
+      "source": {
+        "book": "MBoJV"
+      },
+      "category": "wild-shape",
+      "status": "unverified"
+    },
+    {
+      "kind": "creature",
+      "name": "Brontosaurus",
+      "source": {
+        "book": "VGM",
+        "page": 139
+      },
+      "category": "wild-shape",
+      "status": "guide-listed"
+    },
+    {
+      "kind": "creature",
+      "name": "Deinonychus",
+      "source": {
+        "book": "VGM",
+        "page": 139
+      },
+      "category": "wild-shape",
+      "status": "guide-listed"
+    },
+    {
+      "kind": "creature",
+      "name": "Dimetrodon",
+      "source": {
+        "book": "VGM",
+        "page": 139
+      },
+      "category": "wild-shape",
+      "status": "guide-listed"
+    },
+    {
+      "kind": "creature",
+      "name": "Hadrosaurus",
+      "source": {
+        "book": "VGM",
+        "page": 140
+      },
+      "category": "wild-shape",
+      "status": "guide-listed"
+    },
+    {
+      "kind": "creature",
+      "name": "Quetzalcoatlus",
+      "source": {
+        "book": "VGM",
+        "page": 140
+      },
+      "category": "wild-shape",
+      "status": "guide-listed"
+    },
+    {
+      "kind": "creature",
+      "name": "Stegosaurus",
+      "source": {
+        "book": "VGM",
+        "page": 140
+      },
+      "category": "wild-shape",
+      "status": "guide-listed"
+    },
+    {
+      "kind": "creature",
+      "name": "Velociraptor",
+      "source": {
+        "book": "VGM",
+        "page": 140
+      },
+      "category": "wild-shape",
+      "status": "guide-listed"
+    },
+    {
+      "kind": "creature",
+      "name": "Dolphin",
+      "source": {
+        "book": "VGM",
+        "page": 208
+      },
+      "category": "wild-shape",
+      "status": "guide-listed"
+    },
+    {
+      "kind": "spell",
+      "name": "Aura of Life",
+      "level": 4,
+      "source": {
+        "book": "PHB-2014",
+        "page": 216
+      },
+      "category": "spells",
+      "status": "verified-local"
+    },
+    {
+      "kind": "spell",
+      "name": "Aura of Vitality",
+      "level": 3,
+      "source": {
+        "book": "PHB-2014",
+        "page": 216
+      },
+      "category": "spells",
+      "status": "verified-local"
+    },
+    {
+      "kind": "spell",
+      "name": "Elemental Weapon",
+      "level": 3,
+      "source": {
+        "book": "PHB-2014",
+        "page": 237
+      },
+      "category": "spells",
+      "status": "verified-local"
+    }
+  ],
+  "officialPackets": [
+    {
+      "source": "PHB-2014",
+      "pages": "64-69,208"
+    },
+    {
+      "source": "XGtE",
+      "pages": "21-26"
+    },
+    {
+      "source": "TCoE",
+      "pages": "35-40,109-112"
+    }
+  ]
+}

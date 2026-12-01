@@ -1,0 +1,29 @@
+{
+  "PHB-2014": {
+    "file": "PHB-2014.pdf",
+    "edition": "2014",
+    "label": "Player's Handbook (2014)",
+    "paperColor": "#EBDDB8",
+    "pageMap": [{ "printedStart": 1, "printedEnd": 320, "pdfStart": 2 }]
+  },
+  "XGtE": {
+    "file": "Xanathar's Guide to Everything-2014.pdf",
+    "edition": "2014",
+    "paperColor": "#E8EBE9",
+    "folioAlignment": "center",
+    "folioBottom": 16,
+    "pageMap": [{ "printedStart": 1, "printedEnd": 192, "pdfStart": 2 }]
+  },
+  "TCoE": {
+    "file": "Tashas_Cauldron_of_Everything-2014.pdf",
+    "edition": "2014",
+    "paperColor": "#F8F9F7",
+    "pageMap": [{ "printedStart": 1, "printedEnd": 192, "pdfStart": 2 }]
+  },
+  "MotM": {
+    "file": "Monsters of the Multiverse-2014.pdf",
+    "edition": "2014",
+    "label": "Monsters of the Multiverse (2022; 2014 rules engine)",
+    "pageMap": [{ "printedStart": 1, "printedEnd": 288, "pdfStart": 1 }]
+  }
+}

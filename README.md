@@ -1,0 +1,227 @@
+# Tomeforge
+
+Define content once. Compose it anywhere. Publish it beautifully.
+
+Tomeforge is a local TypeScript publishing engine for **D&D 5e's 2014 rules**.
+It imports reusable SRD spells and creatures, expands component-based book
+compositions, paginates Homebrewery content, and assembles printable binder PDFs.
+It uses Homebrewery's actual parser/themes without running its editor or database.
+
+## Build a handbook
+
+Requires Node.js 24 and npm. Internet is needed for initial dependency/browser
+installation; subsequent imports, audits, tests, and builds work offline.
+
+```powershell
+npm ci
+npm run setup:browser
+npm run import:srd
+npm run build -- handbooks/druid.brew
+```
+
+The checked-in snapshot contains **319 spells and 322 complete creature records**.
+Three incomplete upstream aliases remain recorded in the audit, rather than
+being printed as invented stat blocks. SRD data is not the full PHB or the full
+set of supplemental publications.
+
+Outputs are in `output/pdf/`: PDF, paginated HTML, expanded Markdown, first-page
+PNG preview, and a build manifest with input hashes and final page destinations.
+The HTML labels original-PDF insertions with placeholders; the assembled PDF
+contains the actual original pages. Open HTML inside this checkout so its
+relative font/art paths remain valid. The PDF is portable.
+
+```powershell
+npm run compile -- handbooks/druid.brew
+npm run audit -- druid
+npm run typecheck
+npm test
+```
+
+`audit` writes Markdown and JSON under `output/audit/`. It exits nonzero for
+missing/unverified expectations or diagnostics. An incomplete coverage audit does
+not prevent building available content. Invalid component references, missing
+requested PDF pages, and publishing errors do prevent publication.
+
+The original `npm run import:sample` and five-spell composition remain available.
+That sample now has one spell page plus one separate credits page.
+
+## Use your sourcebook PDFs
+
+Place books under **`sourcebooks/`**. This entire directory, plus `private/` and
+`output/`, is gitignored. Do not put proprietary text in the public library.
+
+Copy `sourcebooks.example.json` to `sourcebooks/registry.local.json`, then check
+each filename and printed-to-PDF mapping against your own files. The local
+registry in this workspace is already configured for the supplied PHB, Xanathar,
+Tasha, and Monsters of the Multiverse files. Their filenames do not determine
+the rules edition: Multiverse is a 2022 publication using the 2014 engine.
+
+```powershell
+npm run build -- handbooks/druid-with-sourcebooks.brew
+npm run audit -- druid-with-sourcebooks
+```
+
+This edition adds original class/subclass and selected supplemental spell pages
+from the first three books. Multiverse is registered but **not** automatically
+included: the guide's replacement map still requires creature-by-creature review.
+
+```json
+{
+  "PHB-2014": {
+    "file": "PHB-2014.pdf",
+    "edition": "2014",
+    "pageMap": [{ "printedStart": 1, "printedEnd": 320, "pdfStart": 2 }]
+  }
+}
+```
+
+PDF paths are relative to the registry. This example maps printed p. 64 to PDF
+sheet 65. Multiple non-overlapping mapping ranges support scans with extra or
+missing front matter. Unmapped, ambiguous, out-of-range, missing, or encrypted
+sources fail clearly. Offsets are never guessed during a build.
+
+Original pages fit proportionally to the full Letter sheet, preserving every
+part of the visible CropBox, rotation, and vector text. Narrow unused strips
+use the source registry's optional `paperColor` (`#RRGGBB`, default `#EEE5CE`).
+Sampled PHB, Xanathar, and Tasha paper colors are configured in the example.
+Original printed numbers remain visible; a compact 8pt “Tomeforge N” badge sits
+near the bottom outer corner. There is no added footer band or border rule.
+The badge's `folioBottom` defaults to 24 PDF points, and `folioAlignment` defaults
+to `outer`. Xanathar uses `center` alignment with a 16pt bottom inset to clear
+both its existing footer and low-running body text. These per-source settings
+accommodate footer layouts.
+Generated pages retain their binder margins.
+
+## Compose with components
+
+```markdown
+# A Druid Reference
+<TableOfContents />
+
+# Spells
+<Include file="../guides/my-notes.md" />
+<Spell id="guidance-srd51-2014" />
+<SpellList class="Druid" includeSubclasses="true" includeOptional="true"
+           groupBy="level" sortBy="name" />
+
+# Forms
+<Bestiary wildShapeLevel="6" circle="Moon" groupBy="CR" />
+<Creature id="brown-bear-srd51-2014" />
+
+# Original Class Pages
+<OfficialPDF source="PHB-2014" pages="64-69,208" />
+
+<Index type="spells" />
+<Index type="creatures" />
+```
+
+- **Includes:** nested `.md`/`.brew` files, relative to the including file. Cycles,
+  missing files, and paths outside configured content roots are errors. Child
+  references retain child file/line diagnostics.
+- **Spell filters:** `class`, `level`, `maxLevel`, `edition`, `source`, `ritual`,
+  `concentration`, `includeSubclasses`, `includeOptional`, `groupBy="level"`, and
+  `sortBy="name"`. Booleans are quoted `true` or `false`.
+- **Creature filters:** `type`, `minCR`, `maxCR`, `allowSwim`, `allowFly`,
+  `wildShapeLevel`, `circle="Moon"`, `summonableBy`, `edition`, `source`,
+  `groupBy="CR"`, and `sortBy="name"`. CR accepts fractions such as `1/4`.
+- **Summoning:** `summonableBy="Druid"` selects the union of curated relationships;
+  a spell ID such as `conjure-elemental`, `find-familiar`, or `giant-insect`
+  selects that relationship. Candidates do not waive the spell's other rules.
+- **Wild Shape:** movement restrictions and Moon/base CR limits apply to the
+  specified Druid level. Swarms are excluded. Seen-creature and campaign
+  restrictions remain a DM/player determination, not an automatic legality check.
+- **Reuse:** creature components print once per book; later selections become linked
+  page references. Spell selections can deliberately repeat.
+
+Base class spell lists come from the official SRD inventory rather than provider
+class labels that can mix subclass grants with base access. Druid circle and
+optional access use separately curated relationships. Non-base Druid access is
+printed on the spell entry. Unavailable granted spell text is reported, and
+unresearched class/summoning relationship requests fail explicitly.
+
+Ordinary Homebrewery Markdown and explicit `\page` / `\column` directives remain
+supported. Code examples and HTML comments are preserved. PascalCase tags are
+reserved for Tomeforge components. The adapter is not a replacement for every
+Homebrewery editor/theme feature.
+
+## Pagination and navigation
+
+The engine measures final print geometry in pinned Chromium. It fills two
+columns, keeps headings with content, and moves whole spells/stat blocks when
+possible. Oversized entries first use a full-width page, then continue between
+paragraphs, traits/actions, list items, or table rows. Continued entries repeat
+their name; tables repeat their header once per continuation page.
+
+An indivisible paragraph, image, or unsupported layout container that exceeds a
+full page fails rather than being clipped, shrunk, or silently truncated. Local
+images must be available through the renderer's vendored asset allowlist; arbitrary
+workspace files are not exposed by the rendering server. Missing/external image
+requests fail.
+
+Contents, alphabetical indexes, creature cross-references, PDF links, and
+hierarchical bookmarks use final physical handbook pages, including inserted
+source pages. Guide entries explicitly mapped to inserted pages can also appear
+in the indexes. Unresearched PDF contents are not automatically indexed.
+
+Generated pages use 10pt prose, Homebrewery's standard stat-block typography,
+and 0.8-inch inner and 0.65-inch outer margins.
+Print Letter at **Actual size / 100%**, with printer headers disabled, using
+long-edge duplex. A physical print check is still needed before a large print run.
+
+Attribution is removed from ordinary footers. The required SRD statement appears
+once on a final credits page. Failed builds retain previous valid PDFs and write
+a separate diagnostic screenshot when a page is available.
+
+## Library, privacy, and coverage
+
+| Location | Purpose |
+| --- | --- |
+| `compiler/` | Models, scanner, includes, filters, audit, pagination, PDF assembly |
+| `data/open5e/` | Pinned provider snapshots and license notice |
+| `data/research/` | Independent SRD class lists, curated Druid relationships, import review |
+| `library/imported/` | Generated records; regenerate rather than hand edit |
+| `library/custom/` | Manually maintained public records |
+| `guides/`, `handbooks/`, `templates/` | Notes, compositions, and presentation |
+| `manifests/` | Independent expected-content inventories and research status |
+| `sourcebooks/` | Gitignored PDFs and local source registry |
+| `private/` | Gitignored proprietary records, notes, and supplied reference guide |
+| `output/`, `tmp/` | Gitignored publications, reports, and QA artifacts |
+
+A book's adjacent `.book.json` can set `title`, `inventory`, `sourceRegistry`,
+`includeRoots`, and `privateLibraryRoots`. Private records use the same edition-aware
+model as public records. Their roots are explicit; duplicate IDs remain errors,
+with no silent custom/import precedence. Do not commit proprietary content.
+
+The supplied Druid printing guide seeds 204 expectations; three additional
+circle/optional grant entries checked against your PHB bring the manifest to
+**207 expectations**. Unknown pages stay unknown, and embedded chat citation IDs
+are treated as unresolvable history.
+Availability, inclusion, and research completeness are distinct. All-publications
+Beast and Fey/Elemental coverage remains incomplete; the reference is not the
+complete beginner handbook or a claim of exhaustive 2014 content coverage.
+
+See [architecture](docs/architecture.md), [Druid inventory notes](docs/druid-inventory.md),
+and [third-party notices](THIRD_PARTY_NOTICES.md). Tomeforge's own distribution
+license remains undecided; dependencies, artwork, fonts, and rules retain theirs.
+
+## Maintenance and verification
+
+`npm test` covers import integrity, filters, includes, auditing, pagination,
+synthetic PDF assembly, navigation destinations, complete selected Druid text,
+image failures, offline rebuilds, and preservation of valid outputs after errors.
+Preview pixels and geometry must match repeated builds in the same pinned
+environment. PDF timestamps/object bytes are not guaranteed identical.
+
+`scripts/acquire-sources.py` and `scripts/acquire-srd.py` are explicit online
+maintenance tools using Python's standard library. Normal Node builds never
+invoke them. `scripts/research-srd.py` additionally requires PyPDF and the official
+SRD PDF; `scripts/seed-druid-research.py` uses the private supplied guide. Their
+checked-in results make neither Python nor remote services a runtime requirement.
+
+Use Poppler for independent visual QA of the actual exported PDF:
+
+```powershell
+New-Item -ItemType Directory -Force tmp/pdfs | Out-Null
+pdftoppm -f 1 -l 4 -scale-to 1000 -png output/pdf/druid.pdf tmp/pdfs/review
+pdfinfo output/pdf/druid.pdf
+```

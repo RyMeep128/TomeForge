@@ -1,0 +1,31 @@
+<Include file="../guides/druid/cover.md" />
+\page
+<TableOfContents />
+
+# The Druid Class
+<OfficialPDF source="PHB-2014" pages="64-69,208" />
+
+# Dreams, Shepherd, and Learning Beast Shapes
+<OfficialPDF source="XGtE" pages="21-26" />
+
+# Optional Features, Spores, Stars, and Wildfire
+<OfficialPDF source="TCoE" pages="35-40" />
+
+# Druid Spells
+<Include file="sections/druid-spells.brew" />
+
+# Supplemental Spell Pages
+The original pages below supply the guide's additional PHB and Xanathar spells.
+Whole source pages may also contain neighboring entries. Check spell access
+against your class, subclass, and optional features.
+
+<OfficialPDF source="PHB-2014" pages="216-217,237,240,246,282,284" />
+<OfficialPDF source="XGtE" pages="150-152,154-160,162-165,168-171" />
+
+# Summoned Spirits
+<OfficialPDF source="TCoE" pages="109-112" />
+
+<Include file="sections/druid-creatures.brew" />
+
+<Index type="spells" />
+<Index type="creatures" />

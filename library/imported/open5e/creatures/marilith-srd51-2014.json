@@ -1,0 +1,154 @@
+{
+  "kind": "creature",
+  "id": "marilith-srd51-2014",
+  "name": "Marilith",
+  "edition": "2014",
+  "source": {
+    "book": "SRD 5.1"
+  },
+  "provenance": {
+    "provider": "Open5e",
+    "upstreamId": "srd_marilith",
+    "url": "https://github.com/open5e/open5e-api/tree/7d21c969d9290259a04ab678addc6c758f4ffa03/data/v2/wizards-of-the-coast/srd-2014",
+    "revision": "7d21c969d9290259a04ab678addc6c758f4ffa03",
+    "license": "CC-BY-4.0",
+    "corrections": []
+  },
+  "size": "Large",
+  "type": "Fiend (Demons)",
+  "alignment": "chaotic evil",
+  "cr": 16,
+  "armorClass": 18,
+  "armorDetail": "natural armor",
+  "hitPoints": 189,
+  "hitDice": "18d10+90",
+  "speed": {
+    "walk": 40
+  },
+  "hover": false,
+  "swarm": false,
+  "abilities": {
+    "strength": 18,
+    "dexterity": 20,
+    "constitution": 20,
+    "intelligence": 18,
+    "wisdom": 16,
+    "charisma": 20
+  },
+  "saves": {
+    "Strength": 9,
+    "Constitution": 10,
+    "Wisdom": 8,
+    "Charisma": 10
+  },
+  "skills": {},
+  "defenses": [
+    {
+      "label": "Damage Resistances",
+      "text": "cold, fire, lightning; bludgeoning, piercing, and slashing from nonmagical attacks"
+    },
+    {
+      "label": "Damage Immunities",
+      "text": "poison"
+    },
+    {
+      "label": "Condition Immunities",
+      "text": "poisoned"
+    }
+  ],
+  "senses": "truesight 120 ft., passive Perception 13",
+  "languages": "Abyssal, telepathy 120 ft.",
+  "description": "",
+  "legendaryDescription": "",
+  "traits": [
+    {
+      "name": "Magic Resistance",
+      "description": "The marilith has advantage on saving throws against spells and other magical effects."
+    },
+    {
+      "name": "Magic Weapons",
+      "description": "The marilith's weapon attacks are magical."
+    },
+    {
+      "name": "Reactive",
+      "description": "The marilith can take one reaction on every turn in combat."
+    }
+  ],
+  "actions": [
+    {
+      "name": "Multiattack",
+      "description": "The marilith can make seven attacks: six with its longswords and one with its tail.",
+      "section": "ACTION",
+      "order": 0,
+      "attacks": []
+    },
+    {
+      "name": "Parry",
+      "description": "The marilith adds 5 to its AC against one melee attack that would hit it. To do so, the marilith must see the attacker and be wielding a melee weapon.",
+      "section": "REACTION",
+      "order": 0,
+      "attacks": []
+    },
+    {
+      "name": "Longsword",
+      "description": "Melee Weapon Attack: +9 to hit, reach 5 ft., one target. Hit: 13 (2d8 + 4) slashing damage.",
+      "section": "ACTION",
+      "order": 1,
+      "attacks": [
+        {
+          "attack_type": "WEAPON",
+          "damage_bonus": null,
+          "damage_die_count": 2,
+          "damage_die_type": "D8",
+          "damage_type": "slashing",
+          "distance_unit": null,
+          "extra_damage_bonus": null,
+          "extra_damage_die_count": null,
+          "extra_damage_die_type": null,
+          "extra_damage_type": null,
+          "long_range": null,
+          "name": "Longsword attack",
+          "parent": "srd_marilith_longsword",
+          "range": null,
+          "reach": 5,
+          "target_creature_only": false,
+          "to_hit_mod": 9
+        }
+      ]
+    },
+    {
+      "name": "Tail",
+      "description": "Melee Weapon Attack: +9 to hit, reach 10 ft., one creature. Hit: 15 (2d10 + 4) bludgeoning damage. If the target is Medium or smaller, it is grappled (escape DC 19). Until this grapple ends, the target is restrained, the marilith can automatically hit the target with its tail, and the marilith can't make tail attacks against other targets.",
+      "section": "ACTION",
+      "order": 2,
+      "attacks": [
+        {
+          "attack_type": "WEAPON",
+          "damage_bonus": null,
+          "damage_die_count": 2,
+          "damage_die_type": "D10",
+          "damage_type": "bludgeoning",
+          "distance_unit": null,
+          "extra_damage_bonus": null,
+          "extra_damage_die_count": null,
+          "extra_damage_die_type": null,
+          "extra_damage_type": null,
+          "long_range": null,
+          "name": "Tail attack",
+          "parent": "srd_marilith_tail",
+          "range": null,
+          "reach": 10,
+          "target_creature_only": true,
+          "to_hit_mod": 9
+        }
+      ]
+    },
+    {
+      "name": "Teleport",
+      "description": "The marilith magically teleports, along with any equipment it is wearing or carrying, up to 120 feet to an unoccupied space it can see.",
+      "section": "ACTION",
+      "order": 3,
+      "attacks": []
+    }
+  ]
+}

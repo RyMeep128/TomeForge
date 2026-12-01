@@ -1,0 +1,98 @@
+{
+  "kind": "creature",
+  "id": "specter-srd51-2014",
+  "name": "Specter",
+  "edition": "2014",
+  "source": {
+    "book": "SRD 5.1"
+  },
+  "provenance": {
+    "provider": "Open5e",
+    "upstreamId": "srd_specter",
+    "url": "https://github.com/open5e/open5e-api/tree/7d21c969d9290259a04ab678addc6c758f4ffa03/data/v2/wizards-of-the-coast/srd-2014",
+    "revision": "7d21c969d9290259a04ab678addc6c758f4ffa03",
+    "license": "CC-BY-4.0",
+    "corrections": []
+  },
+  "size": "Medium",
+  "type": "Undead",
+  "alignment": "chaotic evil",
+  "cr": 1,
+  "armorClass": 12,
+  "armorDetail": "",
+  "hitPoints": 22,
+  "hitDice": "5d8",
+  "speed": {
+    "walk": 0,
+    "fly": 50
+  },
+  "hover": true,
+  "swarm": false,
+  "abilities": {
+    "strength": 1,
+    "dexterity": 14,
+    "constitution": 11,
+    "intelligence": 10,
+    "wisdom": 10,
+    "charisma": 11
+  },
+  "saves": {},
+  "skills": {},
+  "defenses": [
+    {
+      "label": "Damage Resistances",
+      "text": "acid, cold, fire, lightning, thunder; bludgeoning, piercing, and slashing from nonmagical attacks"
+    },
+    {
+      "label": "Damage Immunities",
+      "text": "necrotic, poison"
+    },
+    {
+      "label": "Condition Immunities",
+      "text": "charmed, exhaustion, grappled, paralyzed, petrified, poisoned, prone, restrained, unconscious"
+    }
+  ],
+  "senses": "darkvision 60 ft., passive Perception 10",
+  "languages": "understands all languages it knew in life but can't speak",
+  "description": "",
+  "legendaryDescription": "",
+  "traits": [
+    {
+      "name": "Incorporeal Movement",
+      "description": "The specter can move through other creatures and objects as if they were difficult terrain. It takes 5 (1d10) force damage if it ends its turn inside an object."
+    },
+    {
+      "name": "Sunlight Sensitivity",
+      "description": "While in sunlight, the specter has disadvantage on attack rolls, as well as on Wisdom (Perception) checks that rely on sight."
+    }
+  ],
+  "actions": [
+    {
+      "name": "Life Drain",
+      "description": "Melee Spell Attack: +4 to hit, reach 5 ft., one creature. Hit: 10 (3d6) necrotic damage. The target must succeed on a DC 10 Constitution saving throw or its hit point maximum is reduced by an amount equal to the damage taken. This reduction lasts until the creature finishes a long rest. The target dies if this effect reduces its hit point maximum to 0.",
+      "section": "ACTION",
+      "order": 0,
+      "attacks": [
+        {
+          "attack_type": "SPELL",
+          "damage_bonus": null,
+          "damage_die_count": null,
+          "damage_die_type": null,
+          "damage_type": "necrotic",
+          "distance_unit": null,
+          "extra_damage_bonus": null,
+          "extra_damage_die_count": null,
+          "extra_damage_die_type": null,
+          "extra_damage_type": null,
+          "long_range": null,
+          "name": "Life Drain attack",
+          "parent": "srd_specter_life-drain",
+          "range": null,
+          "reach": 5,
+          "target_creature_only": true,
+          "to_hit_mod": 4
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,136 @@
+{
+  "kind": "creature",
+  "id": "couatl-srd51-2014",
+  "name": "Couatl",
+  "edition": "2014",
+  "source": {
+    "book": "SRD 5.1"
+  },
+  "provenance": {
+    "provider": "Open5e",
+    "upstreamId": "srd_couatl",
+    "url": "https://github.com/open5e/open5e-api/tree/7d21c969d9290259a04ab678addc6c758f4ffa03/data/v2/wizards-of-the-coast/srd-2014",
+    "revision": "7d21c969d9290259a04ab678addc6c758f4ffa03",
+    "license": "CC-BY-4.0",
+    "corrections": []
+  },
+  "size": "Medium",
+  "type": "Celestial",
+  "alignment": "lawful good",
+  "cr": 4,
+  "armorClass": 19,
+  "armorDetail": "natural armor",
+  "hitPoints": 97,
+  "hitDice": "13d8+39",
+  "speed": {
+    "walk": 30,
+    "fly": 90
+  },
+  "hover": false,
+  "swarm": false,
+  "abilities": {
+    "strength": 16,
+    "dexterity": 20,
+    "constitution": 17,
+    "intelligence": 18,
+    "wisdom": 20,
+    "charisma": 18
+  },
+  "saves": {
+    "Constitution": 5,
+    "Wisdom": 7,
+    "Charisma": 6
+  },
+  "skills": {},
+  "defenses": [
+    {
+      "label": "Damage Resistances",
+      "text": "radiant"
+    },
+    {
+      "label": "Damage Immunities",
+      "text": "psychic; bludgeoning, piercing, and slashing from nonmagical attacks"
+    }
+  ],
+  "senses": "truesight 120 ft., passive Perception 15",
+  "languages": "all, telepathy 120 ft.",
+  "description": "",
+  "legendaryDescription": "",
+  "traits": [
+    {
+      "name": "Innate Spellcasting",
+      "description": "The couatl's spellcasting ability is Charisma (spell save DC 14). It can innately cast the following spells, requiring only verbal components:\n\nAt will: detect evil and good, detect magic, detect thoughts\n3/day each: bless, create food and water, cure wounds, lesser restoration, protection from poison, sanctuary, shield\n1/day each: dream, greater restoration, scrying"
+    },
+    {
+      "name": "Magic Weapons",
+      "description": "The couatl's weapon attacks are magical."
+    },
+    {
+      "name": "Shielded Mind",
+      "description": "The couatl is immune to scrying and to any effect that would sense its emotions, read its thoughts, or detect its location."
+    }
+  ],
+  "actions": [
+    {
+      "name": "Bite",
+      "description": "Melee Weapon Attack: +8 to hit, reach 5 ft., one creature. Hit: 8 (1d6 + 5) piercing damage, and the target must succeed on a DC 13 Constitution saving throw or be poisoned for 24 hours. Until this poison ends, the target is unconscious. Another creature can use an action to shake the target awake.",
+      "section": "ACTION",
+      "order": 0,
+      "attacks": [
+        {
+          "attack_type": "WEAPON",
+          "damage_bonus": null,
+          "damage_die_count": null,
+          "damage_die_type": null,
+          "damage_type": "piercing",
+          "distance_unit": null,
+          "extra_damage_bonus": null,
+          "extra_damage_die_count": null,
+          "extra_damage_die_type": null,
+          "extra_damage_type": null,
+          "long_range": null,
+          "name": "Bite attack",
+          "parent": "srd_couatl_bite",
+          "range": null,
+          "reach": 5,
+          "target_creature_only": true,
+          "to_hit_mod": 8
+        }
+      ]
+    },
+    {
+      "name": "Constrict",
+      "description": "Melee Weapon Attack: +6 to hit, reach 10 ft., one Medium or smaller creature. Hit: 10 (2d6 + 3) bludgeoning damage, and the target is grappled (escape DC 15). Until this grapple ends, the target is restrained, and the couatl can't constrict another target.",
+      "section": "ACTION",
+      "order": 1,
+      "attacks": [
+        {
+          "attack_type": "WEAPON",
+          "damage_bonus": null,
+          "damage_die_count": null,
+          "damage_die_type": null,
+          "damage_type": "bludgeoning",
+          "distance_unit": null,
+          "extra_damage_bonus": null,
+          "extra_damage_die_count": null,
+          "extra_damage_die_type": null,
+          "extra_damage_type": null,
+          "long_range": null,
+          "name": "Constrict attack",
+          "parent": "srd_couatl_constrict",
+          "range": null,
+          "reach": 10,
+          "target_creature_only": true,
+          "to_hit_mod": 6
+        }
+      ]
+    },
+    {
+      "name": "Change Shape",
+      "description": "The couatl magically polymorphs into a humanoid or beast that has a challenge rating equal to or less than its own, or back into its true form. It reverts to its true form if it dies. Any equipment it is wearing or carrying is absorbed or borne by the new form (the couatl's choice).\nIn a new form, the couatl retains its game statistics and ability to speak, but its AC, movement modes, Strength, Dexterity, and other actions are replaced by those of the new form, and it gains any statistics and capabilities (except class features, legendary actions, and lair actions) that the new form has but that it lacks. If the new form has a bite attack, the couatl can use its bite in that form.",
+      "section": "ACTION",
+      "order": 2,
+      "attacks": []
+    }
+  ]
+}

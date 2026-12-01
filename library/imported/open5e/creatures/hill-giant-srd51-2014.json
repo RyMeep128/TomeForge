@@ -1,0 +1,111 @@
+{
+  "kind": "creature",
+  "id": "hill-giant-srd51-2014",
+  "name": "Hill Giant",
+  "edition": "2014",
+  "source": {
+    "book": "SRD 5.1"
+  },
+  "provenance": {
+    "provider": "Open5e",
+    "upstreamId": "srd_hill-giant",
+    "url": "https://github.com/open5e/open5e-api/tree/7d21c969d9290259a04ab678addc6c758f4ffa03/data/v2/wizards-of-the-coast/srd-2014",
+    "revision": "7d21c969d9290259a04ab678addc6c758f4ffa03",
+    "license": "CC-BY-4.0",
+    "corrections": []
+  },
+  "size": "Huge",
+  "type": "Giant (Giants)",
+  "alignment": "chaotic evil",
+  "cr": 5,
+  "armorClass": 13,
+  "armorDetail": "natural armor",
+  "hitPoints": 105,
+  "hitDice": "10d12+40",
+  "speed": {
+    "walk": 40
+  },
+  "hover": false,
+  "swarm": false,
+  "abilities": {
+    "strength": 21,
+    "dexterity": 8,
+    "constitution": 19,
+    "intelligence": 5,
+    "wisdom": 9,
+    "charisma": 6
+  },
+  "saves": {},
+  "skills": {
+    "Perception": 2
+  },
+  "defenses": [],
+  "senses": "passive Perception 12",
+  "languages": "Giant",
+  "description": "",
+  "legendaryDescription": "",
+  "traits": [],
+  "actions": [
+    {
+      "name": "Multiattack",
+      "description": "The giant makes two greatclub attacks.",
+      "section": "ACTION",
+      "order": 0,
+      "attacks": []
+    },
+    {
+      "name": "Greatclub",
+      "description": "Melee Weapon Attack: +8 to hit, reach 10 ft., one target. Hit: 18 (3d8 + 5) bludgeoning damage.",
+      "section": "ACTION",
+      "order": 1,
+      "attacks": [
+        {
+          "attack_type": "WEAPON",
+          "damage_bonus": null,
+          "damage_die_count": 3,
+          "damage_die_type": "D8",
+          "damage_type": "bludgeoning",
+          "distance_unit": null,
+          "extra_damage_bonus": null,
+          "extra_damage_die_count": null,
+          "extra_damage_die_type": null,
+          "extra_damage_type": null,
+          "long_range": null,
+          "name": "Greatclub attack",
+          "parent": "srd_hill-giant_greatclub",
+          "range": null,
+          "reach": 10,
+          "target_creature_only": false,
+          "to_hit_mod": 8
+        }
+      ]
+    },
+    {
+      "name": "Rock",
+      "description": "Ranged Weapon Attack: +8 to hit, range 60/240 ft., one target. Hit: 21 (3d10 + 5) bludgeoning damage.",
+      "section": "ACTION",
+      "order": 2,
+      "attacks": [
+        {
+          "attack_type": "WEAPON",
+          "damage_bonus": null,
+          "damage_die_count": 3,
+          "damage_die_type": "D10",
+          "damage_type": "bludgeoning",
+          "distance_unit": null,
+          "extra_damage_bonus": null,
+          "extra_damage_die_count": null,
+          "extra_damage_die_type": null,
+          "extra_damage_type": null,
+          "long_range": 240,
+          "name": "Rock attack",
+          "parent": "srd_hill-giant_rock",
+          "range": 60,
+          "reach": null,
+          "target_creature_only": false,
+          "to_hit_mod": 8
+        }
+      ]
+    }
+  ]
+}

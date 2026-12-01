@@ -1,0 +1,97 @@
+{
+  "kind": "creature",
+  "id": "lemure-srd51-2014",
+  "name": "Lemure",
+  "edition": "2014",
+  "source": {
+    "book": "SRD 5.1"
+  },
+  "provenance": {
+    "provider": "Open5e",
+    "upstreamId": "srd_lemure",
+    "url": "https://github.com/open5e/open5e-api/tree/7d21c969d9290259a04ab678addc6c758f4ffa03/data/v2/wizards-of-the-coast/srd-2014",
+    "revision": "7d21c969d9290259a04ab678addc6c758f4ffa03",
+    "license": "CC-BY-4.0",
+    "corrections": []
+  },
+  "size": "Medium",
+  "type": "Fiend (Devils)",
+  "alignment": "lawful evil",
+  "cr": 0,
+  "armorClass": 7,
+  "armorDetail": "",
+  "hitPoints": 13,
+  "hitDice": "3d8",
+  "speed": {
+    "walk": 15
+  },
+  "hover": false,
+  "swarm": false,
+  "abilities": {
+    "strength": 10,
+    "dexterity": 5,
+    "constitution": 11,
+    "intelligence": 1,
+    "wisdom": 11,
+    "charisma": 3
+  },
+  "saves": {},
+  "skills": {},
+  "defenses": [
+    {
+      "label": "Damage Resistances",
+      "text": "cold"
+    },
+    {
+      "label": "Damage Immunities",
+      "text": "fire, poison"
+    },
+    {
+      "label": "Condition Immunities",
+      "text": "charmed, frightened, poisoned"
+    }
+  ],
+  "senses": "darkvision 120 ft., passive Perception 10",
+  "languages": "understands infernal but can't speak",
+  "description": "",
+  "legendaryDescription": "",
+  "traits": [
+    {
+      "name": "Devil's Sight",
+      "description": "Magical darkness doesn't impede the lemure's darkvision."
+    },
+    {
+      "name": "Hellish Rejuvenation",
+      "description": "A lemure that dies in the Nine Hells comes back to life with all its hit points in 1d10 days unless it is killed by a good-aligned creature with a bless spell cast on that creature or its remains are sprinkled with holy water."
+    }
+  ],
+  "actions": [
+    {
+      "name": "Fist",
+      "description": "Melee Weapon Attack: +3 to hit, reach 5 ft., one target. Hit: 2 (1d4) bludgeoning damage.",
+      "section": "ACTION",
+      "order": 0,
+      "attacks": [
+        {
+          "attack_type": "WEAPON",
+          "damage_bonus": null,
+          "damage_die_count": null,
+          "damage_die_type": null,
+          "damage_type": "bludgeoning",
+          "distance_unit": null,
+          "extra_damage_bonus": null,
+          "extra_damage_die_count": null,
+          "extra_damage_die_type": null,
+          "extra_damage_type": null,
+          "long_range": null,
+          "name": "Fist attack",
+          "parent": "srd_lemure_fist",
+          "range": null,
+          "reach": 5,
+          "target_creature_only": false,
+          "to_hit_mod": 3
+        }
+      ]
+    }
+  ]
+}

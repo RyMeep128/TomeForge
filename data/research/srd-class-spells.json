@@ -1,0 +1,4676 @@
+{
+  "source": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf",
+  "license": "CC-BY-4.0",
+  "pdfSha256": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+  "scope": "Base class spell lists in SRD 5.1 pp. 105-113; not the full PHB or supplements.",
+  "entries": [
+    {
+      "name": "Dancing Lights",
+      "class": "Bard",
+      "level": 0,
+      "page": 105
+    },
+    {
+      "name": "Light",
+      "class": "Bard",
+      "level": 0,
+      "page": 105
+    },
+    {
+      "name": "Mage Hand",
+      "class": "Bard",
+      "level": 0,
+      "page": 105
+    },
+    {
+      "name": "Mending",
+      "class": "Bard",
+      "level": 0,
+      "page": 105
+    },
+    {
+      "name": "Message",
+      "class": "Bard",
+      "level": 0,
+      "page": 105
+    },
+    {
+      "name": "Minor Illusion",
+      "class": "Bard",
+      "level": 0,
+      "page": 105
+    },
+    {
+      "name": "Prestidigitation",
+      "class": "Bard",
+      "level": 0,
+      "page": 105
+    },
+    {
+      "name": "True Strike",
+      "class": "Bard",
+      "level": 0,
+      "page": 105
+    },
+    {
+      "name": "Vicious Mockery",
+      "class": "Bard",
+      "level": 0,
+      "page": 105
+    },
+    {
+      "name": "Animal Friendship",
+      "class": "Bard",
+      "level": 1,
+      "page": 105
+    },
+    {
+      "name": "Bane",
+      "class": "Bard",
+      "level": 1,
+      "page": 105
+    },
+    {
+      "name": "Charm Person",
+      "class": "Bard",
+      "level": 1,
+      "page": 105
+    },
+    {
+      "name": "Comprehend Languages",
+      "class": "Bard",
+      "level": 1,
+      "page": 105
+    },
+    {
+      "name": "Cure Wounds",
+      "class": "Bard",
+      "level": 1,
+      "page": 105
+    },
+    {
+      "name": "Detect Magic",
+      "class": "Bard",
+      "level": 1,
+      "page": 105
+    },
+    {
+      "name": "Disguise Self",
+      "class": "Bard",
+      "level": 1,
+      "page": 105
+    },
+    {
+      "name": "Faerie Fire",
+      "class": "Bard",
+      "level": 1,
+      "page": 105
+    },
+    {
+      "name": "Feather Fall",
+      "class": "Bard",
+      "level": 1,
+      "page": 105
+    },
+    {
+      "name": "Healing Word",
+      "class": "Bard",
+      "level": 1,
+      "page": 105
+    },
+    {
+      "name": "Heroism",
+      "class": "Bard",
+      "level": 1,
+      "page": 105
+    },
+    {
+      "name": "Hideous Laughter",
+      "class": "Bard",
+      "level": 1,
+      "page": 105
+    },
+    {
+      "name": "Identify",
+      "class": "Bard",
+      "level": 1,
+      "page": 105
+    },
+    {
+      "name": "Illusory Script",
+      "class": "Bard",
+      "level": 1,
+      "page": 105
+    },
+    {
+      "name": "Longstrider",
+      "class": "Bard",
+      "level": 1,
+      "page": 105
+    },
+    {
+      "name": "Silent Image",
+      "class": "Bard",
+      "level": 1,
+      "page": 105
+    },
+    {
+      "name": "Sleep",
+      "class": "Bard",
+      "level": 1,
+      "page": 105
+    },
+    {
+      "name": "Speak with Animals",
+      "class": "Bard",
+      "level": 1,
+      "page": 105
+    },
+    {
+      "name": "Thunderwave",
+      "class": "Bard",
+      "level": 1,
+      "page": 105
+    },
+    {
+      "name": "Unseen Servant",
+      "class": "Bard",
+      "level": 1,
+      "page": 105
+    },
+    {
+      "name": "Animal Messenger",
+      "class": "Bard",
+      "level": 2,
+      "page": 105
+    },
+    {
+      "name": "Blindness/Deafness",
+      "class": "Bard",
+      "level": 2,
+      "page": 105
+    },
+    {
+      "name": "Calm Emotions",
+      "class": "Bard",
+      "level": 2,
+      "page": 105
+    },
+    {
+      "name": "Detect Thoughts",
+      "class": "Bard",
+      "level": 2,
+      "page": 105
+    },
+    {
+      "name": "Enhance Ability",
+      "class": "Bard",
+      "level": 2,
+      "page": 105
+    },
+    {
+      "name": "Enthrall",
+      "class": "Bard",
+      "level": 2,
+      "page": 105
+    },
+    {
+      "name": "Heat Metal",
+      "class": "Bard",
+      "level": 2,
+      "page": 105
+    },
+    {
+      "name": "Hold Person",
+      "class": "Bard",
+      "level": 2,
+      "page": 105
+    },
+    {
+      "name": "Invisibility",
+      "class": "Bard",
+      "level": 2,
+      "page": 105
+    },
+    {
+      "name": "Knock",
+      "class": "Bard",
+      "level": 2,
+      "page": 105
+    },
+    {
+      "name": "Lesser Restoration",
+      "class": "Bard",
+      "level": 2,
+      "page": 105
+    },
+    {
+      "name": "Locate Animals or Plants",
+      "class": "Bard",
+      "level": 2,
+      "page": 105
+    },
+    {
+      "name": "Locate Object",
+      "class": "Bard",
+      "level": 2,
+      "page": 105
+    },
+    {
+      "name": "Magic Mouth",
+      "class": "Bard",
+      "level": 2,
+      "page": 105
+    },
+    {
+      "name": "See Invisibility",
+      "class": "Bard",
+      "level": 2,
+      "page": 105
+    },
+    {
+      "name": "Shatter",
+      "class": "Bard",
+      "level": 2,
+      "page": 105
+    },
+    {
+      "name": "Silence",
+      "class": "Bard",
+      "level": 2,
+      "page": 105
+    },
+    {
+      "name": "Suggestion",
+      "class": "Bard",
+      "level": 2,
+      "page": 105
+    },
+    {
+      "name": "Zone of Truth",
+      "class": "Bard",
+      "level": 2,
+      "page": 105
+    },
+    {
+      "name": "Bestow Curse",
+      "class": "Bard",
+      "level": 3,
+      "page": 105
+    },
+    {
+      "name": "Clairvoyance",
+      "class": "Bard",
+      "level": 3,
+      "page": 105
+    },
+    {
+      "name": "Dispel Magic",
+      "class": "Bard",
+      "level": 3,
+      "page": 105
+    },
+    {
+      "name": "Fear",
+      "class": "Bard",
+      "level": 3,
+      "page": 105
+    },
+    {
+      "name": "Glyph of Warding",
+      "class": "Bard",
+      "level": 3,
+      "page": 105
+    },
+    {
+      "name": "Hypnotic Pattern",
+      "class": "Bard",
+      "level": 3,
+      "page": 105
+    },
+    {
+      "name": "Major Image",
+      "class": "Bard",
+      "level": 3,
+      "page": 105
+    },
+    {
+      "name": "Nondetection",
+      "class": "Bard",
+      "level": 3,
+      "page": 105
+    },
+    {
+      "name": "Plant Growth",
+      "class": "Bard",
+      "level": 3,
+      "page": 105
+    },
+    {
+      "name": "Sending",
+      "class": "Bard",
+      "level": 3,
+      "page": 105
+    },
+    {
+      "name": "Speak with Dead",
+      "class": "Bard",
+      "level": 3,
+      "page": 105
+    },
+    {
+      "name": "Speak with Plants",
+      "class": "Bard",
+      "level": 3,
+      "page": 105
+    },
+    {
+      "name": "Stinking Cloud",
+      "class": "Bard",
+      "level": 3,
+      "page": 105
+    },
+    {
+      "name": "Tiny Hut",
+      "class": "Bard",
+      "level": 3,
+      "page": 105
+    },
+    {
+      "name": "Tongues",
+      "class": "Bard",
+      "level": 3,
+      "page": 105
+    },
+    {
+      "name": "Compulsion",
+      "class": "Bard",
+      "level": 4,
+      "page": 105
+    },
+    {
+      "name": "Confusion",
+      "class": "Bard",
+      "level": 4,
+      "page": 105
+    },
+    {
+      "name": "Dimension Door",
+      "class": "Bard",
+      "level": 4,
+      "page": 105
+    },
+    {
+      "name": "Freedom of Movement",
+      "class": "Bard",
+      "level": 4,
+      "page": 105
+    },
+    {
+      "name": "Greater Invisibility",
+      "class": "Bard",
+      "level": 4,
+      "page": 105
+    },
+    {
+      "name": "Hallucinatory Terrain",
+      "class": "Bard",
+      "level": 4,
+      "page": 105
+    },
+    {
+      "name": "Locate Creature",
+      "class": "Bard",
+      "level": 4,
+      "page": 105
+    },
+    {
+      "name": "Polymorph",
+      "class": "Bard",
+      "level": 4,
+      "page": 105
+    },
+    {
+      "name": "Animate Objects",
+      "class": "Bard",
+      "level": 5,
+      "page": 105
+    },
+    {
+      "name": "Awaken",
+      "class": "Bard",
+      "level": 5,
+      "page": 105
+    },
+    {
+      "name": "Dominate Person",
+      "class": "Bard",
+      "level": 5,
+      "page": 105
+    },
+    {
+      "name": "Dream",
+      "class": "Bard",
+      "level": 5,
+      "page": 105
+    },
+    {
+      "name": "Geas",
+      "class": "Bard",
+      "level": 5,
+      "page": 105
+    },
+    {
+      "name": "Greater Restoration",
+      "class": "Bard",
+      "level": 5,
+      "page": 105
+    },
+    {
+      "name": "Hold Monster",
+      "class": "Bard",
+      "level": 5,
+      "page": 105
+    },
+    {
+      "name": "Legend Lore",
+      "class": "Bard",
+      "level": 5,
+      "page": 105
+    },
+    {
+      "name": "Mass Cure Wounds",
+      "class": "Bard",
+      "level": 5,
+      "page": 105
+    },
+    {
+      "name": "Mislead",
+      "class": "Bard",
+      "level": 5,
+      "page": 105
+    },
+    {
+      "name": "Modify Memory",
+      "class": "Bard",
+      "level": 5,
+      "page": 105
+    },
+    {
+      "name": "Planar Binding",
+      "class": "Bard",
+      "level": 5,
+      "page": 105
+    },
+    {
+      "name": "Raise Dead",
+      "class": "Bard",
+      "level": 5,
+      "page": 105
+    },
+    {
+      "name": "Scrying",
+      "class": "Bard",
+      "level": 5,
+      "page": 105
+    },
+    {
+      "name": "Seeming",
+      "class": "Bard",
+      "level": 5,
+      "page": 105
+    },
+    {
+      "name": "Teleportation Circle",
+      "class": "Bard",
+      "level": 5,
+      "page": 105
+    },
+    {
+      "name": "Eyebite",
+      "class": "Bard",
+      "level": 6,
+      "page": 105
+    },
+    {
+      "name": "Find the Path",
+      "class": "Bard",
+      "level": 6,
+      "page": 106
+    },
+    {
+      "name": "Guards and Wards",
+      "class": "Bard",
+      "level": 6,
+      "page": 106
+    },
+    {
+      "name": "Irresistible Dance",
+      "class": "Bard",
+      "level": 6,
+      "page": 106
+    },
+    {
+      "name": "Mass Suggestion",
+      "class": "Bard",
+      "level": 6,
+      "page": 106
+    },
+    {
+      "name": "Programmed Illusion",
+      "class": "Bard",
+      "level": 6,
+      "page": 106
+    },
+    {
+      "name": "True Seeing",
+      "class": "Bard",
+      "level": 6,
+      "page": 106
+    },
+    {
+      "name": "Arcane Sword",
+      "class": "Bard",
+      "level": 7,
+      "page": 106
+    },
+    {
+      "name": "Etherealness",
+      "class": "Bard",
+      "level": 7,
+      "page": 106
+    },
+    {
+      "name": "Forcecage",
+      "class": "Bard",
+      "level": 7,
+      "page": 106
+    },
+    {
+      "name": "Magnificent Mansion",
+      "class": "Bard",
+      "level": 7,
+      "page": 106
+    },
+    {
+      "name": "Mirage Arcane",
+      "class": "Bard",
+      "level": 7,
+      "page": 106
+    },
+    {
+      "name": "Project Image",
+      "class": "Bard",
+      "level": 7,
+      "page": 106
+    },
+    {
+      "name": "Regenerate",
+      "class": "Bard",
+      "level": 7,
+      "page": 106
+    },
+    {
+      "name": "Resurrection",
+      "class": "Bard",
+      "level": 7,
+      "page": 106
+    },
+    {
+      "name": "Symbol",
+      "class": "Bard",
+      "level": 7,
+      "page": 106
+    },
+    {
+      "name": "Teleport",
+      "class": "Bard",
+      "level": 7,
+      "page": 106
+    },
+    {
+      "name": "Dominate Monster",
+      "class": "Bard",
+      "level": 8,
+      "page": 106
+    },
+    {
+      "name": "Feeblemind",
+      "class": "Bard",
+      "level": 8,
+      "page": 106
+    },
+    {
+      "name": "Glibness",
+      "class": "Bard",
+      "level": 8,
+      "page": 106
+    },
+    {
+      "name": "Mind Blank",
+      "class": "Bard",
+      "level": 8,
+      "page": 106
+    },
+    {
+      "name": "Power Word Stun",
+      "class": "Bard",
+      "level": 8,
+      "page": 106
+    },
+    {
+      "name": "Foresight",
+      "class": "Bard",
+      "level": 9,
+      "page": 106
+    },
+    {
+      "name": "Power Word Kill",
+      "class": "Bard",
+      "level": 9,
+      "page": 106
+    },
+    {
+      "name": "True Polymorph",
+      "class": "Bard",
+      "level": 9,
+      "page": 106
+    },
+    {
+      "name": "Guidance",
+      "class": "Cleric",
+      "level": 0,
+      "page": 106
+    },
+    {
+      "name": "Light",
+      "class": "Cleric",
+      "level": 0,
+      "page": 106
+    },
+    {
+      "name": "Mending",
+      "class": "Cleric",
+      "level": 0,
+      "page": 106
+    },
+    {
+      "name": "Resistance",
+      "class": "Cleric",
+      "level": 0,
+      "page": 106
+    },
+    {
+      "name": "Sacred Flame",
+      "class": "Cleric",
+      "level": 0,
+      "page": 106
+    },
+    {
+      "name": "Spare the Dying",
+      "class": "Cleric",
+      "level": 0,
+      "page": 106
+    },
+    {
+      "name": "Thaumaturgy",
+      "class": "Cleric",
+      "level": 0,
+      "page": 106
+    },
+    {
+      "name": "Bane",
+      "class": "Cleric",
+      "level": 1,
+      "page": 106
+    },
+    {
+      "name": "Bless",
+      "class": "Cleric",
+      "level": 1,
+      "page": 106
+    },
+    {
+      "name": "Command",
+      "class": "Cleric",
+      "level": 1,
+      "page": 106
+    },
+    {
+      "name": "Create or Destroy Water",
+      "class": "Cleric",
+      "level": 1,
+      "page": 106
+    },
+    {
+      "name": "Cure Wounds",
+      "class": "Cleric",
+      "level": 1,
+      "page": 106
+    },
+    {
+      "name": "Detect Evil and Good",
+      "class": "Cleric",
+      "level": 1,
+      "page": 106
+    },
+    {
+      "name": "Detect Magic",
+      "class": "Cleric",
+      "level": 1,
+      "page": 106
+    },
+    {
+      "name": "Detect Poison and Disease",
+      "class": "Cleric",
+      "level": 1,
+      "page": 106
+    },
+    {
+      "name": "Guiding Bolt",
+      "class": "Cleric",
+      "level": 1,
+      "page": 106
+    },
+    {
+      "name": "Healing Word",
+      "class": "Cleric",
+      "level": 1,
+      "page": 106
+    },
+    {
+      "name": "Inflict Wounds",
+      "class": "Cleric",
+      "level": 1,
+      "page": 106
+    },
+    {
+      "name": "Protection from Evil and Good",
+      "class": "Cleric",
+      "level": 1,
+      "page": 106
+    },
+    {
+      "name": "Purify Food and Drink",
+      "class": "Cleric",
+      "level": 1,
+      "page": 106
+    },
+    {
+      "name": "Sanctuary",
+      "class": "Cleric",
+      "level": 1,
+      "page": 106
+    },
+    {
+      "name": "Shield of Faith",
+      "class": "Cleric",
+      "level": 1,
+      "page": 106
+    },
+    {
+      "name": "Aid",
+      "class": "Cleric",
+      "level": 2,
+      "page": 106
+    },
+    {
+      "name": "Augury",
+      "class": "Cleric",
+      "level": 2,
+      "page": 106
+    },
+    {
+      "name": "Blindness/Deafness",
+      "class": "Cleric",
+      "level": 2,
+      "page": 106
+    },
+    {
+      "name": "Calm Emotions",
+      "class": "Cleric",
+      "level": 2,
+      "page": 106
+    },
+    {
+      "name": "Continual Flame",
+      "class": "Cleric",
+      "level": 2,
+      "page": 106
+    },
+    {
+      "name": "Enhance Ability",
+      "class": "Cleric",
+      "level": 2,
+      "page": 106
+    },
+    {
+      "name": "Find Traps",
+      "class": "Cleric",
+      "level": 2,
+      "page": 106
+    },
+    {
+      "name": "Gentle Repose",
+      "class": "Cleric",
+      "level": 2,
+      "page": 106
+    },
+    {
+      "name": "Hold Person",
+      "class": "Cleric",
+      "level": 2,
+      "page": 106
+    },
+    {
+      "name": "Lesser Restoration",
+      "class": "Cleric",
+      "level": 2,
+      "page": 106
+    },
+    {
+      "name": "Locate Object",
+      "class": "Cleric",
+      "level": 2,
+      "page": 106
+    },
+    {
+      "name": "Prayer of Healing",
+      "class": "Cleric",
+      "level": 2,
+      "page": 106
+    },
+    {
+      "name": "Protection from Poison",
+      "class": "Cleric",
+      "level": 2,
+      "page": 106
+    },
+    {
+      "name": "Silence",
+      "class": "Cleric",
+      "level": 2,
+      "page": 106
+    },
+    {
+      "name": "Spiritual Weapon",
+      "class": "Cleric",
+      "level": 2,
+      "page": 106
+    },
+    {
+      "name": "Warding Bond",
+      "class": "Cleric",
+      "level": 2,
+      "page": 106
+    },
+    {
+      "name": "Zone of Truth",
+      "class": "Cleric",
+      "level": 2,
+      "page": 106
+    },
+    {
+      "name": "Animate Dead",
+      "class": "Cleric",
+      "level": 3,
+      "page": 106
+    },
+    {
+      "name": "Beacon of Hope",
+      "class": "Cleric",
+      "level": 3,
+      "page": 106
+    },
+    {
+      "name": "Bestow Curse",
+      "class": "Cleric",
+      "level": 3,
+      "page": 106
+    },
+    {
+      "name": "Clairvoyance",
+      "class": "Cleric",
+      "level": 3,
+      "page": 106
+    },
+    {
+      "name": "Create Food and Water",
+      "class": "Cleric",
+      "level": 3,
+      "page": 106
+    },
+    {
+      "name": "Daylight",
+      "class": "Cleric",
+      "level": 3,
+      "page": 106
+    },
+    {
+      "name": "Dispel Magic",
+      "class": "Cleric",
+      "level": 3,
+      "page": 106
+    },
+    {
+      "name": "Glyph of Warding",
+      "class": "Cleric",
+      "level": 3,
+      "page": 106
+    },
+    {
+      "name": "Magic Circle",
+      "class": "Cleric",
+      "level": 3,
+      "page": 106
+    },
+    {
+      "name": "Mass Healing Word",
+      "class": "Cleric",
+      "level": 3,
+      "page": 106
+    },
+    {
+      "name": "Meld into Stone",
+      "class": "Cleric",
+      "level": 3,
+      "page": 106
+    },
+    {
+      "name": "Protection from Energy",
+      "class": "Cleric",
+      "level": 3,
+      "page": 106
+    },
+    {
+      "name": "Remove Curse",
+      "class": "Cleric",
+      "level": 3,
+      "page": 106
+    },
+    {
+      "name": "Revivify",
+      "class": "Cleric",
+      "level": 3,
+      "page": 106
+    },
+    {
+      "name": "Sending",
+      "class": "Cleric",
+      "level": 3,
+      "page": 106
+    },
+    {
+      "name": "Speak with Dead",
+      "class": "Cleric",
+      "level": 3,
+      "page": 106
+    },
+    {
+      "name": "Spirit Guardians",
+      "class": "Cleric",
+      "level": 3,
+      "page": 106
+    },
+    {
+      "name": "Tongues",
+      "class": "Cleric",
+      "level": 3,
+      "page": 106
+    },
+    {
+      "name": "Water Walk",
+      "class": "Cleric",
+      "level": 3,
+      "page": 106
+    },
+    {
+      "name": "Banishment",
+      "class": "Cleric",
+      "level": 4,
+      "page": 106
+    },
+    {
+      "name": "Control Water",
+      "class": "Cleric",
+      "level": 4,
+      "page": 106
+    },
+    {
+      "name": "Death Ward",
+      "class": "Cleric",
+      "level": 4,
+      "page": 106
+    },
+    {
+      "name": "Divination",
+      "class": "Cleric",
+      "level": 4,
+      "page": 106
+    },
+    {
+      "name": "Freedom of Movement",
+      "class": "Cleric",
+      "level": 4,
+      "page": 106
+    },
+    {
+      "name": "Guardian of Faith",
+      "class": "Cleric",
+      "level": 4,
+      "page": 106
+    },
+    {
+      "name": "Locate Creature",
+      "class": "Cleric",
+      "level": 4,
+      "page": 107
+    },
+    {
+      "name": "Stone Shape",
+      "class": "Cleric",
+      "level": 4,
+      "page": 107
+    },
+    {
+      "name": "Commune",
+      "class": "Cleric",
+      "level": 5,
+      "page": 107
+    },
+    {
+      "name": "Contagion",
+      "class": "Cleric",
+      "level": 5,
+      "page": 107
+    },
+    {
+      "name": "Dispel Evil and Good",
+      "class": "Cleric",
+      "level": 5,
+      "page": 107
+    },
+    {
+      "name": "Flame Strike",
+      "class": "Cleric",
+      "level": 5,
+      "page": 107
+    },
+    {
+      "name": "Geas",
+      "class": "Cleric",
+      "level": 5,
+      "page": 107
+    },
+    {
+      "name": "Greater Restoration",
+      "class": "Cleric",
+      "level": 5,
+      "page": 107
+    },
+    {
+      "name": "Hallow",
+      "class": "Cleric",
+      "level": 5,
+      "page": 107
+    },
+    {
+      "name": "Insect Plague",
+      "class": "Cleric",
+      "level": 5,
+      "page": 107
+    },
+    {
+      "name": "Legend Lore",
+      "class": "Cleric",
+      "level": 5,
+      "page": 107
+    },
+    {
+      "name": "Mass Cure Wounds",
+      "class": "Cleric",
+      "level": 5,
+      "page": 107
+    },
+    {
+      "name": "Planar Binding",
+      "class": "Cleric",
+      "level": 5,
+      "page": 107
+    },
+    {
+      "name": "Raise Dead",
+      "class": "Cleric",
+      "level": 5,
+      "page": 107
+    },
+    {
+      "name": "Scrying",
+      "class": "Cleric",
+      "level": 5,
+      "page": 107
+    },
+    {
+      "name": "Blade Barrier",
+      "class": "Cleric",
+      "level": 6,
+      "page": 107
+    },
+    {
+      "name": "Create Undead",
+      "class": "Cleric",
+      "level": 6,
+      "page": 107
+    },
+    {
+      "name": "Find the Path",
+      "class": "Cleric",
+      "level": 6,
+      "page": 107
+    },
+    {
+      "name": "Forbiddance",
+      "class": "Cleric",
+      "level": 6,
+      "page": 107
+    },
+    {
+      "name": "Harm",
+      "class": "Cleric",
+      "level": 6,
+      "page": 107
+    },
+    {
+      "name": "Heal",
+      "class": "Cleric",
+      "level": 6,
+      "page": 107
+    },
+    {
+      "name": "Heroes’ Feast",
+      "class": "Cleric",
+      "level": 6,
+      "page": 107
+    },
+    {
+      "name": "Planar Ally",
+      "class": "Cleric",
+      "level": 6,
+      "page": 107
+    },
+    {
+      "name": "True Seeing",
+      "class": "Cleric",
+      "level": 6,
+      "page": 107
+    },
+    {
+      "name": "Word of Recall",
+      "class": "Cleric",
+      "level": 6,
+      "page": 107
+    },
+    {
+      "name": "Conjure Celestial",
+      "class": "Cleric",
+      "level": 7,
+      "page": 107
+    },
+    {
+      "name": "Divine Word",
+      "class": "Cleric",
+      "level": 7,
+      "page": 107
+    },
+    {
+      "name": "Etherealness",
+      "class": "Cleric",
+      "level": 7,
+      "page": 107
+    },
+    {
+      "name": "Fire Storm",
+      "class": "Cleric",
+      "level": 7,
+      "page": 107
+    },
+    {
+      "name": "Plane Shift",
+      "class": "Cleric",
+      "level": 7,
+      "page": 107
+    },
+    {
+      "name": "Regenerate",
+      "class": "Cleric",
+      "level": 7,
+      "page": 107
+    },
+    {
+      "name": "Resurrection",
+      "class": "Cleric",
+      "level": 7,
+      "page": 107
+    },
+    {
+      "name": "Symbol",
+      "class": "Cleric",
+      "level": 7,
+      "page": 107
+    },
+    {
+      "name": "Antimagic Field",
+      "class": "Cleric",
+      "level": 8,
+      "page": 107
+    },
+    {
+      "name": "Control Weather",
+      "class": "Cleric",
+      "level": 8,
+      "page": 107
+    },
+    {
+      "name": "Earthquake",
+      "class": "Cleric",
+      "level": 8,
+      "page": 107
+    },
+    {
+      "name": "Holy Aura",
+      "class": "Cleric",
+      "level": 8,
+      "page": 107
+    },
+    {
+      "name": "Astral Projection",
+      "class": "Cleric",
+      "level": 9,
+      "page": 107
+    },
+    {
+      "name": "Gate",
+      "class": "Cleric",
+      "level": 9,
+      "page": 107
+    },
+    {
+      "name": "Mass Heal",
+      "class": "Cleric",
+      "level": 9,
+      "page": 107
+    },
+    {
+      "name": "True Resurrection",
+      "class": "Cleric",
+      "level": 9,
+      "page": 107
+    },
+    {
+      "name": "Druidcraft",
+      "class": "Druid",
+      "level": 0,
+      "page": 107
+    },
+    {
+      "name": "Guidance",
+      "class": "Druid",
+      "level": 0,
+      "page": 107
+    },
+    {
+      "name": "Mending",
+      "class": "Druid",
+      "level": 0,
+      "page": 107
+    },
+    {
+      "name": "Poison Spray",
+      "class": "Druid",
+      "level": 0,
+      "page": 107
+    },
+    {
+      "name": "Produce Flame",
+      "class": "Druid",
+      "level": 0,
+      "page": 107
+    },
+    {
+      "name": "Resistance",
+      "class": "Druid",
+      "level": 0,
+      "page": 107
+    },
+    {
+      "name": "Shillelagh",
+      "class": "Druid",
+      "level": 0,
+      "page": 107
+    },
+    {
+      "name": "Animal Friendship",
+      "class": "Druid",
+      "level": 1,
+      "page": 107
+    },
+    {
+      "name": "Charm Person",
+      "class": "Druid",
+      "level": 1,
+      "page": 107
+    },
+    {
+      "name": "Create or Destroy Water",
+      "class": "Druid",
+      "level": 1,
+      "page": 107
+    },
+    {
+      "name": "Cure Wounds",
+      "class": "Druid",
+      "level": 1,
+      "page": 107
+    },
+    {
+      "name": "Detect Magic",
+      "class": "Druid",
+      "level": 1,
+      "page": 107
+    },
+    {
+      "name": "Detect Poison and Disease",
+      "class": "Druid",
+      "level": 1,
+      "page": 107
+    },
+    {
+      "name": "Entangle",
+      "class": "Druid",
+      "level": 1,
+      "page": 107
+    },
+    {
+      "name": "Faerie Fire",
+      "class": "Druid",
+      "level": 1,
+      "page": 107
+    },
+    {
+      "name": "Fog Cloud",
+      "class": "Druid",
+      "level": 1,
+      "page": 107
+    },
+    {
+      "name": "Goodberry",
+      "class": "Druid",
+      "level": 1,
+      "page": 107
+    },
+    {
+      "name": "Healing Word",
+      "class": "Druid",
+      "level": 1,
+      "page": 107
+    },
+    {
+      "name": "Jump",
+      "class": "Druid",
+      "level": 1,
+      "page": 107
+    },
+    {
+      "name": "Longstrider",
+      "class": "Druid",
+      "level": 1,
+      "page": 107
+    },
+    {
+      "name": "Purify Food and Drink",
+      "class": "Druid",
+      "level": 1,
+      "page": 107
+    },
+    {
+      "name": "Speak with Animals",
+      "class": "Druid",
+      "level": 1,
+      "page": 107
+    },
+    {
+      "name": "Thunderwave",
+      "class": "Druid",
+      "level": 1,
+      "page": 107
+    },
+    {
+      "name": "Animal Messenger",
+      "class": "Druid",
+      "level": 2,
+      "page": 107
+    },
+    {
+      "name": "Barkskin",
+      "class": "Druid",
+      "level": 2,
+      "page": 107
+    },
+    {
+      "name": "Darkvision",
+      "class": "Druid",
+      "level": 2,
+      "page": 107
+    },
+    {
+      "name": "Enhance Ability",
+      "class": "Druid",
+      "level": 2,
+      "page": 107
+    },
+    {
+      "name": "Find Traps",
+      "class": "Druid",
+      "level": 2,
+      "page": 107
+    },
+    {
+      "name": "Flame Blade",
+      "class": "Druid",
+      "level": 2,
+      "page": 107
+    },
+    {
+      "name": "Flaming Sphere",
+      "class": "Druid",
+      "level": 2,
+      "page": 107
+    },
+    {
+      "name": "Gust of Wind",
+      "class": "Druid",
+      "level": 2,
+      "page": 107
+    },
+    {
+      "name": "Heat Metal",
+      "class": "Druid",
+      "level": 2,
+      "page": 107
+    },
+    {
+      "name": "Hold Person",
+      "class": "Druid",
+      "level": 2,
+      "page": 107
+    },
+    {
+      "name": "Lesser Restoration",
+      "class": "Druid",
+      "level": 2,
+      "page": 107
+    },
+    {
+      "name": "Locate Animals or Plants",
+      "class": "Druid",
+      "level": 2,
+      "page": 107
+    },
+    {
+      "name": "Locate Object",
+      "class": "Druid",
+      "level": 2,
+      "page": 107
+    },
+    {
+      "name": "Moonbeam",
+      "class": "Druid",
+      "level": 2,
+      "page": 107
+    },
+    {
+      "name": "Pass without Trace",
+      "class": "Druid",
+      "level": 2,
+      "page": 107
+    },
+    {
+      "name": "Protection from Poison",
+      "class": "Druid",
+      "level": 2,
+      "page": 107
+    },
+    {
+      "name": "Spike Growth",
+      "class": "Druid",
+      "level": 2,
+      "page": 107
+    },
+    {
+      "name": "Call Lightning",
+      "class": "Druid",
+      "level": 3,
+      "page": 107
+    },
+    {
+      "name": "Conjure Animals",
+      "class": "Druid",
+      "level": 3,
+      "page": 107
+    },
+    {
+      "name": "Daylight",
+      "class": "Druid",
+      "level": 3,
+      "page": 107
+    },
+    {
+      "name": "Dispel Magic",
+      "class": "Druid",
+      "level": 3,
+      "page": 107
+    },
+    {
+      "name": "Meld into Stone",
+      "class": "Druid",
+      "level": 3,
+      "page": 108
+    },
+    {
+      "name": "Plant Growth",
+      "class": "Druid",
+      "level": 3,
+      "page": 108
+    },
+    {
+      "name": "Protection from Energy",
+      "class": "Druid",
+      "level": 3,
+      "page": 108
+    },
+    {
+      "name": "Sleet Storm",
+      "class": "Druid",
+      "level": 3,
+      "page": 108
+    },
+    {
+      "name": "Speak with Plants",
+      "class": "Druid",
+      "level": 3,
+      "page": 108
+    },
+    {
+      "name": "Water Breathing",
+      "class": "Druid",
+      "level": 3,
+      "page": 108
+    },
+    {
+      "name": "Water Walk",
+      "class": "Druid",
+      "level": 3,
+      "page": 108
+    },
+    {
+      "name": "Wind Wall",
+      "class": "Druid",
+      "level": 3,
+      "page": 108
+    },
+    {
+      "name": "Blight",
+      "class": "Druid",
+      "level": 4,
+      "page": 108
+    },
+    {
+      "name": "Confusion",
+      "class": "Druid",
+      "level": 4,
+      "page": 108
+    },
+    {
+      "name": "Conjure Minor Elementals",
+      "class": "Druid",
+      "level": 4,
+      "page": 108
+    },
+    {
+      "name": "Conjure Woodland Beings",
+      "class": "Druid",
+      "level": 4,
+      "page": 108
+    },
+    {
+      "name": "Control Water",
+      "class": "Druid",
+      "level": 4,
+      "page": 108
+    },
+    {
+      "name": "Dominate Beast",
+      "class": "Druid",
+      "level": 4,
+      "page": 108
+    },
+    {
+      "name": "Freedom of Movement",
+      "class": "Druid",
+      "level": 4,
+      "page": 108
+    },
+    {
+      "name": "Giant Insect",
+      "class": "Druid",
+      "level": 4,
+      "page": 108
+    },
+    {
+      "name": "Hallucinatory Terrain",
+      "class": "Druid",
+      "level": 4,
+      "page": 108
+    },
+    {
+      "name": "Ice Storm",
+      "class": "Druid",
+      "level": 4,
+      "page": 108
+    },
+    {
+      "name": "Locate Creature",
+      "class": "Druid",
+      "level": 4,
+      "page": 108
+    },
+    {
+      "name": "Polymorph",
+      "class": "Druid",
+      "level": 4,
+      "page": 108
+    },
+    {
+      "name": "Stone Shape",
+      "class": "Druid",
+      "level": 4,
+      "page": 108
+    },
+    {
+      "name": "Stoneskin",
+      "class": "Druid",
+      "level": 4,
+      "page": 108
+    },
+    {
+      "name": "Wall of Fire",
+      "class": "Druid",
+      "level": 4,
+      "page": 108
+    },
+    {
+      "name": "Antilife Shell",
+      "class": "Druid",
+      "level": 5,
+      "page": 108
+    },
+    {
+      "name": "Awaken",
+      "class": "Druid",
+      "level": 5,
+      "page": 108
+    },
+    {
+      "name": "Commune with Nature",
+      "class": "Druid",
+      "level": 5,
+      "page": 108
+    },
+    {
+      "name": "Conjure Elemental",
+      "class": "Druid",
+      "level": 5,
+      "page": 108
+    },
+    {
+      "name": "Contagion",
+      "class": "Druid",
+      "level": 5,
+      "page": 108
+    },
+    {
+      "name": "Geas",
+      "class": "Druid",
+      "level": 5,
+      "page": 108
+    },
+    {
+      "name": "Greater Restoration",
+      "class": "Druid",
+      "level": 5,
+      "page": 108
+    },
+    {
+      "name": "Insect Plague",
+      "class": "Druid",
+      "level": 5,
+      "page": 108
+    },
+    {
+      "name": "Mass Cure Wounds",
+      "class": "Druid",
+      "level": 5,
+      "page": 108
+    },
+    {
+      "name": "Planar Binding",
+      "class": "Druid",
+      "level": 5,
+      "page": 108
+    },
+    {
+      "name": "Reincarnate",
+      "class": "Druid",
+      "level": 5,
+      "page": 108
+    },
+    {
+      "name": "Scrying",
+      "class": "Druid",
+      "level": 5,
+      "page": 108
+    },
+    {
+      "name": "Tree Stride",
+      "class": "Druid",
+      "level": 5,
+      "page": 108
+    },
+    {
+      "name": "Wall of Stone",
+      "class": "Druid",
+      "level": 5,
+      "page": 108
+    },
+    {
+      "name": "Conjure Fey",
+      "class": "Druid",
+      "level": 6,
+      "page": 108
+    },
+    {
+      "name": "Find the Path",
+      "class": "Druid",
+      "level": 6,
+      "page": 108
+    },
+    {
+      "name": "Heal",
+      "class": "Druid",
+      "level": 6,
+      "page": 108
+    },
+    {
+      "name": "Heroes’ Feast",
+      "class": "Druid",
+      "level": 6,
+      "page": 108
+    },
+    {
+      "name": "Move Earth",
+      "class": "Druid",
+      "level": 6,
+      "page": 108
+    },
+    {
+      "name": "Sunbeam",
+      "class": "Druid",
+      "level": 6,
+      "page": 108
+    },
+    {
+      "name": "Transport via Plants",
+      "class": "Druid",
+      "level": 6,
+      "page": 108
+    },
+    {
+      "name": "Wall of Thorns",
+      "class": "Druid",
+      "level": 6,
+      "page": 108
+    },
+    {
+      "name": "Wind Walk",
+      "class": "Druid",
+      "level": 6,
+      "page": 108
+    },
+    {
+      "name": "Fire Storm",
+      "class": "Druid",
+      "level": 7,
+      "page": 108
+    },
+    {
+      "name": "Mirage Arcane",
+      "class": "Druid",
+      "level": 7,
+      "page": 108
+    },
+    {
+      "name": "Plane Shift",
+      "class": "Druid",
+      "level": 7,
+      "page": 108
+    },
+    {
+      "name": "Regenerate",
+      "class": "Druid",
+      "level": 7,
+      "page": 108
+    },
+    {
+      "name": "Reverse Gravity",
+      "class": "Druid",
+      "level": 7,
+      "page": 108
+    },
+    {
+      "name": "Animal Shapes",
+      "class": "Druid",
+      "level": 8,
+      "page": 108
+    },
+    {
+      "name": "Antipathy/Sympathy",
+      "class": "Druid",
+      "level": 8,
+      "page": 108
+    },
+    {
+      "name": "Control Weather",
+      "class": "Druid",
+      "level": 8,
+      "page": 108
+    },
+    {
+      "name": "Earthquake",
+      "class": "Druid",
+      "level": 8,
+      "page": 108
+    },
+    {
+      "name": "Feeblemind",
+      "class": "Druid",
+      "level": 8,
+      "page": 108
+    },
+    {
+      "name": "Sunburst",
+      "class": "Druid",
+      "level": 8,
+      "page": 108
+    },
+    {
+      "name": "Foresight",
+      "class": "Druid",
+      "level": 9,
+      "page": 108
+    },
+    {
+      "name": "Shapechange",
+      "class": "Druid",
+      "level": 9,
+      "page": 108
+    },
+    {
+      "name": "Storm of Vengeance",
+      "class": "Druid",
+      "level": 9,
+      "page": 108
+    },
+    {
+      "name": "True Resurrection",
+      "class": "Druid",
+      "level": 9,
+      "page": 108
+    },
+    {
+      "name": "Bless",
+      "class": "Paladin",
+      "level": 1,
+      "page": 108
+    },
+    {
+      "name": "Command",
+      "class": "Paladin",
+      "level": 1,
+      "page": 108
+    },
+    {
+      "name": "Cure Wounds",
+      "class": "Paladin",
+      "level": 1,
+      "page": 108
+    },
+    {
+      "name": "Detect Evil and Good",
+      "class": "Paladin",
+      "level": 1,
+      "page": 108
+    },
+    {
+      "name": "Detect Magic",
+      "class": "Paladin",
+      "level": 1,
+      "page": 108
+    },
+    {
+      "name": "Detect Poison and Disease",
+      "class": "Paladin",
+      "level": 1,
+      "page": 108
+    },
+    {
+      "name": "Divine Favor",
+      "class": "Paladin",
+      "level": 1,
+      "page": 108
+    },
+    {
+      "name": "Heroism",
+      "class": "Paladin",
+      "level": 1,
+      "page": 108
+    },
+    {
+      "name": "Protection from Evil and Good",
+      "class": "Paladin",
+      "level": 1,
+      "page": 108
+    },
+    {
+      "name": "Purify Food and Drink",
+      "class": "Paladin",
+      "level": 1,
+      "page": 108
+    },
+    {
+      "name": "Shield of Faith",
+      "class": "Paladin",
+      "level": 1,
+      "page": 108
+    },
+    {
+      "name": "Aid",
+      "class": "Paladin",
+      "level": 2,
+      "page": 108
+    },
+    {
+      "name": "Branding Smite",
+      "class": "Paladin",
+      "level": 2,
+      "page": 108
+    },
+    {
+      "name": "Find Steed",
+      "class": "Paladin",
+      "level": 2,
+      "page": 108
+    },
+    {
+      "name": "Lesser Restoration",
+      "class": "Paladin",
+      "level": 2,
+      "page": 108
+    },
+    {
+      "name": "Locate Object",
+      "class": "Paladin",
+      "level": 2,
+      "page": 108
+    },
+    {
+      "name": "Magic Weapon",
+      "class": "Paladin",
+      "level": 2,
+      "page": 108
+    },
+    {
+      "name": "Protection from Poison",
+      "class": "Paladin",
+      "level": 2,
+      "page": 108
+    },
+    {
+      "name": "Zone of Truth",
+      "class": "Paladin",
+      "level": 2,
+      "page": 108
+    },
+    {
+      "name": "Create Food and Water",
+      "class": "Paladin",
+      "level": 3,
+      "page": 108
+    },
+    {
+      "name": "Daylight",
+      "class": "Paladin",
+      "level": 3,
+      "page": 108
+    },
+    {
+      "name": "Dispel Magic",
+      "class": "Paladin",
+      "level": 3,
+      "page": 108
+    },
+    {
+      "name": "Magic Circle",
+      "class": "Paladin",
+      "level": 3,
+      "page": 108
+    },
+    {
+      "name": "Remove Curse",
+      "class": "Paladin",
+      "level": 3,
+      "page": 108
+    },
+    {
+      "name": "Revivify",
+      "class": "Paladin",
+      "level": 3,
+      "page": 108
+    },
+    {
+      "name": "Banishment",
+      "class": "Paladin",
+      "level": 4,
+      "page": 109
+    },
+    {
+      "name": "Death Ward",
+      "class": "Paladin",
+      "level": 4,
+      "page": 109
+    },
+    {
+      "name": "Locate Creature",
+      "class": "Paladin",
+      "level": 4,
+      "page": 109
+    },
+    {
+      "name": "Dispel Evil and Good",
+      "class": "Paladin",
+      "level": 5,
+      "page": 109
+    },
+    {
+      "name": "Geas",
+      "class": "Paladin",
+      "level": 5,
+      "page": 109
+    },
+    {
+      "name": "Raise Dead",
+      "class": "Paladin",
+      "level": 5,
+      "page": 109
+    },
+    {
+      "name": "Alarm",
+      "class": "Ranger",
+      "level": 1,
+      "page": 109
+    },
+    {
+      "name": "Animal Friendship",
+      "class": "Ranger",
+      "level": 1,
+      "page": 109
+    },
+    {
+      "name": "Cure Wounds",
+      "class": "Ranger",
+      "level": 1,
+      "page": 109
+    },
+    {
+      "name": "Detect Magic",
+      "class": "Ranger",
+      "level": 1,
+      "page": 109
+    },
+    {
+      "name": "Detect Poison and Disease",
+      "class": "Ranger",
+      "level": 1,
+      "page": 109
+    },
+    {
+      "name": "Fog Cloud",
+      "class": "Ranger",
+      "level": 1,
+      "page": 109
+    },
+    {
+      "name": "Goodberry",
+      "class": "Ranger",
+      "level": 1,
+      "page": 109
+    },
+    {
+      "name": "Hunter's Mark",
+      "class": "Ranger",
+      "level": 1,
+      "page": 109
+    },
+    {
+      "name": "Jump",
+      "class": "Ranger",
+      "level": 1,
+      "page": 109
+    },
+    {
+      "name": "Longstrider",
+      "class": "Ranger",
+      "level": 1,
+      "page": 109
+    },
+    {
+      "name": "Speak with Animals",
+      "class": "Ranger",
+      "level": 1,
+      "page": 109
+    },
+    {
+      "name": "Animal Messenger",
+      "class": "Ranger",
+      "level": 2,
+      "page": 109
+    },
+    {
+      "name": "Barkskin",
+      "class": "Ranger",
+      "level": 2,
+      "page": 109
+    },
+    {
+      "name": "Darkvision",
+      "class": "Ranger",
+      "level": 2,
+      "page": 109
+    },
+    {
+      "name": "Find Traps",
+      "class": "Ranger",
+      "level": 2,
+      "page": 109
+    },
+    {
+      "name": "Lesser Restoration",
+      "class": "Ranger",
+      "level": 2,
+      "page": 109
+    },
+    {
+      "name": "Locate Animals or Plants",
+      "class": "Ranger",
+      "level": 2,
+      "page": 109
+    },
+    {
+      "name": "Locate Object",
+      "class": "Ranger",
+      "level": 2,
+      "page": 109
+    },
+    {
+      "name": "Pass without Trace",
+      "class": "Ranger",
+      "level": 2,
+      "page": 109
+    },
+    {
+      "name": "Protection from Poison",
+      "class": "Ranger",
+      "level": 2,
+      "page": 109
+    },
+    {
+      "name": "Silence",
+      "class": "Ranger",
+      "level": 2,
+      "page": 109
+    },
+    {
+      "name": "Spike Growth",
+      "class": "Ranger",
+      "level": 2,
+      "page": 109
+    },
+    {
+      "name": "Conjure Animals",
+      "class": "Ranger",
+      "level": 3,
+      "page": 109
+    },
+    {
+      "name": "Daylight",
+      "class": "Ranger",
+      "level": 3,
+      "page": 109
+    },
+    {
+      "name": "Nondetection",
+      "class": "Ranger",
+      "level": 3,
+      "page": 109
+    },
+    {
+      "name": "Plant Growth",
+      "class": "Ranger",
+      "level": 3,
+      "page": 109
+    },
+    {
+      "name": "Protection from Energy",
+      "class": "Ranger",
+      "level": 3,
+      "page": 109
+    },
+    {
+      "name": "Speak with Plants",
+      "class": "Ranger",
+      "level": 3,
+      "page": 109
+    },
+    {
+      "name": "Water Breathing",
+      "class": "Ranger",
+      "level": 3,
+      "page": 109
+    },
+    {
+      "name": "Water Walk",
+      "class": "Ranger",
+      "level": 3,
+      "page": 109
+    },
+    {
+      "name": "Wind Wall",
+      "class": "Ranger",
+      "level": 3,
+      "page": 109
+    },
+    {
+      "name": "Conjure Woodland Beings",
+      "class": "Ranger",
+      "level": 4,
+      "page": 109
+    },
+    {
+      "name": "Freedom of Movement",
+      "class": "Ranger",
+      "level": 4,
+      "page": 109
+    },
+    {
+      "name": "Locate Creature",
+      "class": "Ranger",
+      "level": 4,
+      "page": 109
+    },
+    {
+      "name": "Stoneskin",
+      "class": "Ranger",
+      "level": 4,
+      "page": 109
+    },
+    {
+      "name": "Commune with Nature",
+      "class": "Ranger",
+      "level": 5,
+      "page": 109
+    },
+    {
+      "name": "Tree Stride",
+      "class": "Ranger",
+      "level": 5,
+      "page": 109
+    },
+    {
+      "name": "Acid Splash",
+      "class": "Sorcerer",
+      "level": 0,
+      "page": 109
+    },
+    {
+      "name": "Chill Touch",
+      "class": "Sorcerer",
+      "level": 0,
+      "page": 109
+    },
+    {
+      "name": "Dancing Lights",
+      "class": "Sorcerer",
+      "level": 0,
+      "page": 109
+    },
+    {
+      "name": "Fire Bolt",
+      "class": "Sorcerer",
+      "level": 0,
+      "page": 109
+    },
+    {
+      "name": "Light",
+      "class": "Sorcerer",
+      "level": 0,
+      "page": 109
+    },
+    {
+      "name": "Mage Hand",
+      "class": "Sorcerer",
+      "level": 0,
+      "page": 109
+    },
+    {
+      "name": "Mending",
+      "class": "Sorcerer",
+      "level": 0,
+      "page": 109
+    },
+    {
+      "name": "Message",
+      "class": "Sorcerer",
+      "level": 0,
+      "page": 109
+    },
+    {
+      "name": "Minor Illusion",
+      "class": "Sorcerer",
+      "level": 0,
+      "page": 109
+    },
+    {
+      "name": "Poison Spray",
+      "class": "Sorcerer",
+      "level": 0,
+      "page": 109
+    },
+    {
+      "name": "Prestidigitation",
+      "class": "Sorcerer",
+      "level": 0,
+      "page": 109
+    },
+    {
+      "name": "Ray of Frost",
+      "class": "Sorcerer",
+      "level": 0,
+      "page": 109
+    },
+    {
+      "name": "Shocking Grasp",
+      "class": "Sorcerer",
+      "level": 0,
+      "page": 109
+    },
+    {
+      "name": "True Strike",
+      "class": "Sorcerer",
+      "level": 0,
+      "page": 109
+    },
+    {
+      "name": "Burning Hands",
+      "class": "Sorcerer",
+      "level": 1,
+      "page": 109
+    },
+    {
+      "name": "Charm Person",
+      "class": "Sorcerer",
+      "level": 1,
+      "page": 109
+    },
+    {
+      "name": "Color Spray",
+      "class": "Sorcerer",
+      "level": 1,
+      "page": 109
+    },
+    {
+      "name": "Comprehend Languages",
+      "class": "Sorcerer",
+      "level": 1,
+      "page": 109
+    },
+    {
+      "name": "Detect Magic",
+      "class": "Sorcerer",
+      "level": 1,
+      "page": 109
+    },
+    {
+      "name": "Disguise Self",
+      "class": "Sorcerer",
+      "level": 1,
+      "page": 109
+    },
+    {
+      "name": "Expeditious Retreat",
+      "class": "Sorcerer",
+      "level": 1,
+      "page": 109
+    },
+    {
+      "name": "False Life",
+      "class": "Sorcerer",
+      "level": 1,
+      "page": 109
+    },
+    {
+      "name": "Feather Fall",
+      "class": "Sorcerer",
+      "level": 1,
+      "page": 109
+    },
+    {
+      "name": "Fog Cloud",
+      "class": "Sorcerer",
+      "level": 1,
+      "page": 109
+    },
+    {
+      "name": "Jump",
+      "class": "Sorcerer",
+      "level": 1,
+      "page": 109
+    },
+    {
+      "name": "Mage Armor",
+      "class": "Sorcerer",
+      "level": 1,
+      "page": 109
+    },
+    {
+      "name": "Magic Missile",
+      "class": "Sorcerer",
+      "level": 1,
+      "page": 109
+    },
+    {
+      "name": "Shield",
+      "class": "Sorcerer",
+      "level": 1,
+      "page": 109
+    },
+    {
+      "name": "Silent Image",
+      "class": "Sorcerer",
+      "level": 1,
+      "page": 109
+    },
+    {
+      "name": "Sleep",
+      "class": "Sorcerer",
+      "level": 1,
+      "page": 109
+    },
+    {
+      "name": "Thunderwave",
+      "class": "Sorcerer",
+      "level": 1,
+      "page": 109
+    },
+    {
+      "name": "Alter Self",
+      "class": "Sorcerer",
+      "level": 2,
+      "page": 109
+    },
+    {
+      "name": "Blindness/Deafness",
+      "class": "Sorcerer",
+      "level": 2,
+      "page": 109
+    },
+    {
+      "name": "Blur",
+      "class": "Sorcerer",
+      "level": 2,
+      "page": 109
+    },
+    {
+      "name": "Darkness",
+      "class": "Sorcerer",
+      "level": 2,
+      "page": 109
+    },
+    {
+      "name": "Darkvision",
+      "class": "Sorcerer",
+      "level": 2,
+      "page": 109
+    },
+    {
+      "name": "Detect Thoughts",
+      "class": "Sorcerer",
+      "level": 2,
+      "page": 109
+    },
+    {
+      "name": "Enhance Ability",
+      "class": "Sorcerer",
+      "level": 2,
+      "page": 109
+    },
+    {
+      "name": "Enlarge/Reduce",
+      "class": "Sorcerer",
+      "level": 2,
+      "page": 109
+    },
+    {
+      "name": "Gust of Wind",
+      "class": "Sorcerer",
+      "level": 2,
+      "page": 109
+    },
+    {
+      "name": "Hold Person",
+      "class": "Sorcerer",
+      "level": 2,
+      "page": 110
+    },
+    {
+      "name": "Invisibility",
+      "class": "Sorcerer",
+      "level": 2,
+      "page": 110
+    },
+    {
+      "name": "Knock",
+      "class": "Sorcerer",
+      "level": 2,
+      "page": 110
+    },
+    {
+      "name": "Levitate",
+      "class": "Sorcerer",
+      "level": 2,
+      "page": 110
+    },
+    {
+      "name": "Mirror Image",
+      "class": "Sorcerer",
+      "level": 2,
+      "page": 110
+    },
+    {
+      "name": "Misty Step",
+      "class": "Sorcerer",
+      "level": 2,
+      "page": 110
+    },
+    {
+      "name": "Scorching Ray",
+      "class": "Sorcerer",
+      "level": 2,
+      "page": 110
+    },
+    {
+      "name": "See Invisibility",
+      "class": "Sorcerer",
+      "level": 2,
+      "page": 110
+    },
+    {
+      "name": "Shatter",
+      "class": "Sorcerer",
+      "level": 2,
+      "page": 110
+    },
+    {
+      "name": "Spider Climb",
+      "class": "Sorcerer",
+      "level": 2,
+      "page": 110
+    },
+    {
+      "name": "Suggestion",
+      "class": "Sorcerer",
+      "level": 2,
+      "page": 110
+    },
+    {
+      "name": "Web",
+      "class": "Sorcerer",
+      "level": 2,
+      "page": 110
+    },
+    {
+      "name": "Blink",
+      "class": "Sorcerer",
+      "level": 3,
+      "page": 110
+    },
+    {
+      "name": "Clairvoyance",
+      "class": "Sorcerer",
+      "level": 3,
+      "page": 110
+    },
+    {
+      "name": "Counterspell",
+      "class": "Sorcerer",
+      "level": 3,
+      "page": 110
+    },
+    {
+      "name": "Daylight",
+      "class": "Sorcerer",
+      "level": 3,
+      "page": 110
+    },
+    {
+      "name": "Dispel Magic",
+      "class": "Sorcerer",
+      "level": 3,
+      "page": 110
+    },
+    {
+      "name": "Fear",
+      "class": "Sorcerer",
+      "level": 3,
+      "page": 110
+    },
+    {
+      "name": "Fireball",
+      "class": "Sorcerer",
+      "level": 3,
+      "page": 110
+    },
+    {
+      "name": "Fly",
+      "class": "Sorcerer",
+      "level": 3,
+      "page": 110
+    },
+    {
+      "name": "Gaseous Form",
+      "class": "Sorcerer",
+      "level": 3,
+      "page": 110
+    },
+    {
+      "name": "Haste",
+      "class": "Sorcerer",
+      "level": 3,
+      "page": 110
+    },
+    {
+      "name": "Hypnotic Pattern",
+      "class": "Sorcerer",
+      "level": 3,
+      "page": 110
+    },
+    {
+      "name": "Lightning Bolt",
+      "class": "Sorcerer",
+      "level": 3,
+      "page": 110
+    },
+    {
+      "name": "Major Image",
+      "class": "Sorcerer",
+      "level": 3,
+      "page": 110
+    },
+    {
+      "name": "Protection from Energy",
+      "class": "Sorcerer",
+      "level": 3,
+      "page": 110
+    },
+    {
+      "name": "Sleet Storm",
+      "class": "Sorcerer",
+      "level": 3,
+      "page": 110
+    },
+    {
+      "name": "Slow",
+      "class": "Sorcerer",
+      "level": 3,
+      "page": 110
+    },
+    {
+      "name": "Stinking Cloud",
+      "class": "Sorcerer",
+      "level": 3,
+      "page": 110
+    },
+    {
+      "name": "Tongues",
+      "class": "Sorcerer",
+      "level": 3,
+      "page": 110
+    },
+    {
+      "name": "Water Breathing",
+      "class": "Sorcerer",
+      "level": 3,
+      "page": 110
+    },
+    {
+      "name": "Water Walk",
+      "class": "Sorcerer",
+      "level": 3,
+      "page": 110
+    },
+    {
+      "name": "Banishment",
+      "class": "Sorcerer",
+      "level": 4,
+      "page": 110
+    },
+    {
+      "name": "Blight",
+      "class": "Sorcerer",
+      "level": 4,
+      "page": 110
+    },
+    {
+      "name": "Confusion",
+      "class": "Sorcerer",
+      "level": 4,
+      "page": 110
+    },
+    {
+      "name": "Dimension Door",
+      "class": "Sorcerer",
+      "level": 4,
+      "page": 110
+    },
+    {
+      "name": "Dominate Beast",
+      "class": "Sorcerer",
+      "level": 4,
+      "page": 110
+    },
+    {
+      "name": "Greater Invisibility",
+      "class": "Sorcerer",
+      "level": 4,
+      "page": 110
+    },
+    {
+      "name": "Ice Storm",
+      "class": "Sorcerer",
+      "level": 4,
+      "page": 110
+    },
+    {
+      "name": "Polymorph",
+      "class": "Sorcerer",
+      "level": 4,
+      "page": 110
+    },
+    {
+      "name": "Stoneskin",
+      "class": "Sorcerer",
+      "level": 4,
+      "page": 110
+    },
+    {
+      "name": "Wall of Fire",
+      "class": "Sorcerer",
+      "level": 4,
+      "page": 110
+    },
+    {
+      "name": "Animate Objects",
+      "class": "Sorcerer",
+      "level": 5,
+      "page": 110
+    },
+    {
+      "name": "Cloudkill",
+      "class": "Sorcerer",
+      "level": 5,
+      "page": 110
+    },
+    {
+      "name": "Cone of Cold",
+      "class": "Sorcerer",
+      "level": 5,
+      "page": 110
+    },
+    {
+      "name": "Creation",
+      "class": "Sorcerer",
+      "level": 5,
+      "page": 110
+    },
+    {
+      "name": "Dominate Person",
+      "class": "Sorcerer",
+      "level": 5,
+      "page": 110
+    },
+    {
+      "name": "Hold Monster",
+      "class": "Sorcerer",
+      "level": 5,
+      "page": 110
+    },
+    {
+      "name": "Insect Plague",
+      "class": "Sorcerer",
+      "level": 5,
+      "page": 110
+    },
+    {
+      "name": "Seeming",
+      "class": "Sorcerer",
+      "level": 5,
+      "page": 110
+    },
+    {
+      "name": "Telekinesis",
+      "class": "Sorcerer",
+      "level": 5,
+      "page": 110
+    },
+    {
+      "name": "Teleportation Circle",
+      "class": "Sorcerer",
+      "level": 5,
+      "page": 110
+    },
+    {
+      "name": "Wall of Stone",
+      "class": "Sorcerer",
+      "level": 5,
+      "page": 110
+    },
+    {
+      "name": "Chain Lightning",
+      "class": "Sorcerer",
+      "level": 6,
+      "page": 110
+    },
+    {
+      "name": "Circle of Death",
+      "class": "Sorcerer",
+      "level": 6,
+      "page": 110
+    },
+    {
+      "name": "Disintegrate",
+      "class": "Sorcerer",
+      "level": 6,
+      "page": 110
+    },
+    {
+      "name": "Eyebite",
+      "class": "Sorcerer",
+      "level": 6,
+      "page": 110
+    },
+    {
+      "name": "Globe of Invulnerability",
+      "class": "Sorcerer",
+      "level": 6,
+      "page": 110
+    },
+    {
+      "name": "Mass Suggestion",
+      "class": "Sorcerer",
+      "level": 6,
+      "page": 110
+    },
+    {
+      "name": "Move Earth",
+      "class": "Sorcerer",
+      "level": 6,
+      "page": 110
+    },
+    {
+      "name": "Sunbeam",
+      "class": "Sorcerer",
+      "level": 6,
+      "page": 110
+    },
+    {
+      "name": "True Seeing",
+      "class": "Sorcerer",
+      "level": 6,
+      "page": 110
+    },
+    {
+      "name": "Delayed Blast Fireball",
+      "class": "Sorcerer",
+      "level": 7,
+      "page": 110
+    },
+    {
+      "name": "Etherealness",
+      "class": "Sorcerer",
+      "level": 7,
+      "page": 110
+    },
+    {
+      "name": "Finger of Death",
+      "class": "Sorcerer",
+      "level": 7,
+      "page": 110
+    },
+    {
+      "name": "Fire Storm",
+      "class": "Sorcerer",
+      "level": 7,
+      "page": 110
+    },
+    {
+      "name": "Plane Shift",
+      "class": "Sorcerer",
+      "level": 7,
+      "page": 110
+    },
+    {
+      "name": "Prismatic Spray",
+      "class": "Sorcerer",
+      "level": 7,
+      "page": 110
+    },
+    {
+      "name": "Reverse Gravity",
+      "class": "Sorcerer",
+      "level": 7,
+      "page": 110
+    },
+    {
+      "name": "Teleport",
+      "class": "Sorcerer",
+      "level": 7,
+      "page": 110
+    },
+    {
+      "name": "Dominate Monster",
+      "class": "Sorcerer",
+      "level": 8,
+      "page": 110
+    },
+    {
+      "name": "Earthquake",
+      "class": "Sorcerer",
+      "level": 8,
+      "page": 110
+    },
+    {
+      "name": "Incendiary Cloud",
+      "class": "Sorcerer",
+      "level": 8,
+      "page": 110
+    },
+    {
+      "name": "Power Word Stun",
+      "class": "Sorcerer",
+      "level": 8,
+      "page": 110
+    },
+    {
+      "name": "Sunburst",
+      "class": "Sorcerer",
+      "level": 8,
+      "page": 110
+    },
+    {
+      "name": "Gate",
+      "class": "Sorcerer",
+      "level": 9,
+      "page": 110
+    },
+    {
+      "name": "Meteor Swarm",
+      "class": "Sorcerer",
+      "level": 9,
+      "page": 110
+    },
+    {
+      "name": "Power Word Kill",
+      "class": "Sorcerer",
+      "level": 9,
+      "page": 110
+    },
+    {
+      "name": "Time Stop",
+      "class": "Sorcerer",
+      "level": 9,
+      "page": 110
+    },
+    {
+      "name": "Wish",
+      "class": "Sorcerer",
+      "level": 9,
+      "page": 110
+    },
+    {
+      "name": "Chill Touch",
+      "class": "Warlock",
+      "level": 0,
+      "page": 110
+    },
+    {
+      "name": "Eldritch Blast",
+      "class": "Warlock",
+      "level": 0,
+      "page": 110
+    },
+    {
+      "name": "Mage Hand",
+      "class": "Warlock",
+      "level": 0,
+      "page": 110
+    },
+    {
+      "name": "Minor Illusion",
+      "class": "Warlock",
+      "level": 0,
+      "page": 110
+    },
+    {
+      "name": "Poison Spray",
+      "class": "Warlock",
+      "level": 0,
+      "page": 110
+    },
+    {
+      "name": "Prestidigitation",
+      "class": "Warlock",
+      "level": 0,
+      "page": 110
+    },
+    {
+      "name": "True Strike",
+      "class": "Warlock",
+      "level": 0,
+      "page": 110
+    },
+    {
+      "name": "Charm Person",
+      "class": "Warlock",
+      "level": 1,
+      "page": 111
+    },
+    {
+      "name": "Comprehend Languages",
+      "class": "Warlock",
+      "level": 1,
+      "page": 111
+    },
+    {
+      "name": "Expeditious Retreat",
+      "class": "Warlock",
+      "level": 1,
+      "page": 111
+    },
+    {
+      "name": "Hellish Rebuke",
+      "class": "Warlock",
+      "level": 1,
+      "page": 111
+    },
+    {
+      "name": "Illusory Script",
+      "class": "Warlock",
+      "level": 1,
+      "page": 111
+    },
+    {
+      "name": "Protection from Evil and Good",
+      "class": "Warlock",
+      "level": 1,
+      "page": 111
+    },
+    {
+      "name": "Unseen Servant",
+      "class": "Warlock",
+      "level": 1,
+      "page": 111
+    },
+    {
+      "name": "Darkness",
+      "class": "Warlock",
+      "level": 2,
+      "page": 111
+    },
+    {
+      "name": "Enthrall",
+      "class": "Warlock",
+      "level": 2,
+      "page": 111
+    },
+    {
+      "name": "Hold Person",
+      "class": "Warlock",
+      "level": 2,
+      "page": 111
+    },
+    {
+      "name": "Invisibility",
+      "class": "Warlock",
+      "level": 2,
+      "page": 111
+    },
+    {
+      "name": "Mirror Image",
+      "class": "Warlock",
+      "level": 2,
+      "page": 111
+    },
+    {
+      "name": "Misty Step",
+      "class": "Warlock",
+      "level": 2,
+      "page": 111
+    },
+    {
+      "name": "Ray of Enfeeblement",
+      "class": "Warlock",
+      "level": 2,
+      "page": 111
+    },
+    {
+      "name": "Shatter",
+      "class": "Warlock",
+      "level": 2,
+      "page": 111
+    },
+    {
+      "name": "Spider Climb",
+      "class": "Warlock",
+      "level": 2,
+      "page": 111
+    },
+    {
+      "name": "Suggestion",
+      "class": "Warlock",
+      "level": 2,
+      "page": 111
+    },
+    {
+      "name": "Counterspell",
+      "class": "Warlock",
+      "level": 3,
+      "page": 111
+    },
+    {
+      "name": "Dispel Magic",
+      "class": "Warlock",
+      "level": 3,
+      "page": 111
+    },
+    {
+      "name": "Fear",
+      "class": "Warlock",
+      "level": 3,
+      "page": 111
+    },
+    {
+      "name": "Fly",
+      "class": "Warlock",
+      "level": 3,
+      "page": 111
+    },
+    {
+      "name": "Gaseous Form",
+      "class": "Warlock",
+      "level": 3,
+      "page": 111
+    },
+    {
+      "name": "Hypnotic Pattern",
+      "class": "Warlock",
+      "level": 3,
+      "page": 111
+    },
+    {
+      "name": "Magic Circle",
+      "class": "Warlock",
+      "level": 3,
+      "page": 111
+    },
+    {
+      "name": "Major Image",
+      "class": "Warlock",
+      "level": 3,
+      "page": 111
+    },
+    {
+      "name": "Remove Curse",
+      "class": "Warlock",
+      "level": 3,
+      "page": 111
+    },
+    {
+      "name": "Tongues",
+      "class": "Warlock",
+      "level": 3,
+      "page": 111
+    },
+    {
+      "name": "Vampiric Touch",
+      "class": "Warlock",
+      "level": 3,
+      "page": 111
+    },
+    {
+      "name": "Banishment",
+      "class": "Warlock",
+      "level": 4,
+      "page": 111
+    },
+    {
+      "name": "Blight",
+      "class": "Warlock",
+      "level": 4,
+      "page": 111
+    },
+    {
+      "name": "Dimension Door",
+      "class": "Warlock",
+      "level": 4,
+      "page": 111
+    },
+    {
+      "name": "Hallucinatory Terrain",
+      "class": "Warlock",
+      "level": 4,
+      "page": 111
+    },
+    {
+      "name": "Contact Other Plane",
+      "class": "Warlock",
+      "level": 5,
+      "page": 111
+    },
+    {
+      "name": "Dream",
+      "class": "Warlock",
+      "level": 5,
+      "page": 111
+    },
+    {
+      "name": "Hold Monster",
+      "class": "Warlock",
+      "level": 5,
+      "page": 111
+    },
+    {
+      "name": "Scrying",
+      "class": "Warlock",
+      "level": 5,
+      "page": 111
+    },
+    {
+      "name": "Circle of Death",
+      "class": "Warlock",
+      "level": 6,
+      "page": 111
+    },
+    {
+      "name": "Conjure Fey",
+      "class": "Warlock",
+      "level": 6,
+      "page": 111
+    },
+    {
+      "name": "Create Undead",
+      "class": "Warlock",
+      "level": 6,
+      "page": 111
+    },
+    {
+      "name": "Eyebite",
+      "class": "Warlock",
+      "level": 6,
+      "page": 111
+    },
+    {
+      "name": "Flesh to Stone",
+      "class": "Warlock",
+      "level": 6,
+      "page": 111
+    },
+    {
+      "name": "Mass Suggestion",
+      "class": "Warlock",
+      "level": 6,
+      "page": 111
+    },
+    {
+      "name": "True Seeing",
+      "class": "Warlock",
+      "level": 6,
+      "page": 111
+    },
+    {
+      "name": "Etherealness",
+      "class": "Warlock",
+      "level": 7,
+      "page": 111
+    },
+    {
+      "name": "Finger of Death",
+      "class": "Warlock",
+      "level": 7,
+      "page": 111
+    },
+    {
+      "name": "Forcecage",
+      "class": "Warlock",
+      "level": 7,
+      "page": 111
+    },
+    {
+      "name": "Plane Shift",
+      "class": "Warlock",
+      "level": 7,
+      "page": 111
+    },
+    {
+      "name": "Demiplane",
+      "class": "Warlock",
+      "level": 8,
+      "page": 111
+    },
+    {
+      "name": "Dominate Monster",
+      "class": "Warlock",
+      "level": 8,
+      "page": 111
+    },
+    {
+      "name": "Feeblemind",
+      "class": "Warlock",
+      "level": 8,
+      "page": 111
+    },
+    {
+      "name": "Glibness",
+      "class": "Warlock",
+      "level": 8,
+      "page": 111
+    },
+    {
+      "name": "Power Word Stun",
+      "class": "Warlock",
+      "level": 8,
+      "page": 111
+    },
+    {
+      "name": "Astral Projection",
+      "class": "Warlock",
+      "level": 9,
+      "page": 111
+    },
+    {
+      "name": "Foresight",
+      "class": "Warlock",
+      "level": 9,
+      "page": 111
+    },
+    {
+      "name": "Imprisonment",
+      "class": "Warlock",
+      "level": 9,
+      "page": 111
+    },
+    {
+      "name": "Power Word Kill",
+      "class": "Warlock",
+      "level": 9,
+      "page": 111
+    },
+    {
+      "name": "True Polymorph",
+      "class": "Warlock",
+      "level": 9,
+      "page": 111
+    },
+    {
+      "name": "Acid Splash",
+      "class": "Wizard",
+      "level": 0,
+      "page": 111
+    },
+    {
+      "name": "Chill Touch",
+      "class": "Wizard",
+      "level": 0,
+      "page": 111
+    },
+    {
+      "name": "Dancing Lights",
+      "class": "Wizard",
+      "level": 0,
+      "page": 111
+    },
+    {
+      "name": "Fire Bolt",
+      "class": "Wizard",
+      "level": 0,
+      "page": 111
+    },
+    {
+      "name": "Light",
+      "class": "Wizard",
+      "level": 0,
+      "page": 111
+    },
+    {
+      "name": "Mage Hand",
+      "class": "Wizard",
+      "level": 0,
+      "page": 111
+    },
+    {
+      "name": "Mending",
+      "class": "Wizard",
+      "level": 0,
+      "page": 111
+    },
+    {
+      "name": "Message",
+      "class": "Wizard",
+      "level": 0,
+      "page": 111
+    },
+    {
+      "name": "Minor Illusion",
+      "class": "Wizard",
+      "level": 0,
+      "page": 111
+    },
+    {
+      "name": "Poison Spray",
+      "class": "Wizard",
+      "level": 0,
+      "page": 111
+    },
+    {
+      "name": "Prestidigitation",
+      "class": "Wizard",
+      "level": 0,
+      "page": 111
+    },
+    {
+      "name": "Ray of Frost",
+      "class": "Wizard",
+      "level": 0,
+      "page": 111
+    },
+    {
+      "name": "Shocking Grasp",
+      "class": "Wizard",
+      "level": 0,
+      "page": 111
+    },
+    {
+      "name": "True Strike",
+      "class": "Wizard",
+      "level": 0,
+      "page": 111
+    },
+    {
+      "name": "Alarm",
+      "class": "Wizard",
+      "level": 1,
+      "page": 111
+    },
+    {
+      "name": "Burning Hands",
+      "class": "Wizard",
+      "level": 1,
+      "page": 111
+    },
+    {
+      "name": "Charm Person",
+      "class": "Wizard",
+      "level": 1,
+      "page": 111
+    },
+    {
+      "name": "Color Spray",
+      "class": "Wizard",
+      "level": 1,
+      "page": 111
+    },
+    {
+      "name": "Comprehend Languages",
+      "class": "Wizard",
+      "level": 1,
+      "page": 111
+    },
+    {
+      "name": "Detect Magic",
+      "class": "Wizard",
+      "level": 1,
+      "page": 111
+    },
+    {
+      "name": "Disguise Self",
+      "class": "Wizard",
+      "level": 1,
+      "page": 111
+    },
+    {
+      "name": "Expeditious Retreat",
+      "class": "Wizard",
+      "level": 1,
+      "page": 111
+    },
+    {
+      "name": "False Life",
+      "class": "Wizard",
+      "level": 1,
+      "page": 111
+    },
+    {
+      "name": "Feather Fall",
+      "class": "Wizard",
+      "level": 1,
+      "page": 111
+    },
+    {
+      "name": "Find Familiar",
+      "class": "Wizard",
+      "level": 1,
+      "page": 111
+    },
+    {
+      "name": "Floating Disk",
+      "class": "Wizard",
+      "level": 1,
+      "page": 111
+    },
+    {
+      "name": "Fog Cloud",
+      "class": "Wizard",
+      "level": 1,
+      "page": 112
+    },
+    {
+      "name": "Grease",
+      "class": "Wizard",
+      "level": 1,
+      "page": 112
+    },
+    {
+      "name": "Hideous Laughter",
+      "class": "Wizard",
+      "level": 1,
+      "page": 112
+    },
+    {
+      "name": "Identify",
+      "class": "Wizard",
+      "level": 1,
+      "page": 112
+    },
+    {
+      "name": "Illusory Script",
+      "class": "Wizard",
+      "level": 1,
+      "page": 112
+    },
+    {
+      "name": "Jump",
+      "class": "Wizard",
+      "level": 1,
+      "page": 112
+    },
+    {
+      "name": "Longstrider",
+      "class": "Wizard",
+      "level": 1,
+      "page": 112
+    },
+    {
+      "name": "Mage Armor",
+      "class": "Wizard",
+      "level": 1,
+      "page": 112
+    },
+    {
+      "name": "Magic Missile",
+      "class": "Wizard",
+      "level": 1,
+      "page": 112
+    },
+    {
+      "name": "Protection from Evil and Good",
+      "class": "Wizard",
+      "level": 1,
+      "page": 112
+    },
+    {
+      "name": "Shield",
+      "class": "Wizard",
+      "level": 1,
+      "page": 112
+    },
+    {
+      "name": "Silent Image",
+      "class": "Wizard",
+      "level": 1,
+      "page": 112
+    },
+    {
+      "name": "Sleep",
+      "class": "Wizard",
+      "level": 1,
+      "page": 112
+    },
+    {
+      "name": "Thunderwave",
+      "class": "Wizard",
+      "level": 1,
+      "page": 112
+    },
+    {
+      "name": "Unseen Servant",
+      "class": "Wizard",
+      "level": 1,
+      "page": 112
+    },
+    {
+      "name": "Acid Arrow",
+      "class": "Wizard",
+      "level": 2,
+      "page": 112
+    },
+    {
+      "name": "Alter Self",
+      "class": "Wizard",
+      "level": 2,
+      "page": 112
+    },
+    {
+      "name": "Arcane Lock",
+      "class": "Wizard",
+      "level": 2,
+      "page": 112
+    },
+    {
+      "name": "Arcanist’s Magic Aura",
+      "class": "Wizard",
+      "level": 2,
+      "page": 112
+    },
+    {
+      "name": "Blindness/Deafness",
+      "class": "Wizard",
+      "level": 2,
+      "page": 112
+    },
+    {
+      "name": "Blur",
+      "class": "Wizard",
+      "level": 2,
+      "page": 112
+    },
+    {
+      "name": "Continual Flame",
+      "class": "Wizard",
+      "level": 2,
+      "page": 112
+    },
+    {
+      "name": "Darkness",
+      "class": "Wizard",
+      "level": 2,
+      "page": 112
+    },
+    {
+      "name": "Darkvision",
+      "class": "Wizard",
+      "level": 2,
+      "page": 112
+    },
+    {
+      "name": "Detect Thoughts",
+      "class": "Wizard",
+      "level": 2,
+      "page": 112
+    },
+    {
+      "name": "Enlarge/Reduce",
+      "class": "Wizard",
+      "level": 2,
+      "page": 112
+    },
+    {
+      "name": "Flaming Sphere",
+      "class": "Wizard",
+      "level": 2,
+      "page": 112
+    },
+    {
+      "name": "Gentle Repose",
+      "class": "Wizard",
+      "level": 2,
+      "page": 112
+    },
+    {
+      "name": "Gust of Wind",
+      "class": "Wizard",
+      "level": 2,
+      "page": 112
+    },
+    {
+      "name": "Hold Person",
+      "class": "Wizard",
+      "level": 2,
+      "page": 112
+    },
+    {
+      "name": "Invisibility",
+      "class": "Wizard",
+      "level": 2,
+      "page": 112
+    },
+    {
+      "name": "Knock",
+      "class": "Wizard",
+      "level": 2,
+      "page": 112
+    },
+    {
+      "name": "Levitate",
+      "class": "Wizard",
+      "level": 2,
+      "page": 112
+    },
+    {
+      "name": "Locate Object",
+      "class": "Wizard",
+      "level": 2,
+      "page": 112
+    },
+    {
+      "name": "Magic Mouth",
+      "class": "Wizard",
+      "level": 2,
+      "page": 112
+    },
+    {
+      "name": "Magic Weapon",
+      "class": "Wizard",
+      "level": 2,
+      "page": 112
+    },
+    {
+      "name": "Mirror Image",
+      "class": "Wizard",
+      "level": 2,
+      "page": 112
+    },
+    {
+      "name": "Misty Step",
+      "class": "Wizard",
+      "level": 2,
+      "page": 112
+    },
+    {
+      "name": "Ray of Enfeeblement",
+      "class": "Wizard",
+      "level": 2,
+      "page": 112
+    },
+    {
+      "name": "Rope Trick",
+      "class": "Wizard",
+      "level": 2,
+      "page": 112
+    },
+    {
+      "name": "Scorching Ray",
+      "class": "Wizard",
+      "level": 2,
+      "page": 112
+    },
+    {
+      "name": "See Invisibility",
+      "class": "Wizard",
+      "level": 2,
+      "page": 112
+    },
+    {
+      "name": "Shatter",
+      "class": "Wizard",
+      "level": 2,
+      "page": 112
+    },
+    {
+      "name": "Spider Climb",
+      "class": "Wizard",
+      "level": 2,
+      "page": 112
+    },
+    {
+      "name": "Suggestion",
+      "class": "Wizard",
+      "level": 2,
+      "page": 112
+    },
+    {
+      "name": "Web",
+      "class": "Wizard",
+      "level": 2,
+      "page": 112
+    },
+    {
+      "name": "Animate Dead",
+      "class": "Wizard",
+      "level": 3,
+      "page": 112
+    },
+    {
+      "name": "Bestow Curse",
+      "class": "Wizard",
+      "level": 3,
+      "page": 112
+    },
+    {
+      "name": "Blink",
+      "class": "Wizard",
+      "level": 3,
+      "page": 112
+    },
+    {
+      "name": "Clairvoyance",
+      "class": "Wizard",
+      "level": 3,
+      "page": 112
+    },
+    {
+      "name": "Counterspell",
+      "class": "Wizard",
+      "level": 3,
+      "page": 112
+    },
+    {
+      "name": "Dispel Magic",
+      "class": "Wizard",
+      "level": 3,
+      "page": 112
+    },
+    {
+      "name": "Fear",
+      "class": "Wizard",
+      "level": 3,
+      "page": 112
+    },
+    {
+      "name": "Fireball",
+      "class": "Wizard",
+      "level": 3,
+      "page": 112
+    },
+    {
+      "name": "Fly",
+      "class": "Wizard",
+      "level": 3,
+      "page": 112
+    },
+    {
+      "name": "Gaseous Form",
+      "class": "Wizard",
+      "level": 3,
+      "page": 112
+    },
+    {
+      "name": "Glyph of Warding",
+      "class": "Wizard",
+      "level": 3,
+      "page": 112
+    },
+    {
+      "name": "Haste",
+      "class": "Wizard",
+      "level": 3,
+      "page": 112
+    },
+    {
+      "name": "Hypnotic Pattern",
+      "class": "Wizard",
+      "level": 3,
+      "page": 112
+    },
+    {
+      "name": "Lightning Bolt",
+      "class": "Wizard",
+      "level": 3,
+      "page": 112
+    },
+    {
+      "name": "Magic Circle",
+      "class": "Wizard",
+      "level": 3,
+      "page": 112
+    },
+    {
+      "name": "Major Image",
+      "class": "Wizard",
+      "level": 3,
+      "page": 112
+    },
+    {
+      "name": "Nondetection",
+      "class": "Wizard",
+      "level": 3,
+      "page": 112
+    },
+    {
+      "name": "Phantom Steed",
+      "class": "Wizard",
+      "level": 3,
+      "page": 112
+    },
+    {
+      "name": "Protection from Energy",
+      "class": "Wizard",
+      "level": 3,
+      "page": 112
+    },
+    {
+      "name": "Remove Curse",
+      "class": "Wizard",
+      "level": 3,
+      "page": 112
+    },
+    {
+      "name": "Sending",
+      "class": "Wizard",
+      "level": 3,
+      "page": 112
+    },
+    {
+      "name": "Sleet Storm",
+      "class": "Wizard",
+      "level": 3,
+      "page": 112
+    },
+    {
+      "name": "Slow",
+      "class": "Wizard",
+      "level": 3,
+      "page": 112
+    },
+    {
+      "name": "Stinking Cloud",
+      "class": "Wizard",
+      "level": 3,
+      "page": 112
+    },
+    {
+      "name": "Tiny Hut",
+      "class": "Wizard",
+      "level": 3,
+      "page": 112
+    },
+    {
+      "name": "Tongues",
+      "class": "Wizard",
+      "level": 3,
+      "page": 112
+    },
+    {
+      "name": "Vampiric Touch",
+      "class": "Wizard",
+      "level": 3,
+      "page": 112
+    },
+    {
+      "name": "Water Breathing",
+      "class": "Wizard",
+      "level": 3,
+      "page": 112
+    },
+    {
+      "name": "Arcane Eye",
+      "class": "Wizard",
+      "level": 4,
+      "page": 112
+    },
+    {
+      "name": "Banishment",
+      "class": "Wizard",
+      "level": 4,
+      "page": 112
+    },
+    {
+      "name": "Black Tentacles",
+      "class": "Wizard",
+      "level": 4,
+      "page": 112
+    },
+    {
+      "name": "Blight",
+      "class": "Wizard",
+      "level": 4,
+      "page": 112
+    },
+    {
+      "name": "Confusion",
+      "class": "Wizard",
+      "level": 4,
+      "page": 112
+    },
+    {
+      "name": "Conjure Minor Elementals",
+      "class": "Wizard",
+      "level": 4,
+      "page": 112
+    },
+    {
+      "name": "Control Water",
+      "class": "Wizard",
+      "level": 4,
+      "page": 112
+    },
+    {
+      "name": "Dimension Door",
+      "class": "Wizard",
+      "level": 4,
+      "page": 112
+    },
+    {
+      "name": "Fabricate",
+      "class": "Wizard",
+      "level": 4,
+      "page": 112
+    },
+    {
+      "name": "Faithful Hound",
+      "class": "Wizard",
+      "level": 4,
+      "page": 112
+    },
+    {
+      "name": "Fire Shield",
+      "class": "Wizard",
+      "level": 4,
+      "page": 112
+    },
+    {
+      "name": "Greater Invisibility",
+      "class": "Wizard",
+      "level": 4,
+      "page": 112
+    },
+    {
+      "name": "Hallucinatory Terrain",
+      "class": "Wizard",
+      "level": 4,
+      "page": 112
+    },
+    {
+      "name": "Ice Storm",
+      "class": "Wizard",
+      "level": 4,
+      "page": 112
+    },
+    {
+      "name": "Locate Creature",
+      "class": "Wizard",
+      "level": 4,
+      "page": 112
+    },
+    {
+      "name": "Phantasmal Killer",
+      "class": "Wizard",
+      "level": 4,
+      "page": 112
+    },
+    {
+      "name": "Polymorph",
+      "class": "Wizard",
+      "level": 4,
+      "page": 112
+    },
+    {
+      "name": "Private Sanctum",
+      "class": "Wizard",
+      "level": 4,
+      "page": 112
+    },
+    {
+      "name": "Resilient Sphere",
+      "class": "Wizard",
+      "level": 4,
+      "page": 112
+    },
+    {
+      "name": "Secret Chest",
+      "class": "Wizard",
+      "level": 4,
+      "page": 112
+    },
+    {
+      "name": "Stone Shape",
+      "class": "Wizard",
+      "level": 4,
+      "page": 112
+    },
+    {
+      "name": "Stoneskin",
+      "class": "Wizard",
+      "level": 4,
+      "page": 112
+    },
+    {
+      "name": "Wall of Fire",
+      "class": "Wizard",
+      "level": 4,
+      "page": 112
+    },
+    {
+      "name": "Animate Objects",
+      "class": "Wizard",
+      "level": 5,
+      "page": 112
+    },
+    {
+      "name": "Arcane Hand",
+      "class": "Wizard",
+      "level": 5,
+      "page": 113
+    },
+    {
+      "name": "Cloudkill",
+      "class": "Wizard",
+      "level": 5,
+      "page": 113
+    },
+    {
+      "name": "Cone of Cold",
+      "class": "Wizard",
+      "level": 5,
+      "page": 113
+    },
+    {
+      "name": "Conjure Elemental",
+      "class": "Wizard",
+      "level": 5,
+      "page": 113
+    },
+    {
+      "name": "Contact Other Plane",
+      "class": "Wizard",
+      "level": 5,
+      "page": 113
+    },
+    {
+      "name": "Creation",
+      "class": "Wizard",
+      "level": 5,
+      "page": 113
+    },
+    {
+      "name": "Dominate Person",
+      "class": "Wizard",
+      "level": 5,
+      "page": 113
+    },
+    {
+      "name": "Dream",
+      "class": "Wizard",
+      "level": 5,
+      "page": 113
+    },
+    {
+      "name": "Geas",
+      "class": "Wizard",
+      "level": 5,
+      "page": 113
+    },
+    {
+      "name": "Hold Monster",
+      "class": "Wizard",
+      "level": 5,
+      "page": 113
+    },
+    {
+      "name": "Legend Lore",
+      "class": "Wizard",
+      "level": 5,
+      "page": 113
+    },
+    {
+      "name": "Mislead",
+      "class": "Wizard",
+      "level": 5,
+      "page": 113
+    },
+    {
+      "name": "Modify Memory",
+      "class": "Wizard",
+      "level": 5,
+      "page": 113
+    },
+    {
+      "name": "Passwall",
+      "class": "Wizard",
+      "level": 5,
+      "page": 113
+    },
+    {
+      "name": "Planar Binding",
+      "class": "Wizard",
+      "level": 5,
+      "page": 113
+    },
+    {
+      "name": "Scrying",
+      "class": "Wizard",
+      "level": 5,
+      "page": 113
+    },
+    {
+      "name": "Seeming",
+      "class": "Wizard",
+      "level": 5,
+      "page": 113
+    },
+    {
+      "name": "Telekinesis",
+      "class": "Wizard",
+      "level": 5,
+      "page": 113
+    },
+    {
+      "name": "Telepathic Bond",
+      "class": "Wizard",
+      "level": 5,
+      "page": 113
+    },
+    {
+      "name": "Teleportation Circle",
+      "class": "Wizard",
+      "level": 5,
+      "page": 113
+    },
+    {
+      "name": "Wall of Force",
+      "class": "Wizard",
+      "level": 5,
+      "page": 113
+    },
+    {
+      "name": "Wall of Stone",
+      "class": "Wizard",
+      "level": 5,
+      "page": 113
+    },
+    {
+      "name": "Chain Lightning",
+      "class": "Wizard",
+      "level": 6,
+      "page": 113
+    },
+    {
+      "name": "Circle of Death",
+      "class": "Wizard",
+      "level": 6,
+      "page": 113
+    },
+    {
+      "name": "Contingency",
+      "class": "Wizard",
+      "level": 6,
+      "page": 113
+    },
+    {
+      "name": "Create Undead",
+      "class": "Wizard",
+      "level": 6,
+      "page": 113
+    },
+    {
+      "name": "Disintegrate",
+      "class": "Wizard",
+      "level": 6,
+      "page": 113
+    },
+    {
+      "name": "Eyebite",
+      "class": "Wizard",
+      "level": 6,
+      "page": 113
+    },
+    {
+      "name": "Flesh to Stone",
+      "class": "Wizard",
+      "level": 6,
+      "page": 113
+    },
+    {
+      "name": "Freezing Sphere",
+      "class": "Wizard",
+      "level": 6,
+      "page": 113
+    },
+    {
+      "name": "Globe of Invulnerability",
+      "class": "Wizard",
+      "level": 6,
+      "page": 113
+    },
+    {
+      "name": "Guards and Wards",
+      "class": "Wizard",
+      "level": 6,
+      "page": 113
+    },
+    {
+      "name": "Instant Summons",
+      "class": "Wizard",
+      "level": 6,
+      "page": 113
+    },
+    {
+      "name": "Irresistible Dance",
+      "class": "Wizard",
+      "level": 6,
+      "page": 113
+    },
+    {
+      "name": "Magic Jar",
+      "class": "Wizard",
+      "level": 6,
+      "page": 113
+    },
+    {
+      "name": "Mass Suggestion",
+      "class": "Wizard",
+      "level": 6,
+      "page": 113
+    },
+    {
+      "name": "Move Earth",
+      "class": "Wizard",
+      "level": 6,
+      "page": 113
+    },
+    {
+      "name": "Programmed Illusion",
+      "class": "Wizard",
+      "level": 6,
+      "page": 113
+    },
+    {
+      "name": "Sunbeam",
+      "class": "Wizard",
+      "level": 6,
+      "page": 113
+    },
+    {
+      "name": "True Seeing",
+      "class": "Wizard",
+      "level": 6,
+      "page": 113
+    },
+    {
+      "name": "Wall of Ice",
+      "class": "Wizard",
+      "level": 6,
+      "page": 113
+    },
+    {
+      "name": "Arcane Sword",
+      "class": "Wizard",
+      "level": 7,
+      "page": 113
+    },
+    {
+      "name": "Delayed Blast Fireball",
+      "class": "Wizard",
+      "level": 7,
+      "page": 113
+    },
+    {
+      "name": "Etherealness",
+      "class": "Wizard",
+      "level": 7,
+      "page": 113
+    },
+    {
+      "name": "Finger of Death",
+      "class": "Wizard",
+      "level": 7,
+      "page": 113
+    },
+    {
+      "name": "Forcecage",
+      "class": "Wizard",
+      "level": 7,
+      "page": 113
+    },
+    {
+      "name": "Magnificent Mansion",
+      "class": "Wizard",
+      "level": 7,
+      "page": 113
+    },
+    {
+      "name": "Mirage Arcane",
+      "class": "Wizard",
+      "level": 7,
+      "page": 113
+    },
+    {
+      "name": "Plane Shift",
+      "class": "Wizard",
+      "level": 7,
+      "page": 113
+    },
+    {
+      "name": "Prismatic Spray",
+      "class": "Wizard",
+      "level": 7,
+      "page": 113
+    },
+    {
+      "name": "Project Image",
+      "class": "Wizard",
+      "level": 7,
+      "page": 113
+    },
+    {
+      "name": "Reverse Gravity",
+      "class": "Wizard",
+      "level": 7,
+      "page": 113
+    },
+    {
+      "name": "Sequester",
+      "class": "Wizard",
+      "level": 7,
+      "page": 113
+    },
+    {
+      "name": "Simulacrum",
+      "class": "Wizard",
+      "level": 7,
+      "page": 113
+    },
+    {
+      "name": "Symbol",
+      "class": "Wizard",
+      "level": 7,
+      "page": 113
+    },
+    {
+      "name": "Teleport",
+      "class": "Wizard",
+      "level": 7,
+      "page": 113
+    },
+    {
+      "name": "Antimagic Field",
+      "class": "Wizard",
+      "level": 8,
+      "page": 113
+    },
+    {
+      "name": "Antipathy/Sympathy",
+      "class": "Wizard",
+      "level": 8,
+      "page": 113
+    },
+    {
+      "name": "Clone",
+      "class": "Wizard",
+      "level": 8,
+      "page": 113
+    },
+    {
+      "name": "Control Weather",
+      "class": "Wizard",
+      "level": 8,
+      "page": 113
+    },
+    {
+      "name": "Demiplane",
+      "class": "Wizard",
+      "level": 8,
+      "page": 113
+    },
+    {
+      "name": "Dominate Monster",
+      "class": "Wizard",
+      "level": 8,
+      "page": 113
+    },
+    {
+      "name": "Feeblemind",
+      "class": "Wizard",
+      "level": 8,
+      "page": 113
+    },
+    {
+      "name": "Incendiary Cloud",
+      "class": "Wizard",
+      "level": 8,
+      "page": 113
+    },
+    {
+      "name": "Maze",
+      "class": "Wizard",
+      "level": 8,
+      "page": 113
+    },
+    {
+      "name": "Mind Blank",
+      "class": "Wizard",
+      "level": 8,
+      "page": 113
+    },
+    {
+      "name": "Power Word Stun",
+      "class": "Wizard",
+      "level": 8,
+      "page": 113
+    },
+    {
+      "name": "Sunburst",
+      "class": "Wizard",
+      "level": 8,
+      "page": 113
+    },
+    {
+      "name": "Astral Projection",
+      "class": "Wizard",
+      "level": 9,
+      "page": 113
+    },
+    {
+      "name": "Foresight",
+      "class": "Wizard",
+      "level": 9,
+      "page": 113
+    },
+    {
+      "name": "Gate",
+      "class": "Wizard",
+      "level": 9,
+      "page": 113
+    },
+    {
+      "name": "Imprisonment",
+      "class": "Wizard",
+      "level": 9,
+      "page": 113
+    },
+    {
+      "name": "Meteor Swarm",
+      "class": "Wizard",
+      "level": 9,
+      "page": 113
+    },
+    {
+      "name": "Power Word Kill",
+      "class": "Wizard",
+      "level": 9,
+      "page": 113
+    },
+    {
+      "name": "Prismatic Wall",
+      "class": "Wizard",
+      "level": 9,
+      "page": 113
+    },
+    {
+      "name": "Shapechange",
+      "class": "Wizard",
+      "level": 9,
+      "page": 113
+    },
+    {
+      "name": "Time Stop",
+      "class": "Wizard",
+      "level": 9,
+      "page": 113
+    },
+    {
+      "name": "True Polymorph",
+      "class": "Wizard",
+      "level": 9,
+      "page": 113
+    },
+    {
+      "name": "Weird",
+      "class": "Wizard",
+      "level": 9,
+      "page": 113
+    },
+    {
+      "name": "Wish",
+      "class": "Wizard",
+      "level": 9,
+      "page": 113
+    }
+  ]
+}

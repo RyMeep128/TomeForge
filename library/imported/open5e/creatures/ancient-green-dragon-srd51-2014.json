@@ -1,0 +1,205 @@
+{
+  "kind": "creature",
+  "id": "ancient-green-dragon-srd51-2014",
+  "name": "Ancient Green Dragon",
+  "edition": "2014",
+  "source": {
+    "book": "SRD 5.1"
+  },
+  "provenance": {
+    "provider": "Open5e",
+    "upstreamId": "srd_ancient-green-dragon",
+    "url": "https://github.com/open5e/open5e-api/tree/7d21c969d9290259a04ab678addc6c758f4ffa03/data/v2/wizards-of-the-coast/srd-2014",
+    "revision": "7d21c969d9290259a04ab678addc6c758f4ffa03",
+    "license": "CC-BY-4.0",
+    "corrections": []
+  },
+  "size": "Gargantuan",
+  "type": "Dragon (Dragons, Chromatic)",
+  "alignment": "lawful evil",
+  "cr": 22,
+  "armorClass": 21,
+  "armorDetail": "natural armor",
+  "hitPoints": 385,
+  "hitDice": "22d20+154",
+  "speed": {
+    "walk": 40,
+    "fly": 80,
+    "swim": 40
+  },
+  "hover": false,
+  "swarm": false,
+  "abilities": {
+    "strength": 27,
+    "dexterity": 12,
+    "constitution": 25,
+    "intelligence": 20,
+    "wisdom": 17,
+    "charisma": 19
+  },
+  "saves": {
+    "Dexterity": 8,
+    "Constitution": 14,
+    "Wisdom": 10,
+    "Charisma": 11
+  },
+  "skills": {
+    "Deception": 11,
+    "Insight": 10,
+    "Perception": 17,
+    "Persuasion": 11,
+    "Stealth": 8
+  },
+  "defenses": [
+    {
+      "label": "Damage Immunities",
+      "text": "poison"
+    },
+    {
+      "label": "Condition Immunities",
+      "text": "poisoned"
+    }
+  ],
+  "senses": "blindsight 60 ft., darkvision 120 ft., passive Perception 27",
+  "languages": "Common, Draconic",
+  "description": "",
+  "legendaryDescription": "The dragon can take 3 legendary actions, choosing from the options below. Only one legendary action option can be used at a time and only at the end of another creature's turn. The dragon regains spent legendary actions at the start of its turn.",
+  "traits": [
+    {
+      "name": "Amphibious",
+      "description": "The dragon can breathe air and water."
+    },
+    {
+      "name": "Legendary Resistance (3/Day)",
+      "description": "If the dragon fails a saving throw, it can choose to succeed instead."
+    }
+  ],
+  "actions": [
+    {
+      "name": "Detect",
+      "description": "The dragon makes a Wisdom (Perception) check.",
+      "section": "LEGENDARY_ACTION",
+      "order": 0,
+      "cost": 1,
+      "attacks": []
+    },
+    {
+      "name": "Multiattack",
+      "description": "The dragon can use its Frightful Presence. It then makes three attacks: one with its bite and two with its claws.",
+      "section": "ACTION",
+      "order": 0,
+      "attacks": []
+    },
+    {
+      "name": "Bite",
+      "description": "Melee Weapon Attack: +15 to hit, reach 15 ft., one target. Hit: 19 (2d10 + 8) piercing damage plus 10 (3d6) poison damage.",
+      "section": "ACTION",
+      "order": 1,
+      "attacks": [
+        {
+          "attack_type": "WEAPON",
+          "damage_bonus": null,
+          "damage_die_count": 2,
+          "damage_die_type": "D10",
+          "damage_type": "piercing",
+          "distance_unit": null,
+          "extra_damage_bonus": null,
+          "extra_damage_die_count": null,
+          "extra_damage_die_type": null,
+          "extra_damage_type": "poison",
+          "long_range": null,
+          "name": "Bite attack",
+          "parent": "srd_ancient-green-dragon_bite",
+          "range": null,
+          "reach": 15,
+          "target_creature_only": false,
+          "to_hit_mod": 15
+        }
+      ]
+    },
+    {
+      "name": "Tail Attack",
+      "description": "The dragon makes a tail attack.",
+      "section": "LEGENDARY_ACTION",
+      "order": 1,
+      "cost": 1,
+      "attacks": []
+    },
+    {
+      "name": "Claw",
+      "description": "Melee Weapon Attack: +15 to hit, reach 10 ft., one target. Hit: 22 (4d6 + 8) slashing damage.",
+      "section": "ACTION",
+      "order": 2,
+      "attacks": [
+        {
+          "attack_type": "WEAPON",
+          "damage_bonus": null,
+          "damage_die_count": 4,
+          "damage_die_type": "D6",
+          "damage_type": "slashing",
+          "distance_unit": null,
+          "extra_damage_bonus": null,
+          "extra_damage_die_count": null,
+          "extra_damage_die_type": null,
+          "extra_damage_type": null,
+          "long_range": null,
+          "name": "Claw attack",
+          "parent": "srd_ancient-green-dragon_claw",
+          "range": null,
+          "reach": 10,
+          "target_creature_only": false,
+          "to_hit_mod": 15
+        }
+      ]
+    },
+    {
+      "name": "Wing Attack",
+      "description": "The dragon beats its wings. Each creature within 15 ft. of the dragon must succeed on a DC 23 Dexterity saving throw or take 15 (2d6 + 8) bludgeoning damage and be knocked prone. The dragon can then fly up to half its flying speed.",
+      "section": "LEGENDARY_ACTION",
+      "order": 2,
+      "cost": 2,
+      "attacks": []
+    },
+    {
+      "name": "Tail",
+      "description": "Melee Weapon Attack: +15 to hit, reach 20 ft., one target. Hit: 17 (2d8 + 8) bludgeoning damage.",
+      "section": "ACTION",
+      "order": 3,
+      "attacks": [
+        {
+          "attack_type": "WEAPON",
+          "damage_bonus": null,
+          "damage_die_count": 2,
+          "damage_die_type": "D8",
+          "damage_type": "bludgeoning",
+          "distance_unit": null,
+          "extra_damage_bonus": null,
+          "extra_damage_die_count": null,
+          "extra_damage_die_type": null,
+          "extra_damage_type": null,
+          "long_range": null,
+          "name": "Tail attack",
+          "parent": "srd_ancient-green-dragon_tail",
+          "range": null,
+          "reach": 20,
+          "target_creature_only": false,
+          "to_hit_mod": 15
+        }
+      ]
+    },
+    {
+      "name": "Frightful Presence",
+      "description": "Each creature of the dragon's choice that is within 120 feet of the dragon and aware of it must succeed on a DC 19 Wisdom saving throw or become frightened for 1 minute. A creature can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success. If a creature's saving throw is successful or the effect ends for it, the creature is immune to the dragon's Frightful Presence for the next 24 hours.",
+      "section": "ACTION",
+      "order": 4,
+      "attacks": []
+    },
+    {
+      "name": "Poison Breath",
+      "description": "The dragon exhales poisonous gas in a 90-foot cone. Each creature in that area must make a DC 22 Constitution saving throw, taking 77 (22d6) poison damage on a failed save, or half as much damage on a successful one.",
+      "section": "ACTION",
+      "order": 5,
+      "attacks": []
+    }
+  ]
+}

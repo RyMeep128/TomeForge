@@ -1,0 +1,105 @@
+{
+  "kind": "creature",
+  "id": "black-pudding-srd51-2014",
+  "name": "Black Pudding",
+  "edition": "2014",
+  "source": {
+    "book": "SRD 5.1"
+  },
+  "provenance": {
+    "provider": "Open5e",
+    "upstreamId": "srd_black-pudding",
+    "url": "https://github.com/open5e/open5e-api/tree/7d21c969d9290259a04ab678addc6c758f4ffa03/data/v2/wizards-of-the-coast/srd-2014",
+    "revision": "7d21c969d9290259a04ab678addc6c758f4ffa03",
+    "license": "CC-BY-4.0",
+    "corrections": []
+  },
+  "size": "Large",
+  "type": "Ooze (Oozes)",
+  "alignment": "unaligned",
+  "cr": 4,
+  "armorClass": 7,
+  "armorDetail": "",
+  "hitPoints": 85,
+  "hitDice": "10d10+30",
+  "speed": {
+    "walk": 20,
+    "climb": 20
+  },
+  "hover": false,
+  "swarm": false,
+  "abilities": {
+    "strength": 16,
+    "dexterity": 5,
+    "constitution": 16,
+    "intelligence": 1,
+    "wisdom": 6,
+    "charisma": 1
+  },
+  "saves": {},
+  "skills": {},
+  "defenses": [
+    {
+      "label": "Damage Immunities",
+      "text": "acid, cold, lightning, slashing"
+    },
+    {
+      "label": "Condition Immunities",
+      "text": "blinded, charmed, deafened, exhaustion, frightened, prone"
+    }
+  ],
+  "senses": "blindsight 60 ft., passive Perception 8",
+  "languages": "—",
+  "description": "",
+  "legendaryDescription": "",
+  "traits": [
+    {
+      "name": "Amorphous",
+      "description": "The pudding can move through a space as narrow as 1 inch wide without squeezing."
+    },
+    {
+      "name": "Corrosive Form",
+      "description": "A creature that touches the pudding or hits it with a melee attack while within 5 feet of it takes 4 (1d8) acid damage. Any nonmagical weapon made of metal or wood that hits the pudding corrodes. After dealing damage, the weapon takes a permanent and cumulative -1 penalty to damage rolls. If its penalty drops to -5, the weapon is destroyed. Nonmagical ammunition made of metal or wood that hits the pudding is destroyed after dealing damage. The pudding can eat through 2-inch-thick, nonmagical wood or metal in 1 round."
+    },
+    {
+      "name": "Spider Climb",
+      "description": "The pudding can climb difficult surfaces, including upside down on ceilings, without needing to make an ability check."
+    }
+  ],
+  "actions": [
+    {
+      "name": "Pseudopod",
+      "description": "Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 6 (1d6 + 3) bludgeoning damage plus 18 (4d8) acid damage. In addition, nonmagical armor worn by the target is partly dissolved and takes a permanent and cumulative -1 penalty to the AC it offers. The armor is destroyed if the penalty reduces its AC to 10.",
+      "section": "ACTION",
+      "order": 0,
+      "attacks": [
+        {
+          "attack_type": "WEAPON",
+          "damage_bonus": null,
+          "damage_die_count": 1,
+          "damage_die_type": "D6",
+          "damage_type": "bludgeoning",
+          "distance_unit": null,
+          "extra_damage_bonus": null,
+          "extra_damage_die_count": null,
+          "extra_damage_die_type": null,
+          "extra_damage_type": "acid",
+          "long_range": null,
+          "name": "Pseudopod attack",
+          "parent": "srd_black-pudding_pseudopod",
+          "range": null,
+          "reach": 5,
+          "target_creature_only": false,
+          "to_hit_mod": 5
+        }
+      ]
+    },
+    {
+      "name": "Split",
+      "description": "When a pudding that is Medium or larger is subjected to lightning or slashing damage, it splits into two new puddings if it has at least 10 hit points. Each new pudding has hit points equal to half the original pudding's, rounded down. New puddings are one size smaller than the original pudding.",
+      "section": "REACTION",
+      "order": 0,
+      "attacks": []
+    }
+  ]
+}

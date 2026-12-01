@@ -1,0 +1,19 @@
+# Wild Shape
+<Include file="../../guides/druid/wild-shape.md" />
+
+## Beast Forms
+<Bestiary type="Beast" wildShapeLevel="20" circle="Moon" maxCR="6" groupBy="CR" />
+
+# Elemental Wild Shape
+These four forms are granted by the Moon Druid's level 10 feature, rather than
+the ordinary Beast selection rules.
+
+<Creature id="air-elemental-srd51-2014" />
+<Creature id="earth-elemental-srd51-2014" />
+<Creature id="fire-elemental-srd51-2014" />
+<Creature id="water-elemental-srd51-2014" />
+
+# Summoning Reference
+<Include file="../../guides/druid/summoning.md" />
+
+<Bestiary summonableBy="Druid" groupBy="CR" />

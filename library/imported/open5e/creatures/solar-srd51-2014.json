@@ -1,0 +1,184 @@
+{
+  "kind": "creature",
+  "id": "solar-srd51-2014",
+  "name": "Solar",
+  "edition": "2014",
+  "source": {
+    "book": "SRD 5.1"
+  },
+  "provenance": {
+    "provider": "Open5e",
+    "upstreamId": "srd_solar",
+    "url": "https://github.com/open5e/open5e-api/tree/7d21c969d9290259a04ab678addc6c758f4ffa03/data/v2/wizards-of-the-coast/srd-2014",
+    "revision": "7d21c969d9290259a04ab678addc6c758f4ffa03",
+    "license": "CC-BY-4.0",
+    "corrections": []
+  },
+  "size": "Large",
+  "type": "Celestial (Angels)",
+  "alignment": "lawful good",
+  "cr": 21,
+  "armorClass": 21,
+  "armorDetail": "natural armor",
+  "hitPoints": 243,
+  "hitDice": "18d10+144",
+  "speed": {
+    "walk": 50,
+    "fly": 150
+  },
+  "hover": false,
+  "swarm": false,
+  "abilities": {
+    "strength": 26,
+    "dexterity": 22,
+    "constitution": 26,
+    "intelligence": 25,
+    "wisdom": 25,
+    "charisma": 30
+  },
+  "saves": {
+    "Intelligence": 14,
+    "Wisdom": 14,
+    "Charisma": 17
+  },
+  "skills": {
+    "Perception": 14
+  },
+  "defenses": [
+    {
+      "label": "Damage Resistances",
+      "text": "radiant; bludgeoning, piercing, and slashing from nonmagical attacks"
+    },
+    {
+      "label": "Damage Immunities",
+      "text": "necrotic, poison"
+    },
+    {
+      "label": "Condition Immunities",
+      "text": "charmed, exhaustion, frightened, poisoned"
+    }
+  ],
+  "senses": "truesight 120 ft., passive Perception 24",
+  "languages": "all, telepathy 120 ft.",
+  "description": "",
+  "legendaryDescription": "The solar can take 3 legendary actions, choosing from the options below. Only one legendary action option can be used at a time and only at the end of another creature's turn. The solar regains spent legendary actions at the start of its turn.",
+  "traits": [
+    {
+      "name": "Angelic Weapons",
+      "description": "The solar's weapon attacks are magical. When the solar hits with any weapon, the weapon deals an extra 6d8 radiant damage (included in the attack)."
+    },
+    {
+      "name": "Divine Awareness",
+      "description": "The solar knows if it hears a lie."
+    },
+    {
+      "name": "Innate Spellcasting",
+      "description": "The solar's spell casting ability is Charisma (spell save DC 25). It can innately cast the following spells, requiring no material components:\nAt will: detect evil and good, invisibility (self only)\n3/day each: blade barrier, dispel evil and good, resurrection\n1/day each: commune, control weather"
+    },
+    {
+      "name": "Magic Resistance",
+      "description": "The solar has advantage on saving throws against spells and other magical effects."
+    }
+  ],
+  "actions": [
+    {
+      "name": "Multiattack",
+      "description": "The solar makes two greatsword attacks.",
+      "section": "ACTION",
+      "order": 0,
+      "attacks": []
+    },
+    {
+      "name": "Teleport",
+      "description": "The solar magically teleports, along with any equipment it is wearing or carrying, up to 120 ft. to an unoccupied space it can see.",
+      "section": "LEGENDARY_ACTION",
+      "order": 0,
+      "cost": 1,
+      "attacks": []
+    },
+    {
+      "name": "Greatsword",
+      "description": "Melee Weapon Attack: +15 to hit, reach 5 ft., one target. Hit: 22 (4d6 + 8) slashing damage plus 27 (6d8) radiant damage.",
+      "section": "ACTION",
+      "order": 1,
+      "attacks": [
+        {
+          "attack_type": "WEAPON",
+          "damage_bonus": null,
+          "damage_die_count": 4,
+          "damage_die_type": "D6",
+          "damage_type": "slashing",
+          "distance_unit": null,
+          "extra_damage_bonus": null,
+          "extra_damage_die_count": null,
+          "extra_damage_die_type": null,
+          "extra_damage_type": "radiant",
+          "long_range": null,
+          "name": "Greatsword attack",
+          "parent": "srd_solar_greatsword",
+          "range": null,
+          "reach": 5,
+          "target_creature_only": false,
+          "to_hit_mod": 15
+        }
+      ]
+    },
+    {
+      "name": "Searing Burst",
+      "description": "The solar emits magical, divine energy. Each creature of its choice in a 10 -foot radius must make a DC 23 Dexterity saving throw, taking 14 (4d6) fire damage plus 14 (4d6) radiant damage on a failed save, or half as much damage on a successful one.",
+      "section": "LEGENDARY_ACTION",
+      "order": 1,
+      "cost": 2,
+      "attacks": []
+    },
+    {
+      "name": "Blinding Gaze",
+      "description": "The solar targets one creature it can see within 30 ft. of it. If the target can see it, the target must succeed on a DC 15 Constitution saving throw or be blinded until magic such as the lesser restoration spell removes the blindness.",
+      "section": "LEGENDARY_ACTION",
+      "order": 2,
+      "cost": 3,
+      "attacks": []
+    },
+    {
+      "name": "Slaying Longbow",
+      "description": "Ranged Weapon Attack: +13 to hit, range 150/600 ft., one target. Hit: 15 (2d8 + 6) piercing damage plus 27 (6d8) radiant damage. If the target is a creature that has 190 hit points or fewer, it must succeed on a DC 15 Constitution saving throw or die.",
+      "section": "ACTION",
+      "order": 2,
+      "attacks": [
+        {
+          "attack_type": "WEAPON",
+          "damage_bonus": null,
+          "damage_die_count": 2,
+          "damage_die_type": "D8",
+          "damage_type": "piercing",
+          "distance_unit": null,
+          "extra_damage_bonus": null,
+          "extra_damage_die_count": null,
+          "extra_damage_die_type": null,
+          "extra_damage_type": "radiant",
+          "long_range": 600,
+          "name": "Slaying Longbow attack",
+          "parent": "srd_solar_slaying-longbow",
+          "range": 150,
+          "reach": null,
+          "target_creature_only": false,
+          "to_hit_mod": 13
+        }
+      ]
+    },
+    {
+      "name": "Flying Sword",
+      "description": "The solar releases its greatsword to hover magically in an unoccupied space within 5 ft. of it. If the solar can see the sword, the solar can mentally command it as a bonus action to fly up to 50 ft. and either make one attack against a target or return to the solar's hands. If the hovering sword is targeted by any effect, the solar is considered to be holding it. The hovering sword falls if the solar dies.",
+      "section": "ACTION",
+      "order": 3,
+      "attacks": []
+    },
+    {
+      "name": "Healing Touch",
+      "description": "The solar touches another creature. The target magically regains 40 (8d8 + 4) hit points and is freed from any curse, disease, poison, blindness, or deafness.",
+      "section": "ACTION",
+      "order": 4,
+      "attacks": []
+    }
+  ]
+}

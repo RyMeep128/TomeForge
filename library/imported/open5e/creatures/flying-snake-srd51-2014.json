@@ -1,0 +1,82 @@
+{
+  "kind": "creature",
+  "id": "flying-snake-srd51-2014",
+  "name": "Flying Snake",
+  "edition": "2014",
+  "source": {
+    "book": "SRD 5.1"
+  },
+  "provenance": {
+    "provider": "Open5e",
+    "upstreamId": "srd_flying-snake",
+    "url": "https://github.com/open5e/open5e-api/tree/7d21c969d9290259a04ab678addc6c758f4ffa03/data/v2/wizards-of-the-coast/srd-2014",
+    "revision": "7d21c969d9290259a04ab678addc6c758f4ffa03",
+    "license": "CC-BY-4.0",
+    "corrections": []
+  },
+  "size": "Tiny",
+  "type": "Beast",
+  "alignment": "unaligned",
+  "cr": 0.125,
+  "armorClass": 14,
+  "armorDetail": "",
+  "hitPoints": 5,
+  "hitDice": "2d4",
+  "speed": {
+    "walk": 30,
+    "fly": 60,
+    "swim": 30
+  },
+  "hover": false,
+  "swarm": false,
+  "abilities": {
+    "strength": 4,
+    "dexterity": 18,
+    "constitution": 11,
+    "intelligence": 2,
+    "wisdom": 12,
+    "charisma": 5
+  },
+  "saves": {},
+  "skills": {},
+  "defenses": [],
+  "senses": "blindsight 10 ft., passive Perception 11",
+  "languages": "—",
+  "description": "A **flying snake** is a brightly colored, winged serpent found in remote jungles. Tribespeople and cultists sometimes domesticate flying snakes to serve as messengers that deliver scrolls wrapped in their coils.",
+  "legendaryDescription": "",
+  "traits": [
+    {
+      "name": "Flyby",
+      "description": "The snake doesn't provoke opportunity attacks when it flies out of an enemy's reach."
+    }
+  ],
+  "actions": [
+    {
+      "name": "Bite",
+      "description": "Melee Weapon Attack: +6 to hit, reach 5 ft., one target. Hit: 1 piercing damage plus 7 (3d4) poison damage.",
+      "section": "ACTION",
+      "order": 0,
+      "attacks": [
+        {
+          "attack_type": "WEAPON",
+          "damage_bonus": null,
+          "damage_die_count": null,
+          "damage_die_type": null,
+          "damage_type": "piercing",
+          "distance_unit": null,
+          "extra_damage_bonus": null,
+          "extra_damage_die_count": null,
+          "extra_damage_die_type": null,
+          "extra_damage_type": "poison",
+          "long_range": null,
+          "name": "Bite attack",
+          "parent": "srd_flying-snake_bite",
+          "range": null,
+          "reach": 5,
+          "target_creature_only": false,
+          "to_hit_mod": 6
+        }
+      ]
+    }
+  ]
+}

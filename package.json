@@ -1,0 +1,35 @@
+{
+  "name": "tomeforge",
+  "version": "0.2.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24 <25"
+  },
+  "scripts": {
+    "import:sample": "tsx scripts/import-sample.ts",
+    "compile": "tsx compiler/cli.ts compile",
+    "build": "tsx compiler/cli.ts build",
+    "test": "tsx --test tests/*.test.ts",
+    "typecheck": "tsc --noEmit",
+    "setup:browser": "playwright install chromium",
+    "import:srd": "tsx scripts/import-srd.ts",
+    "audit": "tsx compiler/cli.ts audit"
+  },
+  "dependencies": {
+    "less": "4.9.1",
+    "marked-hbfm": "1.0.3",
+    "pdf-lib": "1.17.1",
+    "playwright": "1.65.1"
+  },
+  "devDependencies": {
+    "@types/less": "3.0.8",
+    "@types/node": "24.19.4",
+    "pdfjs-dist": "6.5.438",
+    "tsx": "4.23.15",
+    "typescript": "6.0.3"
+  },
+  "overrides": {
+    "expr-eval": "npm:expr-eval-fork@3.0.3"
+  }
+}

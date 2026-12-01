@@ -1,0 +1,65 @@
+{
+  "kind": "creature",
+  "id": "shrieker-srd51-2014",
+  "name": "Shrieker",
+  "edition": "2014",
+  "source": {
+    "book": "SRD 5.1"
+  },
+  "provenance": {
+    "provider": "Open5e",
+    "upstreamId": "srd_shrieker",
+    "url": "https://github.com/open5e/open5e-api/tree/7d21c969d9290259a04ab678addc6c758f4ffa03/data/v2/wizards-of-the-coast/srd-2014",
+    "revision": "7d21c969d9290259a04ab678addc6c758f4ffa03",
+    "license": "CC-BY-4.0",
+    "corrections": []
+  },
+  "size": "Medium",
+  "type": "Plant (Fungi)",
+  "alignment": "unaligned",
+  "cr": 0,
+  "armorClass": 5,
+  "armorDetail": "",
+  "hitPoints": 13,
+  "hitDice": "3d8",
+  "speed": {
+    "walk": 0
+  },
+  "hover": false,
+  "swarm": false,
+  "abilities": {
+    "strength": 1,
+    "dexterity": 1,
+    "constitution": 10,
+    "intelligence": 1,
+    "wisdom": 3,
+    "charisma": 1
+  },
+  "saves": {},
+  "skills": {},
+  "defenses": [
+    {
+      "label": "Condition Immunities",
+      "text": "blinded, deafened, frightened"
+    }
+  ],
+  "senses": "blindsight 30 ft., passive Perception 6",
+  "languages": "—",
+  "description": "",
+  "legendaryDescription": "",
+  "traits": [
+    {
+      "name": "False Appearance",
+      "description": "While the shrieker remains motionless, it is indistinguishable from an ordinary fungus."
+    }
+  ],
+  "actions": [
+    {
+      "name": "Shriek",
+      "description": "When bright light or a creature is within 30 feet of the shrieker, it emits a shriek audible within 300 feet of it. The shrieker continues to shriek until the disturbance moves out of range and for 1d4 of the shrieker's turns afterward",
+      "section": "ACTION",
+      "order": 0,
+      "attacks": []
+    }
+  ]
+}

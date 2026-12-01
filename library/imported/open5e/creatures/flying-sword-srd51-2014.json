@@ -1,0 +1,96 @@
+{
+  "kind": "creature",
+  "id": "flying-sword-srd51-2014",
+  "name": "Flying Sword",
+  "edition": "2014",
+  "source": {
+    "book": "SRD 5.1"
+  },
+  "provenance": {
+    "provider": "Open5e",
+    "upstreamId": "srd_flying-sword",
+    "url": "https://github.com/open5e/open5e-api/tree/7d21c969d9290259a04ab678addc6c758f4ffa03/data/v2/wizards-of-the-coast/srd-2014",
+    "revision": "7d21c969d9290259a04ab678addc6c758f4ffa03",
+    "license": "CC-BY-4.0",
+    "corrections": []
+  },
+  "size": "Small",
+  "type": "Construct (Animated Objects)",
+  "alignment": "unaligned",
+  "cr": 0.25,
+  "armorClass": 17,
+  "armorDetail": "natural armor",
+  "hitPoints": 17,
+  "hitDice": "5d6",
+  "speed": {
+    "walk": 0,
+    "fly": 50
+  },
+  "hover": true,
+  "swarm": false,
+  "abilities": {
+    "strength": 12,
+    "dexterity": 15,
+    "constitution": 11,
+    "intelligence": 1,
+    "wisdom": 5,
+    "charisma": 1
+  },
+  "saves": {
+    "Dexterity": 4
+  },
+  "skills": {},
+  "defenses": [
+    {
+      "label": "Damage Immunities",
+      "text": "poison, psychic"
+    },
+    {
+      "label": "Condition Immunities",
+      "text": "blinded, charmed, deafened, frightened, paralyzed, petrified, poisoned"
+    }
+  ],
+  "senses": "blindsight 60 ft., passive Perception 7",
+  "languages": "—",
+  "description": "",
+  "legendaryDescription": "",
+  "traits": [
+    {
+      "name": "Antimagic Susceptibility",
+      "description": "The sword is incapacitated while in the area of an antimagic field. If targeted by dispel magic, the sword must succeed on a Constitution saving throw against the caster's spell save DC or fall unconscious for 1 minute."
+    },
+    {
+      "name": "False Appearance",
+      "description": "While the sword remains motionless and isn't flying, it is indistinguishable from a normal sword."
+    }
+  ],
+  "actions": [
+    {
+      "name": "Longsword",
+      "description": "Melee Weapon Attack: +3 to hit, reach 5 ft., one target. Hit: 5 (1d8 + 1) slashing damage.",
+      "section": "ACTION",
+      "order": 0,
+      "attacks": [
+        {
+          "attack_type": "WEAPON",
+          "damage_bonus": null,
+          "damage_die_count": 1,
+          "damage_die_type": "D8",
+          "damage_type": "slashing",
+          "distance_unit": null,
+          "extra_damage_bonus": null,
+          "extra_damage_die_count": null,
+          "extra_damage_die_type": null,
+          "extra_damage_type": null,
+          "long_range": null,
+          "name": "Longsword attack",
+          "parent": "srd_flying-sword_longsword",
+          "range": null,
+          "reach": 5,
+          "target_creature_only": false,
+          "to_hit_mod": 3
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+<Include file="../guides/druid/cover.md" />
+\page
+<TableOfContents />
+
+# Druid Spells
+<Include file="sections/druid-spells.brew" />
+
+<Include file="sections/druid-creatures.brew" />
+
+<Index type="spells" />
+<Index type="creatures" />

@@ -1,0 +1,107 @@
+{
+  "kind": "creature",
+  "id": "shadow-srd51-2014",
+  "name": "Shadow",
+  "edition": "2014",
+  "source": {
+    "book": "SRD 5.1"
+  },
+  "provenance": {
+    "provider": "Open5e",
+    "upstreamId": "srd_shadow",
+    "url": "https://github.com/open5e/open5e-api/tree/7d21c969d9290259a04ab678addc6c758f4ffa03/data/v2/wizards-of-the-coast/srd-2014",
+    "revision": "7d21c969d9290259a04ab678addc6c758f4ffa03",
+    "license": "CC-BY-4.0",
+    "corrections": []
+  },
+  "size": "Medium",
+  "type": "Undead",
+  "alignment": "chaotic evil",
+  "cr": 0.5,
+  "armorClass": 12,
+  "armorDetail": "",
+  "hitPoints": 16,
+  "hitDice": "3d8+3",
+  "speed": {
+    "walk": 40
+  },
+  "hover": false,
+  "swarm": false,
+  "abilities": {
+    "strength": 6,
+    "dexterity": 14,
+    "constitution": 13,
+    "intelligence": 6,
+    "wisdom": 10,
+    "charisma": 8
+  },
+  "saves": {},
+  "skills": {
+    "Stealth": 4
+  },
+  "defenses": [
+    {
+      "label": "Damage Vulnerabilities",
+      "text": "radiant"
+    },
+    {
+      "label": "Damage Resistances",
+      "text": "acid, cold, fire, lightning, thunder; bludgeoning, piercing, and slashing from nonmagical attacks"
+    },
+    {
+      "label": "Damage Immunities",
+      "text": "necrotic, poison"
+    },
+    {
+      "label": "Condition Immunities",
+      "text": "exhaustion, frightened, grappled, paralyzed, petrified, poisoned, prone, restrained"
+    }
+  ],
+  "senses": "darkvision 60 ft., passive Perception 10",
+  "languages": "—",
+  "description": "",
+  "legendaryDescription": "",
+  "traits": [
+    {
+      "name": "Amorphous",
+      "description": "The shadow can move through a space as narrow as 1 inch wide without squeezing."
+    },
+    {
+      "name": "Shadow Stealth",
+      "description": "While in dim light or darkness, the shadow can take the Hide action as a bonus action."
+    },
+    {
+      "name": "Sunlight Weakness",
+      "description": "While in sunlight, the shadow has disadvantage on attack rolls, ability checks, and saving throws."
+    }
+  ],
+  "actions": [
+    {
+      "name": "Strength Drain",
+      "description": "Melee Weapon Attack: +4 to hit, reach 5 ft., one creature. Hit: 9 (2d6 + 2) necrotic damage, and the target's Strength score is reduced by 1d4. The target dies if this reduces its Strength to 0. Otherwise, the reduction lasts until the target finishes a short or long rest.\nIf a non-evil humanoid dies from this attack, a new shadow rises from the corpse 1d4 hours later.",
+      "section": "ACTION",
+      "order": 0,
+      "attacks": [
+        {
+          "attack_type": "WEAPON",
+          "damage_bonus": null,
+          "damage_die_count": 2,
+          "damage_die_type": "D6",
+          "damage_type": "necrotic",
+          "distance_unit": null,
+          "extra_damage_bonus": null,
+          "extra_damage_die_count": null,
+          "extra_damage_die_type": null,
+          "extra_damage_type": null,
+          "long_range": null,
+          "name": "Strength Drain attack",
+          "parent": "srd_shadow_strength-drain",
+          "range": null,
+          "reach": 5,
+          "target_creature_only": true,
+          "to_hit_mod": 4
+        }
+      ]
+    }
+  ]
+}

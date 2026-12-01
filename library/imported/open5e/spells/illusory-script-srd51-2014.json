@@ -1,0 +1,51 @@
+{
+  "id": "illusory-script-srd51-2014",
+  "name": "Illusory Script",
+  "edition": "2014",
+  "level": 1,
+  "school": "Illusion",
+  "classes": [
+    "Bard",
+    "Warlock",
+    "Wizard"
+  ],
+  "castingTime": "1 minute",
+  "range": "Touch",
+  "components": {
+    "verbal": false,
+    "somatic": true,
+    "material": true,
+    "description": "A lead-based ink worth at least 10gp, which this spell consumes."
+  },
+  "duration": "10 days",
+  "concentration": false,
+  "ritual": true,
+  "description": "You write on parchment, paper, or some other suitable writing material and imbue it with a potent illusion that lasts for the duration. To you and any creatures you designate when you cast the spell, the writing appears normal, written in your hand, and conveys whatever meaning you intended when you wrote the text. To all others, the writing appears as if it were written in an unknown or magical script that is unintelligible. Alternatively, you can cause the writing to appear to be an entirely different message, written in a different hand and language, though the language must be one you know. Should the spell be dispelled, the original script and the illusion both disappear. A creature with truesight can read the hidden message.",
+  "higherLevel": "",
+  "source": {
+    "book": "SRD 5.1"
+  },
+  "provenance": {
+    "provider": "Open5e",
+    "upstreamId": "srd_illusory-script",
+    "url": "https://github.com/open5e/open5e-api/blob/7d21c969d9290259a04ab678addc6c758f4ffa03/data/v2/wizards-of-the-coast/srd-2014/Spell.json",
+    "revision": "7d21c969d9290259a04ab678addc6c758f4ffa03",
+    "license": "CC-BY-4.0",
+    "corrections": []
+  },
+  "kind": "spell",
+  "availability": [
+    {
+      "class": "Bard",
+      "kind": "base"
+    },
+    {
+      "class": "Warlock",
+      "kind": "base"
+    },
+    {
+      "class": "Wizard",
+      "kind": "base"
+    }
+  ]
+}

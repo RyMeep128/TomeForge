@@ -1,0 +1,112 @@
+{
+  "kind": "creature",
+  "id": "ice-mephit-srd51-2014",
+  "name": "Ice Mephit",
+  "edition": "2014",
+  "source": {
+    "book": "SRD 5.1"
+  },
+  "provenance": {
+    "provider": "Open5e",
+    "upstreamId": "srd_ice-mephit",
+    "url": "https://github.com/open5e/open5e-api/tree/7d21c969d9290259a04ab678addc6c758f4ffa03/data/v2/wizards-of-the-coast/srd-2014",
+    "revision": "7d21c969d9290259a04ab678addc6c758f4ffa03",
+    "license": "CC-BY-4.0",
+    "corrections": []
+  },
+  "size": "Small",
+  "type": "Elemental (Mephits)",
+  "alignment": "neutral evil",
+  "cr": 0.5,
+  "armorClass": 11,
+  "armorDetail": "",
+  "hitPoints": 21,
+  "hitDice": "6d6",
+  "speed": {
+    "walk": 30,
+    "fly": 30
+  },
+  "hover": false,
+  "swarm": false,
+  "abilities": {
+    "strength": 7,
+    "dexterity": 13,
+    "constitution": 10,
+    "intelligence": 9,
+    "wisdom": 11,
+    "charisma": 12
+  },
+  "saves": {},
+  "skills": {
+    "Perception": 2,
+    "Stealth": 3
+  },
+  "defenses": [
+    {
+      "label": "Damage Vulnerabilities",
+      "text": "bludgeoning, fire"
+    },
+    {
+      "label": "Damage Immunities",
+      "text": "cold, poison"
+    },
+    {
+      "label": "Condition Immunities",
+      "text": "poisoned"
+    }
+  ],
+  "senses": "darkvision 60 ft., passive Perception 12",
+  "languages": "Aquan, Auran",
+  "description": "",
+  "legendaryDescription": "",
+  "traits": [
+    {
+      "name": "Death Burst",
+      "description": "When the mephit dies, it explodes in a burst of jagged ice. Each creature within 5 ft. of it must make a DC 10 Dexterity saving throw, taking 4 (1d8) slashing damage on a failed save, or half as much damage on a successful one."
+    },
+    {
+      "name": "False Appearance",
+      "description": "While the mephit remains motionless, it is indistinguishable from an ordinary shard of ice."
+    },
+    {
+      "name": "Innate Spellcasting (1/Day)",
+      "description": "The mephit can innately cast _fog cloud_, requiring no material components. Its innate spellcasting ability is Charisma."
+    }
+  ],
+  "actions": [
+    {
+      "name": "Claws",
+      "description": "Melee Weapon Attack: +3 to hit, reach 5 ft., one creature. Hit: 3 (1d4 + 1) slashing damage plus 2 (1d4) cold damage.",
+      "section": "ACTION",
+      "order": 0,
+      "attacks": [
+        {
+          "attack_type": "WEAPON",
+          "damage_bonus": null,
+          "damage_die_count": 1,
+          "damage_die_type": "D4",
+          "damage_type": "slashing",
+          "distance_unit": null,
+          "extra_damage_bonus": null,
+          "extra_damage_die_count": null,
+          "extra_damage_die_type": null,
+          "extra_damage_type": "cold",
+          "long_range": null,
+          "name": "Claws attack",
+          "parent": "srd_ice-mephit_claws",
+          "range": null,
+          "reach": 5,
+          "target_creature_only": true,
+          "to_hit_mod": 3
+        }
+      ]
+    },
+    {
+      "name": "Frost Breath",
+      "description": "The mephit exhales a 15-foot cone of cold air. Each creature in that area must succeed on a DC 10 Dexterity saving throw, taking 5 (2d4) cold damage on a failed save, or half as much damage on a successful one.",
+      "section": "ACTION",
+      "order": 1,
+      "attacks": []
+    }
+  ]
+}

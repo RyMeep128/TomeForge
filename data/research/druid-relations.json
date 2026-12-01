@@ -1,0 +1,758 @@
+{
+  "edition": "2014",
+  "scope": "Druid class relationships only; 2014-engine publications.",
+  "classCoverage": {
+    "Druid": {
+      "subclass": "reviewed",
+      "optional": "reviewed"
+    }
+  },
+  "sources": [
+    {
+      "book": "PHB-2014",
+      "pages": "68-69"
+    },
+    {
+      "book": "TCoE",
+      "pages": "35-40"
+    },
+    {
+      "url": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf",
+      "note": "Land circle tables; Underdark is PHB supplemental."
+    }
+  ],
+  "grants": [
+    {
+      "spell": "Hold Person",
+      "class": "Druid",
+      "kind": "subclass",
+      "grant": "Circle of the Land: Arctic"
+    },
+    {
+      "spell": "Spike Growth",
+      "class": "Druid",
+      "kind": "subclass",
+      "grant": "Circle of the Land: Arctic"
+    },
+    {
+      "spell": "Sleet Storm",
+      "class": "Druid",
+      "kind": "subclass",
+      "grant": "Circle of the Land: Arctic"
+    },
+    {
+      "spell": "Slow",
+      "class": "Druid",
+      "kind": "subclass",
+      "grant": "Circle of the Land: Arctic"
+    },
+    {
+      "spell": "Freedom of Movement",
+      "class": "Druid",
+      "kind": "subclass",
+      "grant": "Circle of the Land: Arctic"
+    },
+    {
+      "spell": "Ice Storm",
+      "class": "Druid",
+      "kind": "subclass",
+      "grant": "Circle of the Land: Arctic"
+    },
+    {
+      "spell": "Commune with Nature",
+      "class": "Druid",
+      "kind": "subclass",
+      "grant": "Circle of the Land: Arctic"
+    },
+    {
+      "spell": "Cone of Cold",
+      "class": "Druid",
+      "kind": "subclass",
+      "grant": "Circle of the Land: Arctic"
+    },
+    {
+      "spell": "Mirror Image",
+      "class": "Druid",
+      "kind": "subclass",
+      "grant": "Circle of the Land: Coast"
+    },
+    {
+      "spell": "Misty Step",
+      "class": "Druid",
+      "kind": "subclass",
+      "grant": "Circle of the Land: Coast"
+    },
+    {
+      "spell": "Water Breathing",
+      "class": "Druid",
+      "kind": "subclass",
+      "grant": "Circle of the Land: Coast"
+    },
+    {
+      "spell": "Water Walk",
+      "class": "Druid",
+      "kind": "subclass",
+      "grant": "Circle of the Land: Coast"
+    },
+    {
+      "spell": "Control Water",
+      "class": "Druid",
+      "kind": "subclass",
+      "grant": "Circle of the Land: Coast"
+    },
+    {
+      "spell": "Freedom of Movement",
+      "class": "Druid",
+      "kind": "subclass",
+      "grant": "Circle of the Land: Coast"
+    },
+    {
+      "spell": "Conjure Elemental",
+      "class": "Druid",
+      "kind": "subclass",
+      "grant": "Circle of the Land: Coast"
+    },
+    {
+      "spell": "Scrying",
+      "class": "Druid",
+      "kind": "subclass",
+      "grant": "Circle of the Land: Coast"
+    },
+    {
+      "spell": "Blur",
+      "class": "Druid",
+      "kind": "subclass",
+      "grant": "Circle of the Land: Desert"
+    },
+    {
+      "spell": "Silence",
+      "class": "Druid",
+      "kind": "subclass",
+      "grant": "Circle of the Land: Desert"
+    },
+    {
+      "spell": "Create Food and Water",
+      "class": "Druid",
+      "kind": "subclass",
+      "grant": "Circle of the Land: Desert"
+    },
+    {
+      "spell": "Protection from Energy",
+      "class": "Druid",
+      "kind": "subclass",
+      "grant": "Circle of the Land: Desert"
+    },
+    {
+      "spell": "Blight",
+      "class": "Druid",
+      "kind": "subclass",
+      "grant": "Circle of the Land: Desert"
+    },
+    {
+      "spell": "Hallucinatory Terrain",
+      "class": "Druid",
+      "kind": "subclass",
+      "grant": "Circle of the Land: Desert"
+    },
+    {
+      "spell": "Insect Plague",
+      "class": "Druid",
+      "kind": "subclass",
+      "grant": "Circle of the Land: Desert"
+    },
+    {
+      "spell": "Wall of Stone",
+      "class": "Druid",
+      "kind": "subclass",
+      "grant": "Circle of the Land: Desert"
+    },
+    {
+      "spell": "Barkskin",
+      "class": "Druid",
+      "kind": "subclass",
+      "grant": "Circle of the Land: Forest"
+    },
+    {
+      "spell": "Spider Climb",
+      "class": "Druid",
+      "kind": "subclass",
+      "grant": "Circle of the Land: Forest"
+    },
+    {
+      "spell": "Call Lightning",
+      "class": "Druid",
+      "kind": "subclass",
+      "grant": "Circle of the Land: Forest"
+    },
+    {
+      "spell": "Plant Growth",
+      "class": "Druid",
+      "kind": "subclass",
+      "grant": "Circle of the Land: Forest"
+    },
+    {
+      "spell": "Divination",
+      "class": "Druid",
+      "kind": "subclass",
+      "grant": "Circle of the Land: Forest"
+    },
+    {
+      "spell": "Freedom of Movement",
+      "class": "Druid",
+      "kind": "subclass",
+      "grant": "Circle of the Land: Forest"
+    },
+    {
+      "spell": "Commune with Nature",
+      "class": "Druid",
+      "kind": "subclass",
+      "grant": "Circle of the Land: Forest"
+    },
+    {
+      "spell": "Tree Stride",
+      "class": "Druid",
+      "kind": "subclass",
+      "grant": "Circle of the Land: Forest"
+    },
+    {
+      "spell": "Invisibility",
+      "class": "Druid",
+      "kind": "subclass",
+      "grant": "Circle of the Land: Grassland"
+    },
+    {
+      "spell": "Pass without Trace",
+      "class": "Druid",
+      "kind": "subclass",
+      "grant": "Circle of the Land: Grassland"
+    },
+    {
+      "spell": "Daylight",
+      "class": "Druid",
+      "kind": "subclass",
+      "grant": "Circle of the Land: Grassland"
+    },
+    {
+      "spell": "Haste",
+      "class": "Druid",
+      "kind": "subclass",
+      "grant": "Circle of the Land: Grassland"
+    },
+    {
+      "spell": "Divination",
+      "class": "Druid",
+      "kind": "subclass",
+      "grant": "Circle of the Land: Grassland"
+    },
+    {
+      "spell": "Freedom of Movement",
+      "class": "Druid",
+      "kind": "subclass",
+      "grant": "Circle of the Land: Grassland"
+    },
+    {
+      "spell": "Dream",
+      "class": "Druid",
+      "kind": "subclass",
+      "grant": "Circle of the Land: Grassland"
+    },
+    {
+      "spell": "Insect Plague",
+      "class": "Druid",
+      "kind": "subclass",
+      "grant": "Circle of the Land: Grassland"
+    },
+    {
+      "spell": "Spider Climb",
+      "class": "Druid",
+      "kind": "subclass",
+      "grant": "Circle of the Land: Mountain"
+    },
+    {
+      "spell": "Spike Growth",
+      "class": "Druid",
+      "kind": "subclass",
+      "grant": "Circle of the Land: Mountain"
+    },
+    {
+      "spell": "Lightning Bolt",
+      "class": "Druid",
+      "kind": "subclass",
+      "grant": "Circle of the Land: Mountain"
+    },
+    {
+      "spell": "Meld into Stone",
+      "class": "Druid",
+      "kind": "subclass",
+      "grant": "Circle of the Land: Mountain"
+    },
+    {
+      "spell": "Stone Shape",
+      "class": "Druid",
+      "kind": "subclass",
+      "grant": "Circle of the Land: Mountain"
+    },
+    {
+      "spell": "Stoneskin",
+      "class": "Druid",
+      "kind": "subclass",
+      "grant": "Circle of the Land: Mountain"
+    },
+    {
+      "spell": "Passwall",
+      "class": "Druid",
+      "kind": "subclass",
+      "grant": "Circle of the Land: Mountain"
+    },
+    {
+      "spell": "Wall of Stone",
+      "class": "Druid",
+      "kind": "subclass",
+      "grant": "Circle of the Land: Mountain"
+    },
+    {
+      "spell": "Darkness",
+      "class": "Druid",
+      "kind": "subclass",
+      "grant": "Circle of the Land: Swamp"
+    },
+    {
+      "spell": "Acid Arrow",
+      "class": "Druid",
+      "kind": "subclass",
+      "grant": "Circle of the Land: Swamp"
+    },
+    {
+      "spell": "Water Walk",
+      "class": "Druid",
+      "kind": "subclass",
+      "grant": "Circle of the Land: Swamp"
+    },
+    {
+      "spell": "Stinking Cloud",
+      "class": "Druid",
+      "kind": "subclass",
+      "grant": "Circle of the Land: Swamp"
+    },
+    {
+      "spell": "Freedom of Movement",
+      "class": "Druid",
+      "kind": "subclass",
+      "grant": "Circle of the Land: Swamp"
+    },
+    {
+      "spell": "Locate Creature",
+      "class": "Druid",
+      "kind": "subclass",
+      "grant": "Circle of the Land: Swamp"
+    },
+    {
+      "spell": "Insect Plague",
+      "class": "Druid",
+      "kind": "subclass",
+      "grant": "Circle of the Land: Swamp"
+    },
+    {
+      "spell": "Scrying",
+      "class": "Druid",
+      "kind": "subclass",
+      "grant": "Circle of the Land: Swamp"
+    },
+    {
+      "spell": "Spider Climb",
+      "class": "Druid",
+      "kind": "subclass",
+      "grant": "Circle of the Land: Underdark"
+    },
+    {
+      "spell": "Web",
+      "class": "Druid",
+      "kind": "subclass",
+      "grant": "Circle of the Land: Underdark"
+    },
+    {
+      "spell": "Gaseous Form",
+      "class": "Druid",
+      "kind": "subclass",
+      "grant": "Circle of the Land: Underdark"
+    },
+    {
+      "spell": "Stinking Cloud",
+      "class": "Druid",
+      "kind": "subclass",
+      "grant": "Circle of the Land: Underdark"
+    },
+    {
+      "spell": "Greater Invisibility",
+      "class": "Druid",
+      "kind": "subclass",
+      "grant": "Circle of the Land: Underdark"
+    },
+    {
+      "spell": "Stone Shape",
+      "class": "Druid",
+      "kind": "subclass",
+      "grant": "Circle of the Land: Underdark"
+    },
+    {
+      "spell": "Cloudkill",
+      "class": "Druid",
+      "kind": "subclass",
+      "grant": "Circle of the Land: Underdark"
+    },
+    {
+      "spell": "Insect Plague",
+      "class": "Druid",
+      "kind": "subclass",
+      "grant": "Circle of the Land: Underdark"
+    },
+    {
+      "spell": "Chill Touch",
+      "class": "Druid",
+      "kind": "subclass",
+      "grant": "Circle of Spores"
+    },
+    {
+      "spell": "Blindness/Deafness",
+      "class": "Druid",
+      "kind": "subclass",
+      "grant": "Circle of Spores"
+    },
+    {
+      "spell": "Gentle Repose",
+      "class": "Druid",
+      "kind": "subclass",
+      "grant": "Circle of Spores"
+    },
+    {
+      "spell": "Animate Dead",
+      "class": "Druid",
+      "kind": "subclass",
+      "grant": "Circle of Spores"
+    },
+    {
+      "spell": "Gaseous Form",
+      "class": "Druid",
+      "kind": "subclass",
+      "grant": "Circle of Spores"
+    },
+    {
+      "spell": "Blight",
+      "class": "Druid",
+      "kind": "subclass",
+      "grant": "Circle of Spores"
+    },
+    {
+      "spell": "Confusion",
+      "class": "Druid",
+      "kind": "subclass",
+      "grant": "Circle of Spores"
+    },
+    {
+      "spell": "Cloudkill",
+      "class": "Druid",
+      "kind": "subclass",
+      "grant": "Circle of Spores"
+    },
+    {
+      "spell": "Contagion",
+      "class": "Druid",
+      "kind": "subclass",
+      "grant": "Circle of Spores"
+    },
+    {
+      "spell": "Guidance",
+      "class": "Druid",
+      "kind": "subclass",
+      "grant": "Circle of Stars"
+    },
+    {
+      "spell": "Guiding Bolt",
+      "class": "Druid",
+      "kind": "subclass",
+      "grant": "Circle of Stars"
+    },
+    {
+      "spell": "Burning Hands",
+      "class": "Druid",
+      "kind": "subclass",
+      "grant": "Circle of Wildfire"
+    },
+    {
+      "spell": "Cure Wounds",
+      "class": "Druid",
+      "kind": "subclass",
+      "grant": "Circle of Wildfire"
+    },
+    {
+      "spell": "Flaming Sphere",
+      "class": "Druid",
+      "kind": "subclass",
+      "grant": "Circle of Wildfire"
+    },
+    {
+      "spell": "Scorching Ray",
+      "class": "Druid",
+      "kind": "subclass",
+      "grant": "Circle of Wildfire"
+    },
+    {
+      "spell": "Plant Growth",
+      "class": "Druid",
+      "kind": "subclass",
+      "grant": "Circle of Wildfire"
+    },
+    {
+      "spell": "Revivify",
+      "class": "Druid",
+      "kind": "subclass",
+      "grant": "Circle of Wildfire"
+    },
+    {
+      "spell": "Aura of Life",
+      "class": "Druid",
+      "kind": "subclass",
+      "grant": "Circle of Wildfire"
+    },
+    {
+      "spell": "Fire Shield",
+      "class": "Druid",
+      "kind": "subclass",
+      "grant": "Circle of Wildfire"
+    },
+    {
+      "spell": "Flame Strike",
+      "class": "Druid",
+      "kind": "subclass",
+      "grant": "Circle of Wildfire"
+    },
+    {
+      "spell": "Mass Cure Wounds",
+      "class": "Druid",
+      "kind": "subclass",
+      "grant": "Circle of Wildfire"
+    },
+    {
+      "spell": "Protection from Evil and Good",
+      "class": "Druid",
+      "kind": "optional",
+      "grant": "Tasha's Additional Druid Spells"
+    },
+    {
+      "spell": "Augury",
+      "class": "Druid",
+      "kind": "optional",
+      "grant": "Tasha's Additional Druid Spells"
+    },
+    {
+      "spell": "Continual Flame",
+      "class": "Druid",
+      "kind": "optional",
+      "grant": "Tasha's Additional Druid Spells"
+    },
+    {
+      "spell": "Enlarge/Reduce",
+      "class": "Druid",
+      "kind": "optional",
+      "grant": "Tasha's Additional Druid Spells"
+    },
+    {
+      "spell": "Aura of Vitality",
+      "class": "Druid",
+      "kind": "optional",
+      "grant": "Tasha's Additional Druid Spells"
+    },
+    {
+      "spell": "Elemental Weapon",
+      "class": "Druid",
+      "kind": "optional",
+      "grant": "Tasha's Additional Druid Spells"
+    },
+    {
+      "spell": "Revivify",
+      "class": "Druid",
+      "kind": "optional",
+      "grant": "Tasha's Additional Druid Spells"
+    },
+    {
+      "spell": "Divination",
+      "class": "Druid",
+      "kind": "optional",
+      "grant": "Tasha's Additional Druid Spells"
+    },
+    {
+      "spell": "Fire Shield",
+      "class": "Druid",
+      "kind": "optional",
+      "grant": "Tasha's Additional Druid Spells"
+    },
+    {
+      "spell": "Cone of Cold",
+      "class": "Druid",
+      "kind": "optional",
+      "grant": "Tasha's Additional Druid Spells"
+    },
+    {
+      "spell": "Flesh to Stone",
+      "class": "Druid",
+      "kind": "optional",
+      "grant": "Tasha's Additional Druid Spells"
+    },
+    {
+      "spell": "Symbol",
+      "class": "Druid",
+      "kind": "optional",
+      "grant": "Tasha's Additional Druid Spells"
+    },
+    {
+      "spell": "Incendiary Cloud",
+      "class": "Druid",
+      "kind": "optional",
+      "grant": "Tasha's Additional Druid Spells"
+    },
+    {
+      "spell": "Summon Beast",
+      "class": "Druid",
+      "kind": "optional",
+      "grant": "Tasha's Additional Druid Spells"
+    },
+    {
+      "spell": "Summon Elemental",
+      "class": "Druid",
+      "kind": "optional",
+      "grant": "Tasha's Additional Druid Spells"
+    },
+    {
+      "spell": "Summon Fey",
+      "class": "Druid",
+      "kind": "optional",
+      "grant": "Tasha's Additional Druid Spells"
+    }
+  ],
+  "summoning": [
+    {
+      "id": "conjure-animals",
+      "name": "Conjure Animals",
+      "class": "Druid",
+      "types": [
+        "Beast"
+      ],
+      "maxCR": 2,
+      "source": {
+        "book": "PHB-2014",
+        "page": 225
+      }
+    },
+    {
+      "id": "conjure-minor-elementals",
+      "name": "Conjure Minor Elementals",
+      "class": "Druid",
+      "types": [
+        "Elemental"
+      ],
+      "maxCR": 2,
+      "source": {
+        "book": "PHB-2014",
+        "page": 226
+      }
+    },
+    {
+      "id": "conjure-woodland-beings",
+      "name": "Conjure Woodland Beings",
+      "class": "Druid",
+      "types": [
+        "Fey"
+      ],
+      "maxCR": 2,
+      "source": {
+        "book": "PHB-2014",
+        "page": 226
+      }
+    },
+    {
+      "id": "conjure-elemental",
+      "name": "Conjure Elemental",
+      "class": "Druid",
+      "types": [
+        "Elemental"
+      ],
+      "maxCR": 9,
+      "source": {
+        "book": "PHB-2014",
+        "page": 225
+      },
+      "note": "Includes upcasting through a ninth-level slot; base limit is CR 5."
+    },
+    {
+      "id": "conjure-fey",
+      "name": "Conjure Fey",
+      "class": "Druid",
+      "types": [
+        "Fey",
+        "Beast"
+      ],
+      "maxCR": 9,
+      "source": {
+        "book": "PHB-2014",
+        "page": 226
+      },
+      "note": "Includes upcasting; base limit is CR 6."
+    },
+    {
+      "id": "giant-insect",
+      "name": "Giant Insect",
+      "class": "Druid",
+      "ids": [
+        "giant-centipede",
+        "giant-spider",
+        "giant-wasp",
+        "giant-scorpion"
+      ],
+      "source": {
+        "book": "PHB-2014",
+        "page": 245
+      }
+    },
+    {
+      "id": "find-familiar",
+      "name": "Wild Companion / Find Familiar",
+      "class": "Druid",
+      "ids": [
+        "bat",
+        "cat",
+        "crab",
+        "frog",
+        "hawk",
+        "lizard",
+        "octopus",
+        "owl",
+        "poisonous-snake",
+        "quipper",
+        "rat",
+        "raven",
+        "sea-horse",
+        "spider",
+        "weasel"
+      ],
+      "source": {
+        "book": "PHB-2014",
+        "page": 240
+      },
+      "note": "Optional Wild Companion; forms have familiar rules and do not attack."
+    },
+    {
+      "id": "animate-dead",
+      "name": "Circle of Spores / Animate Dead",
+      "class": "Druid",
+      "ids": [
+        "skeleton",
+        "zombie"
+      ],
+      "source": {
+        "book": "PHB-2014",
+        "page": 212
+      }
+    }
+  ],
+  "summoningResearch": "SRD creature candidates for the listed 2014 spells. DM adjudication and spell-specific conditions still apply; all-publication coverage is incomplete."
+}

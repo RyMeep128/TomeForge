@@ -1,0 +1,62 @@
+import { createHash } from 'node:crypto';
+import { readFile, readdir } from 'node:fs/promises';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+import { validateSpell, validateContent, isSpell, type Spell, type Content } from './model.js';
+
+export const ROOT = fileURLToPath(new URL('../', import.meta.url));
+export const sha256 = (data: string | Uint8Array): string => createHash('sha256').update(data).digest('hex');
+export const readText = (file: string): Promise<string> => readFile(file, 'utf8');
+export const readJson = async <T>(file: string): Promise<T> => JSON.parse(await readText(file)) as T;
+
+export async function verifySources(root = ROOT): Promise<Record<string, string>> {
+  const lock = await readJson<{ files: Record<string, string> }>(path.join(root, 'data/sources.lock.json'));
+  for (const [file, expected] of Object.entries(lock.files)) {
+    if (sha256(await readFile(path.join(root, file))) !== expected) {
+      throw new Error(`${file}: source checksum mismatch; restore the pinned source or explicitly reacquire it`);
+    }
+  }
+  return lock.files;
+}
+
+export async function jsonFiles(dir: string): Promise<string[]> {
+  const result: string[] = [];
+  for (const item of await readdir(dir, { withFileTypes: true })) {
+    const file = path.join(dir, item.name);
+    if (item.isDirectory()) result.push(...await jsonFiles(file));
+    else if (item.isFile() && item.name.endsWith('.json')) result.push(file);
+  }
+  return result.sort();
+}
+
+export function indexSpells(records: { spell: unknown; file: string }[]): Map<string, Spell> {
+  const result = new Map<string, Spell>();
+  const origins = new Map<string, string>();
+  for (const { spell: value, file } of records) {
+    const spell = validateSpell(value, file);
+    if (result.has(spell.id)) throw new Error(`${file}: duplicate id ${spell.id}; also defined in ${origins.get(spell.id)}`);
+    result.set(spell.id, spell);
+    origins.set(spell.id, file);
+  }
+  return result;
+}
+
+export async function loadContent(root = ROOT, extraRoots: string[] = []): Promise<Map<string, Content>> {
+  const records = new Map<string, Content>();
+  const origins = new Map<string, string>();
+  for (const dir of [path.join(root, 'library/imported'), path.join(root, 'library/custom'), ...extraRoots]) {
+    let files: string[];
+    try { files = await jsonFiles(dir); } catch (e) { if ((e as NodeJS.ErrnoException).code === 'ENOENT') continue; throw e; }
+    for (const file of files) {
+      const record = validateContent(await readJson(file), file);
+      if (records.has(record.id)) throw new Error(`${file}: duplicate id ${record.id}; also defined in ${origins.get(record.id)}`);
+      records.set(record.id, record); origins.set(record.id, file);
+    }
+  }
+  return records;
+}
+
+/** Compatibility adapter for the original spell-only API. */
+export async function loadLibrary(root = ROOT): Promise<Map<string, Spell>> {
+  return new Map([...await loadContent(root)].filter((entry): entry is [string, Spell] => isSpell(entry[1])));
+}

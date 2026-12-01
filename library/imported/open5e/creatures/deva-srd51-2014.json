@@ -1,0 +1,125 @@
+{
+  "kind": "creature",
+  "id": "deva-srd51-2014",
+  "name": "Deva",
+  "edition": "2014",
+  "source": {
+    "book": "SRD 5.1"
+  },
+  "provenance": {
+    "provider": "Open5e",
+    "upstreamId": "srd_deva",
+    "url": "https://github.com/open5e/open5e-api/tree/7d21c969d9290259a04ab678addc6c758f4ffa03/data/v2/wizards-of-the-coast/srd-2014",
+    "revision": "7d21c969d9290259a04ab678addc6c758f4ffa03",
+    "license": "CC-BY-4.0",
+    "corrections": []
+  },
+  "size": "Medium",
+  "type": "Celestial (Angels)",
+  "alignment": "lawful good",
+  "cr": 10,
+  "armorClass": 17,
+  "armorDetail": "natural armor",
+  "hitPoints": 136,
+  "hitDice": "16d8+64",
+  "speed": {
+    "walk": 30,
+    "fly": 90
+  },
+  "hover": false,
+  "swarm": false,
+  "abilities": {
+    "strength": 18,
+    "dexterity": 18,
+    "constitution": 18,
+    "intelligence": 17,
+    "wisdom": 20,
+    "charisma": 20
+  },
+  "saves": {
+    "Wisdom": 9,
+    "Charisma": 9
+  },
+  "skills": {
+    "Insight": 9,
+    "Perception": 9
+  },
+  "defenses": [
+    {
+      "label": "Damage Resistances",
+      "text": "radiant; bludgeoning, piercing, and slashing from nonmagical attacks"
+    },
+    {
+      "label": "Condition Immunities",
+      "text": "charmed, exhaustion, frightened"
+    }
+  ],
+  "senses": "darkvision 120 ft., passive Perception 19",
+  "languages": "all, telepathy 120 ft.",
+  "description": "",
+  "legendaryDescription": "",
+  "traits": [
+    {
+      "name": "Angelic Weapons",
+      "description": "The deva's weapon attacks are magical. When the deva hits with any weapon, the weapon deals an extra 4d8 radiant damage (included in the attack)."
+    },
+    {
+      "name": "Innate Spellcasting",
+      "description": "The deva's spellcasting ability is Charisma (spell save DC 17). The deva can innately cast the following spells, requiring only verbal components:\nAt will: detect evil and good\n1/day each: commune, raise dead"
+    },
+    {
+      "name": "Magic Resistance",
+      "description": "The deva has advantage on saving throws against spells and other magical effects."
+    }
+  ],
+  "actions": [
+    {
+      "name": "Multiattack",
+      "description": "The deva makes two melee attacks.",
+      "section": "ACTION",
+      "order": 0,
+      "attacks": []
+    },
+    {
+      "name": "Mace",
+      "description": "Melee Weapon Attack: +8 to hit, reach 5 ft., one target. Hit: 7 (1d6 + 4) bludgeoning damage plus 18 (4d8) radiant damage.",
+      "section": "ACTION",
+      "order": 1,
+      "attacks": [
+        {
+          "attack_type": "WEAPON",
+          "damage_bonus": null,
+          "damage_die_count": 1,
+          "damage_die_type": "D6",
+          "damage_type": "bludgeoning",
+          "distance_unit": null,
+          "extra_damage_bonus": null,
+          "extra_damage_die_count": null,
+          "extra_damage_die_type": null,
+          "extra_damage_type": "radiant",
+          "long_range": null,
+          "name": "Mace attack",
+          "parent": "srd_deva_mace",
+          "range": null,
+          "reach": 5,
+          "target_creature_only": false,
+          "to_hit_mod": 8
+        }
+      ]
+    },
+    {
+      "name": "Healing Touch",
+      "description": "The deva touches another creature. The target magically regains 20 (4d8 + 2) hit points and is freed from any curse, disease, poison, blindness, or deafness.",
+      "section": "ACTION",
+      "order": 2,
+      "attacks": []
+    },
+    {
+      "name": "Change Shape",
+      "description": "The deva magically polymorphs into a humanoid or beast that has a challenge rating equal to or less than its own, or back into its true form. It reverts to its true form if it dies. Any equipment it is wearing or carrying is absorbed or borne by the new form (the deva's choice).\nIn a new form, the deva retains its game statistics and ability to speak, but its AC, movement modes, Strength, Dexterity, and special senses are replaced by those of the new form, and it gains any statistics and capabilities (except class features, legendary actions, and lair actions) that the new form has but that it lacks.",
+      "section": "ACTION",
+      "order": 3,
+      "attacks": []
+    }
+  ]
+}
