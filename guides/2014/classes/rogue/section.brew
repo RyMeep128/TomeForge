@@ -1,0 +1,24 @@
+<SectionBreak />
+<div class="eyebrow">Part IV • Playing a Rogue</div>
+
+<Include file="introduction.md" />
+\page
+<Include file="character-creation.md" />
+\page
+<Include file="skills.md" />
+\page
+<Include file="sneak-attack.md" />
+\page
+<Include file="cunning-action.md" />
+\page
+<Include file="defenses.md" />
+\page
+<Include file="subclasses.md" />
+\page
+<Include file="spellcasting.md" />
+\page
+<Include file="spell-selection.md" />
+\page
+<Include file="leveling.md" />
+\page
+<Include file="first-session.md" />

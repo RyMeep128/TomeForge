@@ -1,0 +1,25 @@
+/* Small, composable Homebrewery blocks; never wrap an entire topic. */
+.page:has(.guide-lead) h2 { font-size: 18pt; line-height: 1.08; margin: .10in 0 .08in; }
+.page:has(.guide-lead) p { line-height: 1.25; margin: 0 0 .08in; }
+.page:has(.guide-lead) h3 { font-size: 15pt; line-height: 1.1; margin: .10in 0 .05in; border-bottom: 1px solid #b3a77b; color: #34452f; }
+.page:has(.guide-lead) p + p { text-indent: 0; }
+.page .guide-lead { font-style: italic; color: #625640; margin: .05in 0 .16in; }
+.page .guide-example, .page .guide-note {
+  display: flow-root; margin: .12in 0; padding: .10in .12in;
+  background: #e4e8cf; border-top: 2px solid #6b7950;
+  border-bottom: 1px solid #a8ae87; box-shadow: 0 2px 3px #55442a22;
+}
+.page .guide-note { background: #eee1c3; border-color: #a68b58; }
+.page .guide-example p, .page .guide-note p { margin: 0 0 .06in; text-indent: 0; }
+.page .guide-example p:last-child, .page .guide-note p:last-child { margin-bottom: 0; }
+.page .guide-source { font-family: 'ScalySansRemake'; font-size: 8pt; line-height: 1.3; color: #625640; margin: .14in 0 .06in; border-top: 1px solid #b3a77b; padding-top: .06in; }
+.page .guide-diagram { margin: .10in 0 .14in; }
+.page .guide-diagram svg { display: block; width: 100%; height: auto; }
+.page .guide-diagram figcaption { font: italic 9pt 'BookInsanityRemake'; margin-top: .05in; }
+.page .content-reference { color: #34452f; text-decoration: underline; text-decoration-thickness: .5px; }
+.page .guide-table { margin: .08in 0 .12in; }
+.page .guide-table table { width: 100%; font-size: 9pt; line-height: 1.25; }
+.page .guide-table th { color: #fff9e9; background: #46563b; }
+.page .guide-table tbody tr:nth-child(odd) { background: #dce3c5; }
+.page .guide-table tbody tr:nth-child(even) { background: #edf0df; }
+.page .guide-table td, .page .guide-table th { padding: .045in .055in; }

@@ -1,4 +1,5 @@
 {
-  "title": "The Druid Reference — 2014 SRD",
-  "inventory": "manifests/druid.json"
+  "title": "The Druid Reference \u2014 2014 SRD",
+  "inventory": "manifests/druid.json",
+  "tocDepth": 1
 }

@@ -1,8 +1,7 @@
-The creatures in this appendix are candidates for the recorded 2014 conjuration
-and transformation spells. Read the spell before choosing a creature: CR limits,
-creature type, quantities, available forms, DM choices, and other conditions are
-spell-specific. This is not a claim that every creature listed is available from
-every summoning spell.
+Use **Understanding Summoning** in the introduction for spell-specific command,
+initiative, concentration, and selection rules. These creatures are candidates
+for the recorded conjuration and transformation relationships. Read the exact
+spell and check the DM's selection before using an entry.
 
 Conjure Elemental and Conjure Fey candidates include upcasting through ninth-level
 slots. The familiar list uses the standard Find Familiar forms; Wild Companion

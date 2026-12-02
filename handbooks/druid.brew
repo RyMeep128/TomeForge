@@ -1,11 +1,17 @@
 <Include file="../guides/druid/cover.md" />
 \page
+<SectionBreak />
 <TableOfContents />
 
+<Include file="../guides/2014/introduction.brew" />
+
+<SectionBreak />
 # Druid Spells
 <Include file="sections/druid-spells.brew" />
 
 <Include file="sections/druid-creatures.brew" />
 
+<SectionBreak />
 <Index type="spells" />
+<SectionBreak />
 <Index type="creatures" />

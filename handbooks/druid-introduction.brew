@@ -1,0 +1,40 @@
+{{eyebrow
+TOMEFORGE / A BEGINNER COMPANION
+}}
+
+# Your First Druid Adventure
+
+{{deck
+Learn the 2014 game one useful choice at a time.
+}}
+
+<Include file="../guides/shared/diagrams/cover.md" />
+
+## Begin with a conversation
+
+You do not need to read every page before playing. This companion teaches the basics, helps you build a first-level Druid, and keeps the rules you will revisit close at hand. Bring curiosity, a character idea, and a willingness to ask questions.
+
+## Your first route through the book
+
+1. **Welcome to Dungeons & Dragons** explains what happens at the table.
+2. **Creating Your Character** and **Creating Your Druid** turn your idea into a sheet.
+3. **Druid Spellcasting** gives a complete first-level preparation example.
+4. **What Can I Do on My Turn?** and **My First Session** help you begin play.
+
+## Return when you need them
+
+Consult the conditions, damage, resting, and concentration pages when a situation calls for them. Learn Wild Shape before reaching level 2. Read the circle comparisons when choosing a subclass, and use the level-up checklist as your character grows.
+
+## Find the full details
+
+The contents leads to each instructional topic. Inline spell and creature references give the final page of the complete shared entry. The selected references at the end support the examples; the full Druid Handbook contains a broader reference collection.
+
+## Which rules?
+
+This book uses the **2014 rules**, with applicable official errata. Recommendations are advice. Optional features need the DM's approval. Supplemental circles are explained here, while their complete feature text remains in the official books or supplied sourcebook edition. This guide adds no house rules.
+
+\page
+<SectionBreak />
+<TableOfContents />
+<Include file="../guides/2014/introduction.brew" />
+<Include file="sections/introduction-references.brew" />

@@ -2133,7 +2133,14 @@
         "page": 139
       },
       "category": "wild-shape",
-      "status": "guide-listed"
+      "status": "guide-listed",
+      "acceptedReprints": [
+        {
+          "book": "MotM",
+          "page": 95,
+          "note": "Selected updated 2022 reprint for the 2014 rules engine, transcribed from the supplied local PDF. Original VGM version remains distinct; confirm publication choice with the DM."
+        }
+      ]
     },
     {
       "kind": "creature",
@@ -2143,7 +2150,14 @@
         "page": 139
       },
       "category": "wild-shape",
-      "status": "guide-listed"
+      "status": "guide-listed",
+      "acceptedReprints": [
+        {
+          "book": "MotM",
+          "page": 95,
+          "note": "Selected updated 2022 reprint for the 2014 rules engine, transcribed from the supplied local PDF. Original VGM version remains distinct; confirm publication choice with the DM."
+        }
+      ]
     },
     {
       "kind": "creature",
@@ -2153,7 +2167,14 @@
         "page": 139
       },
       "category": "wild-shape",
-      "status": "guide-listed"
+      "status": "guide-listed",
+      "acceptedReprints": [
+        {
+          "book": "MotM",
+          "page": 95,
+          "note": "Selected updated 2022 reprint for the 2014 rules engine, transcribed from the supplied local PDF. Original VGM version remains distinct; confirm publication choice with the DM."
+        }
+      ]
     },
     {
       "kind": "creature",
@@ -2163,7 +2184,14 @@
         "page": 140
       },
       "category": "wild-shape",
-      "status": "guide-listed"
+      "status": "guide-listed",
+      "acceptedReprints": [
+        {
+          "book": "MotM",
+          "page": 96,
+          "note": "Selected updated 2022 reprint for the 2014 rules engine, transcribed from the supplied local PDF. Original VGM version remains distinct; confirm publication choice with the DM."
+        }
+      ]
     },
     {
       "kind": "creature",
@@ -2173,7 +2201,14 @@
         "page": 140
       },
       "category": "wild-shape",
-      "status": "guide-listed"
+      "status": "guide-listed",
+      "acceptedReprints": [
+        {
+          "book": "MotM",
+          "page": 96,
+          "note": "Selected updated 2022 reprint for the 2014 rules engine, transcribed from the supplied local PDF. Original VGM version remains distinct; confirm publication choice with the DM."
+        }
+      ]
     },
     {
       "kind": "creature",
@@ -2183,7 +2218,14 @@
         "page": 140
       },
       "category": "wild-shape",
-      "status": "guide-listed"
+      "status": "guide-listed",
+      "acceptedReprints": [
+        {
+          "book": "MotM",
+          "page": 96,
+          "note": "Selected updated 2022 reprint for the 2014 rules engine, transcribed from the supplied local PDF. Original VGM version remains distinct; confirm publication choice with the DM."
+        }
+      ]
     },
     {
       "kind": "creature",
@@ -2193,7 +2235,14 @@
         "page": 140
       },
       "category": "wild-shape",
-      "status": "guide-listed"
+      "status": "guide-listed",
+      "acceptedReprints": [
+        {
+          "book": "MotM",
+          "page": 96,
+          "note": "Selected updated 2022 reprint for the 2014 rules engine, transcribed from the supplied local PDF. Original VGM version remains distinct; confirm publication choice with the DM."
+        }
+      ]
     },
     {
       "kind": "creature",
@@ -2203,7 +2252,14 @@
         "page": 208
       },
       "category": "wild-shape",
-      "status": "guide-listed"
+      "status": "guide-listed",
+      "acceptedReprints": [
+        {
+          "book": "MotM",
+          "page": 97,
+          "note": "Selected updated 2022 reprint for the 2014 rules engine, transcribed from the supplied local PDF. Original VGM version remains distinct; confirm publication choice with the DM."
+        }
+      ]
     },
     {
       "kind": "spell",

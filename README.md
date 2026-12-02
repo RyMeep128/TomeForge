@@ -42,6 +42,12 @@ missing/unverified expectations or diagnostics. An incomplete coverage audit doe
 not prevent building available content. Invalid component references, missing
 requested PDF pages, and publishing errors do prevent publication.
 
+Check missing entries against D&D Beyond and Roll20 with
+`npm run research:sites -- druid-with-sourcebooks`. This online research command
+writes candidate links and access results under `output/research/`; it does not
+import descriptions or change coverage. See [site research](docs/content-site-research.md)
+for caching, trial runs, and result meanings.
+
 The original `npm run import:sample` and five-spell composition remain available.
 That sample now has one spell page plus one separate credits page.
 
@@ -63,7 +69,9 @@ npm run audit -- druid-with-sourcebooks
 
 This edition adds original class/subclass and selected supplemental spell pages
 from the first three books. Multiverse is registered but **not** automatically
-included: the guide's replacement map still requires creature-by-creature review.
+inserted as original pages. Eight reviewed Beast reprints from pp. 95–97 are
+available as private reusable components in this workspace and are automatically
+selected by the sourcebook handbook. Other reprints still need individual review.
 
 ```json
 {
@@ -94,6 +102,14 @@ Generated pages retain their binder margins.
 
 ## Compose with components
 
+The Druid editions begin with 34 reusable beginner topics covering the game,
+character creation, combat, magic, and the Druid. Core 2014 rules are the default;
+optional features and recommendations are labeled. Build the three design pilots
+with `npm run build -- handbooks/introduction-pilots.brew`, or the standalone
+beginner companion with `npm run build -- handbooks/druid-introduction.brew`.
+See [introduction authoring and QA](docs/introduction-authoring.md) for reusable
+section compositions, page patterns, inline references, and PDF inspection.
+
 ```markdown
 # A Druid Reference
 <TableOfContents />
@@ -108,6 +124,8 @@ Generated pages retain their binder margins.
 <Bestiary wildShapeLevel="6" circle="Moon" groupBy="CR" />
 <Creature id="brown-bear-srd51-2014" />
 
+Read <ContentRef id="brown-bear-srd51-2014" /> before transforming.
+
 # Original Class Pages
 <OfficialPDF source="PHB-2014" pages="64-69,208" />
 
@@ -118,6 +136,9 @@ Generated pages retain their binder margins.
 - **Includes:** nested `.md`/`.brew` files, relative to the including file. Cycles,
   missing files, and paths outside configured content roots are errors. Child
   references retain child file/line diagnostics.
+- **Inline references:** `ContentRef` prints the library name and final physical
+  page of a spell or creature composed elsewhere in the book, including forward
+  references. It does not insert a full entry. Unknown or absent targets fail.
 - **Spell filters:** `class`, `level`, `maxLevel`, `edition`, `source`, `ritual`,
   `concentration`, `includeSubclasses`, `includeOptional`, `groupBy="level"`, and
   `sortBy="name"`. Booleans are quoted `true` or `false`.
@@ -198,7 +219,8 @@ circle/optional grant entries checked against your PHB bring the manifest to
 are treated as unresolvable history.
 Availability, inclusion, and research completeness are distinct. All-publications
 Beast and Fey/Elemental coverage remains incomplete; the reference is not the
-complete beginner handbook or a claim of exhaustive 2014 content coverage.
+claim of exhaustive 2014 content coverage. The beginner introduction is separate
+from the remaining all-publications inventory research.
 
 See [architecture](docs/architecture.md), [Druid inventory notes](docs/druid-inventory.md),
 and [third-party notices](THIRD_PARTY_NOTICES.md). Tomeforge's own distribution

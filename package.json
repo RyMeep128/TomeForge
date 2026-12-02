@@ -14,7 +14,8 @@
     "typecheck": "tsc --noEmit",
     "setup:browser": "playwright install chromium",
     "import:srd": "tsx scripts/import-srd.ts",
-    "audit": "tsx compiler/cli.ts audit"
+    "audit": "tsx compiler/cli.ts audit",
+    "research:sites": "tsx scripts/check-content-sites.ts"
   },
   "dependencies": {
     "less": "4.9.1",

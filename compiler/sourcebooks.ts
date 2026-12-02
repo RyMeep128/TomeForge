@@ -82,7 +82,7 @@ export async function resolveOfficial(compilation: Compilation, registryFile: st
   }
   return { requests, documents };
 }
-export interface PhysicalPage { number: number; kind: 'generated' | 'official'; request?: number; index?: number; wide?: boolean }
+export interface PhysicalPage { number: number; kind: 'generated' | 'official' | 'blank'; request?: number; index?: number; wide?: boolean }
 export interface Bookmark { title: string; page: number; level: number }
 
 export async function assemblePdf(bytes: Uint8Array, pages: PhysicalPage[], requests: OfficialRequest[], documents: Map<string, PDFDocument>, bookmarks: Bookmark[], title = 'Tomeforge Reference'): Promise<Uint8Array> {

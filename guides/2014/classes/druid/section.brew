@@ -1,0 +1,34 @@
+<SectionBreak />
+<div class="eyebrow">Part IV • Playing a Druid</div>
+
+<Include file="introduction.md" />
+
+\page
+<Include file="character-creation.md" />
+
+\page
+<Include file="subclass-comparison.md" />
+
+\page
+<Include file="spellcasting.md" />
+
+\page
+<Include file="spell-selection.md" />
+
+\page
+<Include file="wild-shape.md" />
+
+\page
+<Include file="wild-shape-selection.md" />
+
+\page
+<Include file="summoning.md" />
+
+\page
+<Include file="combat.md" />
+
+\page
+<Include file="leveling.md" />
+
+\page
+<Include file="first-session.md" />

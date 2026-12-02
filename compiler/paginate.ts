@@ -7,6 +7,7 @@ export interface PageMap {
   entries: Record<string, { name: string; type: string; anchor: string; pages: number[] }>;
 }
 export interface PaginationInput {
+  tocDepth?: 1 | 2;
   previous?: PageMap;
   names: Record<string, string>;
   inventoryEntries: { name: string; type: string; page: number }[];
@@ -20,6 +21,16 @@ export function paginateInBrowser(input: PaginationInput): PageMap {
   const eps = 1.5;
   let current: HTMLElement | undefined, columnIndex = 0;
   let pending: HTMLElement[] = [];
+  let sectionPending = false;
+  function alignSection() {
+    if (!sectionPending) return;
+    sectionPending = false;
+    if (sheets.children.length % 2 === 1) {
+      const blank = document.createElement('article');
+      blank.className = 'page blank-page'; blank.dataset.kind = 'blank';
+      sheets.append(blank);
+    }
+  }
   let sectionSerial = 0;
   let tableSerial = 0;
   const headingNames = new Map<string, { title: string; level: number }>();
@@ -30,6 +41,7 @@ export function paginateInBrowser(input: PaginationInput): PageMap {
     return el;
   }
   function makePage(wide = false): HTMLElement {
+    alignSection();
     const el = document.createElement('article'); el.className = 'page';
     el.dataset.page = String(sheets.children.length + 1); el.dataset.kind = 'generated'; el.dataset.wide = String(wide);
     el.id = `p${el.dataset.page}`;
@@ -165,11 +177,12 @@ export function paginateInBrowser(input: PaginationInput): PageMap {
   function navigation(kind: string) {
     if (pending.length) { for (const h of pending) header(h); pending = []; }
     newPage();
+    alignSection();
     const start = sheets.children.length;
     const title = document.createElement('h1'); title.textContent = kind === 'toc' ? 'Contents' : kind === 'spells' ? 'Spell Index' : 'Creature Index';
     title.id = `navigation-${kind}`; headingNames.set(title.id, { title: title.textContent, level: 1 }); header(title);
     type Row = { title: string; anchor: string; pages: number[]; level?: number };
-    const rows: Row[] = kind === 'toc' ? (input.previous?.headings ?? []).filter(h => h.id !== 'navigation-toc').map(h => ({ title: h.title, anchor: h.id, pages: [h.page], level: h.level })) :
+    const rows: Row[] = kind === 'toc' ? (input.previous?.headings ?? []).filter(h => h.id !== 'navigation-toc' && h.level <= (input.tocDepth ?? 2)).map(h => ({ title: h.title, anchor: h.id, pages: [h.page], level: h.level })) :
       Object.values(input.previous?.entries ?? {}).filter(e => e.type === (kind === 'spells' ? 'spell' : 'creature')).map(e => ({ title: e.name, anchor: e.anchor, pages: e.pages }));
     if (kind !== 'toc') {
       for (const e of input.inventoryEntries.filter(e => e.type === (kind === 'spells' ? 'spell' : 'creature'))) {
@@ -187,6 +200,17 @@ export function paginateInBrowser(input: PaginationInput): PageMap {
       a.append(label, number); p.append(a); place(p);
     }
     if (!rows.length) { const p = document.createElement('p'); p.textContent = 'Preparing page references…'; place(p); }
+    // Balance a single-sheet contents page instead of leaving two or three
+    // orphaned entries in its second column. Keep measured flow as a fallback.
+    if (kind === 'toc' && sheets.children.length - start === 1 && current?.dataset.wide === 'false') {
+      const containers = cols().map(c => c.querySelector<HTMLElement>('.column-content')!);
+      const original = containers.map(c => Array.from(c.children));
+      const entries = original.flat();
+      const midpoint = Math.ceil(entries.length / 2);
+      containers[0]!.replaceChildren(...entries.slice(0, midpoint));
+      containers[1]!.replaceChildren(...entries.slice(midpoint));
+      if (!containers.every(c => fits(c))) containers.forEach((c, i) => c.replaceChildren(...original[i]!));
+    }
     if (current && !hasContent()) { current.remove(); current = undefined; }
     const count = sheets.children.length - start;
     reserved[kind] = Math.max(reserved[kind] ?? 1, count);
@@ -197,10 +221,20 @@ export function paginateInBrowser(input: PaginationInput): PageMap {
     const el = original.cloneNode(true) as HTMLElement;
     if (el.dataset.break) {
       // Trailing explicit breaks do not create empty sheets.
-      if (el.dataset.break === 'page') newPage(); else if (current) nextColumn();
+      if (el.dataset.break === 'section') {
+        if (pending.length) throw new Error('SectionBreak must precede the section heading');
+        newPage(); sectionPending = true;
+      } else if (el.dataset.break === 'page') newPage(); else if (current) nextColumn();
       continue;
     }
     if (el.dataset.navigation) { navigation(el.dataset.navigation); continue; }
+    if (el.hasAttribute('data-cover')) {
+      if (pending.length) throw new Error('A cover must not follow an unfinished heading');
+      newPage();
+      const sheet = makePage(true); sheet.classList.add('cover-page');
+      target().append(el);
+      newPage(); continue;
+    }
     if (el.dataset.official !== undefined) {
       const detached: HTMLElement[] = [...pending]; pending = [];
       // A heading directly before an inserted source packet labels that packet,
@@ -219,6 +253,7 @@ export function paginateInBrowser(input: PaginationInput): PageMap {
       }); continue;
     }
     if (el.dataset.credits) {
+      sectionPending = false;
       newPage(); makePage(true); const h = el.querySelector('h1')!; h.id = 'credits-title';
       headingNames.set(h.id, { title: 'Credits', level: 1 });
       place(el); newPage(); continue;
@@ -244,7 +279,7 @@ export function paginateInBrowser(input: PaginationInput): PageMap {
   for (const [index, sheet] of (Array.from(sheets.children) as HTMLElement[]).entries()) {
     const number = index + 1;
     sheet.dataset.page = String(number); sheet.id = `p${number}`;
-    const page: PhysicalPage = { number, kind: sheet.dataset.kind as 'generated' | 'official', wide: sheet.dataset.wide === 'true' };
+    const page: PhysicalPage = { number, kind: sheet.dataset.kind as PhysicalPage['kind'], wide: sheet.dataset.wide === 'true' };
     if (page.kind === 'official') { page.request = Number(sheet.dataset.request); page.index = Number(sheet.dataset.index); }
     result.pages.push(page); result.anchors[sheet.id] = number;
     for (const el of sheet.querySelectorAll<HTMLElement>('[id]')) {

@@ -55,10 +55,10 @@ export function renderCreature(c: Creature, template: string): string {
   });
 }
 const allowed: Record<string, string[]> = {
-  Spell: ['id'], Creature: ['id'], Include: ['file'],
+  Spell: ['id'], Creature: ['id'], Include: ['file'], ContentRef: ['id'],
   SpellList: ['class', 'level', 'maxLevel', 'edition', 'source', 'includeSubclasses', 'includeOptional', 'groupBy', 'sortBy', 'ritual', 'concentration'],
   Bestiary: ['type', 'minCR', 'maxCR', 'edition', 'source', 'allowSwim', 'allowFly', 'wildShapeLevel', 'circle', 'summonableBy', 'groupBy', 'sortBy'],
-  OfficialPDF: ['source', 'pages'], TableOfContents: [], Index: ['type'],
+  OfficialPDF: ['source', 'pages'], TableOfContents: [], SectionBreak: [], Index: ['type'],
 };
 export interface CompileOptions { creatureTemplate?: string; relations?: Relations }
 
@@ -66,6 +66,7 @@ export function expandTokens(tokens: SourceToken[], library: Map<string, Content
   const nodes: DocumentNode[] = [], references: Reference[] = [], warnings: string[] = [];
   const seenCreatures = new Map<string, string>();
   const counts = new Map<string, number>();
+  const inlineReferences: { id: string; token: SourceToken }[] = [];
   const relations = options.relations ?? JSON.parse(readFileSync(path.join(ROOT, 'data/research/druid-relations.json'), 'utf8')) as Relations;
   const creatureTemplate = options.creatureTemplate ?? readFileSync(path.join(ROOT, 'templates/creature.md'), 'utf8');
   function insert(record: Content, token: SourceToken) {
@@ -107,7 +108,14 @@ export function expandTokens(tokens: SourceToken[], library: Map<string, Content
       for (const attr of Object.keys(attrs)) if (!allowed[name]!.includes(attr)) throw new Error(`unexpected ${name} attribute ${attr}`);
       if (attrs.sortBy && attrs.sortBy !== 'name') throw new Error('sortBy supports name only');
       if (attrs.groupBy && !(name === 'SpellList' && attrs.groupBy === 'level' || name === 'Bestiary' && attrs.groupBy.toLowerCase() === 'cr')) throw new Error(`invalid ${name} groupBy ${attrs.groupBy}`);
-      if (name === 'Spell' || name === 'Creature') {
+      if (name === 'ContentRef') {
+        const record = library.get(attrs.id ?? '');
+        if (!record || (!isSpell(record) && !isCreature(record))) throw new Error(`unresolved ContentRef ${attrs.id ?? '(missing id)'}`);
+        if (record.edition !== '2014') throw new Error(`edition conflict for ${record.id}`);
+        inlineReferences.push({ id: record.id, token });
+        const anchor = `entry-${record.id}-1`;
+        nodes.push({ kind: 'markdown', markdown: `<a class="content-reference" href="#${anchor}">${htmlEscape(record.name)} (<span data-page-ref="${anchor}">page …</span>)</a>`, file: token.file, line: token.line });
+      } else if (name === 'Spell' || name === 'Creature') {
         if (!attrs.id || !/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(attrs.id)) throw new Error(`expected <${name} id="stable-id" />`);
         const record = library.get(attrs.id);
         if (!record) throw new Error(`unresolved ${name.toLowerCase()} ${attrs.id}`);
@@ -136,12 +144,16 @@ export function expandTokens(tokens: SourceToken[], library: Map<string, Content
       } else if (name === 'OfficialPDF') {
         if (!attrs.source || !attrs.pages) throw new Error('OfficialPDF requires source and pages');
         nodes.push({ kind: 'official', source: attrs.source, pages: attrs.pages, file: token.file, line: token.line });
-      } else if (name === 'TableOfContents') nodes.push({ kind: 'toc', file: token.file, line: token.line });
+      } else if (name === 'SectionBreak') nodes.push({ kind: 'sectionBreak', file: token.file, line: token.line });
+      else if (name === 'TableOfContents') nodes.push({ kind: 'toc', file: token.file, line: token.line });
       else if (name === 'Index') {
         if (!['spells', 'creatures'].includes(attrs.type ?? '')) throw new Error('Index type must be spells or creatures');
         nodes.push({ kind: 'index', type: attrs.type as 'spells' | 'creatures', file: token.file, line: token.line });
       }
     } catch (e) { throw new Error(`${token.file}:${token.line}: ${(e as Error).message}`); }
+  }
+  for (const { id, token } of inlineReferences) {
+    if (!references.some(r => r.id === id)) throw new Error(`${token.file}:${token.line}: ContentRef ${id} has no full entry in this book`);
   }
   const markdown = nodes.map(n => n.kind === 'markdown' ? n.markdown : n.kind === 'break' ? n.raw ?? `\n\\${n.break}\n` :
     `\n<!-- Tomeforge ${n.kind}${n.kind === 'official' ? ` ${n.source} ${n.pages}` : n.kind === 'index' ? ` ${n.type}` : ''}; resolved during publishing -->\n`).join('');

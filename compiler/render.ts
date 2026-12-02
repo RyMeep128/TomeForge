@@ -22,6 +22,7 @@ export async function renderHtml(compilation: Compilation, outDir: string, root 
     return `url("${path.relative(outDir, dest).split(path.sep).map(encodeURIComponent).join('/')}")`;
   });
   const overrides = await readText(path.join(root, 'templates/print.css'));
+  const guideStyles = await readText(path.join(root, 'guides/shared/styles/introduction.css'));
   const attribution = (await readText(path.join(root, 'templates/attribution.txt'))).trim();
   let buffer = '', sourceHtml = '', officialIndex = 0;
   function flush() {
@@ -34,6 +35,7 @@ export async function renderHtml(compilation: Compilation, outDir: string, root 
     if (node.kind === 'markdown') { buffer += node.markdown; continue; }
     flush();
     if (node.kind === 'break') sourceHtml += `<div data-break="${node.break}"></div>`;
+    else if (node.kind === 'sectionBreak') sourceHtml += '<div data-break="section"></div>';
     else if (node.kind === 'official') {
       const request = requests[officialIndex];
       if (!request) throw new Error(`unresolved official PDF insertion ${node.source}`);
@@ -41,12 +43,15 @@ export async function renderHtml(compilation: Compilation, outDir: string, root 
     } else sourceHtml += `<div data-navigation="${node.kind === 'toc' ? 'toc' : node.type}"></div>`;
   }
   flush();
+  // Rebase project artwork for standard and temporary output directories.
+  sourceHtml = sourceHtml.replace(/src="\/(assets\/[^"<>]+)"/g, (_match, asset: string) =>
+    `src="${path.relative(outDir, path.join(root, asset)).split(path.sep).map(encodeURIComponent).join('/')}"`);
   sourceHtml += `<div data-break="page"></div><section class="credits" data-credits="true"><h1>Credits</h1><p>${htmlEscape(attribution)}</p>
 <p>Text normalized and formatted by Tomeforge. Structured SRD content supplied by Open5e; presentation uses Homebrewery. Provider transcription corrections are recorded in the content provenance.</p>
 <p>This reference uses the 2014 rules engine. Available SRD content and supplied sourcebook pages do not constitute an exhaustive inventory of every publication.</p></section>`;
   return `<!doctype html><html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; font-src 'self' data:; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
-<title>${htmlEscape(title)}</title><style>${css}\n${overrides}</style></head>
+<title>${htmlEscape(title)}</title><style>${css}\n${overrides}\n${guideStyles}</style></head>
 <body><div id="flow-source" hidden>${sourceHtml}</div><main id="pages"></main></body></html>\n`;
 }

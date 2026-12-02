@@ -121,3 +121,28 @@ body { color: #2a231b; }
   body { padding: 24px; }
   .page { margin: 0 auto 24px; box-shadow: 0 4px 20px #0003; }
 }
+
+/* Standalone illustrated covers remain one physical page in every composition. */
+.page.cover-page { padding: 0; background: #102b25; }
+.page.cover-page .columns { display: block; }
+.page.cover-page .column, .page.cover-page .column-content { height: 100%; padding: 0; }
+.page.cover-page .book-cover { position: relative; width: 100%; height: 100%; overflow: hidden; }
+.page.cover-page .cover-art { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; max-width: none; }
+.page.cover-page .cover-shade { position: absolute; inset: 0; background: linear-gradient(180deg, #06161130 0%, transparent 48%, transparent 80%, #06161175 100%); }
+.page.cover-page .cover-titles { position: absolute; top: .92in; left: .7in; right: .7in; text-align: center; color: #f6e8bc; text-shadow: 0 2px 12px #06161090; }
+.page.cover-page .cover-titles p { margin: 0; padding: 0; text-indent: 0; }
+.page.cover-page .cover-imprint { font: 9pt 'ScalySansRemake'; letter-spacing: .36em; color: #d5bf87; margin-bottom: .26in; }
+.page.cover-page .cover-the { font: 13pt 'BookInsanityRemake'; letter-spacing: .25em; margin-bottom: .07in; }
+.page.cover-page h1 { font: 68pt/1.08 'BookInsanityRemake'; letter-spacing: .04em; color: #f6e8bc; margin: 0; border: 0; }
+.page.cover-page .cover-handbook { font: 22pt 'BookInsanityRemake'; letter-spacing: .22em; margin-top: .08in; }
+.page.cover-page .cover-rule { height: 1px; width: 1.7in; background: #c6ac6f; margin: .22in auto .17in; }
+.page.cover-page .cover-subtitle { font: italic 10.5pt 'BookInsanityRemake'; color: #e0d4b7; }
+.page.cover-page .cover-edition { position: absolute; bottom: .66in; left: .65in; right: .65in; text-align: center; font: 8pt 'ScalySansRemake'; letter-spacing: .2em; color: #e0d0a4; margin: 0; }
+.page.cover-page .publication-footer { left: .4in; right: .4in; bottom: .27in; color: #c4b88e; border: 0; padding: 0; }
+.page.cover-page .publication-footer .folio { font-size: 6pt; }
+.page.cover-page p::first-letter { float: none; font: inherit; padding: 0; margin: 0; color: inherit; background: none; }
+.page.cover-page p::first-line { font-variant: normal; }
+
+/* Physical duplex spacers count toward parity but carry no ink. */
+.page.blank-page { background: white !important; border: 0; box-shadow: none; }
+.page.blank-page::before, .page.blank-page::after { display: none !important; }

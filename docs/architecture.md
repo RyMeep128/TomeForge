@@ -106,8 +106,10 @@ arithmetic behavior are tested. Upstream Homebrewery files remain unmodified.
 ## Boundaries
 
 The Druid reference covers available material and the configured source packets.
-It does not complete the beginner handbook, research every publication, apply
-all historical errata automatically, or decide DM-dependent availability.
+The reusable beginner introduction is integrated into both editions. It does not
+research every publication, apply all historical errata to the entire library
+automatically, or decide DM-dependent availability. Its source review and errata
+decisions are recorded in `data/research/introduction-sources.json`.
 Unsupported oversized custom HTML/CSS containers fail rather than being guessed.
 
 TTRPG Convert CLI remains a future adapter for authorized 5etools/Pf2eTools inputs.

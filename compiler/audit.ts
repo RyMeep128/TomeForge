@@ -9,6 +9,13 @@ import { mapPrinted, parsePages, type Registry } from './sourcebooks.js';
 export interface ExpectedEntry {
   kind: string; name: string; category: string; status: string;
   source: { book: string; page?: number; pages?: string };
+  acceptedReprints?: { book: string; page: number; note: string }[];
+}
+export function matchesExpectedSource(record: Content, entry: ExpectedEntry): boolean {
+  const key = (s: string) => s.toLowerCase().replace(/[^a-z0-9]/g, '');
+  return (record.kind ?? 'spell') === entry.kind && key(record.name) === key(entry.name) &&
+    [entry.source, ...(entry.acceptedReprints ?? [])].some(source => record.source.book === source.book ||
+      record.source.book === 'SRD 5.1' && source.book === 'PHB-2014');
 }
 export interface Inventory {
   title: string; edition: string; evidence: unknown[]; research: Record<string, string>; entries: ExpectedEntry[];
@@ -52,8 +59,7 @@ export async function auditBook(book: string, root = ROOT) {
     const expectedKey = `${entry.kind}:${key(entry.name)}:${entry.source.book}`;
     if (seenExpected.has(expectedKey)) diagnostics.push(`duplicate expectation ${entry.name} (${entry.source.book})`);
     seenExpected.add(expectedKey);
-    const candidates = records.filter(r => (r.kind ?? 'spell') === entry.kind && key(r.name) === key(entry.name) &&
-      (r.source.book === entry.source.book || r.source.book === 'SRD 5.1' && entry.source.book === 'PHB-2014'));
+    const candidates = records.filter(r => matchesExpectedSource(r, entry));
     const expectedPages = entry.source.pages ? parsePages(entry.source.pages) : entry.source.page ? [entry.source.page] : [];
     const source = registry[entry.source.book];
     let availableSourcePages = false;
@@ -65,7 +71,7 @@ export async function auditBook(book: string, root = ROOT) {
         availableSourcePages = expectedPages.every(p => { const sheet = mapPrinted(source, p); return sheet >= 1 && sheet <= pageCounts.get(pdfFile)!; });
       } catch (e) { diagnostics.push(`${entry.source.book}: ${(e as Error).message}`); }
     }
-    coverage.push({ ...entry, availableStructured: !!candidates.length, availableSourcePages,
+    coverage.push({ ...entry, structuredSources: [...new Set(candidates.map(r => r.source.book))], availableStructured: !!candidates.length, availableSourcePages,
       includedStructured: candidates.some(r => used.has(r.id)),
       includedSourcePages: availableSourcePages && expectedPages.every(p => supplied.get(entry.source.book)?.has(p)),
       missing: !candidates.length && !availableSourcePages,
@@ -81,9 +87,10 @@ export async function auditBook(book: string, root = ROOT) {
     diagnostics: [...new Set(diagnostics)], sourceReview: review, coverage,
   };
   const escape = (s: string) => s.replaceAll('|', '\\|').replaceAll('\n', ' ');
-  const markdown = `# ${report.title}\n\n${report.summary.expected} recorded expectations; ${report.summary.availableStructured} available as structured content; ${report.summary.availableSourcePages} available in local PDFs; ${report.summary.missing} missing; ${report.summary.unverified} unverified.\n\nAvailability and inclusion are separate. These counts do not establish exhaustive Druid coverage.\n\n## Research status\n\n` +
+  const markdown = `# ${report.title}\n\n${report.summary.expected} recorded expectations; ${report.summary.availableStructured} available as structured content; ${report.summary.availableSourcePages} available in local PDFs; ${report.summary.missing} missing; ${report.summary.unverified} unverified.\n\nAvailability and inclusion are separate. These counts do not establish exhaustive coverage.\n\n## Research status\n\n` +
     Object.entries(report.research).map(([k, v]) => `- **${k}:** ${v}`).join('\n') + '\n\n## Expected content\n\n| Name | Type | Source | Available | Included | Review |\n|---|---|---|---|---|---|\n' +
-    coverage.map(e => `| ${escape(e.name)} | ${e.kind} | ${e.source.book} ${e.source.pages ?? e.source.page ?? 'page unknown'} | ${e.availableStructured ? 'structured' : e.availableSourcePages ? 'local PDF' : 'MISSING'} | ${e.includedStructured ? 'structured' : e.includedSourcePages ? 'PDF pages' : 'no'} | ${e.unverified ? 'UNVERIFIED' : 'inventory-listed'} |`).join('\n') +
+    coverage.map(e => `| ${escape(e.name)} | ${e.kind} | ${e.source.book} ${e.source.pages ?? e.source.page ?? 'page unknown'} | ${e.availableStructured ? 'structured (' + e.structuredSources.map(escape).join(', ') + ')' : e.availableSourcePages ? 'local PDF' : 'MISSING'} | ${e.includedStructured ? 'structured' : e.includedSourcePages ? 'PDF pages' : 'no'} | ${e.unverified ? 'UNVERIFIED' : e.acceptedReprints?.length ? 'accepted reprint; see notes' : 'inventory-listed'} |`).join('\n') +
+    '\n\n## Accepted reprints\n\n' + (coverage.flatMap(e => (e.acceptedReprints ?? []).map(r => `- **${escape(e.name)}:** ${r.book} p. ${r.page} — ${r.note}`)).join('\n') || 'No alternate publications configured.') +
     '\n\n## Diagnostics\n\n' + (report.diagnostics.map(d => '- ' + d).join('\n') || 'No component/library validation errors.') +
     '\n\n## Incomplete upstream rows excluded from printing\n\n' + review.excludedCreatureIds.map(r => `- **${r.id}:** ${r.reason}`).join('\n') + '\n';
   const outDir = path.join(root, 'output/audit'); await mkdir(outDir, { recursive: true });

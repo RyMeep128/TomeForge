@@ -53,6 +53,20 @@ file uses sheet `n` for printed `n` in the inspected body pages. These mappings
 are explicit in the private local registry and must be rechecked for other scans.
 Registering a book does not automatically add its pages.
 
+Eight reviewed Multiverse Beast reprints are now transcribed into
+`private/content/motm/`: Brontosaurus, Deinonychus, Dimetrodon, Hadrosaurus,
+Quetzalcoatlus, Stegosaurus, Velociraptor, and Dolphin (printed pp. 95–97).
+The sourcebook composition loads that private library, so its existing Beast
+filter inserts them, its summoning selections link back to them, and the creature
+index includes them. Source labels distinguish these 2022 reprints from VGM.
+The public SRD-only composition does not load private content.
+
+`acceptedReprints` on an expectation is an explicit publication choice, not a
+global rule equating matching names. The audit retains the original expected
+source and reports which structured publication supplied it. These eight records
+reduce this workspace's sourcebook-book gaps from 45 to 37. Proprietary
+transcriptions and their local import helper remain gitignored.
+
 ## What the audit means
 
 - **Available structured:** a matching, valid 2014 library entry exists. SRD 5.1
@@ -71,7 +85,8 @@ Registering a book does not automatically add its pages.
 The default references do not include a complete shapechange monster compendium,
 all adventure variants, or every Fey/Elemental at every upcast level. The guide
 explicitly leaves those areas unfinished. Multiverse replacement/reprint mapping
-and historical errata need individual review before replacing legacy forms.
+and historical errata outside the eight selected reprints need individual review
+before replacing legacy forms.
 
 Three incomplete Open5e aliases (Donkey, Elf/Drow, and Gnome/Deep Svirfneblin) are
 preserved as raw inputs but excluded from printable records. The complete Mule,

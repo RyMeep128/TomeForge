@@ -1,0 +1,31 @@
+<SectionBreak />
+<div class="eyebrow">Part I • Introduction to Dungeons & Dragons</div>
+
+<Include file="welcome.md" />
+
+\page
+<Include file="dice.md" />
+
+\page
+<Include file="gameplay-loop.md" />
+
+\page
+<Include file="ability-scores.md" />
+
+\page
+<Include file="proficiency.md" />
+
+\page
+<Include file="roll-types.md" />
+
+\page
+<Include file="advantage.md" />
+
+\page
+<Include file="character-sheet.md" />
+
+\page
+<Include file="character-creation.md" />
+
+\page
+<Include file="roleplaying.md" />

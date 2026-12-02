@@ -1,0 +1,542 @@
+{
+  "title": "Tomeforge introductory instruction source ledger",
+  "edition": "2014",
+  "reviewedOn": "2026-12-01",
+  "sources": {
+    "PHB-2014": {
+      "file": "sourcebooks/PHB-2014.pdf",
+      "sections": [
+        "Introduction",
+        "Step-by-Step Characters",
+        "Human",
+        "Druid",
+        "Backgrounds: Outlander",
+        "Equipment",
+        "Using Ability Scores",
+        "Adventuring",
+        "Combat",
+        "Spellcasting",
+        "Appendix A: Conditions"
+      ],
+      "printedPages": "11–15,31,64–69,125,136–137,173–205,290–292 (only cited where verified)",
+      "sha256": "3c707344a803f264dd08e1ba0b2c3f8f6b577b167f6758c33d2799f02ec81fcf"
+    },
+    "XGtE": {
+      "file": "sourcebooks/Xanathar's Guide to Everything-2014.pdf",
+      "sections": [
+        "Circle of Dreams",
+        "Circle of the Shepherd"
+      ],
+      "printedPages": "22–24",
+      "sha256": "c77f7a51603a8620cffd13fd05f31a1b594783da92ccdf4b16fec0ea5ca1fc4b"
+    },
+    "TCoE": {
+      "file": "sourcebooks/Tashas_Cauldron_of_Everything-2014.pdf",
+      "sections": [
+        "Optional Druid Features",
+        "Circle of Spores",
+        "Circle of Stars",
+        "Circle of Wildfire",
+        "Summon Beast"
+      ],
+      "printedPages": "35–40,109",
+      "sha256": "8e7550f9c5ba60ec0311f6349ac6a7eb2e902c6078654b4927457202e2d65d97"
+    },
+    "SRD51": {
+      "url": "https://media.wizards.com/2023/downloads/dnd/SRD_CC_v5.1.pdf",
+      "license": "CC-BY-4.0",
+      "sections": [
+        "Using Ability Scores",
+        "Adventuring",
+        "Combat",
+        "Spellcasting",
+        "Druid",
+        "Referenced spells and creatures"
+      ],
+      "sha256": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0"
+    },
+    "PH-Errata": {
+      "url": "https://media.wizards.com/2021/dnd/downloads/PH-Errata.pdf",
+      "version": "3.0 (2021)",
+      "sections": [
+        "Minimum HP gains",
+        "Druid spellcasting and Bonus Cantrip",
+        "Climbing and swimming",
+        "Short and long rests",
+        "Ready",
+        "Material components",
+        "Death saves"
+      ],
+      "sha256": "0c49e2c9c90c9dede38346874c8fda9ff39ce8a715d71aedc5bd1d1e4321014e"
+    },
+    "XGtE-Errata": {
+      "url": "https://media.wizards.com/2020/dnd/downloads/XGtE-Errata.pdf",
+      "version": "1.0 (2020)",
+      "sections": [
+        "Reviewed: no circle corrections affecting these summaries; Healing Spirit not recommended here"
+      ],
+      "sha256": "7f7a8bcef28bed0c7ba1ccb04fb8068ff0b5a2c38f87aeb808793424af421923"
+    },
+    "TCE-Errata": {
+      "url": "https://media.wizards.com/2021/dnd/downloads/TCE-Errata.pdf",
+      "version": "1.0 (2021)",
+      "sections": [
+        "Reviewed: no Druid-circle or Summon Beast corrections affecting these summaries"
+      ],
+      "sha256": "471b401d7c44c23c3f880fa2ca5d1e9b26abd87cc673a27ba614c9fea371dbd9"
+    },
+    "Sage-Advice": {
+      "url": "https://media.wizards.com/2020/dnd/downloads/SA-Compendium.pdf",
+      "version": "2.7 (2021)",
+      "sections": [
+        "Druid metal armor",
+        "Somatic and material component hands",
+        "Conjured creature selection",
+        "Moonbeam entry timing",
+        "Conjure Animals excludes swarms"
+      ],
+      "sha256": "6f2d092682e627a92dff0412df1c88739669a1b55d4f5aef8daaa53ccc2b4736"
+    }
+  },
+  "decisions": [
+    "Core PHB character creation is the default; no house rules are introduced.",
+    "Point buy, feats, multiclassing, Tasha optional features, and Additional Druid Spells require DM permission.",
+    "Spores uses Tasha presentation (necrotic Halo damage).",
+    "Ordinary Wild Shape uses an action, two uses per short/long rest before high-level exceptions, and 2014 form hit points; Moon rules are separate.",
+    "Conjure Animals uses official DM creature selection guidance and separate group initiative; Summon Beast uses its own supplied spirit and post-caster turn.",
+    "The 2014 bonus-action spell restriction, six exhaustion levels, and ordinary-check natural 1/20 rules are retained.",
+    "Errata corrections incorporated: minimum 1 HP per level; minimum 0 HP from a spent Hit Die; at least 6 hours sleeping in a normal long rest; minimum 1 recovered Hit Die; Land bonus cantrip outside ordinary count.",
+    "Spell/creature text remains in the shared library; this ledger does not claim all supplemental content is present."
+  ],
+  "topics": [
+    {
+      "order": 1,
+      "file": "guides/2014/general/welcome.md",
+      "title": "Welcome to Dungeons & Dragons",
+      "review": "2014 rules and original instructional prose reviewed; rendered layout checked separately",
+      "sourceSet": [
+        "PHB-2014",
+        "SRD51",
+        "PH-Errata"
+      ]
+    },
+    {
+      "order": 2,
+      "file": "guides/2014/general/dice.md",
+      "title": "Understanding Your Dice",
+      "review": "2014 rules and original instructional prose reviewed; rendered layout checked separately",
+      "sourceSet": [
+        "PHB-2014",
+        "SRD51",
+        "PH-Errata"
+      ]
+    },
+    {
+      "order": 3,
+      "file": "guides/2014/general/gameplay-loop.md",
+      "title": "The Core Gameplay Loop",
+      "review": "2014 rules and original instructional prose reviewed; rendered layout checked separately",
+      "sourceSet": [
+        "PHB-2014",
+        "SRD51",
+        "PH-Errata"
+      ]
+    },
+    {
+      "order": 4,
+      "file": "guides/2014/general/ability-scores.md",
+      "title": "Ability Scores",
+      "review": "2014 rules and original instructional prose reviewed; rendered layout checked separately",
+      "sourceSet": [
+        "PHB-2014",
+        "SRD51",
+        "PH-Errata"
+      ]
+    },
+    {
+      "order": 5,
+      "file": "guides/2014/general/proficiency.md",
+      "title": "Proficiency and Skills",
+      "review": "2014 rules and original instructional prose reviewed; rendered layout checked separately",
+      "sourceSet": [
+        "PHB-2014",
+        "SRD51",
+        "PH-Errata"
+      ]
+    },
+    {
+      "order": 6,
+      "file": "guides/2014/general/roll-types.md",
+      "title": "Checks, Saving Throws, and Attacks",
+      "review": "2014 rules and original instructional prose reviewed; rendered layout checked separately",
+      "sourceSet": [
+        "PHB-2014",
+        "SRD51",
+        "PH-Errata"
+      ]
+    },
+    {
+      "order": 7,
+      "file": "guides/2014/general/advantage.md",
+      "title": "Advantage and Disadvantage",
+      "review": "2014 rules and original instructional prose reviewed; rendered layout checked separately",
+      "sourceSet": [
+        "PHB-2014",
+        "SRD51",
+        "PH-Errata"
+      ]
+    },
+    {
+      "order": 8,
+      "file": "guides/2014/general/character-sheet.md",
+      "title": "Understanding Your Character Sheet",
+      "review": "2014 rules and original instructional prose reviewed; rendered layout checked separately",
+      "sourceSet": [
+        "PHB-2014",
+        "SRD51",
+        "PH-Errata"
+      ]
+    },
+    {
+      "order": 9,
+      "file": "guides/2014/general/character-creation.md",
+      "title": "Creating Your Character",
+      "review": "2014 rules and original instructional prose reviewed; rendered layout checked separately",
+      "sourceSet": [
+        "PHB-2014",
+        "SRD51",
+        "PH-Errata"
+      ]
+    },
+    {
+      "order": 10,
+      "file": "guides/2014/general/roleplaying.md",
+      "title": "Roleplaying Your Character",
+      "review": "2014 rules and original instructional prose reviewed; rendered layout checked separately",
+      "sourceSet": [
+        "PHB-2014",
+        "SRD51",
+        "PH-Errata"
+      ]
+    },
+    {
+      "order": 11,
+      "file": "guides/2014/combat/combat-basics.md",
+      "title": "How Combat Works",
+      "review": "2014 rules and original instructional prose reviewed; rendered layout checked separately",
+      "sourceSet": [
+        "PHB-2014",
+        "SRD51",
+        "PH-Errata"
+      ]
+    },
+    {
+      "order": 12,
+      "file": "guides/2014/combat/actions.md",
+      "title": "What Can I Do on My Turn?",
+      "review": "2014 rules and original instructional prose reviewed; rendered layout checked separately",
+      "sourceSet": [
+        "PHB-2014",
+        "SRD51",
+        "PH-Errata"
+      ]
+    },
+    {
+      "order": 13,
+      "file": "guides/2014/combat/damage.md",
+      "title": "Attacking and Dealing Damage",
+      "review": "2014 rules and original instructional prose reviewed; rendered layout checked separately",
+      "sourceSet": [
+        "PHB-2014",
+        "SRD51",
+        "PH-Errata"
+      ]
+    },
+    {
+      "order": 14,
+      "file": "guides/2014/combat/movement.md",
+      "title": "Movement and Positioning",
+      "review": "2014 rules and original instructional prose reviewed; rendered layout checked separately",
+      "sourceSet": [
+        "PHB-2014",
+        "SRD51",
+        "PH-Errata"
+      ]
+    },
+    {
+      "order": 15,
+      "file": "guides/2014/combat/death.md",
+      "title": "Hit Points, Healing, and Death",
+      "review": "2014 rules and original instructional prose reviewed; rendered layout checked separately",
+      "sourceSet": [
+        "PHB-2014",
+        "SRD51",
+        "PH-Errata"
+      ]
+    },
+    {
+      "order": 16,
+      "file": "guides/2014/combat/resting.md",
+      "title": "Resting and Resource Recovery",
+      "review": "2014 rules and original instructional prose reviewed; rendered layout checked separately",
+      "sourceSet": [
+        "PHB-2014",
+        "SRD51",
+        "PH-Errata"
+      ]
+    },
+    {
+      "order": 17,
+      "file": "guides/2014/combat/conditions.md",
+      "title": "Conditions: Quick Reference",
+      "review": "2014 rules and original instructional prose reviewed; rendered layout checked separately",
+      "sourceSet": [
+        "PHB-2014",
+        "SRD51",
+        "PH-Errata"
+      ]
+    },
+    {
+      "order": 18,
+      "file": "guides/2014/magic/introduction.md",
+      "title": "Introduction to Spellcasting",
+      "review": "2014 rules and original instructional prose reviewed; rendered layout checked separately",
+      "sourceSet": [
+        "PHB-2014",
+        "SRD51",
+        "PH-Errata"
+      ]
+    },
+    {
+      "order": 19,
+      "file": "guides/2014/magic/preparation.md",
+      "title": "Known and Prepared Spells",
+      "review": "2014 rules and original instructional prose reviewed; rendered layout checked separately",
+      "sourceSet": [
+        "PHB-2014",
+        "SRD51",
+        "PH-Errata"
+      ]
+    },
+    {
+      "order": 20,
+      "file": "guides/2014/magic/reading-spells.md",
+      "title": "Reading a Spell Description",
+      "review": "2014 rules and original instructional prose reviewed; rendered layout checked separately",
+      "sourceSet": [
+        "PHB-2014",
+        "SRD51",
+        "PH-Errata"
+      ]
+    },
+    {
+      "order": 21,
+      "file": "guides/2014/magic/spell-slots.md",
+      "title": "Spell Slots and Upcasting",
+      "review": "2014 rules and original instructional prose reviewed; rendered layout checked separately",
+      "sourceSet": [
+        "PHB-2014",
+        "SRD51",
+        "PH-Errata"
+      ]
+    },
+    {
+      "order": 22,
+      "file": "guides/2014/magic/concentration.md",
+      "title": "Concentration",
+      "review": "2014 rules and original instructional prose reviewed; rendered layout checked separately",
+      "sourceSet": [
+        "PHB-2014",
+        "SRD51",
+        "PH-Errata"
+      ]
+    },
+    {
+      "order": 23,
+      "file": "guides/2014/magic/components.md",
+      "title": "Spell Components and Rituals",
+      "review": "2014 rules and original instructional prose reviewed; rendered layout checked separately",
+      "sourceSet": [
+        "PHB-2014",
+        "SRD51",
+        "PH-Errata"
+      ]
+    },
+    {
+      "order": 24,
+      "file": "guides/2014/classes/druid/introduction.md",
+      "title": "Welcome to the Druid",
+      "review": "2014 rules and original instructional prose reviewed; rendered layout checked separately",
+      "sourceSet": [
+        "PHB-2014",
+        "SRD51",
+        "PH-Errata",
+        "XGtE",
+        "TCoE",
+        "XGtE-Errata",
+        "TCE-Errata",
+        "Sage-Advice"
+      ]
+    },
+    {
+      "order": 25,
+      "file": "guides/2014/classes/druid/character-creation.md",
+      "title": "Creating Your Druid",
+      "review": "2014 rules and original instructional prose reviewed; rendered layout checked separately",
+      "sourceSet": [
+        "PHB-2014",
+        "SRD51",
+        "PH-Errata",
+        "XGtE",
+        "TCoE",
+        "XGtE-Errata",
+        "TCE-Errata",
+        "Sage-Advice"
+      ]
+    },
+    {
+      "order": 26,
+      "file": "guides/2014/classes/druid/subclass-comparison.md",
+      "title": "Choosing Your Druid Circle",
+      "review": "2014 rules and original instructional prose reviewed; rendered layout checked separately",
+      "sourceSet": [
+        "PHB-2014",
+        "SRD51",
+        "PH-Errata",
+        "XGtE",
+        "TCoE",
+        "XGtE-Errata",
+        "TCE-Errata",
+        "Sage-Advice"
+      ]
+    },
+    {
+      "order": 27,
+      "file": "guides/2014/classes/druid/spellcasting.md",
+      "title": "Druid Spellcasting",
+      "review": "2014 rules and original instructional prose reviewed; rendered layout checked separately",
+      "sourceSet": [
+        "PHB-2014",
+        "SRD51",
+        "PH-Errata",
+        "XGtE",
+        "TCoE",
+        "XGtE-Errata",
+        "TCE-Errata",
+        "Sage-Advice"
+      ]
+    },
+    {
+      "order": 28,
+      "file": "guides/2014/classes/druid/spell-selection.md",
+      "title": "Choosing Your Spells",
+      "review": "2014 rules and original instructional prose reviewed; rendered layout checked separately",
+      "sourceSet": [
+        "PHB-2014",
+        "SRD51",
+        "PH-Errata",
+        "XGtE",
+        "TCoE",
+        "XGtE-Errata",
+        "TCE-Errata",
+        "Sage-Advice"
+      ]
+    },
+    {
+      "order": 29,
+      "file": "guides/2014/classes/druid/wild-shape.md",
+      "title": "Understanding Wild Shape",
+      "review": "2014 rules and original instructional prose reviewed; rendered layout checked separately",
+      "sourceSet": [
+        "PHB-2014",
+        "SRD51",
+        "PH-Errata",
+        "XGtE",
+        "TCoE",
+        "XGtE-Errata",
+        "TCE-Errata",
+        "Sage-Advice"
+      ]
+    },
+    {
+      "order": 30,
+      "file": "guides/2014/classes/druid/wild-shape-selection.md",
+      "title": "Choosing a Wild Shape",
+      "review": "2014 rules and original instructional prose reviewed; rendered layout checked separately",
+      "sourceSet": [
+        "PHB-2014",
+        "SRD51",
+        "PH-Errata",
+        "XGtE",
+        "TCoE",
+        "XGtE-Errata",
+        "TCE-Errata",
+        "Sage-Advice"
+      ]
+    },
+    {
+      "order": 31,
+      "file": "guides/2014/classes/druid/summoning.md",
+      "title": "Understanding Summoning",
+      "review": "2014 rules and original instructional prose reviewed; rendered layout checked separately",
+      "sourceSet": [
+        "PHB-2014",
+        "SRD51",
+        "PH-Errata",
+        "XGtE",
+        "TCoE",
+        "XGtE-Errata",
+        "TCE-Errata",
+        "Sage-Advice"
+      ]
+    },
+    {
+      "order": 32,
+      "file": "guides/2014/classes/druid/combat.md",
+      "title": "Playing Your Druid in Combat",
+      "review": "2014 rules and original instructional prose reviewed; rendered layout checked separately",
+      "sourceSet": [
+        "PHB-2014",
+        "SRD51",
+        "PH-Errata",
+        "XGtE",
+        "TCoE",
+        "XGtE-Errata",
+        "TCE-Errata",
+        "Sage-Advice"
+      ]
+    },
+    {
+      "order": 33,
+      "file": "guides/2014/classes/druid/leveling.md",
+      "title": "Leveling Up Your Druid",
+      "review": "2014 rules and original instructional prose reviewed; rendered layout checked separately",
+      "sourceSet": [
+        "PHB-2014",
+        "SRD51",
+        "PH-Errata",
+        "XGtE",
+        "TCoE",
+        "XGtE-Errata",
+        "TCE-Errata",
+        "Sage-Advice"
+      ]
+    },
+    {
+      "order": 34,
+      "file": "guides/2014/classes/druid/first-session.md",
+      "title": "My First Session",
+      "review": "2014 rules and original instructional prose reviewed; rendered layout checked separately",
+      "sourceSet": [
+        "PHB-2014",
+        "SRD51",
+        "PH-Errata",
+        "XGtE",
+        "TCoE",
+        "XGtE-Errata",
+        "TCE-Errata",
+        "Sage-Advice"
+      ]
+    }
+  ]
+}

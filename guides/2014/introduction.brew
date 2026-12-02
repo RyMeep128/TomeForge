@@ -1,0 +1,10 @@
+<Include file="general/section.brew" />
+
+\page
+<Include file="combat/section.brew" />
+
+\page
+<Include file="magic/section.brew" />
+
+\page
+<Include file="classes/druid/section.brew" />

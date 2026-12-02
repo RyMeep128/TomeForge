@@ -100,6 +100,15 @@ def main():
     # supplied PHB pages; these were absent from the guide's base-list table.
     for name, level, page in [('Aura of Life',4,216),('Aura of Vitality',3,216),('Elemental Weapon',3,237)]:
         entries.append({'kind':'spell','name':name,'level':level,'source':{'book':'PHB-2014','page':page},'category':'spells','status':'verified-local'})
+    # Explicitly selected 2022 reprints for this 2014-engine handbook. Keep the
+    # guide's original VGM expectations; do not silently equate all reprints.
+    reprint_pages = {'Brontosaurus':95, 'Deinonychus':95, 'Dimetrodon':95,
+                     'Hadrosaurus':96, 'Quetzalcoatlus':96, 'Stegosaurus':96,
+                     'Velociraptor':96, 'Dolphin':97}
+    for entry in entries:
+        if entry['source']['book'] == 'VGM' and entry['name'] in reprint_pages:
+            entry['acceptedReprints'] = [{'book':'MotM', 'page':reprint_pages[entry['name']],
+                'note':'Selected updated 2022 reprint for the 2014 rules engine, transcribed from the supplied local PDF. Original VGM version remains distinct; confirm publication choice with the DM.'}]
     write('manifests/druid.json', {
       'title': 'Druid Handbook — 2014 Coverage Inventory', 'edition': '2014',
       'evidence': [{'name': 'User-supplied Druid Compendium Printing Guide — D&D 5e 2014 Rules', 'note': 'Original retained privately. Embedded chat citation IDs are not independently resolvable. Guide page claims remain provisional until checked.'}, {'url': SRD, 'pages': '105-113'}, {'book':'PHB-2014','pages':'216,237','note':'Additional circle/optional grant names checked directly in the supplied local PHB; no proprietary descriptions copied into the public inventory.'}],

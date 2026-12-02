@@ -53,6 +53,26 @@ test('offline publishing preserves all five spells, real 10pt scale, and one sep
   } finally { await rm(outDir, { recursive: true, force: true }); }
 });
 
+test('illustrated cover stays one page, loads project artwork offline, and preserves following page numbers', { timeout: 60000 }, async () => {
+  const outDir = await mkdtemp(path.join(ROOT, 'tmp/pdfs', 'cover-test-'));
+  try {
+    const input = path.join(outDir, 'cover.brew');
+    const cover = path.relative(outDir, path.join(ROOT, 'guides/druid/cover.md')).replaceAll('\\', '/');
+    await writeFile(input, `<Include file="${cover}" />\n\\page\n# After the Cover\n<Spell id="guidance-srd51-2014" />`);
+    const result = await build(input, { outDir });
+    assert.equal(result.manifest.layout.pages, 3);
+    assert.equal(result.manifest.externalNetwork, 'blocked');
+    assert.equal(result.manifest.inputHashes['assets/covers/druid-woodland.png'], sha256(await readFile(path.join(ROOT, 'assets/covers/druid-woodland.png'))));
+    const content = await extract(path.join(outDir, 'cover.pdf'));
+    assert.match(content.pages[0]!, /DRUID/); assert.match(normalize(content.pages[0]!), /handbook/);
+    assert(!content.pages[0]!.includes('After the Cover'));
+    assert.match(content.pages[1]!, /After the Cover/); assert.match(content.pages[1]!, /Guidance/);
+    assert.equal(result.manifest.layout.spells[0]!.page, 2);
+    const html = await readText(path.join(outDir, 'cover.html'));
+    assert.match(html, /cover-page/); assert.match(html, /\.\.\/.*assets\/covers\/druid-woodland\.png/);
+  } finally { await rm(outDir, { recursive: true, force: true }); }
+});
+
 test('pagination uses full-width fallback, continued stat blocks, and table headers without losing content', { timeout: 60000 }, async () => {
   const outDir = await mkdtemp(path.join(ROOT, 'tmp/pdfs', 'flow-test-'));
   try {

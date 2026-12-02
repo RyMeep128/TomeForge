@@ -1,19 +1,27 @@
 <Include file="../guides/druid/cover.md" />
 \page
+<SectionBreak />
 <TableOfContents />
 
+<Include file="../guides/2014/introduction.brew" />
+
+<SectionBreak />
 # The Druid Class
 <OfficialPDF source="PHB-2014" pages="64-69,208" />
 
+<SectionBreak />
 # Dreams, Shepherd, and Learning Beast Shapes
 <OfficialPDF source="XGtE" pages="21-26" />
 
+<SectionBreak />
 # Optional Features, Spores, Stars, and Wildfire
 <OfficialPDF source="TCoE" pages="35-40" />
 
+<SectionBreak />
 # Druid Spells
 <Include file="sections/druid-spells.brew" />
 
+<SectionBreak />
 # Supplemental Spell Pages
 The original pages below supply the guide's additional PHB and Xanathar spells.
 Whole source pages may also contain neighboring entries. Check spell access
@@ -22,10 +30,13 @@ against your class, subclass, and optional features.
 <OfficialPDF source="PHB-2014" pages="216-217,237,240,246,282,284" />
 <OfficialPDF source="XGtE" pages="150-152,154-160,162-165,168-171" />
 
+<SectionBreak />
 # Summoned Spirits
 <OfficialPDF source="TCoE" pages="109-112" />
 
 <Include file="sections/druid-creatures.brew" />
 
+<SectionBreak />
 <Index type="spells" />
+<SectionBreak />
 <Index type="creatures" />

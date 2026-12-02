@@ -44,7 +44,12 @@ export async function validateLayout(page: Page): Promise<LayoutReport> {
       }
       const area = sheet.querySelector('.page-inner')!.getBoundingClientRect();
       const footer = sheet.querySelector('.publication-footer')!.getBoundingClientRect();
-      if (footer.top < area.bottom - epsilon) problems.push(`page ${index + 1}: footer overlaps content area`);
+      if (sheet.classList.contains('cover-page')) {
+        // Artwork intentionally extends behind the folio; live cover text must clear it.
+        for (const text of sheet.querySelectorAll('.cover-titles,.cover-edition')) {
+          if (text.getBoundingClientRect().bottom > footer.top - epsilon) problems.push(`page ${index + 1}: cover text overlaps footer`);
+        }
+      } else if (footer.top < area.bottom - epsilon) problems.push(`page ${index + 1}: footer overlaps content area`);
       for (const el of sheet.querySelectorAll<HTMLElement>('[data-content-id]')) {
         const item = { id: el.dataset.contentId!, page: index + 1,
           rects: Array.from(el.getClientRects()).map(r => [r.x - sheet.getBoundingClientRect().x, r.y - sheet.getBoundingClientRect().y, r.width, r.height].map(n => Math.round(n * 1000) / 1000)) };
@@ -59,6 +64,18 @@ export async function validateLayout(page: Page): Promise<LayoutReport> {
 }
 
 const mime: Record<string, string> = { '.html': 'text/html; charset=utf-8', '.woff2': 'font/woff2', '.woff': 'font/woff', '.png': 'image/png', '.jpg': 'image/jpeg', '.webp': 'image/webp', '.svg': 'image/svg+xml' };
+async function projectImages(dir: string): Promise<string[]> {
+  const files: string[] = [];
+  let items;
+  try { items = await readdir(dir, { withFileTypes: true }); }
+  catch (error) { if ((error as NodeJS.ErrnoException).code === 'ENOENT') return []; throw error; }
+  for (const item of items) {
+    const file = path.join(dir, item.name);
+    if (item.isDirectory()) files.push(...await projectImages(file));
+    else if (item.isFile() && /\.(png|jpe?g|webp|svg)$/i.test(item.name)) files.push(file);
+  }
+  return files.sort();
+}
 interface ExpectedEntry { name: string; kind: string; source: { book: string; page?: number } }
 export function insertedIndexEntries(pageMap: PageMap | undefined, requests: OfficialRequest[], entries: ExpectedEntry[]) {
   if (!pageMap) return [];
@@ -82,6 +99,8 @@ export async function build(input: string, options: { outDir?: string; root?: st
   if (config.inventory) inventory = (await readJson<{ entries: ExpectedEntry[] }>(path.resolve(root, config.inventory))).entries;
   await mkdir(outDir, { recursive: true });
   const assets = new Map(Object.keys(sourceHashes).filter(p => p.startsWith('vendor/')).map(p => ['/' + p, path.join(root, p)]));
+  const imageFiles = await projectImages(path.join(root, 'assets'));
+  for (const file of imageFiles) assets.set('/' + path.relative(root, file).split(path.sep).join('/'), file);
   const htmlPath = '/' + path.relative(root, path.join(outDir, `${name}.html`)).split(path.sep).join('/');
   const server = createServer((req, res) => {
     void (async () => {
@@ -127,11 +146,18 @@ export async function build(input: string, options: { outDir?: string; root?: st
     if (networkErrors.length) throw new Error(networkErrors.join('\n'));
     let pageMap: PageMap | undefined, previous: PageMap | undefined, passes = 0;
     for (; passes < 8; passes++) {
-      pageMap = await page.evaluate(paginateInBrowser, { previous, names: Object.fromEntries([...library].map(([id, r]) => [id, r.name])), inventoryEntries: insertedIndexEntries(previous, requests, inventory) });
+      pageMap = await page.evaluate(paginateInBrowser, { previous, tocDepth: config.tocDepth, names: Object.fromEntries([...library].map(([id, r]) => [id, r.name])), inventoryEntries: insertedIndexEntries(previous, requests, inventory) });
       if (JSON.stringify(pageMap) === JSON.stringify(previous)) break;
       previous = pageMap;
     }
     if (!pageMap || passes === 8) throw new Error('Pagination did not converge after eight navigation passes');
+    await page.evaluate(() => {
+      for (const ref of document.querySelectorAll<HTMLElement>('#pages [data-page-ref]')) {
+        if (!document.getElementById(ref.dataset.pageRef!) || !/^page \d+$/.test(ref.textContent ?? '')) {
+          throw new Error(`Unresolved handbook page reference: ${ref.dataset.pageRef}`);
+        }
+      }
+    });
     await page.evaluate(async () => { await document.fonts.ready; });
     await page.waitForLoadState('networkidle');
     if (networkErrors.length) throw new Error(networkErrors.join('\n'));
@@ -148,7 +174,7 @@ export async function build(input: string, options: { outDir?: string; root?: st
     await writeFile(path.join(tempDir, `${name}.md`), compilation.markdown);
     const moduleFiles = (await readdir(path.join(root, 'compiler'))).filter(p => p.endsWith('.ts')).map(p => path.join(root, 'compiler', p));
     const inputs = [input, ...compilation.includes, ...await jsonFiles(path.join(root, 'library')), ...await jsonFiles(path.join(root, 'data/research')), ...moduleFiles,
-      ...['templates/spell.md', 'templates/creature.md', 'templates/print.css', 'templates/attribution.txt', 'package-lock.json', 'data/sources.lock.json'].map(p => path.join(root, p))];
+      ...['templates/spell.md', 'templates/creature.md', 'templates/print.css', 'templates/attribution.txt', 'guides/shared/styles/introduction.css', 'package-lock.json', 'data/sources.lock.json'].map(p => path.join(root, p))];
     if (config.inventory) inputs.push(path.resolve(root, config.inventory));
     if (requests.length) inputs.push(path.resolve(root, config.sourceRegistry ?? 'sourcebooks/registry.local.json'));
     const configFile = input.replace(/\.brew$/, '.book.json');
@@ -158,7 +184,7 @@ export async function build(input: string, options: { outDir?: string; root?: st
       catch (e) { if ((e as NodeJS.ErrnoException).code !== 'ENOENT') throw e; }
     }
     const hashes: Record<string, string> = { ...sourceHashes };
-    for (const file of inputs) hashes[path.relative(root, file).split(path.sep).join('/')] = sha256(await readFile(file));
+    for (const file of [...inputs, ...imageFiles]) hashes[path.relative(root, file).split(path.sep).join('/')] = sha256(await readFile(file));
     for (const r of requests) hashes[path.relative(root, r.file).split(path.sep).join('/')] = r.hash;
     const manifest = {
       node: process.version, chromium: browser.version(), edition: '2014', externalNetwork: 'blocked',

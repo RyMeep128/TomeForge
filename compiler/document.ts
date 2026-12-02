@@ -4,7 +4,7 @@ export type SourceToken = ({ kind: 'text'; text: string } | { kind: 'component';
   { kind: 'break'; break: 'page' | 'column'; raw?: string }) & Location;
 export type DocumentNode = ({ kind: 'markdown'; markdown: string } |
   { kind: 'official'; source: string; pages: string } |
-  { kind: 'toc' } | { kind: 'index'; type: 'spells' | 'creatures' } |
+  { kind: 'sectionBreak' } | { kind: 'toc' } | { kind: 'index'; type: 'spells' | 'creatures' } |
   { kind: 'break'; break: 'page' | 'column'; raw?: string }) & Location;
 export interface Reference extends Location { id: string; type?: 'spell' | 'creature'; anchor?: string; repeated?: boolean }
 export interface Compilation {
@@ -16,6 +16,7 @@ export interface Compilation {
 }
 export interface BookConfig {
   title?: string;
+  tocDepth?: 1 | 2;
   includeRoots?: string[];
   privateLibraryRoots?: string[];
   sourceRegistry?: string;

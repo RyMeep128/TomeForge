@@ -1,7 +1,12 @@
 {
-  "title": "The Druid Reference — 2014 with Local Sourcebooks",
+  "title": "The Druid Reference \u2014 2014 with Local Sourcebooks",
   "inventory": "manifests/druid.json",
   "sourceRegistry": "sourcebooks/registry.local.json",
-  "includeRoots": ["private"],
-  "privateLibraryRoots": ["private/content"]
+  "includeRoots": [
+    "private"
+  ],
+  "privateLibraryRoots": [
+    "private/content"
+  ],
+  "tocDepth": 1
 }
