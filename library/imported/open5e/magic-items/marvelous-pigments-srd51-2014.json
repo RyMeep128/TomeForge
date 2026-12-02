@@ -1,0 +1,44 @@
+{
+  "kind": "magic-item",
+  "id": "marvelous-pigments-srd51-2014",
+  "name": "Marvelous Pigments",
+  "edition": "2014",
+  "source": {
+    "book": "SRD 5.1",
+    "page": 230
+  },
+  "category": "Wondrous item",
+  "rarity": "very rare",
+  "rarityOptions": [
+    "very rare"
+  ],
+  "attunement": {
+    "required": false,
+    "requirement": ""
+  },
+  "body": "Typically found in 1d4 pots inside a fine wooden box with a brush (weighing 1 pound in total), these pigments allow you to create three-dimensional objects by painting them in two dimensions. The paint flows from the brush to form the desired object as you concentrate on its image.\n\nEach pot of paint is sufficient to cover 1,000 square feet of a surface, which lets you create inanimate objects or terrain features-such as a door, a pit, flowers, trees, cells, rooms, or weapons- that are up to 10,000 cubic feet. It takes 10 minutes to cover 100 square feet.\n\nWhen you complete the painting, the object or terrain feature depicted becomes a real, nonmagical object. Thus, painting a door on a wall creates an actual door that can be opened to whatever is beyond. Painting a pit on a floor creates a real pit, and its depth counts against the total area of objects you create.\n\nNothing created by the pigments can have a value greater than 25 gp. If you paint an object of greater value (such as a diamond or a pile of gold), the object looks authentic, but close inspection reveals it is made from paste, bone, or some other worthless material.\n\nIf you paint a form of energy such as fire or lightning, the energy appears but dissipates as soon as you complete the painting, doing no harm to anything.",
+  "aliases": [
+    "Nolzur's Marvelous Pigments"
+  ],
+  "reprints": [
+    {
+      "book": "DMG-2014",
+      "note": "Named counterpart in the official DMG rarity index; printed page not established."
+    }
+  ],
+  "srd51Status": "SRD/SKIP",
+  "reviewStatus": "transcribed",
+  "provenance": {
+    "provider": "Open5e",
+    "upstreamId": "marvelous-pigments",
+    "url": "https://raw.githubusercontent.com/open5e/open5e-api/7d21c969d9290259a04ab678addc6c758f4ffa03/data/v1/wotc-srd/MagicItem.json",
+    "revision": "7d21c969d9290259a04ab678addc6c758f4ffa03",
+    "license": "CC-BY-4.0",
+    "corrections": []
+  },
+  "sourceComparison": {
+    "url": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf",
+    "page": 230,
+    "method": "Official metadata and normalized full-entry token comparison; documented corrections applied."
+  }
+}

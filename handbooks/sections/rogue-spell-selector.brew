@@ -1,0 +1,204 @@
+# Arcane Trickster Spell Selector
+
+This alphabetical selector covers the PHB, Xanathar’s, and Tasha’s Wizard options through 4th level. **E/I** meets the normal school restriction. **ANY** needs an unrestricted selection. **Cantrip** has no school restriction. All leveled choices require an appropriate slot level and a known-spell selection.
+
+PHB entries use reusable SRD components when available, sometimes under generic SRD names. The other full entries appear in the source packets after the shared spells. Source-page neighbors do not grant spell access. **Optional** marks the expanded Wizard-list choices from Tasha’s p. 75; ask the DM before using them for Arcane Trickster.
+
+| Spell | Level / school | Access | Source |
+|:---|:---|:---|:---|
+| Absorb Elements | 1 / Abjuration | ANY | XGtE 150 |
+| <ContentRef id="acid-splash-srd51-2014" /> | 0 / Conjuration | Cantrip | PHB-2014 211 |
+| Aganazzar's Scorcher | 2 / Evocation | ANY | XGtE 150 |
+| <ContentRef id="alarm-srd51-2014" /> | 1 / Abjuration | ANY | PHB-2014 211 |
+| <ContentRef id="alter-self-srd51-2014" /> | 2 / Transmutation | ANY | PHB-2014 211 |
+| <ContentRef id="animate-dead-srd51-2014" /> | 3 / Necromancy | ANY | PHB-2014 212 |
+| <ContentRef id="arcane-eye-srd51-2014" /> | 4 / Divination | ANY | PHB-2014 214 |
+| <ContentRef id="arcane-lock-srd51-2014" /> | 2 / Abjuration | ANY | PHB-2014 215 |
+| <ContentRef id="augury-srd51-2014" /> (optional) | 2 / Divination | ANY | PHB-2014 215 |
+| <ContentRef id="banishment-srd51-2014" /> | 4 / Abjuration | ANY | PHB-2014 217 |
+| <ContentRef id="bestow-curse-srd51-2014" /> | 3 / Necromancy | ANY | PHB-2014 218 |
+| Blade Ward | 0 / Abjuration | Cantrip | PHB-2014 218 |
+| <ContentRef id="blight-srd51-2014" /> | 4 / Necromancy | ANY | PHB-2014 219 |
+| <ContentRef id="blindnessdeafness-srd51-2014" /> | 2 / Necromancy | ANY | PHB-2014 219 |
+| <ContentRef id="blink-srd51-2014" /> | 3 / Transmutation | ANY | PHB-2014 219 |
+| <ContentRef id="blur-srd51-2014" /> | 2 / Illusion | E/I | PHB-2014 219 |
+| Booming Blade | 0 / Evocation | Cantrip | TCoE 106 |
+| <ContentRef id="burning-hands-srd51-2014" /> | 1 / Evocation | ANY | PHB-2014 220 |
+| Catapult | 1 / Transmutation | ANY | XGtE 150 |
+| Catnap | 3 / Enchantment | E/I | XGtE 151 |
+| Cause Fear | 1 / Necromancy | ANY | XGtE 151 |
+| Charm Monster | 4 / Enchantment | E/I | XGtE 151 |
+| <ContentRef id="charm-person-srd51-2014" /> | 1 / Enchantment | E/I | PHB-2014 221 |
+| <ContentRef id="chill-touch-srd51-2014" /> | 0 / Necromancy | Cantrip | PHB-2014 221 |
+| Chromatic Orb | 1 / Evocation | ANY | PHB-2014 221 |
+| <ContentRef id="clairvoyance-srd51-2014" /> | 3 / Divination | ANY | PHB-2014 222 |
+| Cloud of Daggers | 2 / Conjuration | ANY | PHB-2014 222 |
+| <ContentRef id="color-spray-srd51-2014" /> | 1 / Illusion | E/I | PHB-2014 222 |
+| <ContentRef id="comprehend-languages-srd51-2014" /> | 1 / Divination | ANY | PHB-2014 224 |
+| <ContentRef id="confusion-srd51-2014" /> | 4 / Enchantment | E/I | PHB-2014 224 |
+| <ContentRef id="conjure-minor-elementals-srd51-2014" /> | 4 / Conjuration | ANY | PHB-2014 226 |
+| <ContentRef id="continual-flame-srd51-2014" /> | 2 / Evocation | ANY | PHB-2014 227 |
+| Control Flames | 0 / Transmutation | Cantrip | XGtE 152 |
+| <ContentRef id="control-water-srd51-2014" /> | 4 / Transmutation | ANY | PHB-2014 227 |
+| <ContentRef id="counterspell-srd51-2014" /> | 3 / Abjuration | ANY | PHB-2014 228 |
+| Create Bonfire | 0 / Conjuration | Cantrip | XGtE 152 |
+| Crown of Madness | 2 / Enchantment | E/I | PHB-2014 229 |
+| <ContentRef id="dancing-lights-srd51-2014" /> | 0 / Evocation | Cantrip | PHB-2014 230 |
+| <ContentRef id="darkness-srd51-2014" /> | 2 / Evocation | ANY | PHB-2014 230 |
+| <ContentRef id="darkvision-srd51-2014" /> | 2 / Transmutation | ANY | PHB-2014 230 |
+| <ContentRef id="detect-magic-srd51-2014" /> | 1 / Divination | ANY | PHB-2014 231 |
+| <ContentRef id="detect-thoughts-srd51-2014" /> | 2 / Divination | ANY | PHB-2014 231 |
+| <ContentRef id="dimension-door-srd51-2014" /> | 4 / Conjuration | ANY | PHB-2014 233 |
+| <ContentRef id="disguise-self-srd51-2014" /> | 1 / Illusion | E/I | PHB-2014 233 |
+| <ContentRef id="dispel-magic-srd51-2014" /> | 3 / Abjuration | ANY | PHB-2014 234 |
+| <ContentRef id="divination-srd51-2014" /> (optional) | 4 / Divination | ANY | PHB-2014 234 |
+| Dragon's Breath | 2 / Transmutation | ANY | XGtE 154 |
+| Dust Devil | 2 / Conjuration | ANY | XGtE 154 |
+| Earth Tremor | 1 / Evocation | ANY | XGtE 155 |
+| Earthbind | 2 / Transmutation | ANY | XGtE 154 |
+| Elemental Bane | 4 / Transmutation | ANY | XGtE 155 |
+| Enemies Abound | 3 / Enchantment | E/I | XGtE 155 |
+| <ContentRef id="enhance-ability-srd51-2014" /> (optional) | 2 / Transmutation | ANY | PHB-2014 237 |
+| <ContentRef id="enlargereduce-srd51-2014" /> | 2 / Transmutation | ANY | PHB-2014 237 |
+| Erupting Earth | 3 / Transmutation | ANY | XGtE 155 |
+| Evard's Black Tentacles<br/><ContentRef id="black-tentacles-srd51-2014" /> | 4 / Conjuration | ANY | PHB-2014 238 |
+| <ContentRef id="expeditious-retreat-srd51-2014" /> | 1 / Transmutation | ANY | PHB-2014 238 |
+| <ContentRef id="fabricate-srd51-2014" /> | 4 / Transmutation | ANY | PHB-2014 239 |
+| <ContentRef id="false-life-srd51-2014" /> | 1 / Necromancy | ANY | PHB-2014 239 |
+| <ContentRef id="fear-srd51-2014" /> | 3 / Illusion | E/I | PHB-2014 239 |
+| <ContentRef id="feather-fall-srd51-2014" /> | 1 / Transmutation | ANY | PHB-2014 239 |
+| Feign Death | 3 / Necromancy | ANY | PHB-2014 240 |
+| <ContentRef id="find-familiar-srd51-2014" /> | 1 / Conjuration | ANY | PHB-2014 240 |
+| <ContentRef id="fire-bolt-srd51-2014" /> | 0 / Evocation | Cantrip | PHB-2014 242 |
+| <ContentRef id="fire-shield-srd51-2014" /> | 4 / Evocation | ANY | PHB-2014 242 |
+| <ContentRef id="fireball-srd51-2014" /> | 3 / Evocation | ANY | PHB-2014 241 |
+| Flame Arrows | 3 / Transmutation | ANY | XGtE 156 |
+| <ContentRef id="flaming-sphere-srd51-2014" /> | 2 / Conjuration | ANY | PHB-2014 242 |
+| <ContentRef id="fly-srd51-2014" /> | 3 / Transmutation | ANY | PHB-2014 243 |
+| <ContentRef id="fog-cloud-srd51-2014" /> | 1 / Conjuration | ANY | PHB-2014 243 |
+| Friends | 0 / Enchantment | Cantrip | PHB-2014 244 |
+| Frostbite | 0 / Evocation | Cantrip | XGtE 156 |
+| <ContentRef id="gaseous-form-srd51-2014" /> | 3 / Transmutation | ANY | PHB-2014 244 |
+| <ContentRef id="gentle-repose-srd51-2014" /> | 2 / Necromancy | ANY | PHB-2014 245 |
+| <ContentRef id="glyph-of-warding-srd51-2014" /> | 3 / Abjuration | ANY | PHB-2014 245 |
+| <ContentRef id="grease-srd51-2014" /> | 1 / Conjuration | ANY | PHB-2014 246 |
+| <ContentRef id="greater-invisibility-srd51-2014" /> | 4 / Illusion | E/I | PHB-2014 246 |
+| Green-Flame Blade | 0 / Evocation | Cantrip | TCoE 107 |
+| Gust | 0 / Transmutation | Cantrip | XGtE 157 |
+| <ContentRef id="gust-of-wind-srd51-2014" /> | 2 / Evocation | ANY | PHB-2014 248 |
+| <ContentRef id="hallucinatory-terrain-srd51-2014" /> | 4 / Illusion | E/I | PHB-2014 249 |
+| <ContentRef id="haste-srd51-2014" /> | 3 / Transmutation | ANY | PHB-2014 250 |
+| <ContentRef id="hold-person-srd51-2014" /> | 2 / Enchantment | E/I | PHB-2014 251 |
+| <ContentRef id="hypnotic-pattern-srd51-2014" /> | 3 / Illusion | E/I | PHB-2014 252 |
+| Ice Knife | 1 / Conjuration | ANY | XGtE 157 |
+| <ContentRef id="ice-storm-srd51-2014" /> | 4 / Evocation | ANY | PHB-2014 252 |
+| <ContentRef id="identify-srd51-2014" /> | 1 / Divination | ANY | PHB-2014 252 |
+| <ContentRef id="illusory-script-srd51-2014" /> | 1 / Illusion | E/I | PHB-2014 252 |
+| Infestation | 0 / Conjuration | Cantrip | XGtE 158 |
+| Intellect Fortress | 3 / Abjuration | ANY | TCoE 107 |
+| <ContentRef id="invisibility-srd51-2014" /> | 2 / Illusion | E/I | PHB-2014 254 |
+| <ContentRef id="jump-srd51-2014" /> | 1 / Transmutation | ANY | PHB-2014 254 |
+| <ContentRef id="knock-srd51-2014" /> | 2 / Transmutation | ANY | PHB-2014 254 |
+| Leomund's Secret Chest<br/><ContentRef id="secret-chest-srd51-2014" /> | 4 / Conjuration | ANY | PHB-2014 254 |
+| Leomund's Tiny Hut<br/><ContentRef id="tiny-hut-srd51-2014" /> | 3 / Evocation | ANY | PHB-2014 255 |
+| <ContentRef id="levitate-srd51-2014" /> | 2 / Transmutation | ANY | PHB-2014 255 |
+| Life Transference | 3 / Necromancy | ANY | XGtE 160 |
+| <ContentRef id="light-srd51-2014" /> | 0 / Evocation | Cantrip | PHB-2014 255 |
+| <ContentRef id="lightning-bolt-srd51-2014" /> | 3 / Evocation | ANY | PHB-2014 255 |
+| Lightning Lure | 0 / Evocation | Cantrip | TCoE 107 |
+| <ContentRef id="locate-creature-srd51-2014" /> | 4 / Divination | ANY | PHB-2014 256 |
+| <ContentRef id="locate-object-srd51-2014" /> | 2 / Divination | ANY | PHB-2014 256 |
+| <ContentRef id="longstrider-srd51-2014" /> | 1 / Transmutation | ANY | PHB-2014 256 |
+| <ContentRef id="mage-armor-srd51-2014" /> | 1 / Abjuration | ANY | PHB-2014 256 |
+| <ContentRef id="mage-hand-srd51-2014" /> | 0 / Conjuration | Cantrip | PHB-2014 256 |
+| <ContentRef id="magic-circle-srd51-2014" /> | 3 / Abjuration | ANY | PHB-2014 256 |
+| <ContentRef id="magic-missile-srd51-2014" /> | 1 / Evocation | ANY | PHB-2014 257 |
+| <ContentRef id="magic-mouth-srd51-2014" /> | 2 / Illusion | E/I | PHB-2014 257 |
+| <ContentRef id="magic-weapon-srd51-2014" /> | 2 / Transmutation | ANY | PHB-2014 257 |
+| <ContentRef id="major-image-srd51-2014" /> | 3 / Illusion | E/I | PHB-2014 258 |
+| Maximilian's Earthen Grasp | 2 / Transmutation | ANY | XGtE 161 |
+| Melf's Acid Arrow<br/><ContentRef id="acid-arrow-srd51-2014" /> | 2 / Evocation | ANY | PHB-2014 259 |
+| Melf's Minute Meteors | 3 / Evocation | ANY | XGtE 161 |
+| <ContentRef id="mending-srd51-2014" /> | 0 / Transmutation | Cantrip | PHB-2014 259 |
+| <ContentRef id="message-srd51-2014" /> | 0 / Transmutation | Cantrip | PHB-2014 259 |
+| Mind Sliver | 0 / Enchantment | Cantrip | TCoE 108 |
+| Mind Spike | 2 / Divination | ANY | XGtE 162 |
+| <ContentRef id="minor-illusion-srd51-2014" /> | 0 / Illusion | Cantrip | PHB-2014 260 |
+| <ContentRef id="mirror-image-srd51-2014" /> | 2 / Illusion | E/I | PHB-2014 260 |
+| <ContentRef id="misty-step-srd51-2014" /> | 2 / Conjuration | ANY | PHB-2014 260 |
+| Mold Earth | 0 / Transmutation | Cantrip | XGtE 162 |
+| Mordenkainen's Faithful Hound<br/><ContentRef id="faithful-hound-srd51-2014" /> | 4 / Conjuration | ANY | PHB-2014 261 |
+| Mordenkainen's Private Sanctum<br/><ContentRef id="private-sanctum-srd51-2014" /> | 4 / Abjuration | ANY | PHB-2014 262 |
+| <ContentRef id="nondetection-srd51-2014" /> | 3 / Abjuration | ANY | PHB-2014 263 |
+| Nystul's Magic Aura<br/><ContentRef id="arcanists-magic-aura-srd51-2014" /> | 2 / Illusion | E/I | PHB-2014 263 |
+| Otiluke's Resilient Sphere<br/><ContentRef id="resilient-sphere-srd51-2014" /> | 4 / Evocation | ANY | PHB-2014 264 |
+| Phantasmal Force | 2 / Illusion | E/I | PHB-2014 264 |
+| <ContentRef id="phantasmal-killer-srd51-2014" /> | 4 / Illusion | E/I | PHB-2014 265 |
+| <ContentRef id="phantom-steed-srd51-2014" /> | 3 / Illusion | E/I | PHB-2014 265 |
+| <ContentRef id="poison-spray-srd51-2014" /> | 0 / Conjuration | Cantrip | PHB-2014 266 |
+| <ContentRef id="polymorph-srd51-2014" /> | 4 / Transmutation | ANY | PHB-2014 266 |
+| <ContentRef id="prestidigitation-srd51-2014" /> | 0 / Transmutation | Cantrip | PHB-2014 267 |
+| <ContentRef id="protection-from-energy-srd51-2014" /> | 3 / Abjuration | ANY | PHB-2014 270 |
+| <ContentRef id="protection-from-evil-and-good-srd51-2014" /> | 1 / Abjuration | ANY | PHB-2014 270 |
+| Pyrotechnics | 2 / Transmutation | ANY | XGtE 163 |
+| <ContentRef id="ray-of-enfeeblement-srd51-2014" /> | 2 / Necromancy | ANY | PHB-2014 271 |
+| <ContentRef id="ray-of-frost-srd51-2014" /> | 0 / Evocation | Cantrip | PHB-2014 271 |
+| Ray of Sickness | 1 / Necromancy | ANY | PHB-2014 271 |
+| <ContentRef id="remove-curse-srd51-2014" /> | 3 / Abjuration | ANY | PHB-2014 271 |
+| <ContentRef id="rope-trick-srd51-2014" /> | 2 / Transmutation | ANY | PHB-2014 272 |
+| <ContentRef id="scorching-ray-srd51-2014" /> | 2 / Evocation | ANY | PHB-2014 273 |
+| <ContentRef id="see-invisibility-srd51-2014" /> | 2 / Divination | ANY | PHB-2014 274 |
+| <ContentRef id="sending-srd51-2014" /> | 3 / Evocation | ANY | PHB-2014 274 |
+| Shadow Blade | 2 / Illusion | E/I | XGtE 164 |
+| Shape Water | 0 / Transmutation | Cantrip | XGtE 164 |
+| <ContentRef id="shatter-srd51-2014" /> | 2 / Evocation | ANY | PHB-2014 275 |
+| <ContentRef id="shield-srd51-2014" /> | 1 / Abjuration | ANY | PHB-2014 275 |
+| <ContentRef id="shocking-grasp-srd51-2014" /> | 0 / Evocation | Cantrip | PHB-2014 275 |
+| Sickening Radiance | 4 / Evocation | ANY | XGtE 164 |
+| <ContentRef id="silent-image-srd51-2014" /> | 1 / Illusion | E/I | PHB-2014 276 |
+| Skywrite | 2 / Transmutation | ANY | XGtE 165 |
+| <ContentRef id="sleep-srd51-2014" /> | 1 / Enchantment | E/I | PHB-2014 276 |
+| <ContentRef id="sleet-storm-srd51-2014" /> | 3 / Conjuration | ANY | PHB-2014 276 |
+| <ContentRef id="slow-srd51-2014" /> | 3 / Transmutation | ANY | PHB-2014 277 |
+| Snare | 1 / Abjuration | ANY | XGtE 165 |
+| Snilloc's Snowball Swarm | 2 / Evocation | ANY | XGtE 165 |
+| <ContentRef id="speak-with-dead-srd51-2014" /> (optional) | 3 / Necromancy | ANY | PHB-2014 277 |
+| <ContentRef id="spider-climb-srd51-2014" /> | 2 / Transmutation | ANY | PHB-2014 277 |
+| Spirit Shroud | 3 / Necromancy | ANY | TCoE 108 |
+| <ContentRef id="stinking-cloud-srd51-2014" /> | 3 / Conjuration | ANY | PHB-2014 278 |
+| <ContentRef id="stone-shape-srd51-2014" /> | 4 / Transmutation | ANY | PHB-2014 278 |
+| <ContentRef id="stoneskin-srd51-2014" /> | 4 / Abjuration | ANY | PHB-2014 278 |
+| Storm Sphere | 4 / Evocation | ANY | XGtE 166 |
+| <ContentRef id="suggestion-srd51-2014" /> | 2 / Enchantment | E/I | PHB-2014 279 |
+| Summon Aberration | 4 / Conjuration | ANY | TCoE 109 |
+| Summon Construct | 4 / Conjuration | ANY | TCoE 111 |
+| Summon Elemental | 4 / Conjuration | ANY | TCoE 111 |
+| Summon Fey | 3 / Conjuration | ANY | TCoE 112 |
+| Summon Greater Demon | 4 / Conjuration | ANY | XGtE 166 |
+| Summon Lesser Demons | 3 / Conjuration | ANY | XGtE 167 |
+| Summon Shadowspawn | 3 / Conjuration | ANY | TCoE 113 |
+| Summon Undead | 3 / Necromancy | ANY | TCoE 114 |
+| Sword Burst | 0 / Conjuration | Cantrip | TCoE 115 |
+| Tasha's Caustic Brew | 1 / Evocation | ANY | TCoE 115 |
+| Tasha's Hideous Laughter<br/><ContentRef id="hideous-laughter-srd51-2014" /> | 1 / Enchantment | E/I | PHB-2014 280 |
+| Tasha's Mind Whip | 2 / Enchantment | E/I | TCoE 115 |
+| Tenser's Floating Disk<br/><ContentRef id="floating-disk-srd51-2014" /> | 1 / Conjuration | ANY | PHB-2014 282 |
+| Thunder Step | 3 / Conjuration | ANY | XGtE 168 |
+| Thunderclap | 0 / Evocation | Cantrip | XGtE 168 |
+| <ContentRef id="thunderwave-srd51-2014" /> | 1 / Evocation | ANY | PHB-2014 282 |
+| Tidal Wave | 3 / Conjuration | ANY | XGtE 168 |
+| Tiny Servant | 3 / Transmutation | ANY | XGtE 168 |
+| Toll the Dead | 0 / Necromancy | Cantrip | XGtE 169 |
+| <ContentRef id="tongues-srd51-2014" /> | 3 / Divination | ANY | PHB-2014 283 |
+| <ContentRef id="true-strike-srd51-2014" /> | 0 / Divination | Cantrip | PHB-2014 284 |
+| <ContentRef id="unseen-servant-srd51-2014" /> | 1 / Conjuration | ANY | PHB-2014 284 |
+| <ContentRef id="vampiric-touch-srd51-2014" /> | 3 / Necromancy | ANY | PHB-2014 285 |
+| Vitriolic Sphere | 4 / Evocation | ANY | XGtE 170 |
+| <ContentRef id="wall-of-fire-srd51-2014" /> | 4 / Evocation | ANY | PHB-2014 285 |
+| Wall of Sand | 3 / Evocation | ANY | XGtE 170 |
+| Wall of Water | 3 / Evocation | ANY | XGtE 170 |
+| Warding Wind | 2 / Evocation | ANY | XGtE 170 |
+| <ContentRef id="water-breathing-srd51-2014" /> | 3 / Transmutation | ANY | PHB-2014 287 |
+| Watery Sphere | 4 / Conjuration | ANY | XGtE 170 |
+| <ContentRef id="web-srd51-2014" /> | 2 / Conjuration | ANY | PHB-2014 287 |
+| Witch Bolt | 1 / Evocation | ANY | PHB-2014 289 |

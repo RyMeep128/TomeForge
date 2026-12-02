@@ -1,0 +1,37 @@
+{
+  "kind": "magic-item",
+  "id": "ring-of-resistance-srd51-2014",
+  "name": "Ring of Resistance",
+  "edition": "2014",
+  "source": {
+    "book": "SRD 5.1",
+    "page": 237
+  },
+  "category": "Ring",
+  "rarity": "rare",
+  "rarityOptions": [
+    "rare"
+  ],
+  "attunement": {
+    "required": true,
+    "requirement": ""
+  },
+  "body": "You have resistance to one damage type while wearing this ring. The gem in the ring indicates the type, which the GM chooses or determines randomly.\n\n| d10 | Damage Type | Gem        |\n|-----|-------------|------------|\n| 1   | Acid        | Pearl      |\n| 2   | Cold        | Tourmaline |\n| 3   | Fire        | Garnet     |\n| 4   | Force       | Sapphire   |\n| 5   | Lightning   | Citrine    |\n| 6   | Necrotic    | Jet        |\n| 7   | Poison      | Amethyst   |\n| 8   | Psychic     | Jade       |\n| 9   | Radiant     | Topaz      |\n| 10  | Thunder     | Spinel     |",
+  "aliases": [],
+  "reprints": [],
+  "srd51Status": "SRD/SKIP",
+  "reviewStatus": "transcribed",
+  "provenance": {
+    "provider": "Open5e",
+    "upstreamId": "ring-of-resistance",
+    "url": "https://raw.githubusercontent.com/open5e/open5e-api/7d21c969d9290259a04ab678addc6c758f4ffa03/data/v1/wotc-srd/MagicItem.json",
+    "revision": "7d21c969d9290259a04ab678addc6c758f4ffa03",
+    "license": "CC-BY-4.0",
+    "corrections": []
+  },
+  "sourceComparison": {
+    "url": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf",
+    "page": 237,
+    "method": "Official metadata and normalized full-entry token comparison; documented corrections applied."
+  }
+}

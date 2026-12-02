@@ -1,0 +1,44 @@
+{
+  "kind": "magic-item",
+  "id": "efficient-quiver-srd51-2014",
+  "name": "Efficient Quiver",
+  "edition": "2014",
+  "source": {
+    "book": "SRD 5.1",
+    "page": 220
+  },
+  "category": "Wondrous item",
+  "rarity": "uncommon",
+  "rarityOptions": [
+    "uncommon"
+  ],
+  "attunement": {
+    "required": false,
+    "requirement": ""
+  },
+  "body": "Each of the quiver's three compartments connects to an extradimensional space that allows the quiver to hold numerous items while never weighing more than 2 pounds. The shortest compartment can hold up to sixty arrows, bolts, or similar objects. The midsize compartment holds up to eighteen javelins or similar objects. The longest compartment holds up to six long objects, such as bows, quarterstaffs, or spears.\n\nYou can draw any item the quiver contains as if doing so from a regular quiver or scabbard.",
+  "aliases": [
+    "Quiver of Ehlonna"
+  ],
+  "reprints": [
+    {
+      "book": "DMG-2014",
+      "note": "Named counterpart in the official DMG rarity index; printed page not established."
+    }
+  ],
+  "srd51Status": "SRD/SKIP",
+  "reviewStatus": "transcribed",
+  "provenance": {
+    "provider": "Open5e",
+    "upstreamId": "efficient-quiver",
+    "url": "https://raw.githubusercontent.com/open5e/open5e-api/7d21c969d9290259a04ab678addc6c758f4ffa03/data/v1/wotc-srd/MagicItem.json",
+    "revision": "7d21c969d9290259a04ab678addc6c758f4ffa03",
+    "license": "CC-BY-4.0",
+    "corrections": []
+  },
+  "sourceComparison": {
+    "url": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf",
+    "page": 220,
+    "method": "Official metadata and normalized full-entry token comparison; documented corrections applied."
+  }
+}

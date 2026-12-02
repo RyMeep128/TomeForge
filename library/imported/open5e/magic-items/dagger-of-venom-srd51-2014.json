@@ -1,0 +1,37 @@
+{
+  "kind": "magic-item",
+  "id": "dagger-of-venom-srd51-2014",
+  "name": "Dagger of Venom",
+  "edition": "2014",
+  "source": {
+    "book": "SRD 5.1",
+    "page": 215
+  },
+  "category": "Weapon (dagger)",
+  "rarity": "rare",
+  "rarityOptions": [
+    "rare"
+  ],
+  "attunement": {
+    "required": false,
+    "requirement": ""
+  },
+  "body": "You gain a +1 bonus to attack and damage rolls made with this magic weapon.\n\nYou can use an action to cause thick, black poison to coat the blade. The poison remains for 1 minute or until an attack using this weapon hits a creature. That creature must succeed on a DC 15 Constitution saving throw or take 2d10 poison damage and become poisoned for 1 minute. The dagger can't be used this way again until the next dawn.",
+  "aliases": [],
+  "reprints": [],
+  "srd51Status": "SRD/SKIP",
+  "reviewStatus": "transcribed",
+  "provenance": {
+    "provider": "Open5e",
+    "upstreamId": "dagger-of-venom",
+    "url": "https://raw.githubusercontent.com/open5e/open5e-api/7d21c969d9290259a04ab678addc6c758f4ffa03/data/v1/wotc-srd/MagicItem.json",
+    "revision": "7d21c969d9290259a04ab678addc6c758f4ffa03",
+    "license": "CC-BY-4.0",
+    "corrections": []
+  },
+  "sourceComparison": {
+    "url": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf",
+    "page": 215,
+    "method": "Official metadata and normalized full-entry token comparison; documented corrections applied."
+  }
+}

@@ -14,6 +14,8 @@ At level 1, you have neither Cunning Action nor an archetype. Use the level-one 
 
 Tell the DM what you examine and how. Listen for the result before assuming the door is trapped or locked. If a check is needed, use the requested ability and relevant proficiency. An unhelpful roll is a new situation for the party to solve, not a reason to keep rolling until the number improves.
 
+\column
+
 ## On your turn
 
 Check your position and target. Decide whether you need your action to attack, help, disengage, or do something else. If attacking, check your weapon, range, visibility, and Sneak Attack qualification. Roll to hit before rolling damage. Use your bonus action only if a feature or rule gives you a suitable use.
@@ -26,7 +28,7 @@ Check your position and target. Decide whether you need your action to attack, h
 
 Listen to allies' plans. Track your reaction and remember that opportunity attacks require a trigger and a melee attack. Let other players use their specialties too.
 
-After play, note contacts, clues, treasure, spent supplies, and questions for the DM. If an Arcane Trickster, mark expended slots separately from known spells. If the group levels, use the leveling checklist rather than assuming a long rest alone adds class features.
+After play, note contacts, clues, treasure, spent supplies, and questions for the DM. Arcane Trickster players should also bring **Rogue: Arcane Trickster** for their magic references. If the group levels, use the leveling checklist rather than assuming a long rest alone adds class features.
 
 {{guide-source
 Rules: PHB (2014), Rogue pp. 94–98; ability checks pp. 173–179; combat pp. 189–198. Table habits are recommendations.

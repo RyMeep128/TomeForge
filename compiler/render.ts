@@ -47,7 +47,7 @@ export async function renderHtml(compilation: Compilation, outDir: string, root 
   sourceHtml = sourceHtml.replace(/src="\/(assets\/[^"<>]+)"/g, (_match, asset: string) =>
     `src="${path.relative(outDir, path.join(root, asset)).split(path.sep).map(encodeURIComponent).join('/')}"`);
   sourceHtml += `<div data-break="page"></div><section class="credits" data-credits="true"><h1>Credits</h1><p>${htmlEscape(attribution)}</p>
-<p>Text normalized and formatted by Tomeforge. Structured SRD content supplied by Open5e; presentation uses Homebrewery. Provider transcription corrections are recorded in the content provenance.</p>
+<p>Text normalized and formatted by Tomeforge. SRD content uses Open5e data and official SRD transcriptions; presentation uses Homebrewery. Provider transcription corrections are recorded in the content provenance.</p>
 <p>This reference uses the 2014 rules engine. Available SRD content and supplied sourcebook pages do not constitute an exhaustive inventory of every publication.</p></section>`;
   return `<!doctype html><html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">

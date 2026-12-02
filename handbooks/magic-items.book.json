@@ -1,0 +1,7 @@
+{
+  "title": "Magic Item Compendium - 2014 Rules",
+  "inventory": "manifests/magic-items.json",
+  "privateLibraryRoots": ["private/content/magic-items", "private/content/magic-item-rules"],
+  "allowOriginalPDF": false,
+  "tocDepth": 1
+}

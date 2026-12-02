@@ -1,0 +1,4123 @@
+{
+  "title": "Magic Item Compendium - 2014 Coverage Inventory",
+  "edition": "2014",
+  "evidence": [
+    {
+      "url": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf",
+      "note": "Pinned SRD data and source-located official PDF headings."
+    },
+    {
+      "book": "XGtE",
+      "pages": "136-140",
+      "note": "Supplied PDF item headings and complete section transcribed; editorial verification pending."
+    },
+    {
+      "book": "TCoE",
+      "pages": "119-137",
+      "note": "Supplied PDF section including Teeth table continuations; editorial verification pending."
+    },
+    {
+      "url": "https://media.wizards.com/2014/downloads/dnd/MagicItemsRarity_printerfriendly.pdf",
+      "note": "Official names/variants checklist, not item descriptions or a printed-page index."
+    }
+  ],
+  "research": {
+    "baseline": "SRD 5.1 only; 2014 engine; publications through December 2023.",
+    "completeness": "Incomplete outside SRD, Xanathar and Tasha. Publication-level gaps are recorded separately from named-item expectations.",
+    "transcription": "Records marked transcribed require editorial verification; source PDF availability never counts as JSON coverage.",
+    "artifactRules": "DMG random artifact property tables are missing; the SRD does not contain those tables."
+  },
+  "entries": [
+    {
+      "kind": "magic-item",
+      "name": "Ammunition, +1, +2, or +3",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 207
+      },
+      "status": "source-reviewed"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Armor, +1, +2, or +3",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 208
+      },
+      "status": "source-reviewed"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Shield, +1, +2, or +3",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 242
+      },
+      "status": "source-reviewed"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Adamantine Armor",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 207
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Amulet of Health",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 207
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Amulet of Proof against Detection and Location",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 207
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Amulet of the Planes",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 207
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Animated Shield",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 208
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Apparatus of the Crab",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 208
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Armor of Invulnerability",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 208
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Armor of Resistance",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 208
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Armor of Vulnerability",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 209
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Arrow-Catching Shield",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 209
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Arrow of Slaying",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 209
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Bag of Beans",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 209
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Bag of Devouring",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 210
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Bag of Holding",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 210
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Bag of Tricks",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 210
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Bead of Force",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 211
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Belt of Dwarvenkind",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 211
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Belt of Giant Strength",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 211
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Berserker Axe",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 211
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Boots of Elvenkind",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 212
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Boots of Levitation",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 212
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Boots of Speed",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 212
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Boots of Striding and Springing",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 212
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Boots of the Winterlands",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 212
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Bowl of Commanding Water Elementals",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 212
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Bracers of Archery",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 212
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Bracers of Defense",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 212
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Brazier of Commanding Fire Elementals",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 212
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Brooch of Shielding",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 212
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Broom of Flying",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 213
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Candle of Invocation",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 213
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Cape of the Mountebank",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 213
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Carpet of Flying",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 213
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Censer of Controlling Air Elementals",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 213
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Chime of Opening",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 213
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Circlet of Blasting",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 214
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Cloak of Arachnida",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 214
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Cloak of Displacement",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 214
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Cloak of Elvenkind",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 214
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Cloak of Protection",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 214
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Cloak of the Bat",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 214
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Cloak of the Manta Ray",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 214
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Crystal Ball",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 214
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Cube of Force",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 215
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Cubic Gate",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 215
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Dagger of Venom",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 215
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Dancing Sword",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 215
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Decanter of Endless Water",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 216
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Deck of Illusions",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 216
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Deck of Many Things",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 216
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Defender",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 218
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Demon Armor",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 218
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Dimensional Shackles",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 219
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Dragon Scale Mail",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 219
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Dragon Slayer",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 219
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Dust of Disappearance",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 219
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Dust of Dryness",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 219
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Dust of Sneezing and Choking",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 219
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Dwarven Plate",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 220
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Dwarven Thrower",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 220
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Efficient Quiver",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 220
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Efreeti Bottle",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 220
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Elemental Gem",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 220
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Elven Chain",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 220
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Eversmoking Bottle",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 220
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Eyes of Charming",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 220
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Eyes of Minute Seeing",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 221
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Eyes of the Eagle",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 221
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Feather Token",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 221
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Figurine of Wondrous Power",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 221
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Flame Tongue",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 223
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Folding Boat",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 223
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Frost Brand",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 223
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Gauntlets of Ogre Power",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 223
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Gem of Brightness",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 223
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Gem of Seeing",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 223
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Giant Slayer",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 224
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Glamoured Studded Leather",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 224
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Gloves of Missile Snaring",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 224
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Gloves of Swimming and Climbing",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 224
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Goggles of Night",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 224
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Hammer of Thunderbolts",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 224
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Handy Haversack",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 224
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Hat of Disguise",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 225
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Headband of Intellect",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 225
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Helm of Brilliance",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 225
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Helm of Comprehending Languages",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 225
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Helm of Telepathy",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 225
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Helm of Teleportation",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 225
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Holy Avenger",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 225
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Horn of Blasting",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 226
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Horn of Valhalla",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 226
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Horseshoes of a Zephyr",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 226
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Horseshoes of Speed",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 226
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Immovable Rod",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 226
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Instant Fortress",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 226
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Ioun Stone",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 227
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Iron Bands of Binding",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 228
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Iron Flask",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 228
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Javelin of Lightning",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 228
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Lantern of Revealing",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 228
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Luck Blade",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 229
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Mace of Disruption",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 229
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Mace of Smiting",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 229
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Mace of Terror",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 229
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Mantle of Spell Resistance",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 229
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Manual of Bodily Health",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 229
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Manual of Gainful Exercise",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 229
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Manual of Golems",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 229
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Manual of Quickness of Action",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 230
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Marvelous Pigments",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 230
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Medallion of Thoughts",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 230
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Mirror of Life Trapping",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 230
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Mithral Armor",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 231
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Necklace of Adaptation",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 231
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Necklace of Fireballs",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 231
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Necklace of Prayer Beads",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 231
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Nine Lives Stealer",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 231
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Oathbow",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 231
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Oil of Etherealness",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 231
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Oil of Sharpness",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 232
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Oil of Slipperiness",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 232
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Orb of Dragonkind",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 252
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Pearl of Power",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 232
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Periapt of Health",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 232
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Periapt of Proof against Poison",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 232
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Periapt of Wound Closure",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 232
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Philter of Love",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 232
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Pipes of Haunting",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 232
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Pipes of the Sewers",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 232
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Plate Armor of Etherealness",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 233
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Portable Hole",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 233
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Potion of Animal Friendship",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 233
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Potion of Clairvoyance",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 233
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Potion of Climbing",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 233
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Potion of Diminution",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 233
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Potion of Flying",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 234
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Potion of Gaseous Form",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 234
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Potion of Giant Strength",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 234
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Potion of Growth",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 234
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Potion of Healing",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 234
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Potion of Heroism",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 234
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Potion of Invisibility",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 234
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Potion of Mind Reading",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 234
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Potion of Poison",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 234
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Potion of Resistance",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 235
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Potion of Speed",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 235
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Potion of Water Breathing",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 235
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Restorative Ointment",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 235
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Ring of Animal Influence",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 235
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Ring of Djinni Summoning",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 235
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Ring of Elemental Command",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 235
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Ring of Evasion",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 236
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Ring of Feather Falling",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 236
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Ring of Free Action",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 236
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Ring of Invisibility",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 236
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Ring of Jumping",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 236
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Ring of Mind Shielding",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 236
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Ring of Protection",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 237
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Ring of Regeneration",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 237
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Ring of Resistance",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 237
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Ring of Shooting Stars",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 237
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Ring of Spell Storing",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 237
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Ring of Spell Turning",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 237
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Ring of Swimming",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 238
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Ring of Telekinesis",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 238
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Ring of the Ram",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 238
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Ring of Three Wishes",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 238
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Ring of Warmth",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 238
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Ring of Water Walking",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 238
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Ring of X-ray Vision",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 238
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Robe of Eyes",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 238
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Robe of Scintillating Colors",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 238
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Robe of Stars",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 239
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Robe of the Archmagi",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 239
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Robe of Useful Items",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 239
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Rod of Absorption",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 239
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Rod of Alertness",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 240
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Rod of Lordly Might",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 240
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Rod of Rulership",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 240
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Rod of Security",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 241
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Rope of Climbing",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 241
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Rope of Entanglement",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 241
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Scarab of Protection",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 241
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Scimitar of Speed",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 241
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Shield of Missile Attraction",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 242
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Slippers of Spider Climbing",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 242
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Sovereign Glue",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 242
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Spell Scroll",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 242
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Spellguard Shield",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 242
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Sphere of Annihilation",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 242
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Staff of Charming",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 243
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Staff of Fire",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 243
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Staff of Frost",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 243
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Staff of Healing",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 243
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Staff of Power",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 243
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Staff of Striking",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 244
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Staff of Swarming Insects",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 244
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Staff of the Magi",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 244
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Staff of the Python",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 245
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Staff of the Woodlands",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 245
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Staff of Thunder and Lightning",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 245
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Staff of Withering",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 246
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Stone of Controlling Earth Elementals",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 246
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Stone of Good Luck (Luckstone)",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 246
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Sun Blade",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 246
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Sword of Life Stealing",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 246
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Sword of Sharpness",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 246
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Sword of Wounding",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 246
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Talisman of Pure Good",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 247
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Talisman of the Sphere",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 247
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Talisman of Ultimate Evil",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 247
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Tome of Clear Thought",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 247
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Tome of Leadership and Influence",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 247
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Tome of Understanding",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 247
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Trident of Fish Command",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 247
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Universal Solvent",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 248
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Vicious Weapon",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 248
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Vorpal Sword",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 248
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Wand of Binding",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 248
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Wand of Enemy Detection",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 248
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Wand of Fear",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 248
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Wand of Fireballs",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 248
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Wand of Lightning Bolts",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 249
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Wand of Magic Detection",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 249
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Wand of Magic Missiles",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 249
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Wand of Paralysis",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 249
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Wand of Polymorph",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 249
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Wand of Secrets",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 249
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Wand of the War Mage, +1, +2, or +3",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 249
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Wand of Web",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 249
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Wand of Wonder",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 249
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Weapon, +1, +2, or +3",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 250
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Well of Many Worlds",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 250
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Wind Fan",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 250
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Winged Boots",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 251
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Wings of Flying",
+      "category": "magic-items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 251
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Absorbing Tattoo",
+      "category": "magic-items",
+      "source": {
+        "book": "TCoE",
+        "page": 119
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Alchemical Compendium",
+      "category": "magic-items",
+      "source": {
+        "book": "TCoE",
+        "page": 119
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "All-Purpose Tool",
+      "category": "magic-items",
+      "source": {
+        "book": "TCoE",
+        "page": 119
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Amulet of The Devout",
+      "category": "magic-items",
+      "source": {
+        "book": "TCoE",
+        "page": 119
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Arcane Grimoire",
+      "category": "magic-items",
+      "source": {
+        "book": "TCoE",
+        "page": 120
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Astral Shard",
+      "category": "magic-items",
+      "source": {
+        "book": "TCoE",
+        "page": 120
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Astromancy Archive",
+      "category": "magic-items",
+      "source": {
+        "book": "TCoE",
+        "page": 120
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Atlas of Endless Horizons",
+      "category": "magic-items",
+      "source": {
+        "book": "TCoE",
+        "page": 120
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Baba Yaga's Mortar and Pestle",
+      "category": "magic-items",
+      "source": {
+        "book": "TCoE",
+        "page": 121
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Barrier Tattoo",
+      "category": "magic-items",
+      "source": {
+        "book": "TCoE",
+        "page": 122
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Bell Branch",
+      "category": "magic-items",
+      "source": {
+        "book": "TCoE",
+        "page": 122
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Blood Fury Tattoo",
+      "category": "magic-items",
+      "source": {
+        "book": "TCoE",
+        "page": 122
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Bloodwell Vial",
+      "category": "magic-items",
+      "source": {
+        "book": "TCoE",
+        "page": 122
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Cauldron of Rebirth",
+      "category": "magic-items",
+      "source": {
+        "book": "TCoE",
+        "page": 122
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Coiling Grasp Tattoo",
+      "category": "magic-items",
+      "source": {
+        "book": "TCoE",
+        "page": 123
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Crook of Rao",
+      "category": "magic-items",
+      "source": {
+        "book": "TCoE",
+        "page": 123
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Crystalline Chronicle",
+      "category": "magic-items",
+      "source": {
+        "book": "TCoE",
+        "page": 124
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Demonomicon of Iggwilv",
+      "category": "magic-items",
+      "source": {
+        "book": "TCoE",
+        "page": 125
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Devotee's Censer",
+      "category": "magic-items",
+      "source": {
+        "book": "TCoE",
+        "page": 126
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Duplicitous Manuscript",
+      "category": "magic-items",
+      "source": {
+        "book": "TCoE",
+        "page": 126
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Eldritch Claw Tattoo",
+      "category": "magic-items",
+      "source": {
+        "book": "TCoE",
+        "page": 126
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Elemental Essence Shard",
+      "category": "magic-items",
+      "source": {
+        "book": "TCoE",
+        "page": 127
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Far Realm Shard",
+      "category": "magic-items",
+      "source": {
+        "book": "TCoE",
+        "page": 127
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Feywild Shard",
+      "category": "magic-items",
+      "source": {
+        "book": "TCoE",
+        "page": 127
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Fulminating Treatise",
+      "category": "magic-items",
+      "source": {
+        "book": "TCoE",
+        "page": 128
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Ghost Step Tattoo",
+      "category": "magic-items",
+      "source": {
+        "book": "TCoE",
+        "page": 128
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Guardian Emblem",
+      "category": "magic-items",
+      "source": {
+        "book": "TCoE",
+        "page": 128
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Heart Weaver's Primer",
+      "category": "magic-items",
+      "source": {
+        "book": "TCoE",
+        "page": 128
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Illuminator's Tattoo",
+      "category": "magic-items",
+      "source": {
+        "book": "TCoE",
+        "page": 129
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Libram of Souls and Flesh",
+      "category": "magic-items",
+      "source": {
+        "book": "TCoE",
+        "page": 129
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Lifewell Tattoo",
+      "category": "magic-items",
+      "source": {
+        "book": "TCoE",
+        "page": 129
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Luba's Tarokka of Souls",
+      "category": "magic-items",
+      "source": {
+        "book": "TCoE",
+        "page": 129
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Lyre of Building",
+      "category": "magic-items",
+      "source": {
+        "book": "TCoE",
+        "page": 131
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Masquerade Tattoo",
+      "category": "magic-items",
+      "source": {
+        "book": "TCoE",
+        "page": 131
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Mighty Servant of Leuk-o",
+      "category": "magic-items",
+      "source": {
+        "book": "TCoE",
+        "page": 131
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Moon Sickle",
+      "category": "magic-items",
+      "source": {
+        "book": "TCoE",
+        "page": 133
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Nature's Mantle",
+      "category": "magic-items",
+      "source": {
+        "book": "TCoE",
+        "page": 133
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Outer Essence Shard",
+      "category": "magic-items",
+      "source": {
+        "book": "TCoE",
+        "page": 133
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Planecaller's Codex",
+      "category": "magic-items",
+      "source": {
+        "book": "TCoE",
+        "page": 134
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Prosthetic Limb",
+      "category": "magic-items",
+      "source": {
+        "book": "TCoE",
+        "page": 134
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Protective Verses",
+      "category": "magic-items",
+      "source": {
+        "book": "TCoE",
+        "page": 134
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Reveler's Concertina",
+      "category": "magic-items",
+      "source": {
+        "book": "TCoE",
+        "page": 134
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Rhythm-Maker's Drum",
+      "category": "magic-items",
+      "source": {
+        "book": "TCoE",
+        "page": 134
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Shadowfell Brand Tattoo",
+      "category": "magic-items",
+      "source": {
+        "book": "TCoE",
+        "page": 134
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Shadowfell Shard",
+      "category": "magic-items",
+      "source": {
+        "book": "TCoE",
+        "page": 135
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Spellwrought Tattoo",
+      "category": "magic-items",
+      "source": {
+        "book": "TCoE",
+        "page": 135
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Teeth of Dahlver-Nar",
+      "category": "magic-items",
+      "source": {
+        "book": "TCoE",
+        "page": 135
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Armor of Gleaming",
+      "category": "magic-items",
+      "source": {
+        "book": "XGtE",
+        "page": 136
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Bead of Nourishment",
+      "category": "magic-items",
+      "source": {
+        "book": "XGtE",
+        "page": 136
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Bead of Refreshment",
+      "category": "magic-items",
+      "source": {
+        "book": "XGtE",
+        "page": 136
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Boots of False Tracks",
+      "category": "magic-items",
+      "source": {
+        "book": "XGtE",
+        "page": 136
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Candle of The Deep",
+      "category": "magic-items",
+      "source": {
+        "book": "XGtE",
+        "page": 136
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Cast-Off Armor",
+      "category": "magic-items",
+      "source": {
+        "book": "XGtE",
+        "page": 136
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Charlatan's Die",
+      "category": "magic-items",
+      "source": {
+        "book": "XGtE",
+        "page": 136
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Cloak of Billowing",
+      "category": "magic-items",
+      "source": {
+        "book": "XGtE",
+        "page": 136
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Cloak of Many Fashions",
+      "category": "magic-items",
+      "source": {
+        "book": "XGtE",
+        "page": 136
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Clockwork Amulet",
+      "category": "magic-items",
+      "source": {
+        "book": "XGtE",
+        "page": 137
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Clothes of Mending",
+      "category": "magic-items",
+      "source": {
+        "book": "XGtE",
+        "page": 137
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Dark Shard Amulet",
+      "category": "magic-items",
+      "source": {
+        "book": "XGtE",
+        "page": 137
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Dread Helm",
+      "category": "magic-items",
+      "source": {
+        "book": "XGtE",
+        "page": 137
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Ear Horn of Hearing",
+      "category": "magic-items",
+      "source": {
+        "book": "XGtE",
+        "page": 137
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Enduring Spellbook",
+      "category": "magic-items",
+      "source": {
+        "book": "XGtE",
+        "page": 137
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Ersatz Eye",
+      "category": "magic-items",
+      "source": {
+        "book": "XGtE",
+        "page": 137
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Hat of Vermin",
+      "category": "magic-items",
+      "source": {
+        "book": "XGtE",
+        "page": 137
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Hat of Wizardry",
+      "category": "magic-items",
+      "source": {
+        "book": "XGtE",
+        "page": 137
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Heward's Handy Spice Pouch",
+      "category": "magic-items",
+      "source": {
+        "book": "XGtE",
+        "page": 137
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Horn of Silent Alarm",
+      "category": "magic-items",
+      "source": {
+        "book": "XGtE",
+        "page": 137
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Instrument of Illusions",
+      "category": "magic-items",
+      "source": {
+        "book": "XGtE",
+        "page": 137
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Instrument of Scribing",
+      "category": "magic-items",
+      "source": {
+        "book": "XGtE",
+        "page": 138
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Lock of Trickery",
+      "category": "magic-items",
+      "source": {
+        "book": "XGtE",
+        "page": 138
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Moon-Touched Sword",
+      "category": "magic-items",
+      "source": {
+        "book": "XGtE",
+        "page": 138
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Mystery Key",
+      "category": "magic-items",
+      "source": {
+        "book": "XGtE",
+        "page": 138
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Orb of Direction",
+      "category": "magic-items",
+      "source": {
+        "book": "XGtE",
+        "page": 138
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Orb of Time",
+      "category": "magic-items",
+      "source": {
+        "book": "XGtE",
+        "page": 138
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Perfume of Bewitching",
+      "category": "magic-items",
+      "source": {
+        "book": "XGtE",
+        "page": 138
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Pipe of Smoke Monsters",
+      "category": "magic-items",
+      "source": {
+        "book": "XGtE",
+        "page": 138
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Pole of Angling",
+      "category": "magic-items",
+      "source": {
+        "book": "XGtE",
+        "page": 138
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Pole of Collapsing",
+      "category": "magic-items",
+      "source": {
+        "book": "XGtE",
+        "page": 138
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Pot of Awakening",
+      "category": "magic-items",
+      "source": {
+        "book": "XGtE",
+        "page": 138
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Rope of Mending",
+      "category": "magic-items",
+      "source": {
+        "book": "XGtE",
+        "page": 138
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Ruby of The War Mage",
+      "category": "magic-items",
+      "source": {
+        "book": "XGtE",
+        "page": 138
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Shield of Expression",
+      "category": "magic-items",
+      "source": {
+        "book": "XGtE",
+        "page": 139
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Smoldering Armor",
+      "category": "magic-items",
+      "source": {
+        "book": "XGtE",
+        "page": 139
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Staff of Adornment",
+      "category": "magic-items",
+      "source": {
+        "book": "XGtE",
+        "page": 139
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Staff of Birdcalls",
+      "category": "magic-items",
+      "source": {
+        "book": "XGtE",
+        "page": 139
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Staff of Flowers",
+      "category": "magic-items",
+      "source": {
+        "book": "XGtE",
+        "page": 139
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Talking Doll",
+      "category": "magic-items",
+      "source": {
+        "book": "XGtE",
+        "page": 139
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Tankard of Sobriety",
+      "category": "magic-items",
+      "source": {
+        "book": "XGtE",
+        "page": 139
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Unbreakable Arrow",
+      "category": "magic-items",
+      "source": {
+        "book": "XGtE",
+        "page": 139
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Veteran's Cane",
+      "category": "magic-items",
+      "source": {
+        "book": "XGtE",
+        "page": 139
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Walloping Ammunition",
+      "category": "magic-items",
+      "source": {
+        "book": "XGtE",
+        "page": 139
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Wand of Conducting",
+      "category": "magic-items",
+      "source": {
+        "book": "XGtE",
+        "page": 140
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Wand of Pyrotechnics",
+      "category": "magic-items",
+      "source": {
+        "book": "XGtE",
+        "page": 140
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Wand of Scowls",
+      "category": "magic-items",
+      "source": {
+        "book": "XGtE",
+        "page": 140
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Wand of Smiles",
+      "category": "magic-items",
+      "source": {
+        "book": "XGtE",
+        "page": 140
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Alchemy jug",
+      "category": "magic-items",
+      "source": {
+        "book": "DMG-2014"
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Axe of the Dwarvish Lords",
+      "category": "magic-items",
+      "source": {
+        "book": "DMG-2014"
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Blackrazor",
+      "category": "magic-items",
+      "source": {
+        "book": "DMG-2014"
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Book of Exalted Deeds",
+      "category": "magic-items",
+      "source": {
+        "book": "DMG-2014"
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Book of Vile Darkness",
+      "category": "magic-items",
+      "source": {
+        "book": "DMG-2014"
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Cap of water breathing",
+      "category": "magic-items",
+      "source": {
+        "book": "DMG-2014"
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Cloak of invisibility",
+      "category": "magic-items",
+      "source": {
+        "book": "DMG-2014"
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Driftglobe",
+      "category": "magic-items",
+      "source": {
+        "book": "DMG-2014"
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Efreeti chain",
+      "category": "magic-items",
+      "source": {
+        "book": "DMG-2014"
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Elixir of health",
+      "category": "magic-items",
+      "source": {
+        "book": "DMG-2014"
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Eye and Hand of Vecna",
+      "category": "magic-items",
+      "source": {
+        "book": "DMG-2014"
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Gloves of thievery",
+      "category": "magic-items",
+      "source": {
+        "book": "DMG-2014"
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Instrument of the bard (Anstruth harp)",
+      "category": "magic-items",
+      "source": {
+        "book": "DMG-2014"
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Instrument of the bard (Canaith mandolin)",
+      "category": "magic-items",
+      "source": {
+        "book": "DMG-2014"
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Instrument of the bard (Cli lyre)",
+      "category": "magic-items",
+      "source": {
+        "book": "DMG-2014"
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Instrument of the bard (Doss lute)",
+      "category": "magic-items",
+      "source": {
+        "book": "DMG-2014"
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Instrument of the bard (Fochlucan bandore)",
+      "category": "magic-items",
+      "source": {
+        "book": "DMG-2014"
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Instrument of the bard (Mac-Fuirmidh cittern)",
+      "category": "magic-items",
+      "source": {
+        "book": "DMG-2014"
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Instrument of the bard (Ollamh harp)",
+      "category": "magic-items",
+      "source": {
+        "book": "DMG-2014"
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Mariner's armor",
+      "category": "magic-items",
+      "source": {
+        "book": "DMG-2014"
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Moonblade",
+      "category": "magic-items",
+      "source": {
+        "book": "DMG-2014"
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Potion of fire breath",
+      "category": "magic-items",
+      "source": {
+        "book": "DMG-2014"
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Potion of invulnerability",
+      "category": "magic-items",
+      "source": {
+        "book": "DMG-2014"
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Potion of longevity",
+      "category": "magic-items",
+      "source": {
+        "book": "DMG-2014"
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Potion of vitality",
+      "category": "magic-items",
+      "source": {
+        "book": "DMG-2014"
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Rod of resurrection",
+      "category": "magic-items",
+      "source": {
+        "book": "DMG-2014"
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Rod of the pact keeper +1",
+      "category": "magic-items",
+      "source": {
+        "book": "DMG-2014"
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Rod of the pact keeper +2",
+      "category": "magic-items",
+      "source": {
+        "book": "DMG-2014"
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Rod of the pact keeper +3",
+      "category": "magic-items",
+      "source": {
+        "book": "DMG-2014"
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Saddle of the cavalier",
+      "category": "magic-items",
+      "source": {
+        "book": "DMG-2014"
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Scroll of protection",
+      "category": "magic-items",
+      "source": {
+        "book": "DMG-2014"
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Sending stones",
+      "category": "magic-items",
+      "source": {
+        "book": "DMG-2014"
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Sentinel shield",
+      "category": "magic-items",
+      "source": {
+        "book": "DMG-2014"
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Staff of the adder",
+      "category": "magic-items",
+      "source": {
+        "book": "DMG-2014"
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Sword of Kas",
+      "category": "magic-items",
+      "source": {
+        "book": "DMG-2014"
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Sword of answering",
+      "category": "magic-items",
+      "source": {
+        "book": "DMG-2014"
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Sword of vengeance",
+      "category": "magic-items",
+      "source": {
+        "book": "DMG-2014"
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Tentacle rod",
+      "category": "magic-items",
+      "source": {
+        "book": "DMG-2014"
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Tome of the stilled tongue",
+      "category": "magic-items",
+      "source": {
+        "book": "DMG-2014"
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Wand of Orcus",
+      "category": "magic-items",
+      "source": {
+        "book": "DMG-2014"
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Wave",
+      "category": "magic-items",
+      "source": {
+        "book": "DMG-2014"
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Weapon of warning",
+      "category": "magic-items",
+      "source": {
+        "book": "DMG-2014"
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Whelm",
+      "category": "magic-items",
+      "source": {
+        "book": "DMG-2014"
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Guild Keyrune",
+      "category": "magic-items",
+      "source": {
+        "book": "GGtR",
+        "page": 178
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Guild Signet",
+      "category": "magic-items",
+      "source": {
+        "book": "GGtR",
+        "page": 178
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Moodmark Paint",
+      "category": "magic-items",
+      "source": {
+        "book": "GGtR",
+        "page": 180
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Skyblinder Staff",
+      "category": "magic-items",
+      "source": {
+        "book": "GGtR",
+        "page": 181
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Armblade",
+      "category": "magic-items",
+      "source": {
+        "book": "ERftLW",
+        "page": 276
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Earworm",
+      "category": "magic-items",
+      "source": {
+        "book": "ERftLW",
+        "page": 277
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Living Gloves",
+      "category": "magic-items",
+      "source": {
+        "book": "ERftLW",
+        "page": 278
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Tentacle Whip",
+      "category": "magic-items",
+      "source": {
+        "book": "ERftLW"
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Kyrzin's Ooze",
+      "category": "magic-items",
+      "source": {
+        "book": "ERftLW",
+        "page": 278
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Living Armor",
+      "category": "magic-items",
+      "source": {
+        "book": "ERftLW",
+        "page": 278
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Beholder Crown",
+      "category": "magic-items",
+      "source": {
+        "book": "ERftLW"
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Wand Sheath",
+      "category": "magic-items",
+      "source": {
+        "book": "ERftLW",
+        "page": 279
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Prosthetic Limb",
+      "category": "magic-items",
+      "source": {
+        "book": "ERftLW",
+        "page": 278
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Coin of Delving",
+      "category": "magic-items",
+      "source": {
+        "book": "EGtW",
+        "page": 266
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Last Stand Armor",
+      "category": "magic-items",
+      "source": {
+        "book": "EGtW",
+        "page": 267
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Luxon Beacon",
+      "category": "magic-items",
+      "source": {
+        "book": "EGtW",
+        "page": 268
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Ring of Obscuring",
+      "category": "magic-items",
+      "source": {
+        "book": "EGtW",
+        "page": 269
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Grimoire Infinitus",
+      "category": "magic-items",
+      "source": {
+        "book": "EGtW",
+        "page": 271
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Infiltrator's Key",
+      "category": "magic-items",
+      "source": {
+        "book": "EGtW",
+        "page": 272
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Stormgirdle",
+      "category": "magic-items",
+      "source": {
+        "book": "EGtW",
+        "page": 273
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Blade of Broken Mirrors",
+      "category": "magic-items",
+      "source": {
+        "book": "EGtW",
+        "page": 275
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Helm of the Gods",
+      "category": "magic-items",
+      "source": {
+        "book": "MOoT",
+        "page": 196
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Potion of Aqueous Form",
+      "category": "magic-items",
+      "source": {
+        "book": "MOoT",
+        "page": 197
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Dekella, Bident of Thassa",
+      "category": "magic-items",
+      "source": {
+        "book": "MOoT",
+        "page": 199
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Ephixis, Bow of Nylea",
+      "category": "magic-items",
+      "source": {
+        "book": "MOoT",
+        "page": 200
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Mastix, Whip of Erebos",
+      "category": "magic-items",
+      "source": {
+        "book": "MOoT",
+        "page": 201
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Amethyst Lodestone",
+      "category": "magic-items",
+      "source": {
+        "book": "FToD",
+        "page": 22
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Flail of Tiamat",
+      "category": "magic-items",
+      "source": {
+        "book": "FToD",
+        "page": 23
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Potion of Dragon's Majesty",
+      "category": "magic-items",
+      "source": {
+        "book": "FToD",
+        "page": 24
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Dragon's Wrath Weapon",
+      "category": "magic-items",
+      "source": {
+        "book": "FToD",
+        "page": 25
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Dragon-Touched Focus",
+      "category": "magic-items",
+      "source": {
+        "book": "FToD",
+        "page": 26
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Scaled Ornament",
+      "category": "magic-items",
+      "source": {
+        "book": "FToD",
+        "page": 27
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Fish Suit",
+      "category": "magic-items",
+      "source": {
+        "book": "AAG"
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Spelljamming Helm",
+      "category": "magic-items",
+      "source": {
+        "book": "AAG"
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Wildspace Orrery",
+      "category": "magic-items",
+      "source": {
+        "book": "AAG"
+      },
+      "status": "unverified"
+    },
+    {
+      "kind": "magic-item",
+      "name": "Mirror of Reflected Pasts",
+      "category": "magic-items",
+      "source": {
+        "book": "DSotDQ"
+      },
+      "status": "unverified"
+    }
+  ]
+}

@@ -1,0 +1,245 @@
+{
+  "title": "Rogue Handbook — 2014 Coverage Inventory",
+  "edition": "2014",
+  "evidence": [
+    {
+      "name": "User-supplied Rogue Class Compendium Printing Guide",
+      "note": "Chat citation IDs cannot be resolved. Corrections are recorded below; no blanket verification claim."
+    },
+    {
+      "book": "PHB-2014",
+      "pages": "94–98, 210–211, selected spell entries",
+      "note": "Local original PDF; registry maps printed page N to PDF sheet N+1."
+    },
+    {
+      "book": "XGtE",
+      "pages": "44–48, 78–85, 149–171",
+      "note": "Local Wizard list checked for class and school; names/pages checked at entries."
+    },
+    {
+      "book": "TCoE",
+      "pages": "62–64, 75, 105–116",
+      "note": "Local spell table, Wizard expansion, and complete spell/spirit presentations."
+    },
+    {
+      "url": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf",
+      "note": "Existing local official SRD PDF checked for the 26 reused SRD creature page locators."
+    },
+    {
+      "url": "https://www.dndbeyond.com/sources/dnd/sae/players-handbook-2014",
+      "note": "Official current 2014 PHB errata; Arcane Trickster replacement exceptions include level 3."
+    },
+    {
+      "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/classes",
+      "note": "Official 2014 Rogue rules; Sneak Attack once per turn."
+    }
+  ],
+  "research": {
+    "subclasses": "All nine archetypes, including Arcane Trickster, remain as original class/subclass pages.",
+    "rules": "Shared beginner instruction, class rules, equipment, tools, combat, and optional character-building rules.",
+    "companion": "Casting lessons, spell libraries, creatures, and their indexes are in Rogue: Arcane Trickster; they are not missing core-handbook expectations.",
+    "supplements": "Optional Thief magic-item and poison support remains unavailable in local PDFs."
+  },
+  "entries": [
+    {
+      "kind": "subclass",
+      "name": "Thief",
+      "source": {
+        "book": "PHB-2014",
+        "pages": "97"
+      },
+      "status": "source-reviewed",
+      "category": "subclasses"
+    },
+    {
+      "kind": "subclass",
+      "name": "Assassin",
+      "source": {
+        "book": "PHB-2014",
+        "pages": "97"
+      },
+      "status": "source-reviewed",
+      "category": "subclasses"
+    },
+    {
+      "kind": "subclass",
+      "name": "Arcane Trickster",
+      "source": {
+        "book": "PHB-2014",
+        "pages": "97-98"
+      },
+      "status": "source-reviewed",
+      "category": "subclasses"
+    },
+    {
+      "kind": "subclass",
+      "name": "Inquisitive",
+      "source": {
+        "book": "XGtE",
+        "pages": "45-46"
+      },
+      "status": "source-reviewed",
+      "category": "subclasses"
+    },
+    {
+      "kind": "subclass",
+      "name": "Mastermind",
+      "source": {
+        "book": "XGtE",
+        "pages": "46-47"
+      },
+      "status": "source-reviewed",
+      "category": "subclasses"
+    },
+    {
+      "kind": "subclass",
+      "name": "Scout",
+      "source": {
+        "book": "XGtE",
+        "pages": "47"
+      },
+      "status": "source-reviewed",
+      "category": "subclasses"
+    },
+    {
+      "kind": "subclass",
+      "name": "Swashbuckler",
+      "source": {
+        "book": "XGtE",
+        "pages": "47-48"
+      },
+      "status": "source-reviewed",
+      "category": "subclasses"
+    },
+    {
+      "kind": "subclass",
+      "name": "Phantom",
+      "source": {
+        "book": "TCoE",
+        "pages": "62-63"
+      },
+      "status": "source-reviewed",
+      "category": "subclasses"
+    },
+    {
+      "kind": "subclass",
+      "name": "Soulknife",
+      "source": {
+        "book": "TCoE",
+        "pages": "63-64"
+      },
+      "status": "source-reviewed",
+      "category": "subclasses"
+    },
+    {
+      "kind": "rules",
+      "name": "Magic item operating rules",
+      "source": {
+        "book": "DMG-2014",
+        "pages": "135-141"
+      },
+      "status": "guide-listed",
+      "category": "optional-missing"
+    },
+    {
+      "kind": "rules",
+      "name": "Spell Scroll",
+      "source": {
+        "book": "DMG-2014",
+        "pages": "200"
+      },
+      "status": "guide-listed",
+      "category": "optional-missing"
+    },
+    {
+      "kind": "rules",
+      "name": "Poisons",
+      "source": {
+        "book": "DMG-2014",
+        "pages": "257-258"
+      },
+      "status": "guide-listed",
+      "category": "optional-missing"
+    },
+    {
+      "kind": "rules",
+      "name": "Rogue class rules",
+      "source": {
+        "book": "PHB-2014",
+        "pages": "94-98"
+      },
+      "status": "source-reviewed",
+      "category": "rules"
+    },
+    {
+      "kind": "rules",
+      "name": "Equipment",
+      "source": {
+        "book": "PHB-2014",
+        "pages": "143-157"
+      },
+      "status": "source-reviewed",
+      "category": "rules"
+    },
+    {
+      "kind": "rules",
+      "name": "Multiclassing",
+      "source": {
+        "book": "PHB-2014",
+        "pages": "163-165"
+      },
+      "status": "source-reviewed",
+      "category": "rules"
+    },
+    {
+      "kind": "rules",
+      "name": "PHB feats",
+      "source": {
+        "book": "PHB-2014",
+        "pages": "165-170"
+      },
+      "status": "source-reviewed",
+      "category": "rules"
+    },
+    {
+      "kind": "rules",
+      "name": "Ability checks and skills",
+      "source": {
+        "book": "PHB-2014",
+        "pages": "173-179"
+      },
+      "status": "source-reviewed",
+      "category": "rules"
+    },
+    {
+      "kind": "rules",
+      "name": "Combat rules",
+      "source": {
+        "book": "PHB-2014",
+        "pages": "189-198"
+      },
+      "status": "source-reviewed",
+      "category": "rules"
+    },
+    {
+      "kind": "rules",
+      "name": "Expanded tool guidance",
+      "source": {
+        "book": "XGtE",
+        "pages": "78-85"
+      },
+      "status": "source-reviewed",
+      "category": "rules"
+    },
+    {
+      "kind": "rules",
+      "name": "Optional Tasha feats",
+      "source": {
+        "book": "TCoE",
+        "pages": "79-81"
+      },
+      "status": "source-reviewed",
+      "category": "rules"
+    }
+  ]
+}

@@ -13,17 +13,19 @@ export { compileFile } from './compile.js';
 export interface LayoutReport {
   pages: number;
   spells: { id: string; page: number; rects: number[][] }[];
+  magicItems?: { id: string; page: number; rects: number[][] }[];
+  rules?: { id: string; page: number; rects: number[][] }[];
   creatures: { id: string; page: number; rects: number[][] }[];
 }
 
 export async function validateLayout(page: Page): Promise<LayoutReport> {
   const report = await page.evaluate(() => {
     const problems: string[] = [];
-    const spells: LayoutReport['spells'] = [], creatures: LayoutReport['creatures'] = [];
+    const spells: LayoutReport['spells'] = [], creatures: LayoutReport['creatures'] = [], magicItems: NonNullable<LayoutReport['magicItems']> = [], rules: NonNullable<LayoutReport['rules']> = [];
     const epsilon = 1.5;
     const pages = Array.from(document.querySelectorAll<HTMLElement>('#pages > .page'));
     for (const [index, sheet] of pages.entries()) {
-      if (sheet.dataset.kind === 'official') continue;
+      if (sheet.dataset.kind === 'official' || sheet.dataset.kind === 'blank') continue;
       for (const container of sheet.querySelectorAll<HTMLElement>('.column-content,.page-header')) {
         if (!container.children.length) continue;
         const box = (container.classList.contains('page-header') ? container : container.parentElement!).getBoundingClientRect();
@@ -53,14 +55,14 @@ export async function validateLayout(page: Page): Promise<LayoutReport> {
       for (const el of sheet.querySelectorAll<HTMLElement>('[data-content-id]')) {
         const item = { id: el.dataset.contentId!, page: index + 1,
           rects: Array.from(el.getClientRects()).map(r => [r.x - sheet.getBoundingClientRect().x, r.y - sheet.getBoundingClientRect().y, r.width, r.height].map(n => Math.round(n * 1000) / 1000)) };
-        (el.dataset.kind === 'creature' ? creatures : spells).push(item);
+        (el.dataset.kind === 'creature' ? creatures : el.dataset.kind === 'magic-item' ? magicItems : el.dataset.kind === 'rules' ? rules : spells).push(item);
       }
     }
     for (const img of document.images) if (!img.complete || !img.naturalWidth) problems.push(`missing image: ${img.src}`);
-    return { problems: [...new Set(problems)], pages: pages.length, spells, creatures };
+    return { problems: [...new Set(problems)], pages: pages.length, spells, creatures, magicItems, rules };
   });
   if (report.problems.length) throw new Error('Layout validation failed:\n' + report.problems.slice(0, 12).join('\n'));
-  return { pages: report.pages, spells: report.spells, creatures: report.creatures };
+  return { pages: report.pages, spells: report.spells, creatures: report.creatures, magicItems: report.magicItems, rules: report.rules };
 }
 
 const mime: Record<string, string> = { '.html': 'text/html; charset=utf-8', '.woff2': 'font/woff2', '.woff': 'font/woff', '.png': 'image/png', '.jpg': 'image/jpeg', '.webp': 'image/webp', '.svg': 'image/svg+xml' };

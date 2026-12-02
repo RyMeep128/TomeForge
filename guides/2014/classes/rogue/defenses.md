@@ -18,6 +18,8 @@ When an attacker you can see hits you with an attack, Uncanny Dodge lets you use
 **Choose a reaction:** A visible ogre hits Mira for 18 damage. If her reaction is available, Uncanny Dodge reduces that attack's damage to **9**. She cannot then use another reaction before her next turn unless another rule specifically permits it.
 }}
 
+\column
+
 ## Evasion at level 7
 
 When an effect allows a Dexterity saving throw for half damage, Evasion changes the result: no damage on a success, half on a failure. It is not a bonus to the roll and does not apply to every Dexterity save. It does not spend a reaction.

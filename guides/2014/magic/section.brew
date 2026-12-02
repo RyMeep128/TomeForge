@@ -1,19 +1,4 @@
 <SectionBreak />
 <div class="eyebrow">Part III • Understanding Magic</div>
 
-<Include file="introduction.md" />
-
-\page
-<Include file="preparation.md" />
-
-\page
-<Include file="reading-spells.md" />
-
-\page
-<Include file="spell-slots.md" />
-
-\page
-<Include file="concentration.md" />
-
-\page
-<Include file="components.md" />
+<Include file="topics.brew" />

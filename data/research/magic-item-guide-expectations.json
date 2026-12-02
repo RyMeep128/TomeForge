@@ -1,0 +1,12 @@
+{
+  "evidence": "User-supplied Magic Item Compendium Printing Guide; item names and page claims remain unverified until the source is inspected.",
+  "sources": [
+    {"book":"GGtR","items":[{"name":"Guild Keyrune","page":178},{"name":"Guild Signet","page":178},{"name":"Moodmark Paint","page":180},{"name":"Skyblinder Staff","page":181}]},
+    {"book":"ERftLW","items":[{"name":"Armblade","page":276},{"name":"Earworm","page":277},{"name":"Living Gloves","page":278},{"name":"Tentacle Whip"},{"name":"Kyrzin's Ooze","page":278},{"name":"Living Armor","page":278},{"name":"Beholder Crown"},{"name":"Wand Sheath","page":279},{"name":"Prosthetic Limb","page":278}]},
+    {"book":"EGtW","items":[{"name":"Coin of Delving","page":266},{"name":"Last Stand Armor","page":267},{"name":"Luxon Beacon","page":268},{"name":"Ring of Obscuring","page":269},{"name":"Grimoire Infinitus","page":271},{"name":"Infiltrator's Key","page":272},{"name":"Stormgirdle","page":273},{"name":"Blade of Broken Mirrors","page":275}]},
+    {"book":"MOoT","items":[{"name":"Helm of the Gods","page":196},{"name":"Potion of Aqueous Form","page":197},{"name":"Dekella, Bident of Thassa","page":199},{"name":"Ephixis, Bow of Nylea","page":200},{"name":"Mastix, Whip of Erebos","page":201}]},
+    {"book":"FToD","items":[{"name":"Amethyst Lodestone","page":22},{"name":"Flail of Tiamat","page":23},{"name":"Potion of Dragon's Majesty","page":24},{"name":"Dragon's Wrath Weapon","page":25},{"name":"Dragon-Touched Focus","page":26},{"name":"Scaled Ornament","page":27}]},
+    {"book":"AAG","items":[{"name":"Fish Suit"},{"name":"Spelljamming Helm"},{"name":"Wildspace Orrery"}]},
+    {"book":"DSotDQ","items":[{"name":"Mirror of Reflected Pasts"}]}
+  ]
+}

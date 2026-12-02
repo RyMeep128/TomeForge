@@ -1,0 +1,37 @@
+{
+  "kind": "magic-item",
+  "id": "nine-lives-stealer-srd51-2014",
+  "name": "Nine Lives Stealer",
+  "edition": "2014",
+  "source": {
+    "book": "SRD 5.1",
+    "page": 231
+  },
+  "category": "Weapon (any sword)",
+  "rarity": "very rare",
+  "rarityOptions": [
+    "very rare"
+  ],
+  "attunement": {
+    "required": true,
+    "requirement": ""
+  },
+  "body": "You gain a +2 bonus to attack and damage rolls made with this magic weapon.\n\nThe sword has 1d8 + 1 charges. If you score a critical hit against a creature that has fewer than 100 hit points, it must succeed on a DC 15 Constitution saving throw or be slain instantly as the sword tears its life force from its body (a construct or an undead is immune). The sword loses 1 charge if the creature is slain. When the sword has no charges remaining, it loses this property.",
+  "aliases": [],
+  "reprints": [],
+  "srd51Status": "SRD/SKIP",
+  "reviewStatus": "transcribed",
+  "provenance": {
+    "provider": "Open5e",
+    "upstreamId": "nine-lives-stealer",
+    "url": "https://raw.githubusercontent.com/open5e/open5e-api/7d21c969d9290259a04ab678addc6c758f4ffa03/data/v1/wotc-srd/MagicItem.json",
+    "revision": "7d21c969d9290259a04ab678addc6c758f4ffa03",
+    "license": "CC-BY-4.0",
+    "corrections": []
+  },
+  "sourceComparison": {
+    "url": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf",
+    "page": 231,
+    "method": "Official metadata and normalized full-entry token comparison; documented corrections applied."
+  }
+}

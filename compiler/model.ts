@@ -55,7 +55,22 @@ export interface MarkdownContent extends Pick<Spell, 'id' | 'name' | 'edition' |
   kind: 'subclass' | 'rules';
   body: string;
 }
-export type Content = Spell | Creature | MarkdownContent;
+export interface MagicItem extends Pick<Spell, 'id' | 'name' | 'edition' | 'source' | 'provenance'> {
+  kind: 'magic-item';
+  category: string;
+  rarity: string;
+  rarityOptions?: string[];
+  attunement: { required: boolean; requirement: string };
+  body: string;
+  aliases: string[];
+  reprints: { book: string; page?: number; note?: string }[];
+  srd51Status: 'SRD/SKIP' | 'NON-SRD' | 'PARTIAL/VARIANT';
+  reviewStatus: 'transcribed' | 'reviewed';
+  variants?: { name: string; body: string }[];
+  states?: { name: string; body: string }[];
+}
+export type Content = Spell | Creature | MarkdownContent | MagicItem;
+export const isMagicItem = (record: Content): record is MagicItem => record.kind === 'magic-item';
 export const isSpell = (record: Content): record is Spell => !record.kind || record.kind === 'spell';
 export const isCreature = (record: Content): record is Creature => record.kind === 'creature';
 
@@ -69,6 +84,15 @@ export function validateContent(value: unknown, file: string): Content {
   if (!c.source?.book) fail('missing source book');
   if (!c.provenance || ['provider', 'upstreamId', 'url', 'revision', 'license'].some(k =>
     typeof c.provenance[k as 'provider'] !== 'string' || !c.provenance[k as 'provider'])) fail('missing provenance');
+  if (c.kind === 'magic-item') {
+    for (const field of ['category', 'rarity', 'body'] as const) if (typeof c[field] !== 'string' || !c[field].trim()) fail(`missing ${field}`);
+    if (typeof c.attunement?.required !== 'boolean' || typeof c.attunement.requirement !== 'string') fail('invalid attunement');
+    if (!Array.isArray(c.aliases) || !c.aliases.every(a => typeof a === 'string') || !Array.isArray(c.reprints) || c.reprints.some(r => !r.book)) fail('invalid aliases/reprints');
+    if (!['SRD/SKIP', 'NON-SRD', 'PARTIAL/VARIANT'].includes(c.srd51Status) || !['transcribed', 'reviewed'].includes(c.reviewStatus)) fail('invalid classification/review status');
+    for (const field of ['variants', 'states'] as const) if (c[field] && (!Array.isArray(c[field]) || c[field]!.some(v => !v.name || !v.body))) fail(`invalid ${field}`);
+    if (c.rarityOptions && (!Array.isArray(c.rarityOptions) || c.rarityOptions.some(r => !['common', 'uncommon', 'rare', 'very rare', 'legendary', 'artifact'].includes(r)))) fail('invalid rarityOptions');
+    return c;
+  }
   if (c.kind === 'creature') {
     for (const field of ['size', 'type', 'alignment', 'hitDice', 'languages', 'senses'] as const) {
       if (typeof c[field] !== 'string') fail(`invalid ${field}`);

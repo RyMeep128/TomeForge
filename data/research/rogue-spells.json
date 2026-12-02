@@ -1,0 +1,2266 @@
+{
+  "edition": "2014",
+  "cutoff": "2023-12-31",
+  "evidence": [
+    {
+      "name": "User-supplied Rogue Class Compendium Printing Guide",
+      "note": "Chat citation IDs cannot be resolved. Corrections are recorded below; no blanket verification claim."
+    },
+    {
+      "book": "PHB-2014",
+      "pages": "94–98, 210–211, selected spell entries",
+      "note": "Local original PDF; registry maps printed page N to PDF sheet N+1."
+    },
+    {
+      "book": "XGtE",
+      "pages": "44–48, 78–85, 149–171",
+      "note": "Local Wizard list checked for class and school; names/pages checked at entries."
+    },
+    {
+      "book": "TCoE",
+      "pages": "62–64, 75, 105–116",
+      "note": "Local spell table, Wizard expansion, and complete spell/spirit presentations."
+    },
+    {
+      "url": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf",
+      "note": "Existing local official SRD PDF checked for the 26 reused SRD creature page locators."
+    },
+    {
+      "url": "https://www.dndbeyond.com/sources/dnd/sae/players-handbook-2014",
+      "note": "Official current 2014 PHB errata; Arcane Trickster replacement exceptions include level 3."
+    },
+    {
+      "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/classes",
+      "note": "Official 2014 Rogue rules; Sneak Attack once per turn."
+    }
+  ],
+  "corrections": [
+    "Cause Fear is necromancy, so it requires an unrestricted selection (XGtE pp. 149, 151).",
+    "Beast Bond is not on the XGtE Wizard list; it is excluded (XGtE pp. 147–149).",
+    "Life Transference is a third-level Wizard spell and is included (XGtE pp. 149, 160).",
+    "Mind Spike begins on XGtE p. 162, not p. 166.",
+    "Multi-page source entries include their continuation pages; Tasha spirit blocks remain with their spells.",
+    "The four optional expanded Wizard-list spells need separate campaign approval (TCoE p. 75).",
+    "The supplied PHB is an early printing; current 2014 errata governs the spell replacement explanation."
+  ],
+  "spells": [
+    {
+      "name": "Absorb Elements",
+      "level": 1,
+      "school": "Abjuration",
+      "access": "ANY",
+      "source": {
+        "book": "XGtE",
+        "page": 150
+      }
+    },
+    {
+      "name": "Acid Splash",
+      "level": 0,
+      "school": "Conjuration",
+      "access": "Cantrip",
+      "source": {
+        "book": "PHB-2014",
+        "page": 211
+      },
+      "id": "acid-splash-srd51-2014",
+      "libraryName": "Acid Splash"
+    },
+    {
+      "name": "Aganazzar's Scorcher",
+      "level": 2,
+      "school": "Evocation",
+      "access": "ANY",
+      "source": {
+        "book": "XGtE",
+        "page": 150
+      }
+    },
+    {
+      "name": "Alarm",
+      "level": 1,
+      "school": "Abjuration",
+      "access": "ANY",
+      "source": {
+        "book": "PHB-2014",
+        "page": 211
+      },
+      "id": "alarm-srd51-2014",
+      "libraryName": "Alarm"
+    },
+    {
+      "name": "Alter Self",
+      "level": 2,
+      "school": "Transmutation",
+      "access": "ANY",
+      "source": {
+        "book": "PHB-2014",
+        "page": 211
+      },
+      "id": "alter-self-srd51-2014",
+      "libraryName": "Alter Self"
+    },
+    {
+      "name": "Animate Dead",
+      "level": 3,
+      "school": "Necromancy",
+      "access": "ANY",
+      "source": {
+        "book": "PHB-2014",
+        "page": 212
+      },
+      "id": "animate-dead-srd51-2014",
+      "libraryName": "Animate Dead"
+    },
+    {
+      "name": "Arcane Eye",
+      "level": 4,
+      "school": "Divination",
+      "access": "ANY",
+      "source": {
+        "book": "PHB-2014",
+        "page": 214
+      },
+      "id": "arcane-eye-srd51-2014",
+      "libraryName": "Arcane Eye"
+    },
+    {
+      "name": "Arcane Lock",
+      "level": 2,
+      "school": "Abjuration",
+      "access": "ANY",
+      "source": {
+        "book": "PHB-2014",
+        "page": 215
+      },
+      "id": "arcane-lock-srd51-2014",
+      "libraryName": "Arcane Lock"
+    },
+    {
+      "name": "Augury",
+      "level": 2,
+      "school": "Divination",
+      "access": "ANY",
+      "optional": true,
+      "source": {
+        "book": "PHB-2014",
+        "page": 215
+      },
+      "id": "augury-srd51-2014",
+      "libraryName": "Augury"
+    },
+    {
+      "name": "Banishment",
+      "level": 4,
+      "school": "Abjuration",
+      "access": "ANY",
+      "source": {
+        "book": "PHB-2014",
+        "page": 217
+      },
+      "id": "banishment-srd51-2014",
+      "libraryName": "Banishment"
+    },
+    {
+      "name": "Bestow Curse",
+      "level": 3,
+      "school": "Necromancy",
+      "access": "ANY",
+      "source": {
+        "book": "PHB-2014",
+        "page": 218
+      },
+      "id": "bestow-curse-srd51-2014",
+      "libraryName": "Bestow Curse"
+    },
+    {
+      "name": "Blade Ward",
+      "level": 0,
+      "school": "Abjuration",
+      "access": "Cantrip",
+      "source": {
+        "book": "PHB-2014",
+        "page": 218
+      }
+    },
+    {
+      "name": "Blight",
+      "level": 4,
+      "school": "Necromancy",
+      "access": "ANY",
+      "source": {
+        "book": "PHB-2014",
+        "page": 219
+      },
+      "id": "blight-srd51-2014",
+      "libraryName": "Blight"
+    },
+    {
+      "name": "Blindness/Deafness",
+      "level": 2,
+      "school": "Necromancy",
+      "access": "ANY",
+      "source": {
+        "book": "PHB-2014",
+        "page": 219
+      },
+      "id": "blindnessdeafness-srd51-2014",
+      "libraryName": "Blindness/Deafness"
+    },
+    {
+      "name": "Blink",
+      "level": 3,
+      "school": "Transmutation",
+      "access": "ANY",
+      "source": {
+        "book": "PHB-2014",
+        "page": 219
+      },
+      "id": "blink-srd51-2014",
+      "libraryName": "Blink"
+    },
+    {
+      "name": "Blur",
+      "level": 2,
+      "school": "Illusion",
+      "access": "E/I",
+      "source": {
+        "book": "PHB-2014",
+        "page": 219
+      },
+      "id": "blur-srd51-2014",
+      "libraryName": "Blur"
+    },
+    {
+      "name": "Booming Blade",
+      "level": 0,
+      "school": "Evocation",
+      "access": "Cantrip",
+      "source": {
+        "book": "TCoE",
+        "page": 106
+      }
+    },
+    {
+      "name": "Burning Hands",
+      "level": 1,
+      "school": "Evocation",
+      "access": "ANY",
+      "source": {
+        "book": "PHB-2014",
+        "page": 220
+      },
+      "id": "burning-hands-srd51-2014",
+      "libraryName": "Burning Hands"
+    },
+    {
+      "name": "Catapult",
+      "level": 1,
+      "school": "Transmutation",
+      "access": "ANY",
+      "source": {
+        "book": "XGtE",
+        "page": 150
+      }
+    },
+    {
+      "name": "Catnap",
+      "level": 3,
+      "school": "Enchantment",
+      "access": "E/I",
+      "source": {
+        "book": "XGtE",
+        "page": 151
+      }
+    },
+    {
+      "name": "Cause Fear",
+      "level": 1,
+      "school": "Necromancy",
+      "access": "ANY",
+      "source": {
+        "book": "XGtE",
+        "page": 151
+      }
+    },
+    {
+      "name": "Charm Monster",
+      "level": 4,
+      "school": "Enchantment",
+      "access": "E/I",
+      "source": {
+        "book": "XGtE",
+        "page": 151
+      }
+    },
+    {
+      "name": "Charm Person",
+      "level": 1,
+      "school": "Enchantment",
+      "access": "E/I",
+      "source": {
+        "book": "PHB-2014",
+        "page": 221
+      },
+      "id": "charm-person-srd51-2014",
+      "libraryName": "Charm Person"
+    },
+    {
+      "name": "Chill Touch",
+      "level": 0,
+      "school": "Necromancy",
+      "access": "Cantrip",
+      "source": {
+        "book": "PHB-2014",
+        "page": 221
+      },
+      "id": "chill-touch-srd51-2014",
+      "libraryName": "Chill Touch"
+    },
+    {
+      "name": "Chromatic Orb",
+      "level": 1,
+      "school": "Evocation",
+      "access": "ANY",
+      "source": {
+        "book": "PHB-2014",
+        "page": 221
+      }
+    },
+    {
+      "name": "Clairvoyance",
+      "level": 3,
+      "school": "Divination",
+      "access": "ANY",
+      "source": {
+        "book": "PHB-2014",
+        "page": 222
+      },
+      "id": "clairvoyance-srd51-2014",
+      "libraryName": "Clairvoyance"
+    },
+    {
+      "name": "Cloud of Daggers",
+      "level": 2,
+      "school": "Conjuration",
+      "access": "ANY",
+      "source": {
+        "book": "PHB-2014",
+        "page": 222
+      }
+    },
+    {
+      "name": "Color Spray",
+      "level": 1,
+      "school": "Illusion",
+      "access": "E/I",
+      "source": {
+        "book": "PHB-2014",
+        "page": 222
+      },
+      "id": "color-spray-srd51-2014",
+      "libraryName": "Color Spray"
+    },
+    {
+      "name": "Comprehend Languages",
+      "level": 1,
+      "school": "Divination",
+      "access": "ANY",
+      "source": {
+        "book": "PHB-2014",
+        "page": 224
+      },
+      "id": "comprehend-languages-srd51-2014",
+      "libraryName": "Comprehend Languages"
+    },
+    {
+      "name": "Confusion",
+      "level": 4,
+      "school": "Enchantment",
+      "access": "E/I",
+      "source": {
+        "book": "PHB-2014",
+        "page": 224
+      },
+      "id": "confusion-srd51-2014",
+      "libraryName": "Confusion"
+    },
+    {
+      "name": "Conjure Minor Elementals",
+      "level": 4,
+      "school": "Conjuration",
+      "access": "ANY",
+      "source": {
+        "book": "PHB-2014",
+        "page": 226
+      },
+      "id": "conjure-minor-elementals-srd51-2014",
+      "libraryName": "Conjure Minor Elementals"
+    },
+    {
+      "name": "Continual Flame",
+      "level": 2,
+      "school": "Evocation",
+      "access": "ANY",
+      "source": {
+        "book": "PHB-2014",
+        "page": 227
+      },
+      "id": "continual-flame-srd51-2014",
+      "libraryName": "Continual Flame"
+    },
+    {
+      "name": "Control Flames",
+      "level": 0,
+      "school": "Transmutation",
+      "access": "Cantrip",
+      "source": {
+        "book": "XGtE",
+        "page": 152
+      }
+    },
+    {
+      "name": "Control Water",
+      "level": 4,
+      "school": "Transmutation",
+      "access": "ANY",
+      "source": {
+        "book": "PHB-2014",
+        "page": 227
+      },
+      "id": "control-water-srd51-2014",
+      "libraryName": "Control Water"
+    },
+    {
+      "name": "Counterspell",
+      "level": 3,
+      "school": "Abjuration",
+      "access": "ANY",
+      "source": {
+        "book": "PHB-2014",
+        "page": 228
+      },
+      "id": "counterspell-srd51-2014",
+      "libraryName": "Counterspell"
+    },
+    {
+      "name": "Create Bonfire",
+      "level": 0,
+      "school": "Conjuration",
+      "access": "Cantrip",
+      "source": {
+        "book": "XGtE",
+        "page": 152
+      }
+    },
+    {
+      "name": "Crown of Madness",
+      "level": 2,
+      "school": "Enchantment",
+      "access": "E/I",
+      "source": {
+        "book": "PHB-2014",
+        "page": 229
+      }
+    },
+    {
+      "name": "Dancing Lights",
+      "level": 0,
+      "school": "Evocation",
+      "access": "Cantrip",
+      "source": {
+        "book": "PHB-2014",
+        "page": 230
+      },
+      "id": "dancing-lights-srd51-2014",
+      "libraryName": "Dancing Lights"
+    },
+    {
+      "name": "Darkness",
+      "level": 2,
+      "school": "Evocation",
+      "access": "ANY",
+      "source": {
+        "book": "PHB-2014",
+        "page": 230
+      },
+      "id": "darkness-srd51-2014",
+      "libraryName": "Darkness"
+    },
+    {
+      "name": "Darkvision",
+      "level": 2,
+      "school": "Transmutation",
+      "access": "ANY",
+      "source": {
+        "book": "PHB-2014",
+        "page": 230
+      },
+      "id": "darkvision-srd51-2014",
+      "libraryName": "Darkvision"
+    },
+    {
+      "name": "Detect Magic",
+      "level": 1,
+      "school": "Divination",
+      "access": "ANY",
+      "source": {
+        "book": "PHB-2014",
+        "page": 231
+      },
+      "id": "detect-magic-srd51-2014",
+      "libraryName": "Detect Magic"
+    },
+    {
+      "name": "Detect Thoughts",
+      "level": 2,
+      "school": "Divination",
+      "access": "ANY",
+      "source": {
+        "book": "PHB-2014",
+        "page": 231
+      },
+      "id": "detect-thoughts-srd51-2014",
+      "libraryName": "Detect Thoughts"
+    },
+    {
+      "name": "Dimension Door",
+      "level": 4,
+      "school": "Conjuration",
+      "access": "ANY",
+      "source": {
+        "book": "PHB-2014",
+        "page": 233
+      },
+      "id": "dimension-door-srd51-2014",
+      "libraryName": "Dimension Door"
+    },
+    {
+      "name": "Disguise Self",
+      "level": 1,
+      "school": "Illusion",
+      "access": "E/I",
+      "source": {
+        "book": "PHB-2014",
+        "page": 233
+      },
+      "id": "disguise-self-srd51-2014",
+      "libraryName": "Disguise Self"
+    },
+    {
+      "name": "Dispel Magic",
+      "level": 3,
+      "school": "Abjuration",
+      "access": "ANY",
+      "source": {
+        "book": "PHB-2014",
+        "page": 234
+      },
+      "id": "dispel-magic-srd51-2014",
+      "libraryName": "Dispel Magic"
+    },
+    {
+      "name": "Divination",
+      "level": 4,
+      "school": "Divination",
+      "access": "ANY",
+      "optional": true,
+      "source": {
+        "book": "PHB-2014",
+        "page": 234
+      },
+      "id": "divination-srd51-2014",
+      "libraryName": "Divination"
+    },
+    {
+      "name": "Dragon's Breath",
+      "level": 2,
+      "school": "Transmutation",
+      "access": "ANY",
+      "source": {
+        "book": "XGtE",
+        "page": 154
+      }
+    },
+    {
+      "name": "Dust Devil",
+      "level": 2,
+      "school": "Conjuration",
+      "access": "ANY",
+      "source": {
+        "book": "XGtE",
+        "page": 154
+      }
+    },
+    {
+      "name": "Earth Tremor",
+      "level": 1,
+      "school": "Evocation",
+      "access": "ANY",
+      "source": {
+        "book": "XGtE",
+        "page": 155
+      }
+    },
+    {
+      "name": "Earthbind",
+      "level": 2,
+      "school": "Transmutation",
+      "access": "ANY",
+      "source": {
+        "book": "XGtE",
+        "page": 154
+      }
+    },
+    {
+      "name": "Elemental Bane",
+      "level": 4,
+      "school": "Transmutation",
+      "access": "ANY",
+      "source": {
+        "book": "XGtE",
+        "page": 155
+      }
+    },
+    {
+      "name": "Enemies Abound",
+      "level": 3,
+      "school": "Enchantment",
+      "access": "E/I",
+      "source": {
+        "book": "XGtE",
+        "page": 155
+      }
+    },
+    {
+      "name": "Enhance Ability",
+      "level": 2,
+      "school": "Transmutation",
+      "access": "ANY",
+      "optional": true,
+      "source": {
+        "book": "PHB-2014",
+        "page": 237
+      },
+      "id": "enhance-ability-srd51-2014",
+      "libraryName": "Enhance Ability"
+    },
+    {
+      "name": "Enlarge/Reduce",
+      "level": 2,
+      "school": "Transmutation",
+      "access": "ANY",
+      "source": {
+        "book": "PHB-2014",
+        "page": 237
+      },
+      "id": "enlargereduce-srd51-2014",
+      "libraryName": "Enlarge/Reduce"
+    },
+    {
+      "name": "Erupting Earth",
+      "level": 3,
+      "school": "Transmutation",
+      "access": "ANY",
+      "source": {
+        "book": "XGtE",
+        "page": 155
+      }
+    },
+    {
+      "name": "Evard's Black Tentacles",
+      "level": 4,
+      "school": "Conjuration",
+      "access": "ANY",
+      "source": {
+        "book": "PHB-2014",
+        "page": 238
+      },
+      "id": "black-tentacles-srd51-2014",
+      "libraryName": "Black Tentacles"
+    },
+    {
+      "name": "Expeditious Retreat",
+      "level": 1,
+      "school": "Transmutation",
+      "access": "ANY",
+      "source": {
+        "book": "PHB-2014",
+        "page": 238
+      },
+      "id": "expeditious-retreat-srd51-2014",
+      "libraryName": "Expeditious Retreat"
+    },
+    {
+      "name": "Fabricate",
+      "level": 4,
+      "school": "Transmutation",
+      "access": "ANY",
+      "source": {
+        "book": "PHB-2014",
+        "page": 239
+      },
+      "id": "fabricate-srd51-2014",
+      "libraryName": "Fabricate"
+    },
+    {
+      "name": "False Life",
+      "level": 1,
+      "school": "Necromancy",
+      "access": "ANY",
+      "source": {
+        "book": "PHB-2014",
+        "page": 239
+      },
+      "id": "false-life-srd51-2014",
+      "libraryName": "False Life"
+    },
+    {
+      "name": "Fear",
+      "level": 3,
+      "school": "Illusion",
+      "access": "E/I",
+      "source": {
+        "book": "PHB-2014",
+        "page": 239
+      },
+      "id": "fear-srd51-2014",
+      "libraryName": "Fear"
+    },
+    {
+      "name": "Feather Fall",
+      "level": 1,
+      "school": "Transmutation",
+      "access": "ANY",
+      "source": {
+        "book": "PHB-2014",
+        "page": 239
+      },
+      "id": "feather-fall-srd51-2014",
+      "libraryName": "Feather Fall"
+    },
+    {
+      "name": "Feign Death",
+      "level": 3,
+      "school": "Necromancy",
+      "access": "ANY",
+      "source": {
+        "book": "PHB-2014",
+        "page": 240
+      }
+    },
+    {
+      "name": "Find Familiar",
+      "level": 1,
+      "school": "Conjuration",
+      "access": "ANY",
+      "source": {
+        "book": "PHB-2014",
+        "page": 240
+      },
+      "id": "find-familiar-srd51-2014",
+      "libraryName": "Find Familiar"
+    },
+    {
+      "name": "Fire Bolt",
+      "level": 0,
+      "school": "Evocation",
+      "access": "Cantrip",
+      "source": {
+        "book": "PHB-2014",
+        "page": 242
+      },
+      "id": "fire-bolt-srd51-2014",
+      "libraryName": "Fire Bolt"
+    },
+    {
+      "name": "Fire Shield",
+      "level": 4,
+      "school": "Evocation",
+      "access": "ANY",
+      "source": {
+        "book": "PHB-2014",
+        "page": 242
+      },
+      "id": "fire-shield-srd51-2014",
+      "libraryName": "Fire Shield"
+    },
+    {
+      "name": "Fireball",
+      "level": 3,
+      "school": "Evocation",
+      "access": "ANY",
+      "source": {
+        "book": "PHB-2014",
+        "page": 241
+      },
+      "id": "fireball-srd51-2014",
+      "libraryName": "Fireball"
+    },
+    {
+      "name": "Flame Arrows",
+      "level": 3,
+      "school": "Transmutation",
+      "access": "ANY",
+      "source": {
+        "book": "XGtE",
+        "page": 156
+      }
+    },
+    {
+      "name": "Flaming Sphere",
+      "level": 2,
+      "school": "Conjuration",
+      "access": "ANY",
+      "source": {
+        "book": "PHB-2014",
+        "page": 242
+      },
+      "id": "flaming-sphere-srd51-2014",
+      "libraryName": "Flaming Sphere"
+    },
+    {
+      "name": "Fly",
+      "level": 3,
+      "school": "Transmutation",
+      "access": "ANY",
+      "source": {
+        "book": "PHB-2014",
+        "page": 243
+      },
+      "id": "fly-srd51-2014",
+      "libraryName": "Fly"
+    },
+    {
+      "name": "Fog Cloud",
+      "level": 1,
+      "school": "Conjuration",
+      "access": "ANY",
+      "source": {
+        "book": "PHB-2014",
+        "page": 243
+      },
+      "id": "fog-cloud-srd51-2014",
+      "libraryName": "Fog Cloud"
+    },
+    {
+      "name": "Friends",
+      "level": 0,
+      "school": "Enchantment",
+      "access": "Cantrip",
+      "source": {
+        "book": "PHB-2014",
+        "page": 244
+      }
+    },
+    {
+      "name": "Frostbite",
+      "level": 0,
+      "school": "Evocation",
+      "access": "Cantrip",
+      "source": {
+        "book": "XGtE",
+        "page": 156
+      }
+    },
+    {
+      "name": "Gaseous Form",
+      "level": 3,
+      "school": "Transmutation",
+      "access": "ANY",
+      "source": {
+        "book": "PHB-2014",
+        "page": 244
+      },
+      "id": "gaseous-form-srd51-2014",
+      "libraryName": "Gaseous Form"
+    },
+    {
+      "name": "Gentle Repose",
+      "level": 2,
+      "school": "Necromancy",
+      "access": "ANY",
+      "source": {
+        "book": "PHB-2014",
+        "page": 245
+      },
+      "id": "gentle-repose-srd51-2014",
+      "libraryName": "Gentle Repose"
+    },
+    {
+      "name": "Glyph of Warding",
+      "level": 3,
+      "school": "Abjuration",
+      "access": "ANY",
+      "source": {
+        "book": "PHB-2014",
+        "page": 245
+      },
+      "id": "glyph-of-warding-srd51-2014",
+      "libraryName": "Glyph of Warding"
+    },
+    {
+      "name": "Grease",
+      "level": 1,
+      "school": "Conjuration",
+      "access": "ANY",
+      "source": {
+        "book": "PHB-2014",
+        "page": 246
+      },
+      "id": "grease-srd51-2014",
+      "libraryName": "Grease"
+    },
+    {
+      "name": "Greater Invisibility",
+      "level": 4,
+      "school": "Illusion",
+      "access": "E/I",
+      "source": {
+        "book": "PHB-2014",
+        "page": 246
+      },
+      "id": "greater-invisibility-srd51-2014",
+      "libraryName": "Greater Invisibility"
+    },
+    {
+      "name": "Green-Flame Blade",
+      "level": 0,
+      "school": "Evocation",
+      "access": "Cantrip",
+      "source": {
+        "book": "TCoE",
+        "page": 107
+      }
+    },
+    {
+      "name": "Gust",
+      "level": 0,
+      "school": "Transmutation",
+      "access": "Cantrip",
+      "source": {
+        "book": "XGtE",
+        "page": 157
+      }
+    },
+    {
+      "name": "Gust of Wind",
+      "level": 2,
+      "school": "Evocation",
+      "access": "ANY",
+      "source": {
+        "book": "PHB-2014",
+        "page": 248
+      },
+      "id": "gust-of-wind-srd51-2014",
+      "libraryName": "Gust of Wind"
+    },
+    {
+      "name": "Hallucinatory Terrain",
+      "level": 4,
+      "school": "Illusion",
+      "access": "E/I",
+      "source": {
+        "book": "PHB-2014",
+        "page": 249
+      },
+      "id": "hallucinatory-terrain-srd51-2014",
+      "libraryName": "Hallucinatory Terrain"
+    },
+    {
+      "name": "Haste",
+      "level": 3,
+      "school": "Transmutation",
+      "access": "ANY",
+      "source": {
+        "book": "PHB-2014",
+        "page": 250
+      },
+      "id": "haste-srd51-2014",
+      "libraryName": "Haste"
+    },
+    {
+      "name": "Hold Person",
+      "level": 2,
+      "school": "Enchantment",
+      "access": "E/I",
+      "source": {
+        "book": "PHB-2014",
+        "page": 251
+      },
+      "id": "hold-person-srd51-2014",
+      "libraryName": "Hold Person"
+    },
+    {
+      "name": "Hypnotic Pattern",
+      "level": 3,
+      "school": "Illusion",
+      "access": "E/I",
+      "source": {
+        "book": "PHB-2014",
+        "page": 252
+      },
+      "id": "hypnotic-pattern-srd51-2014",
+      "libraryName": "Hypnotic Pattern"
+    },
+    {
+      "name": "Ice Knife",
+      "level": 1,
+      "school": "Conjuration",
+      "access": "ANY",
+      "source": {
+        "book": "XGtE",
+        "page": 157
+      }
+    },
+    {
+      "name": "Ice Storm",
+      "level": 4,
+      "school": "Evocation",
+      "access": "ANY",
+      "source": {
+        "book": "PHB-2014",
+        "page": 252
+      },
+      "id": "ice-storm-srd51-2014",
+      "libraryName": "Ice Storm"
+    },
+    {
+      "name": "Identify",
+      "level": 1,
+      "school": "Divination",
+      "access": "ANY",
+      "source": {
+        "book": "PHB-2014",
+        "page": 252
+      },
+      "id": "identify-srd51-2014",
+      "libraryName": "Identify"
+    },
+    {
+      "name": "Illusory Script",
+      "level": 1,
+      "school": "Illusion",
+      "access": "E/I",
+      "source": {
+        "book": "PHB-2014",
+        "page": 252
+      },
+      "id": "illusory-script-srd51-2014",
+      "libraryName": "Illusory Script"
+    },
+    {
+      "name": "Infestation",
+      "level": 0,
+      "school": "Conjuration",
+      "access": "Cantrip",
+      "source": {
+        "book": "XGtE",
+        "page": 158
+      }
+    },
+    {
+      "name": "Intellect Fortress",
+      "level": 3,
+      "school": "Abjuration",
+      "access": "ANY",
+      "source": {
+        "book": "TCoE",
+        "page": 107
+      }
+    },
+    {
+      "name": "Invisibility",
+      "level": 2,
+      "school": "Illusion",
+      "access": "E/I",
+      "source": {
+        "book": "PHB-2014",
+        "page": 254
+      },
+      "id": "invisibility-srd51-2014",
+      "libraryName": "Invisibility"
+    },
+    {
+      "name": "Jump",
+      "level": 1,
+      "school": "Transmutation",
+      "access": "ANY",
+      "source": {
+        "book": "PHB-2014",
+        "page": 254
+      },
+      "id": "jump-srd51-2014",
+      "libraryName": "Jump"
+    },
+    {
+      "name": "Knock",
+      "level": 2,
+      "school": "Transmutation",
+      "access": "ANY",
+      "source": {
+        "book": "PHB-2014",
+        "page": 254
+      },
+      "id": "knock-srd51-2014",
+      "libraryName": "Knock"
+    },
+    {
+      "name": "Leomund's Secret Chest",
+      "level": 4,
+      "school": "Conjuration",
+      "access": "ANY",
+      "source": {
+        "book": "PHB-2014",
+        "page": 254
+      },
+      "id": "secret-chest-srd51-2014",
+      "libraryName": "Secret Chest"
+    },
+    {
+      "name": "Leomund's Tiny Hut",
+      "level": 3,
+      "school": "Evocation",
+      "access": "ANY",
+      "source": {
+        "book": "PHB-2014",
+        "page": 255
+      },
+      "id": "tiny-hut-srd51-2014",
+      "libraryName": "Tiny Hut"
+    },
+    {
+      "name": "Levitate",
+      "level": 2,
+      "school": "Transmutation",
+      "access": "ANY",
+      "source": {
+        "book": "PHB-2014",
+        "page": 255
+      },
+      "id": "levitate-srd51-2014",
+      "libraryName": "Levitate"
+    },
+    {
+      "name": "Life Transference",
+      "level": 3,
+      "school": "Necromancy",
+      "access": "ANY",
+      "source": {
+        "book": "XGtE",
+        "page": 160
+      }
+    },
+    {
+      "name": "Light",
+      "level": 0,
+      "school": "Evocation",
+      "access": "Cantrip",
+      "source": {
+        "book": "PHB-2014",
+        "page": 255
+      },
+      "id": "light-srd51-2014",
+      "libraryName": "Light"
+    },
+    {
+      "name": "Lightning Bolt",
+      "level": 3,
+      "school": "Evocation",
+      "access": "ANY",
+      "source": {
+        "book": "PHB-2014",
+        "page": 255
+      },
+      "id": "lightning-bolt-srd51-2014",
+      "libraryName": "Lightning Bolt"
+    },
+    {
+      "name": "Lightning Lure",
+      "level": 0,
+      "school": "Evocation",
+      "access": "Cantrip",
+      "source": {
+        "book": "TCoE",
+        "page": 107
+      }
+    },
+    {
+      "name": "Locate Creature",
+      "level": 4,
+      "school": "Divination",
+      "access": "ANY",
+      "source": {
+        "book": "PHB-2014",
+        "page": 256
+      },
+      "id": "locate-creature-srd51-2014",
+      "libraryName": "Locate Creature"
+    },
+    {
+      "name": "Locate Object",
+      "level": 2,
+      "school": "Divination",
+      "access": "ANY",
+      "source": {
+        "book": "PHB-2014",
+        "page": 256
+      },
+      "id": "locate-object-srd51-2014",
+      "libraryName": "Locate Object"
+    },
+    {
+      "name": "Longstrider",
+      "level": 1,
+      "school": "Transmutation",
+      "access": "ANY",
+      "source": {
+        "book": "PHB-2014",
+        "page": 256
+      },
+      "id": "longstrider-srd51-2014",
+      "libraryName": "Longstrider"
+    },
+    {
+      "name": "Mage Armor",
+      "level": 1,
+      "school": "Abjuration",
+      "access": "ANY",
+      "source": {
+        "book": "PHB-2014",
+        "page": 256
+      },
+      "id": "mage-armor-srd51-2014",
+      "libraryName": "Mage Armor"
+    },
+    {
+      "name": "Mage Hand",
+      "level": 0,
+      "school": "Conjuration",
+      "access": "Cantrip",
+      "source": {
+        "book": "PHB-2014",
+        "page": 256
+      },
+      "id": "mage-hand-srd51-2014",
+      "libraryName": "Mage Hand"
+    },
+    {
+      "name": "Magic Circle",
+      "level": 3,
+      "school": "Abjuration",
+      "access": "ANY",
+      "source": {
+        "book": "PHB-2014",
+        "page": 256
+      },
+      "id": "magic-circle-srd51-2014",
+      "libraryName": "Magic Circle"
+    },
+    {
+      "name": "Magic Missile",
+      "level": 1,
+      "school": "Evocation",
+      "access": "ANY",
+      "source": {
+        "book": "PHB-2014",
+        "page": 257
+      },
+      "id": "magic-missile-srd51-2014",
+      "libraryName": "Magic Missile"
+    },
+    {
+      "name": "Magic Mouth",
+      "level": 2,
+      "school": "Illusion",
+      "access": "E/I",
+      "source": {
+        "book": "PHB-2014",
+        "page": 257
+      },
+      "id": "magic-mouth-srd51-2014",
+      "libraryName": "Magic Mouth"
+    },
+    {
+      "name": "Magic Weapon",
+      "level": 2,
+      "school": "Transmutation",
+      "access": "ANY",
+      "source": {
+        "book": "PHB-2014",
+        "page": 257
+      },
+      "id": "magic-weapon-srd51-2014",
+      "libraryName": "Magic Weapon"
+    },
+    {
+      "name": "Major Image",
+      "level": 3,
+      "school": "Illusion",
+      "access": "E/I",
+      "source": {
+        "book": "PHB-2014",
+        "page": 258
+      },
+      "id": "major-image-srd51-2014",
+      "libraryName": "Major Image"
+    },
+    {
+      "name": "Maximilian's Earthen Grasp",
+      "level": 2,
+      "school": "Transmutation",
+      "access": "ANY",
+      "source": {
+        "book": "XGtE",
+        "page": 161
+      }
+    },
+    {
+      "name": "Melf's Acid Arrow",
+      "level": 2,
+      "school": "Evocation",
+      "access": "ANY",
+      "source": {
+        "book": "PHB-2014",
+        "page": 259
+      },
+      "id": "acid-arrow-srd51-2014",
+      "libraryName": "Acid Arrow"
+    },
+    {
+      "name": "Melf's Minute Meteors",
+      "level": 3,
+      "school": "Evocation",
+      "access": "ANY",
+      "source": {
+        "book": "XGtE",
+        "page": 161
+      }
+    },
+    {
+      "name": "Mending",
+      "level": 0,
+      "school": "Transmutation",
+      "access": "Cantrip",
+      "source": {
+        "book": "PHB-2014",
+        "page": 259
+      },
+      "id": "mending-srd51-2014",
+      "libraryName": "Mending"
+    },
+    {
+      "name": "Message",
+      "level": 0,
+      "school": "Transmutation",
+      "access": "Cantrip",
+      "source": {
+        "book": "PHB-2014",
+        "page": 259
+      },
+      "id": "message-srd51-2014",
+      "libraryName": "Message"
+    },
+    {
+      "name": "Mind Sliver",
+      "level": 0,
+      "school": "Enchantment",
+      "access": "Cantrip",
+      "source": {
+        "book": "TCoE",
+        "page": 108
+      }
+    },
+    {
+      "name": "Mind Spike",
+      "level": 2,
+      "school": "Divination",
+      "access": "ANY",
+      "source": {
+        "book": "XGtE",
+        "page": 162
+      }
+    },
+    {
+      "name": "Minor Illusion",
+      "level": 0,
+      "school": "Illusion",
+      "access": "Cantrip",
+      "source": {
+        "book": "PHB-2014",
+        "page": 260
+      },
+      "id": "minor-illusion-srd51-2014",
+      "libraryName": "Minor Illusion"
+    },
+    {
+      "name": "Mirror Image",
+      "level": 2,
+      "school": "Illusion",
+      "access": "E/I",
+      "source": {
+        "book": "PHB-2014",
+        "page": 260
+      },
+      "id": "mirror-image-srd51-2014",
+      "libraryName": "Mirror Image"
+    },
+    {
+      "name": "Misty Step",
+      "level": 2,
+      "school": "Conjuration",
+      "access": "ANY",
+      "source": {
+        "book": "PHB-2014",
+        "page": 260
+      },
+      "id": "misty-step-srd51-2014",
+      "libraryName": "Misty Step"
+    },
+    {
+      "name": "Mold Earth",
+      "level": 0,
+      "school": "Transmutation",
+      "access": "Cantrip",
+      "source": {
+        "book": "XGtE",
+        "page": 162
+      }
+    },
+    {
+      "name": "Mordenkainen's Faithful Hound",
+      "level": 4,
+      "school": "Conjuration",
+      "access": "ANY",
+      "source": {
+        "book": "PHB-2014",
+        "page": 261
+      },
+      "id": "faithful-hound-srd51-2014",
+      "libraryName": "Faithful Hound"
+    },
+    {
+      "name": "Mordenkainen's Private Sanctum",
+      "level": 4,
+      "school": "Abjuration",
+      "access": "ANY",
+      "source": {
+        "book": "PHB-2014",
+        "page": 262
+      },
+      "id": "private-sanctum-srd51-2014",
+      "libraryName": "Private Sanctum"
+    },
+    {
+      "name": "Nondetection",
+      "level": 3,
+      "school": "Abjuration",
+      "access": "ANY",
+      "source": {
+        "book": "PHB-2014",
+        "page": 263
+      },
+      "id": "nondetection-srd51-2014",
+      "libraryName": "Nondetection"
+    },
+    {
+      "name": "Nystul's Magic Aura",
+      "level": 2,
+      "school": "Illusion",
+      "access": "E/I",
+      "source": {
+        "book": "PHB-2014",
+        "page": 263
+      },
+      "id": "arcanists-magic-aura-srd51-2014",
+      "libraryName": "Arcanist's Magic Aura"
+    },
+    {
+      "name": "Otiluke's Resilient Sphere",
+      "level": 4,
+      "school": "Evocation",
+      "access": "ANY",
+      "source": {
+        "book": "PHB-2014",
+        "page": 264
+      },
+      "id": "resilient-sphere-srd51-2014",
+      "libraryName": "Resilient Sphere"
+    },
+    {
+      "name": "Phantasmal Force",
+      "level": 2,
+      "school": "Illusion",
+      "access": "E/I",
+      "source": {
+        "book": "PHB-2014",
+        "page": 264
+      }
+    },
+    {
+      "name": "Phantasmal Killer",
+      "level": 4,
+      "school": "Illusion",
+      "access": "E/I",
+      "source": {
+        "book": "PHB-2014",
+        "page": 265
+      },
+      "id": "phantasmal-killer-srd51-2014",
+      "libraryName": "Phantasmal Killer"
+    },
+    {
+      "name": "Phantom Steed",
+      "level": 3,
+      "school": "Illusion",
+      "access": "E/I",
+      "source": {
+        "book": "PHB-2014",
+        "page": 265
+      },
+      "id": "phantom-steed-srd51-2014",
+      "libraryName": "Phantom Steed"
+    },
+    {
+      "name": "Poison Spray",
+      "level": 0,
+      "school": "Conjuration",
+      "access": "Cantrip",
+      "source": {
+        "book": "PHB-2014",
+        "page": 266
+      },
+      "id": "poison-spray-srd51-2014",
+      "libraryName": "Poison Spray"
+    },
+    {
+      "name": "Polymorph",
+      "level": 4,
+      "school": "Transmutation",
+      "access": "ANY",
+      "source": {
+        "book": "PHB-2014",
+        "page": 266
+      },
+      "id": "polymorph-srd51-2014",
+      "libraryName": "Polymorph"
+    },
+    {
+      "name": "Prestidigitation",
+      "level": 0,
+      "school": "Transmutation",
+      "access": "Cantrip",
+      "source": {
+        "book": "PHB-2014",
+        "page": 267
+      },
+      "id": "prestidigitation-srd51-2014",
+      "libraryName": "Prestidigitation"
+    },
+    {
+      "name": "Protection from Energy",
+      "level": 3,
+      "school": "Abjuration",
+      "access": "ANY",
+      "source": {
+        "book": "PHB-2014",
+        "page": 270
+      },
+      "id": "protection-from-energy-srd51-2014",
+      "libraryName": "Protection from Energy"
+    },
+    {
+      "name": "Protection from Evil and Good",
+      "level": 1,
+      "school": "Abjuration",
+      "access": "ANY",
+      "source": {
+        "book": "PHB-2014",
+        "page": 270
+      },
+      "id": "protection-from-evil-and-good-srd51-2014",
+      "libraryName": "Protection from Evil and Good"
+    },
+    {
+      "name": "Pyrotechnics",
+      "level": 2,
+      "school": "Transmutation",
+      "access": "ANY",
+      "source": {
+        "book": "XGtE",
+        "page": 163
+      }
+    },
+    {
+      "name": "Ray of Enfeeblement",
+      "level": 2,
+      "school": "Necromancy",
+      "access": "ANY",
+      "source": {
+        "book": "PHB-2014",
+        "page": 271
+      },
+      "id": "ray-of-enfeeblement-srd51-2014",
+      "libraryName": "Ray of Enfeeblement"
+    },
+    {
+      "name": "Ray of Frost",
+      "level": 0,
+      "school": "Evocation",
+      "access": "Cantrip",
+      "source": {
+        "book": "PHB-2014",
+        "page": 271
+      },
+      "id": "ray-of-frost-srd51-2014",
+      "libraryName": "Ray of Frost"
+    },
+    {
+      "name": "Ray of Sickness",
+      "level": 1,
+      "school": "Necromancy",
+      "access": "ANY",
+      "source": {
+        "book": "PHB-2014",
+        "page": 271
+      }
+    },
+    {
+      "name": "Remove Curse",
+      "level": 3,
+      "school": "Abjuration",
+      "access": "ANY",
+      "source": {
+        "book": "PHB-2014",
+        "page": 271
+      },
+      "id": "remove-curse-srd51-2014",
+      "libraryName": "Remove Curse"
+    },
+    {
+      "name": "Rope Trick",
+      "level": 2,
+      "school": "Transmutation",
+      "access": "ANY",
+      "source": {
+        "book": "PHB-2014",
+        "page": 272
+      },
+      "id": "rope-trick-srd51-2014",
+      "libraryName": "Rope Trick"
+    },
+    {
+      "name": "Scorching Ray",
+      "level": 2,
+      "school": "Evocation",
+      "access": "ANY",
+      "source": {
+        "book": "PHB-2014",
+        "page": 273
+      },
+      "id": "scorching-ray-srd51-2014",
+      "libraryName": "Scorching Ray"
+    },
+    {
+      "name": "See Invisibility",
+      "level": 2,
+      "school": "Divination",
+      "access": "ANY",
+      "source": {
+        "book": "PHB-2014",
+        "page": 274
+      },
+      "id": "see-invisibility-srd51-2014",
+      "libraryName": "See Invisibility"
+    },
+    {
+      "name": "Sending",
+      "level": 3,
+      "school": "Evocation",
+      "access": "ANY",
+      "source": {
+        "book": "PHB-2014",
+        "page": 274
+      },
+      "id": "sending-srd51-2014",
+      "libraryName": "Sending"
+    },
+    {
+      "name": "Shadow Blade",
+      "level": 2,
+      "school": "Illusion",
+      "access": "E/I",
+      "source": {
+        "book": "XGtE",
+        "page": 164
+      }
+    },
+    {
+      "name": "Shape Water",
+      "level": 0,
+      "school": "Transmutation",
+      "access": "Cantrip",
+      "source": {
+        "book": "XGtE",
+        "page": 164
+      }
+    },
+    {
+      "name": "Shatter",
+      "level": 2,
+      "school": "Evocation",
+      "access": "ANY",
+      "source": {
+        "book": "PHB-2014",
+        "page": 275
+      },
+      "id": "shatter-srd51-2014",
+      "libraryName": "Shatter"
+    },
+    {
+      "name": "Shield",
+      "level": 1,
+      "school": "Abjuration",
+      "access": "ANY",
+      "source": {
+        "book": "PHB-2014",
+        "page": 275
+      },
+      "id": "shield-srd51-2014",
+      "libraryName": "Shield"
+    },
+    {
+      "name": "Shocking Grasp",
+      "level": 0,
+      "school": "Evocation",
+      "access": "Cantrip",
+      "source": {
+        "book": "PHB-2014",
+        "page": 275
+      },
+      "id": "shocking-grasp-srd51-2014",
+      "libraryName": "Shocking Grasp"
+    },
+    {
+      "name": "Sickening Radiance",
+      "level": 4,
+      "school": "Evocation",
+      "access": "ANY",
+      "source": {
+        "book": "XGtE",
+        "page": 164
+      }
+    },
+    {
+      "name": "Silent Image",
+      "level": 1,
+      "school": "Illusion",
+      "access": "E/I",
+      "source": {
+        "book": "PHB-2014",
+        "page": 276
+      },
+      "id": "silent-image-srd51-2014",
+      "libraryName": "Silent Image"
+    },
+    {
+      "name": "Skywrite",
+      "level": 2,
+      "school": "Transmutation",
+      "access": "ANY",
+      "source": {
+        "book": "XGtE",
+        "page": 165
+      }
+    },
+    {
+      "name": "Sleep",
+      "level": 1,
+      "school": "Enchantment",
+      "access": "E/I",
+      "source": {
+        "book": "PHB-2014",
+        "page": 276
+      },
+      "id": "sleep-srd51-2014",
+      "libraryName": "Sleep"
+    },
+    {
+      "name": "Sleet Storm",
+      "level": 3,
+      "school": "Conjuration",
+      "access": "ANY",
+      "source": {
+        "book": "PHB-2014",
+        "page": 276
+      },
+      "id": "sleet-storm-srd51-2014",
+      "libraryName": "Sleet Storm"
+    },
+    {
+      "name": "Slow",
+      "level": 3,
+      "school": "Transmutation",
+      "access": "ANY",
+      "source": {
+        "book": "PHB-2014",
+        "page": 277
+      },
+      "id": "slow-srd51-2014",
+      "libraryName": "Slow"
+    },
+    {
+      "name": "Snare",
+      "level": 1,
+      "school": "Abjuration",
+      "access": "ANY",
+      "source": {
+        "book": "XGtE",
+        "page": 165
+      }
+    },
+    {
+      "name": "Snilloc's Snowball Swarm",
+      "level": 2,
+      "school": "Evocation",
+      "access": "ANY",
+      "source": {
+        "book": "XGtE",
+        "page": 165
+      }
+    },
+    {
+      "name": "Speak with Dead",
+      "level": 3,
+      "school": "Necromancy",
+      "access": "ANY",
+      "optional": true,
+      "source": {
+        "book": "PHB-2014",
+        "page": 277
+      },
+      "id": "speak-with-dead-srd51-2014",
+      "libraryName": "Speak with Dead"
+    },
+    {
+      "name": "Spider Climb",
+      "level": 2,
+      "school": "Transmutation",
+      "access": "ANY",
+      "source": {
+        "book": "PHB-2014",
+        "page": 277
+      },
+      "id": "spider-climb-srd51-2014",
+      "libraryName": "Spider Climb"
+    },
+    {
+      "name": "Spirit Shroud",
+      "level": 3,
+      "school": "Necromancy",
+      "access": "ANY",
+      "source": {
+        "book": "TCoE",
+        "page": 108
+      }
+    },
+    {
+      "name": "Stinking Cloud",
+      "level": 3,
+      "school": "Conjuration",
+      "access": "ANY",
+      "source": {
+        "book": "PHB-2014",
+        "page": 278
+      },
+      "id": "stinking-cloud-srd51-2014",
+      "libraryName": "Stinking Cloud"
+    },
+    {
+      "name": "Stone Shape",
+      "level": 4,
+      "school": "Transmutation",
+      "access": "ANY",
+      "source": {
+        "book": "PHB-2014",
+        "page": 278
+      },
+      "id": "stone-shape-srd51-2014",
+      "libraryName": "Stone Shape"
+    },
+    {
+      "name": "Stoneskin",
+      "level": 4,
+      "school": "Abjuration",
+      "access": "ANY",
+      "source": {
+        "book": "PHB-2014",
+        "page": 278
+      },
+      "id": "stoneskin-srd51-2014",
+      "libraryName": "Stoneskin"
+    },
+    {
+      "name": "Storm Sphere",
+      "level": 4,
+      "school": "Evocation",
+      "access": "ANY",
+      "source": {
+        "book": "XGtE",
+        "page": 166
+      }
+    },
+    {
+      "name": "Suggestion",
+      "level": 2,
+      "school": "Enchantment",
+      "access": "E/I",
+      "source": {
+        "book": "PHB-2014",
+        "page": 279
+      },
+      "id": "suggestion-srd51-2014",
+      "libraryName": "Suggestion"
+    },
+    {
+      "name": "Summon Aberration",
+      "level": 4,
+      "school": "Conjuration",
+      "access": "ANY",
+      "source": {
+        "book": "TCoE",
+        "page": 109
+      }
+    },
+    {
+      "name": "Summon Construct",
+      "level": 4,
+      "school": "Conjuration",
+      "access": "ANY",
+      "source": {
+        "book": "TCoE",
+        "page": 111
+      }
+    },
+    {
+      "name": "Summon Elemental",
+      "level": 4,
+      "school": "Conjuration",
+      "access": "ANY",
+      "source": {
+        "book": "TCoE",
+        "page": 111
+      }
+    },
+    {
+      "name": "Summon Fey",
+      "level": 3,
+      "school": "Conjuration",
+      "access": "ANY",
+      "source": {
+        "book": "TCoE",
+        "page": 112
+      }
+    },
+    {
+      "name": "Summon Greater Demon",
+      "level": 4,
+      "school": "Conjuration",
+      "access": "ANY",
+      "source": {
+        "book": "XGtE",
+        "page": 166
+      }
+    },
+    {
+      "name": "Summon Lesser Demons",
+      "level": 3,
+      "school": "Conjuration",
+      "access": "ANY",
+      "source": {
+        "book": "XGtE",
+        "page": 167
+      }
+    },
+    {
+      "name": "Summon Shadowspawn",
+      "level": 3,
+      "school": "Conjuration",
+      "access": "ANY",
+      "source": {
+        "book": "TCoE",
+        "page": 113
+      }
+    },
+    {
+      "name": "Summon Undead",
+      "level": 3,
+      "school": "Necromancy",
+      "access": "ANY",
+      "source": {
+        "book": "TCoE",
+        "page": 114
+      }
+    },
+    {
+      "name": "Sword Burst",
+      "level": 0,
+      "school": "Conjuration",
+      "access": "Cantrip",
+      "source": {
+        "book": "TCoE",
+        "page": 115
+      }
+    },
+    {
+      "name": "Tasha's Caustic Brew",
+      "level": 1,
+      "school": "Evocation",
+      "access": "ANY",
+      "source": {
+        "book": "TCoE",
+        "page": 115
+      }
+    },
+    {
+      "name": "Tasha's Hideous Laughter",
+      "level": 1,
+      "school": "Enchantment",
+      "access": "E/I",
+      "source": {
+        "book": "PHB-2014",
+        "page": 280
+      },
+      "id": "hideous-laughter-srd51-2014",
+      "libraryName": "Hideous Laughter"
+    },
+    {
+      "name": "Tasha's Mind Whip",
+      "level": 2,
+      "school": "Enchantment",
+      "access": "E/I",
+      "source": {
+        "book": "TCoE",
+        "page": 115
+      }
+    },
+    {
+      "name": "Tenser's Floating Disk",
+      "level": 1,
+      "school": "Conjuration",
+      "access": "ANY",
+      "source": {
+        "book": "PHB-2014",
+        "page": 282
+      },
+      "id": "floating-disk-srd51-2014",
+      "libraryName": "Floating Disk"
+    },
+    {
+      "name": "Thunder Step",
+      "level": 3,
+      "school": "Conjuration",
+      "access": "ANY",
+      "source": {
+        "book": "XGtE",
+        "page": 168
+      }
+    },
+    {
+      "name": "Thunderclap",
+      "level": 0,
+      "school": "Evocation",
+      "access": "Cantrip",
+      "source": {
+        "book": "XGtE",
+        "page": 168
+      }
+    },
+    {
+      "name": "Thunderwave",
+      "level": 1,
+      "school": "Evocation",
+      "access": "ANY",
+      "source": {
+        "book": "PHB-2014",
+        "page": 282
+      },
+      "id": "thunderwave-srd51-2014",
+      "libraryName": "Thunderwave"
+    },
+    {
+      "name": "Tidal Wave",
+      "level": 3,
+      "school": "Conjuration",
+      "access": "ANY",
+      "source": {
+        "book": "XGtE",
+        "page": 168
+      }
+    },
+    {
+      "name": "Tiny Servant",
+      "level": 3,
+      "school": "Transmutation",
+      "access": "ANY",
+      "source": {
+        "book": "XGtE",
+        "page": 168
+      }
+    },
+    {
+      "name": "Toll the Dead",
+      "level": 0,
+      "school": "Necromancy",
+      "access": "Cantrip",
+      "source": {
+        "book": "XGtE",
+        "page": 169
+      }
+    },
+    {
+      "name": "Tongues",
+      "level": 3,
+      "school": "Divination",
+      "access": "ANY",
+      "source": {
+        "book": "PHB-2014",
+        "page": 283
+      },
+      "id": "tongues-srd51-2014",
+      "libraryName": "Tongues"
+    },
+    {
+      "name": "True Strike",
+      "level": 0,
+      "school": "Divination",
+      "access": "Cantrip",
+      "source": {
+        "book": "PHB-2014",
+        "page": 284
+      },
+      "id": "true-strike-srd51-2014",
+      "libraryName": "True Strike"
+    },
+    {
+      "name": "Unseen Servant",
+      "level": 1,
+      "school": "Conjuration",
+      "access": "ANY",
+      "source": {
+        "book": "PHB-2014",
+        "page": 284
+      },
+      "id": "unseen-servant-srd51-2014",
+      "libraryName": "Unseen Servant"
+    },
+    {
+      "name": "Vampiric Touch",
+      "level": 3,
+      "school": "Necromancy",
+      "access": "ANY",
+      "source": {
+        "book": "PHB-2014",
+        "page": 285
+      },
+      "id": "vampiric-touch-srd51-2014",
+      "libraryName": "Vampiric Touch"
+    },
+    {
+      "name": "Vitriolic Sphere",
+      "level": 4,
+      "school": "Evocation",
+      "access": "ANY",
+      "source": {
+        "book": "XGtE",
+        "page": 170
+      }
+    },
+    {
+      "name": "Wall of Fire",
+      "level": 4,
+      "school": "Evocation",
+      "access": "ANY",
+      "source": {
+        "book": "PHB-2014",
+        "page": 285
+      },
+      "id": "wall-of-fire-srd51-2014",
+      "libraryName": "Wall of Fire"
+    },
+    {
+      "name": "Wall of Sand",
+      "level": 3,
+      "school": "Evocation",
+      "access": "ANY",
+      "source": {
+        "book": "XGtE",
+        "page": 170
+      }
+    },
+    {
+      "name": "Wall of Water",
+      "level": 3,
+      "school": "Evocation",
+      "access": "ANY",
+      "source": {
+        "book": "XGtE",
+        "page": 170
+      }
+    },
+    {
+      "name": "Warding Wind",
+      "level": 2,
+      "school": "Evocation",
+      "access": "ANY",
+      "source": {
+        "book": "XGtE",
+        "page": 170
+      }
+    },
+    {
+      "name": "Water Breathing",
+      "level": 3,
+      "school": "Transmutation",
+      "access": "ANY",
+      "source": {
+        "book": "PHB-2014",
+        "page": 287
+      },
+      "id": "water-breathing-srd51-2014",
+      "libraryName": "Water Breathing"
+    },
+    {
+      "name": "Watery Sphere",
+      "level": 4,
+      "school": "Conjuration",
+      "access": "ANY",
+      "source": {
+        "book": "XGtE",
+        "page": 170
+      }
+    },
+    {
+      "name": "Web",
+      "level": 2,
+      "school": "Conjuration",
+      "access": "ANY",
+      "source": {
+        "book": "PHB-2014",
+        "page": 287
+      },
+      "id": "web-srd51-2014",
+      "libraryName": "Web"
+    },
+    {
+      "name": "Witch Bolt",
+      "level": 1,
+      "school": "Evocation",
+      "access": "ANY",
+      "source": {
+        "book": "PHB-2014",
+        "page": 289
+      }
+    }
+  ]
+}

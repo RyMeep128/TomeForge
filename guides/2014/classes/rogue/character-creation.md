@@ -12,6 +12,8 @@ Mira's proficiency bonus is **+2**. Her first-level maximum HP is **8 + 2 = 10**
 
 Choose the ordinary Criminal background, using its Spy variant for flavor. It supplies Deception, Stealth, a gaming set, and thieves' tools. The Rogue class also supplies thieves' tools proficiency; replace that duplicate background tool proficiency with another tool under the background rules. Mira chooses a disguise kit. Proficiency does not automatically put a kit in her backpack.
 
+\column
+
 Choose Acrobatics, Investigation, Perception, and Sleight of Hand as the four Rogue skills. Choose **Stealth and Investigation** for Expertise. Mira records Stealth **+7**, Investigation **+5**, Perception **+4**, and passive Perception **14**. Expertise doubles the proficiency contribution, not the entire check.
 
 ## Equipment and attacks

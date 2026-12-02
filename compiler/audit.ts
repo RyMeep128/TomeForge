@@ -74,8 +74,8 @@ export async function auditBook(book: string, root = ROOT) {
     coverage.push({ ...entry, structuredSources: [...new Set(candidates.map(r => r.source.book))], availableStructured: !!candidates.length, availableSourcePages,
       includedStructured: candidates.some(r => used.has(r.id)),
       includedSourcePages: availableSourcePages && expectedPages.every(p => supplied.get(entry.source.book)?.has(p)),
-      missing: !candidates.length && !availableSourcePages,
-      unverified: entry.status === 'unverified' || !expectedPages.length,
+      missing: !candidates.length && (config.allowOriginalPDF === false || !availableSourcePages),
+      unverified: entry.status === 'unverified' || !expectedPages.length || candidates.some(r => r.kind === 'magic-item' && r.reviewStatus !== 'reviewed'),
     });
   }
   const review = await readJson<{ excludedCreatureIds: { id: string; reason: string }[] }>(path.join(root, 'data/research/import-review.json'));

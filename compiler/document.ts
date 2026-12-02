@@ -4,9 +4,9 @@ export type SourceToken = ({ kind: 'text'; text: string } | { kind: 'component';
   { kind: 'break'; break: 'page' | 'column'; raw?: string }) & Location;
 export type DocumentNode = ({ kind: 'markdown'; markdown: string } |
   { kind: 'official'; source: string; pages: string } |
-  { kind: 'sectionBreak' } | { kind: 'toc' } | { kind: 'index'; type: 'spells' | 'creatures' } |
+  { kind: 'sectionBreak' } | { kind: 'toc' } | { kind: 'index'; type: 'spells' | 'creatures' | 'magic-items' } |
   { kind: 'break'; break: 'page' | 'column'; raw?: string }) & Location;
-export interface Reference extends Location { id: string; type?: 'spell' | 'creature'; anchor?: string; repeated?: boolean }
+export interface Reference extends Location { id: string; type?: 'spell' | 'creature' | 'magic-item' | 'rules'; anchor?: string; repeated?: boolean }
 export interface Compilation {
   markdown: string;
   references: Reference[];
@@ -21,6 +21,7 @@ export interface BookConfig {
   privateLibraryRoots?: string[];
   sourceRegistry?: string;
   inventory?: string;
+  allowOriginalPDF?: boolean;
 }
 
 /** Only native break lines outside literal code are interpreted as directives. */

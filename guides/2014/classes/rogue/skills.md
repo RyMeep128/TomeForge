@@ -12,6 +12,8 @@ An ability check begins with the relevant ability modifier. Add proficiency if a
 **A difficult lock:** Mira has Dexterity +3 and proficiency +2 with thieves' tools, but did not choose Expertise in them. If the DM calls for a Dexterity check using those tools, her bonus is **+5**. Her Stealth is **+7** because Expertise doubles the +2 contribution there. A Stealth roll of 12 gives **19**.
 }}
 
+\column
+
 ## Say what you do
 
 Describe examining a door, searching for a mechanism, or trying to open a lock. The DM determines whether a check is needed, the ability and applicable proficiency, and the result. Investigation is not automatically a replacement for Perception; thieves' tools are not an automatic solution to every trap.

@@ -45,6 +45,10 @@
       "data/open5e/srd-2014/Monster-legacy.json": {
         "url": "https://raw.githubusercontent.com/open5e/open5e-api/7d21c969d9290259a04ab678addc6c758f4ffa03/data/v1/wotc-srd/Monster.json",
         "sha256": "e9b924f1d90fadd8bf3ba6e6aaf3993e23f224b83b63ccc53e3f628bb4f4d7f8"
+      },
+      "data/open5e/srd-2014/MagicItem.json": {
+        "url": "https://raw.githubusercontent.com/open5e/open5e-api/7d21c969d9290259a04ab678addc6c758f4ffa03/data/v1/wotc-srd/MagicItem.json",
+        "sha256": "9f79098a9a443dd7f89b243e2572af7110c20fde718105809249550f2d9fe60c"
       }
     }
   },
@@ -257,6 +261,7 @@
     "vendor/homebrewery/themes/fonts/iconFonts/game-icons_license.md": "71c68a955c069cb626709f8bd8cd2d2a60e1f839f44f7cbb2dd4b60730a4e9cb",
     "vendor/homebrewery/themes/fonts/iconFonts/gameIcons.js": "a3636efd6278f39ddb3c95ecc38bab0a5939d65aab50d825d623f007686c0f35",
     "vendor/homebrewery/themes/fonts/iconFonts/gameIcons.less": "27499ec08fc2916124285641bcf7549c07787b13bd8fc9dfc5bafae394bc85c1",
-    "vendor/homebrewery/themes/fonts/iconFonts/gameIcons.woff": "f258ccc505118aa8d19973c1a480e7c8e2666599a2eb6fd2028334129caffeca"
+    "vendor/homebrewery/themes/fonts/iconFonts/gameIcons.woff": "f258ccc505118aa8d19973c1a480e7c8e2666599a2eb6fd2028334129caffeca",
+    "data/open5e/srd-2014/MagicItem.json": "9f79098a9a443dd7f89b243e2572af7110c20fde718105809249550f2d9fe60c"
   }
 }

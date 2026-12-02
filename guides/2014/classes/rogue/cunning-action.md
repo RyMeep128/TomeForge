@@ -14,6 +14,8 @@ Cunning Action lets you Dash, Disengage, or Hide as a bonus action on your turn.
 **Shoot and withdraw:** At level 2, Mira starts beside a hostile guard. She uses her bonus action to Disengage, moves 20 feet, and attacks with her shortbow. This avoids the guard's opportunity attack from that movement. She still checks normal range, visibility, and Sneak Attack conditions.
 }}
 
+\column
+
 ## Hiding needs a suitable situation
 
 The DM decides when circumstances permit hiding. You cannot hide from a creature that can see you clearly. Describe the cover, darkness, distraction, or other circumstance you are using; then make the requested Dexterity (Stealth) check. Compare it with observers' Perception as the rules require.

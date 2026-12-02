@@ -2,12 +2,35 @@
 
 Define content once. Compose it anywhere. Publish it beautifully.
 
+The [Magic Item Compendium](docs/magic-items.md) renders reusable item JSON into
+an alphabetical book, with alternate rarity, item-type, and source groupings.
+Build it with `npm run build:magic-items` or
+`npm run build:magic-items -- --group rarity`. The current local transcription
+contains 335 entries; broader source coverage and editorial review remain open.
+
 Tomeforge is a local TypeScript publishing engine for **D&D 5e's 2014 rules**.
-It imports reusable SRD spells and creatures, expands component-based book
+It imports reusable SRD spells, creatures, and magic items, expands component-based book
 compositions, paginates Homebrewery content, and assembles printable binder PDFs.
 It uses Homebrewery's actual parser/themes without running its editor or database.
 
 ## Build a handbook
+
+The [Rogue handbook](docs/rogue-handbook.md) reuses the shared beginner lessons
+and components, adds all nine 2014 Rogue archetypes from the configured local
+PDFs. Its spells and creatures live in the separate **Rogue: Arcane Trickster**
+companion; the subclass itself remains in the main handbook:
+
+```powershell
+npm run build -- handbooks/rogue.brew
+npm run build -- handbooks/rogue-arcane-trickster.brew
+npm run audit -- rogue
+npm run audit -- rogue-arcane-trickster
+```
+
+Major sections in both Rogue and Druid start on front-facing pages for duplex
+binder printing. Use `<SectionBreak />` before a major section; ordinary
+`\page` remains an ordinary page break. Divider backs match the normal parchment
+and have no text or folios. Keep them in the print job.
 
 Requires Node.js 24 and npm. Internet is needed for initial dependency/browser
 installation; subsequent imports, audits, tests, and builds work offline.

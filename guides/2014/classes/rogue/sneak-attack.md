@@ -16,6 +16,8 @@ You do not have to be hidden. The name describes a precise opening, not a requir
 **An ally creates an opening:** Tor stands within 5 feet of a bandit and is not incapacitated. Mira shoots the bandit with her shortbow without disadvantage. A 13 + 5 hits AC 15. Her damage dice show 4 on the bow and 3 on Sneak Attack: **4 + 3 Dexterity + 3 = 10 piercing** at level 1.
 }}
 
+\column
+
 ## Once per turn
 
 After applying Sneak Attack, you cannot ordinarily apply it to another hit on that same turn. A second attack can help if the first missed, but it does not automatically give another Sneak Attack.

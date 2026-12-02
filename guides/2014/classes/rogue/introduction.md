@@ -10,6 +10,8 @@ A Rogue is an adventurer who excels at particular skills and precise weapon atta
 
 Dexterity often supports your weapons, light armor, and Stealth. Your other abilities describe the expert you want to become. Intelligence supports Investigation and an Arcane Trickster's spells; Wisdom helps Perception and Insight; Charisma helps social checks. Choose with your character idea and party in mind.
 
+\column
+
 ## Your first two levels
 
 At level 1, learn your skill bonuses, Expertise, Sneak Attack, and Thieves' Cant. Expertise makes selected proficiencies especially strong. Sneak Attack adds damage to one qualifying hit per turn. Thieves' Cant is a feature for concealed communication; ask the DM how it appears in the setting.
@@ -18,7 +20,7 @@ At level 2, Cunning Action gives you more ways to use your bonus action. You sti
 
 ## Read in a useful order
 
-Start with Creating Your Rogue, Expertise and Tools, and Sneak Attack. Read the combat lessons before your first fight. Review Cunning Action at level 2 and compare subclasses before level 3. The shared magic lessons explain vocabulary; Arcane Trickster Spellcasting explains your actual access.
+Start with Creating Your Rogue, Expertise and Tools, and Sneak Attack. Read the combat lessons before your first fight. Review Cunning Action at level 2 and compare subclasses before level 3. If you choose Arcane Trickster, use **Rogue: Arcane Trickster** for the magic lessons, spell library, and creature references. The subclass itself remains in this handbook.
 
 {{guide-note
 **Party agreement:** Scout within a distance where the group can help you. Tell the other players what you hope to discover before splitting up.

@@ -15,7 +15,12 @@
     "setup:browser": "playwright install chromium",
     "import:srd": "tsx scripts/import-srd.ts",
     "audit": "tsx compiler/cli.ts audit",
-    "research:sites": "tsx scripts/check-content-sites.ts"
+    "research:sites": "tsx scripts/check-content-sites.ts",
+    "import:magic-items": "python scripts/import-magic-items.py",
+    "import:magic-item-rules": "python scripts/import-magic-item-rules.py",
+    "research:magic-items": "python scripts/research-magic-items.py",
+    "audit:magic-items": "tsx scripts/audit-magic-items.ts",
+    "build:magic-items": "tsx scripts/build-magic-items.ts"
   },
   "dependencies": {
     "less": "4.9.1",

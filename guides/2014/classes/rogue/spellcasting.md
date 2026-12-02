@@ -10,6 +10,17 @@ Arcane Trickster learns **Mage Hand and two other Wizard cantrips**. It also lea
 
 Intelligence is your spellcasting ability. Your spell attack bonus is proficiency + Intelligence modifier; your spell save DC is **8 + proficiency + Intelligence modifier**. Mira has Intelligence +1 and proficiency +2 at level 3, giving **+3 to spell attacks and DC 11**. Her Dexterity-based weapon attacks use their own bonuses.
 
+| Rogue level reached | Highest spell level |
+|:---|:---|
+| 3 | 1st |
+| 7 | 2nd |
+| 13 | 3rd |
+| 19 | 4th |
+
+These are spell levels, not numbers of known spells or slots. Cantrips use their own progression; Arcane Trickster learns its fourth cantrip at Rogue level 10.
+
+\column
+
 ## Learning and replacing spells
 
 Normal new spells of 1st level and higher must be enchantment or illusion Wizard spells. The selections gained at Rogue levels **8, 14, and 20** can instead come from any Wizard school. Cantrips have no school restriction.

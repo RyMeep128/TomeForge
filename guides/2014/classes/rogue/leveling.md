@@ -11,7 +11,9 @@ Update the whole sheet when you level, then learn what your new feature actually
 3. Update Sneak Attack dice from the class table.
 4. Read new class and subclass features. Write their triggers, action costs, limits, and recovery.
 5. At an Ability Score Improvement, apply the change and update affected numbers. Feats require the optional feat rule.
-6. If an Arcane Trickster, check cantrips, spells known, spell slots, and the one-spell replacement option. Record unrestricted choices separately.
+6. Arcane Trickster players: use **Rogue: Arcane Trickster** alongside your subclass table when updating spell choices and resources.
+
+\column
 
 ## Milestones to look for
 

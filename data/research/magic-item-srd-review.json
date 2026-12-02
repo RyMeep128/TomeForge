@@ -1,0 +1,2650 @@
+{
+  "official": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf",
+  "entries": [
+    {
+      "id": "adamantine-armor-srd51-2014",
+      "name": "Adamantine Armor",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 207
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "ammunition-1-2-or-3-srd51-2014",
+      "name": "Ammunition, +1, +2, or +3",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 207
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "amulet-of-health-srd51-2014",
+      "name": "Amulet of Health",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 207
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "amulet-of-proof-against-detection-and-location-srd51-2014",
+      "name": "Amulet of Proof against Detection and Location",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 207
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "amulet-of-the-planes-srd51-2014",
+      "name": "Amulet of the Planes",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 207
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "animated-shield-srd51-2014",
+      "name": "Animated Shield",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 208
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "apparatus-of-the-crab-srd51-2014",
+      "name": "Apparatus of the Crab",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 208
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "armor-1-2-or-3-srd51-2014",
+      "name": "Armor, +1, +2, or +3",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 208
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "armor-of-invulnerability-srd51-2014",
+      "name": "Armor of Invulnerability",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 208
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "armor-of-resistance-srd51-2014",
+      "name": "Armor of Resistance",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 208
+      },
+      "unmatchedSourceTokens": 3,
+      "unmatchedWords": "type damage d10",
+      "corrections": []
+    },
+    {
+      "id": "armor-of-vulnerability-srd51-2014",
+      "name": "Armor of Vulnerability",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 209
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "arrow-catching-shield-srd51-2014",
+      "name": "Arrow-Catching Shield",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 209
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "arrow-of-slaying-srd51-2014",
+      "name": "Arrow of Slaying",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 209
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "bag-of-beans-srd51-2014",
+      "name": "Bag of Beans",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 209
+      },
+      "unmatchedSourceTokens": 1,
+      "unmatchedWords": "00",
+      "corrections": []
+    },
+    {
+      "id": "bag-of-devouring-srd51-2014",
+      "name": "Bag of Devouring",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 210
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "bag-of-holding-srd51-2014",
+      "name": "Bag of Holding",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 210
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "bag-of-tricks-srd51-2014",
+      "name": "Bag of Tricks",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 210
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "bead-of-force-srd51-2014",
+      "name": "Bead of Force",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 211
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "belt-of-dwarvenkind-srd51-2014",
+      "name": "Belt of Dwarvenkind",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 211
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "belt-of-giant-strength-srd51-2014",
+      "name": "Belt of Giant Strength",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 211
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "berserker-axe-srd51-2014",
+      "name": "Berserker Axe",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 211
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "boots-of-elvenkind-srd51-2014",
+      "name": "Boots of Elvenkind",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 212
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "boots-of-levitation-srd51-2014",
+      "name": "Boots of Levitation",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 212
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "boots-of-speed-srd51-2014",
+      "name": "Boots of Speed",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 212
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "boots-of-striding-and-springing-srd51-2014",
+      "name": "Boots of Striding and Springing",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 212
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "boots-of-the-winterlands-srd51-2014",
+      "name": "Boots of the Winterlands",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 212
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "bowl-of-commanding-water-elementals-srd51-2014",
+      "name": "Bowl of Commanding Water Elementals",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 212
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "bracers-of-archery-srd51-2014",
+      "name": "Bracers of Archery",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 212
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "bracers-of-defense-srd51-2014",
+      "name": "Bracers of Defense",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 212
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "brazier-of-commanding-fire-elementals-srd51-2014",
+      "name": "Brazier of Commanding Fire Elementals",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 212
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "brooch-of-shielding-srd51-2014",
+      "name": "Brooch of Shielding",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 212
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "broom-of-flying-srd51-2014",
+      "name": "Broom of Flying",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 213
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "candle-of-invocation-srd51-2014",
+      "name": "Candle of Invocation",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 213
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "cape-of-the-mountebank-srd51-2014",
+      "name": "Cape of the Mountebank",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 213
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "carpet-of-flying-srd51-2014",
+      "name": "Carpet of Flying",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 213
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "censer-of-controlling-air-elementals-srd51-2014",
+      "name": "Censer of Controlling Air Elementals",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 213
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "chime-of-opening-srd51-2014",
+      "name": "Chime of Opening",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 213
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "circlet-of-blasting-srd51-2014",
+      "name": "Circlet of Blasting",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 214
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "cloak-of-arachnida-srd51-2014",
+      "name": "Cloak of Arachnida",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 214
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "cloak-of-displacement-srd51-2014",
+      "name": "Cloak of Displacement",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 214
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "cloak-of-elvenkind-srd51-2014",
+      "name": "Cloak of Elvenkind",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 214
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "cloak-of-protection-srd51-2014",
+      "name": "Cloak of Protection",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 214
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "cloak-of-the-bat-srd51-2014",
+      "name": "Cloak of the Bat",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 214
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "cloak-of-the-manta-ray-srd51-2014",
+      "name": "Cloak of the Manta Ray",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 214
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "crystal-ball-srd51-2014",
+      "name": "Crystal Ball",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 214
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "cube-of-force-srd51-2014",
+      "name": "Cube of Force",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 215
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "cubic-gate-srd51-2014",
+      "name": "Cubic Gate",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 215
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "dagger-of-venom-srd51-2014",
+      "name": "Dagger of Venom",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 215
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "dancing-sword-srd51-2014",
+      "name": "Dancing Sword",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 215
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "decanter-of-endless-water-srd51-2014",
+      "name": "Decanter of Endless Water",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 216
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "deck-of-illusions-srd51-2014",
+      "name": "Deck of Illusions",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 216
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "deck-of-many-things-srd51-2014",
+      "name": "Deck of Many Things",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 216
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "defender-srd51-2014",
+      "name": "Defender",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 218
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "demon-armor-srd51-2014",
+      "name": "Demon Armor",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 218
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "dimensional-shackles-srd51-2014",
+      "name": "Dimensional Shackles",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 219
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "dragon-scale-mail-srd51-2014",
+      "name": "Dragon Scale Mail",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 219
+      },
+      "unmatchedSourceTokens": 2,
+      "unmatchedWords": "dragon resistance",
+      "corrections": []
+    },
+    {
+      "id": "dragon-slayer-srd51-2014",
+      "name": "Dragon Slayer",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 219
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "dust-of-disappearance-srd51-2014",
+      "name": "Dust of Disappearance",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 219
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "dust-of-dryness-srd51-2014",
+      "name": "Dust of Dryness",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 219
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "dust-of-sneezing-and-choking-srd51-2014",
+      "name": "Dust of Sneezing and Choking",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 219
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "dwarven-plate-srd51-2014",
+      "name": "Dwarven Plate",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 220
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "dwarven-thrower-srd51-2014",
+      "name": "Dwarven Thrower",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 220
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "efficient-quiver-srd51-2014",
+      "name": "Efficient Quiver",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 220
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "efreeti-bottle-srd51-2014",
+      "name": "Efreeti Bottle",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 220
+      },
+      "unmatchedSourceTokens": 1,
+      "unmatchedWords": "00",
+      "corrections": []
+    },
+    {
+      "id": "elemental-gem-srd51-2014",
+      "name": "Elemental Gem",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 220
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "elven-chain-srd51-2014",
+      "name": "Elven Chain",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 220
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "eversmoking-bottle-srd51-2014",
+      "name": "Eversmoking Bottle",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 220
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "eyes-of-charming-srd51-2014",
+      "name": "Eyes of Charming",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 220
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "eyes-of-minute-seeing-srd51-2014",
+      "name": "Eyes of Minute Seeing",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 221
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "eyes-of-the-eagle-srd51-2014",
+      "name": "Eyes of the Eagle",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 221
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "feather-token-srd51-2014",
+      "name": "Feather Token",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 221
+      },
+      "unmatchedSourceTokens": 4,
+      "unmatchedWords": "feather token d100 00",
+      "corrections": []
+    },
+    {
+      "id": "figurine-of-wondrous-power-srd51-2014",
+      "name": "Figurine of Wondrous Power",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 221
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "flame-tongue-srd51-2014",
+      "name": "Flame Tongue",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 223
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "folding-boat-srd51-2014",
+      "name": "Folding Boat",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 223
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "frost-brand-srd51-2014",
+      "name": "Frost Brand",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 223
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "gauntlets-of-ogre-power-srd51-2014",
+      "name": "Gauntlets of Ogre Power",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 223
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "gem-of-brightness-srd51-2014",
+      "name": "Gem of Brightness",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 223
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "gem-of-seeing-srd51-2014",
+      "name": "Gem of Seeing",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 223
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "giant-slayer-srd51-2014",
+      "name": "Giant Slayer",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 224
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "glamoured-studded-leather-srd51-2014",
+      "name": "Glamoured Studded Leather",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 224
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "gloves-of-missile-snaring-srd51-2014",
+      "name": "Gloves of Missile Snaring",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 224
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "gloves-of-swimming-and-climbing-srd51-2014",
+      "name": "Gloves of Swimming and Climbing",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 224
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "goggles-of-night-srd51-2014",
+      "name": "Goggles of Night",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 224
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "hammer-of-thunderbolts-srd51-2014",
+      "name": "Hammer of Thunderbolts",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 224
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "handy-haversack-srd51-2014",
+      "name": "Handy Haversack",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 224
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "hat-of-disguise-srd51-2014",
+      "name": "Hat of Disguise",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 225
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "headband-of-intellect-srd51-2014",
+      "name": "Headband of Intellect",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 225
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "helm-of-brilliance-srd51-2014",
+      "name": "Helm of Brilliance",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 225
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "helm-of-comprehending-languages-srd51-2014",
+      "name": "Helm of Comprehending Languages",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 225
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "helm-of-telepathy-srd51-2014",
+      "name": "Helm of Telepathy",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 225
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "helm-of-teleportation-srd51-2014",
+      "name": "Helm of Teleportation",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 225
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "holy-avenger-srd51-2014",
+      "name": "Holy Avenger",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 225
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "horn-of-blasting-srd51-2014",
+      "name": "Horn of Blasting",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 226
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "horn-of-valhalla-srd51-2014",
+      "name": "Horn of Valhalla",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 226
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "horseshoes-of-a-zephyr-srd51-2014",
+      "name": "Horseshoes of a Zephyr",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 226
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "horseshoes-of-speed-srd51-2014",
+      "name": "Horseshoes of Speed",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 226
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "immovable-rod-srd51-2014",
+      "name": "Immovable Rod",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 226
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "instant-fortress-srd51-2014",
+      "name": "Instant Fortress",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 226
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "ioun-stone-srd51-2014",
+      "name": "Ioun Stone",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 227
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "iron-bands-of-binding-srd51-2014",
+      "name": "Iron Bands of Binding",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 228
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "iron-flask-srd51-2014",
+      "name": "Iron Flask",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 228
+      },
+      "unmatchedSourceTokens": 1,
+      "unmatchedWords": "99100",
+      "corrections": []
+    },
+    {
+      "id": "javelin-of-lightning-srd51-2014",
+      "name": "Javelin of Lightning",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 228
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "lantern-of-revealing-srd51-2014",
+      "name": "Lantern of Revealing",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 228
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "luck-blade-srd51-2014",
+      "name": "Luck Blade",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 229
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "mace-of-disruption-srd51-2014",
+      "name": "Mace of Disruption",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 229
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "mace-of-smiting-srd51-2014",
+      "name": "Mace of Smiting",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 229
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "mace-of-terror-srd51-2014",
+      "name": "Mace of Terror",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 229
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "mantle-of-spell-resistance-srd51-2014",
+      "name": "Mantle of Spell Resistance",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 229
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "manual-of-bodily-health-srd51-2014",
+      "name": "Manual of Bodily Health",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 229
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "manual-of-gainful-exercise-srd51-2014",
+      "name": "Manual of Gainful Exercise",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 229
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "manual-of-golems-srd51-2014",
+      "name": "Manual of Golems",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 229
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "manual-of-quickness-of-action-srd51-2014",
+      "name": "Manual of Quickness of Action",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 230
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "marvelous-pigments-srd51-2014",
+      "name": "Marvelous Pigments",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 230
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "medallion-of-thoughts-srd51-2014",
+      "name": "Medallion of Thoughts",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 230
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "mirror-of-life-trapping-srd51-2014",
+      "name": "Mirror of Life Trapping",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 230
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "mithral-armor-srd51-2014",
+      "name": "Mithral Armor",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 231
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "necklace-of-adaptation-srd51-2014",
+      "name": "Necklace of Adaptation",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 231
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "necklace-of-fireballs-srd51-2014",
+      "name": "Necklace of Fireballs",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 231
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "necklace-of-prayer-beads-srd51-2014",
+      "name": "Necklace of Prayer Beads",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 231
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "nine-lives-stealer-srd51-2014",
+      "name": "Nine Lives Stealer",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 231
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "oathbow-srd51-2014",
+      "name": "Oathbow",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 231
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "oil-of-etherealness-srd51-2014",
+      "name": "Oil of Etherealness",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 231
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "oil-of-sharpness-srd51-2014",
+      "name": "Oil of Sharpness",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 232
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "oil-of-slipperiness-srd51-2014",
+      "name": "Oil of Slipperiness",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 232
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "pearl-of-power-srd51-2014",
+      "name": "Pearl of Power",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 232
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "periapt-of-health-srd51-2014",
+      "name": "Periapt of Health",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 232
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "periapt-of-proof-against-poison-srd51-2014",
+      "name": "Periapt of Proof against Poison",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 232
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "periapt-of-wound-closure-srd51-2014",
+      "name": "Periapt of Wound Closure",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 232
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "philter-of-love-srd51-2014",
+      "name": "Philter of Love",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 232
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "pipes-of-haunting-srd51-2014",
+      "name": "Pipes of Haunting",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 232
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "pipes-of-the-sewers-srd51-2014",
+      "name": "Pipes of the Sewers",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 232
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "plate-armor-of-etherealness-srd51-2014",
+      "name": "Plate Armor of Etherealness",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 233
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "portable-hole-srd51-2014",
+      "name": "Portable Hole",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 233
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "potion-of-animal-friendship-srd51-2014",
+      "name": "Potion of Animal Friendship",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 233
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "potion-of-clairvoyance-srd51-2014",
+      "name": "Potion of Clairvoyance",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 233
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "potion-of-climbing-srd51-2014",
+      "name": "Potion of Climbing",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 233
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "potion-of-diminution-srd51-2014",
+      "name": "Potion of Diminution",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 233
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "potion-of-flying-srd51-2014",
+      "name": "Potion of Flying",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 234
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "potion-of-gaseous-form-srd51-2014",
+      "name": "Potion of Gaseous Form",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 234
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "potion-of-giant-strength-srd51-2014",
+      "name": "Potion of Giant Strength",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 234
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "potion-of-growth-srd51-2014",
+      "name": "Potion of Growth",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 234
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "potion-of-healing-srd51-2014",
+      "name": "Potion of Healing",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 234
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "potion-of-heroism-srd51-2014",
+      "name": "Potion of Heroism",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 234
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "potion-of-invisibility-srd51-2014",
+      "name": "Potion of Invisibility",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 234
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "potion-of-mind-reading-srd51-2014",
+      "name": "Potion of Mind Reading",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 234
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "potion-of-poison-srd51-2014",
+      "name": "Potion of Poison",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 234
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "potion-of-resistance-srd51-2014",
+      "name": "Potion of Resistance",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 235
+      },
+      "unmatchedSourceTokens": 3,
+      "unmatchedWords": "type damage d10",
+      "corrections": []
+    },
+    {
+      "id": "potion-of-speed-srd51-2014",
+      "name": "Potion of Speed",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 235
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "potion-of-water-breathing-srd51-2014",
+      "name": "Potion of Water Breathing",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 235
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "restorative-ointment-srd51-2014",
+      "name": "Restorative Ointment",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 235
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "ring-of-animal-influence-srd51-2014",
+      "name": "Ring of Animal Influence",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 235
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "ring-of-djinni-summoning-srd51-2014",
+      "name": "Ring of Djinni Summoning",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 235
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "ring-of-elemental-command-srd51-2014",
+      "name": "Ring of Elemental Command",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 235
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "ring-of-evasion-srd51-2014",
+      "name": "Ring of Evasion",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 236
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "ring-of-feather-falling-srd51-2014",
+      "name": "Ring of Feather Falling",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 236
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "ring-of-free-action-srd51-2014",
+      "name": "Ring of Free Action",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 236
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "ring-of-invisibility-srd51-2014",
+      "name": "Ring of Invisibility",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 236
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "ring-of-jumping-srd51-2014",
+      "name": "Ring of Jumping",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 236
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "ring-of-mind-shielding-srd51-2014",
+      "name": "Ring of Mind Shielding",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 236
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "ring-of-protection-srd51-2014",
+      "name": "Ring of Protection",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 237
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "ring-of-regeneration-srd51-2014",
+      "name": "Ring of Regeneration",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 237
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "ring-of-resistance-srd51-2014",
+      "name": "Ring of Resistance",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 237
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "ring-of-shooting-stars-srd51-2014",
+      "name": "Ring of Shooting Stars",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 237
+      },
+      "unmatchedSourceTokens": 3,
+      "unmatchedWords": "2d43 2d62 5d41",
+      "corrections": []
+    },
+    {
+      "id": "ring-of-spell-storing-srd51-2014",
+      "name": "Ring of Spell Storing",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 237
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "ring-of-spell-turning-srd51-2014",
+      "name": "Ring of Spell Turning",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 237
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "ring-of-swimming-srd51-2014",
+      "name": "Ring of Swimming",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 238
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "ring-of-telekinesis-srd51-2014",
+      "name": "Ring of Telekinesis",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 238
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "ring-of-the-ram-srd51-2014",
+      "name": "Ring of the Ram",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 238
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "ring-of-three-wishes-srd51-2014",
+      "name": "Ring of Three Wishes",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 238
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "ring-of-warmth-srd51-2014",
+      "name": "Ring of Warmth",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 238
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "ring-of-water-walking-srd51-2014",
+      "name": "Ring of Water Walking",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 238
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "ring-of-x-ray-vision-srd51-2014",
+      "name": "Ring of X-ray Vision",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 238
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "robe-of-eyes-srd51-2014",
+      "name": "Robe of Eyes",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 238
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "robe-of-scintillating-colors-srd51-2014",
+      "name": "Robe of Scintillating Colors",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 238
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "robe-of-stars-srd51-2014",
+      "name": "Robe of Stars",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 239
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "robe-of-the-archmagi-srd51-2014",
+      "name": "Robe of the Archmagi",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 239
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "robe-of-useful-items-srd51-2014",
+      "name": "Robe of Useful Items",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 239
+      },
+      "unmatchedSourceTokens": 1,
+      "unmatchedWords": "00",
+      "corrections": []
+    },
+    {
+      "id": "rod-of-absorption-srd51-2014",
+      "name": "Rod of Absorption",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 239
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "rod-of-alertness-srd51-2014",
+      "name": "Rod of Alertness",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 240
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "rod-of-lordly-might-srd51-2014",
+      "name": "Rod of Lordly Might",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 240
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "rod-of-rulership-srd51-2014",
+      "name": "Rod of Rulership",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 240
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "rod-of-security-srd51-2014",
+      "name": "Rod of Security",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 241
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "rope-of-climbing-srd51-2014",
+      "name": "Rope of Climbing",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 241
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "rope-of-entanglement-srd51-2014",
+      "name": "Rope of Entanglement",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 241
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "scarab-of-protection-srd51-2014",
+      "name": "Scarab of Protection",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 241
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "scimitar-of-speed-srd51-2014",
+      "name": "Scimitar of Speed",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 241
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "shield-1-2-or-3-srd51-2014",
+      "name": "Shield, +1, +2, or +3",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 242
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "shield-of-missile-attraction-srd51-2014",
+      "name": "Shield of Missile Attraction",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 242
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "slippers-of-spider-climbing-srd51-2014",
+      "name": "Slippers of Spider Climbing",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 242
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "sovereign-glue-srd51-2014",
+      "name": "Sovereign Glue",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 242
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "spell-scroll-srd51-2014",
+      "name": "Spell Scroll",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 242
+      },
+      "unmatchedSourceTokens": 11,
+      "unmatchedWords": "spell scroll 51st 52nd 53rd 74th 75th 96th 97th 108th 109th",
+      "corrections": [
+        "Replaced outdated casting/action/component wording and malformed copying sentence with official SRD text; retained verified rarity/DC table."
+      ]
+    },
+    {
+      "id": "spellguard-shield-srd51-2014",
+      "name": "Spellguard Shield",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 242
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "sphere-of-annihilation-srd51-2014",
+      "name": "Sphere of Annihilation",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 242
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "staff-of-charming-srd51-2014",
+      "name": "Staff of Charming",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 243
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "staff-of-fire-srd51-2014",
+      "name": "Staff of Fire",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 243
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "staff-of-frost-srd51-2014",
+      "name": "Staff of Frost",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 243
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "staff-of-healing-srd51-2014",
+      "name": "Staff of Healing",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 243
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "staff-of-power-srd51-2014",
+      "name": "Staff of Power",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 243
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "staff-of-striking-srd51-2014",
+      "name": "Staff of Striking",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 244
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "staff-of-swarming-insects-srd51-2014",
+      "name": "Staff of Swarming Insects",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 244
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "staff-of-the-magi-srd51-2014",
+      "name": "Staff of the Magi",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 244
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "staff-of-the-python-srd51-2014",
+      "name": "Staff of the Python",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 245
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "staff-of-the-woodlands-srd51-2014",
+      "name": "Staff of the Woodlands",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 245
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "staff-of-thunder-and-lightning-srd51-2014",
+      "name": "Staff of Thunder and Lightning",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 245
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "staff-of-withering-srd51-2014",
+      "name": "Staff of Withering",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 246
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "stone-of-controlling-earth-elementals-srd51-2014",
+      "name": "Stone of Controlling Earth Elementals",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 246
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "stone-of-good-luck-luckstone-srd51-2014",
+      "name": "Stone of Good Luck (Luckstone)",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 246
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "sun-blade-srd51-2014",
+      "name": "Sun Blade",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 246
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "sword-of-life-stealing-srd51-2014",
+      "name": "Sword of Life Stealing",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 246
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "sword-of-sharpness-srd51-2014",
+      "name": "Sword of Sharpness",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 246
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "sword-of-wounding-srd51-2014",
+      "name": "Sword of Wounding",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 246
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "talisman-of-pure-good-srd51-2014",
+      "name": "Talisman of Pure Good",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 247
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "talisman-of-the-sphere-srd51-2014",
+      "name": "Talisman of the Sphere",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 247
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "talisman-of-ultimate-evil-srd51-2014",
+      "name": "Talisman of Ultimate Evil",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 247
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "tome-of-clear-thought-srd51-2014",
+      "name": "Tome of Clear Thought",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 247
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "tome-of-leadership-and-influence-srd51-2014",
+      "name": "Tome of Leadership and Influence",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 247
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "tome-of-understanding-srd51-2014",
+      "name": "Tome of Understanding",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 247
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "trident-of-fish-command-srd51-2014",
+      "name": "Trident of Fish Command",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 247
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "universal-solvent-srd51-2014",
+      "name": "Universal Solvent",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 248
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "vicious-weapon-srd51-2014",
+      "name": "Vicious Weapon",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 248
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "vorpal-sword-srd51-2014",
+      "name": "Vorpal Sword",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 248
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "wand-of-binding-srd51-2014",
+      "name": "Wand of Binding",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 248
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "wand-of-enemy-detection-srd51-2014",
+      "name": "Wand of Enemy Detection",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 248
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "wand-of-fear-srd51-2014",
+      "name": "Wand of Fear",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 248
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "wand-of-fireballs-srd51-2014",
+      "name": "Wand of Fireballs",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 248
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "wand-of-lightning-bolts-srd51-2014",
+      "name": "Wand of Lightning Bolts",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 249
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "wand-of-magic-detection-srd51-2014",
+      "name": "Wand of Magic Detection",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 249
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "wand-of-magic-missiles-srd51-2014",
+      "name": "Wand of Magic Missiles",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 249
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "wand-of-paralysis-srd51-2014",
+      "name": "Wand of Paralysis",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 249
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "wand-of-polymorph-srd51-2014",
+      "name": "Wand of Polymorph",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 249
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "wand-of-secrets-srd51-2014",
+      "name": "Wand of Secrets",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 249
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "wand-of-the-war-mage-1-2-or-3-srd51-2014",
+      "name": "Wand of the War Mage, +1, +2, or +3",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 249
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "wand-of-web-srd51-2014",
+      "name": "Wand of Web",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 249
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "wand-of-wonder-srd51-2014",
+      "name": "Wand of Wonder",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 249
+      },
+      "unmatchedSourceTokens": 1,
+      "unmatchedWords": "00",
+      "corrections": [
+        "Separated provider-merged d100 outcome rows without changing their text."
+      ]
+    },
+    {
+      "id": "weapon-1-2-or-3-srd51-2014",
+      "name": "Weapon, +1, +2, or +3",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 250
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "well-of-many-worlds-srd51-2014",
+      "name": "Well of Many Worlds",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 250
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "wind-fan-srd51-2014",
+      "name": "Wind Fan",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 250
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "winged-boots-srd51-2014",
+      "name": "Winged Boots",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 251
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "wings-of-flying-srd51-2014",
+      "name": "Wings of Flying",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 251
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    },
+    {
+      "id": "orb-of-dragonkind-srd51-2014",
+      "name": "Orb of Dragonkind",
+      "source": {
+        "book": "SRD 5.1",
+        "page": 252
+      },
+      "unmatchedSourceTokens": 0,
+      "unmatchedWords": "",
+      "corrections": []
+    }
+  ],
+  "note": "Unmatched tokens include table-reading order and formatting differences; this is not completed editorial verification."
+}

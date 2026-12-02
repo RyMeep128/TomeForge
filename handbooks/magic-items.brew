@@ -1,0 +1,50 @@
+# Magic Item Compendium
+
+## 2014 Rules
+
+A TomeForge reference assembled from reusable JSON records.
+
+Includes SRD 5.1, Xanathar's Guide to Everything, and Tasha's Cauldron of Everything. Other official publications remain in the coverage research queue.
+
+**Transcription edition.** Source extraction and table reconstruction are complete for the included item sections. Editorial verification remains pending. Check uncertain wording against the cited source before using it in play.
+
+<SectionBreak />
+<TableOfContents />
+
+<SectionBreak />
+# Using Magic Items
+<Rules id="using-magic-items-srd51-2014" />
+
+<Rules id="sentient-magic-items-srd51-2014" />
+
+<SectionBreak />
+# Magic Items A-Z
+<MagicItemList edition="2014" sortBy="name" groupBy="letter" />
+
+<SectionBreak />
+# Optional Downtime Rules
+
+These Xanathar rules are optional. Their crafting times and costs belong to this system; do not mix them with a different crafting system without the DM's decision.
+
+<Rules id="buying-magic-items-xgte-2014" />
+<Rules id="crafting-magic-items-xgte-2014" />
+<Rules id="scribing-spell-scrolls-xgte-2014" />
+<Rules id="selling-magic-items-xgte-2014" />
+
+<SectionBreak />
+# Coverage and Source Notes
+
+This edition contains 335 named item records: 240 SRD families, 48 Xanathar items, and 47 Tasha items. Families may describe multiple rarities, forms, or states. These counts are not a count of every possible variant.
+
+All sourcebook text is transcribed into private JSON and rendered by TomeForge. No original source pages are included. Source labels and printed page numbers accompany each item.
+
+The broader collection through December 2023 remains incomplete. The machine-readable coverage report records missing item text and unaudited publications; an absent book is not treated as having no new items.
+
+Tasha's Teeth of Dahlver-Nar includes its full table through printed page 137. The SRD A-Z section ends on printed page 251; Orb of Dragonkind appears on pages 252-253. The supplied guide's shorter page ranges were corrected against the local files.
+
+Artifacts that refer to the DMG's random beneficial and detrimental property tables still require those tables. They are not included in SRD 5.1 or available in the supplied sourcebooks.
+
+Xanathar's buying rules also refer to DMG Magic Item Tables A-I. Those tables remain a missing supporting reference.
+
+<SectionBreak />
+<Index type="magic-items" />

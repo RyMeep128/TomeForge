@@ -2,10 +2,11 @@ import { readFileSync } from 'node:fs';
 import { readFile, realpath } from 'node:fs/promises';
 import path from 'node:path';
 import type { Content, Creature, Spell } from './model.js';
-import { isCreature, isSpell } from './model.js';
+import { isCreature, isSpell, isMagicItem } from './model.js';
 import { ROOT, loadContent, readJson, readText } from './files.js';
 import { scanSource, type SourceToken, type Compilation, type BookConfig, type Reference, type DocumentNode } from './document.js';
 import { selectCreatures, selectSpells, crLabel, type Relations } from './filters.js';
+import { renderMagicItem, selectMagicItems, magicItemGroup } from './magic-items.js';
 export type { Compilation, Reference } from './document.js';
 
 export const htmlEscape = (text: string): string => text.replace(/[&<>"']/g, c => ({
@@ -55,6 +56,7 @@ export function renderCreature(c: Creature, template: string): string {
   });
 }
 const allowed: Record<string, string[]> = {
+  MagicItem: ['id'], Rules: ['id'], MagicItemList: ['edition', 'source', 'rarity', 'category', 'attunement', 'sortBy', 'groupBy'],
   Spell: ['id'], Creature: ['id'], Include: ['file'], ContentRef: ['id'],
   SpellList: ['class', 'level', 'maxLevel', 'edition', 'source', 'includeSubclasses', 'includeOptional', 'groupBy', 'sortBy', 'ritual', 'concentration'],
   Bestiary: ['type', 'minCR', 'maxCR', 'edition', 'source', 'allowSwim', 'allowFly', 'wildShapeLevel', 'circle', 'summonableBy', 'groupBy', 'sortBy'],
@@ -70,8 +72,8 @@ export function expandTokens(tokens: SourceToken[], library: Map<string, Content
   const relations = options.relations ?? JSON.parse(readFileSync(path.join(ROOT, 'data/research/druid-relations.json'), 'utf8')) as Relations;
   const creatureTemplate = options.creatureTemplate ?? readFileSync(path.join(ROOT, 'templates/creature.md'), 'utf8');
   function insert(record: Content, token: SourceToken) {
-    if (!isSpell(record) && !isCreature(record)) throw new Error(`content ${record.id} is not a spell or creature`);
-    const type = isCreature(record) ? 'creature' : 'spell';
+    if (!isSpell(record) && !isCreature(record) && !isMagicItem(record) && record.kind !== 'rules') throw new Error(`unsupported content ${record.id}`);
+    const type = isCreature(record) ? 'creature' : isMagicItem(record) ? 'magic-item' : record.kind === 'rules' ? 'rules' : 'spell';
     const occurrence = (counts.get(record.id) ?? 0) + 1; counts.set(record.id, occurrence);
     const anchor = `entry-${record.id}-${occurrence}`;
     const first = seenCreatures.get(record.id);
@@ -80,8 +82,8 @@ export function expandTokens(tokens: SourceToken[], library: Map<string, Content
     if (first) {
       markdown = `<p class="cross-reference">${htmlEscape(record.name)} — see <a href="#${first}" data-page-ref="${first}">page …</a>.</p>\n`;
     } else {
-      if (type === 'creature') seenCreatures.set(record.id, anchor);
-      markdown = (isCreature(record) ? renderCreature(record, creatureTemplate) : renderSpell(record, template))
+      if (type !== 'spell') seenCreatures.set(record.id, anchor);
+      markdown = (isCreature(record) ? renderCreature(record, creatureTemplate) : isSpell(record) ? renderSpell(record, template) : isMagicItem(record) ? renderMagicItem(record) : `<div class="rules">\n\n### ${record.name}\n\n${record.body}\n\n</div>\n\n`)
         .replace(/<div class="([^"]+)"/, `<div class="$1" id="${anchor}" data-content-id="${record.id}" data-kind="${type}" data-source-file="${htmlEscape(token.file)}" data-source-line="${token.line}"`);
       if (isSpell(record) && token.kind === 'component' && token.name === 'SpellList' && token.attrs.class) {
         const grants = record.availability?.filter(g => g.class.toLowerCase() === token.attrs.class!.toLowerCase()) ?? [];
@@ -106,23 +108,33 @@ export function expandTokens(tokens: SourceToken[], library: Map<string, Content
       const { name, attrs } = token;
       if (!allowed[name]) throw new Error(`unsupported Tomeforge component ${name}`);
       for (const attr of Object.keys(attrs)) if (!allowed[name]!.includes(attr)) throw new Error(`unexpected ${name} attribute ${attr}`);
-      if (attrs.sortBy && attrs.sortBy !== 'name') throw new Error('sortBy supports name only');
-      if (attrs.groupBy && !(name === 'SpellList' && attrs.groupBy === 'level' || name === 'Bestiary' && attrs.groupBy.toLowerCase() === 'cr')) throw new Error(`invalid ${name} groupBy ${attrs.groupBy}`);
+      if (attrs.sortBy && attrs.sortBy !== 'name' && name !== 'MagicItemList') throw new Error('sortBy supports name only');
+      if (attrs.groupBy && name !== 'MagicItemList' && !(name === 'SpellList' && attrs.groupBy === 'level' || name === 'Bestiary' && attrs.groupBy.toLowerCase() === 'cr')) throw new Error(`invalid ${name} groupBy ${attrs.groupBy}`);
       if (name === 'ContentRef') {
         const record = library.get(attrs.id ?? '');
-        if (!record || (!isSpell(record) && !isCreature(record))) throw new Error(`unresolved ContentRef ${attrs.id ?? '(missing id)'}`);
+        if (!record || (!isSpell(record) && !isCreature(record) && !isMagicItem(record) && record.kind !== 'rules')) throw new Error(`unresolved ContentRef ${attrs.id ?? '(missing id)'}`);
         if (record.edition !== '2014') throw new Error(`edition conflict for ${record.id}`);
         inlineReferences.push({ id: record.id, token });
         const anchor = `entry-${record.id}-1`;
         nodes.push({ kind: 'markdown', markdown: `<a class="content-reference" href="#${anchor}">${htmlEscape(record.name)} (<span data-page-ref="${anchor}">page …</span>)</a>`, file: token.file, line: token.line });
-      } else if (name === 'Spell' || name === 'Creature') {
+      } else if (name === 'Spell' || name === 'Creature' || name === 'MagicItem' || name === 'Rules') {
         if (!attrs.id || !/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(attrs.id)) throw new Error(`expected <${name} id="stable-id" />`);
         const record = library.get(attrs.id);
         if (!record) throw new Error(`unresolved ${name.toLowerCase()} ${attrs.id}`);
         if (record.edition !== '2014') throw new Error(`edition conflict for ${record.id}`);
-        if (name === 'Spell' && !isSpell(record) || name === 'Creature' && !isCreature(record)) throw new Error(`${attrs.id} is not a ${name.toLowerCase()}`);
+        if (name === 'Spell' && !isSpell(record) || name === 'Creature' && !isCreature(record) || name === 'MagicItem' && !isMagicItem(record) || name === 'Rules' && record.kind !== 'rules') throw new Error(`${attrs.id} is not a ${name.toLowerCase()}`);
         insert(record, token);
       } else if (name === 'Include') throw new Error('Include requires file compilation; provide a resolvable file');
+      else if (name === 'MagicItemList') {
+        const items = selectMagicItems(library.values(), attrs);
+        if (!items.length) warnings.push(`${token.file}:${token.line}: MagicItemList matched no available entries`);
+        let group = '';
+        for (const item of items) {
+          const next = magicItemGroup(item, attrs.groupBy);
+          if (next && next !== group) { nodes.push({ kind: 'markdown', markdown: `\n## ${next}\n\n`, file: token.file, line: token.line }); group = next; }
+          insert(item, token);
+        }
+      }
       else if (name === 'SpellList' || name === 'Bestiary') {
         const records = name === 'SpellList' ? selectSpells(library.values(), attrs, relations) : selectCreatures(library.values(), attrs, relations);
         if (name === 'SpellList' && attrs.class && (attrs.includeSubclasses === 'true' || attrs.includeOptional === 'true')) {
@@ -147,8 +159,8 @@ export function expandTokens(tokens: SourceToken[], library: Map<string, Content
       } else if (name === 'SectionBreak') nodes.push({ kind: 'sectionBreak', file: token.file, line: token.line });
       else if (name === 'TableOfContents') nodes.push({ kind: 'toc', file: token.file, line: token.line });
       else if (name === 'Index') {
-        if (!['spells', 'creatures'].includes(attrs.type ?? '')) throw new Error('Index type must be spells or creatures');
-        nodes.push({ kind: 'index', type: attrs.type as 'spells' | 'creatures', file: token.file, line: token.line });
+        if (!['spells', 'creatures', 'magic-items'].includes(attrs.type ?? '')) throw new Error('Index type must be spells, creatures, or magic-items');
+        nodes.push({ kind: 'index', type: attrs.type as 'spells' | 'creatures' | 'magic-items', file: token.file, line: token.line });
       }
     } catch (e) { throw new Error(`${token.file}:${token.line}: ${(e as Error).message}`); }
   }
@@ -199,5 +211,6 @@ export async function compileFile(input: string, root = ROOT, config?: BookConfi
     readJson<Relations>(path.join(root, 'data/research/druid-relations.json')),
   ]);
   const result = expandTokens(tokens, library, template, { creatureTemplate, relations });
+  if (config.allowOriginalPDF === false && result.nodes.some(n => n.kind === 'official')) throw new Error('This book requires structured content; original PDF insertions are disabled');
   result.includes = [...new Set(includes)]; return result;
 }

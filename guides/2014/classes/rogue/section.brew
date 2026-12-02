@@ -1,5 +1,5 @@
 <SectionBreak />
-<div class="eyebrow">Part IV • Playing a Rogue</div>
+<div class="eyebrow">Part III • Playing a Rogue</div>
 
 <Include file="introduction.md" />
 \page
@@ -14,10 +14,6 @@
 <Include file="defenses.md" />
 \page
 <Include file="subclasses.md" />
-\page
-<Include file="spellcasting.md" />
-\page
-<Include file="spell-selection.md" />
 \page
 <Include file="leveling.md" />
 \page

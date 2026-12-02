@@ -81,7 +81,7 @@ export function paginateInBrowser(input: PaginationInput): PageMap {
     el.remove(); for (const h of pending) h.remove(); return false;
   }
   function prepareHeading(el: HTMLElement) {
-    if (/^H[12]$/.test(el.tagName) && !el.closest('.spell,.creature')) {
+    if (/^H[12]$/.test(el.tagName) && !el.closest('.spell,.creature,.magic-item,.rules')) {
       const id = el.id = `section-${++sectionSerial}`;
       headingNames.set(id, { title: el.textContent ?? '', level: Number(el.tagName[1]) });
     }
@@ -102,7 +102,7 @@ export function paginateInBrowser(input: PaginationInput): PageMap {
         const body = document.createElement('tbody'); body.append(row.cloneNode(true)); table.append(body); return table;
       });
     }
-    if (el.matches('.spell,.creature')) {
+    if (el.matches('.spell,.creature,.magic-item,.rules')) {
       const children = Array.from(el.children) as HTMLElement[];
       return children.flatMap(child => child.matches('ul,ol,table') ? unitsFor(child) : [child.cloneNode(true) as HTMLElement]);
     }
@@ -135,7 +135,7 @@ export function paginateInBrowser(input: PaginationInput): PageMap {
     if (tryPlace(el)) { newPage(); return; }
     const units = unitsFor(el);
     if (!units.length) throw new Error(`Unplaceable content: ${describe(el)}; an indivisible paragraph/layout exceeds a full page`);
-    const component = el.matches('.spell,.creature');
+    const component = el.matches('.spell,.creature,.magic-item,.rules');
     const title = component ? el.querySelector('h3')?.textContent ?? '' : '';
     let fragment = el.cloneNode(false) as HTMLElement, continuation = 0, placedUnits = 0;
     // Split only at explicit semantic units. Never silently slice text or scale fonts.
@@ -179,13 +179,13 @@ export function paginateInBrowser(input: PaginationInput): PageMap {
     newPage();
     alignSection();
     const start = sheets.children.length;
-    const title = document.createElement('h1'); title.textContent = kind === 'toc' ? 'Contents' : kind === 'spells' ? 'Spell Index' : 'Creature Index';
+    const title = document.createElement('h1'); title.textContent = kind === 'toc' ? 'Contents' : kind === 'spells' ? 'Spell Index' : kind === 'magic-items' ? 'Magic Item Index' : 'Creature Index';
     title.id = `navigation-${kind}`; headingNames.set(title.id, { title: title.textContent, level: 1 }); header(title);
     type Row = { title: string; anchor: string; pages: number[]; level?: number };
     const rows: Row[] = kind === 'toc' ? (input.previous?.headings ?? []).filter(h => h.id !== 'navigation-toc' && h.level <= (input.tocDepth ?? 2)).map(h => ({ title: h.title, anchor: h.id, pages: [h.page], level: h.level })) :
-      Object.values(input.previous?.entries ?? {}).filter(e => e.type === (kind === 'spells' ? 'spell' : 'creature')).map(e => ({ title: e.name, anchor: e.anchor, pages: e.pages }));
+      Object.values(input.previous?.entries ?? {}).filter(e => e.type === (kind === 'spells' ? 'spell' : kind === 'magic-items' ? 'magic-item' : 'creature')).map(e => ({ title: e.name, anchor: e.anchor, pages: e.pages }));
     if (kind !== 'toc') {
-      for (const e of input.inventoryEntries.filter(e => e.type === (kind === 'spells' ? 'spell' : 'creature'))) {
+      for (const e of input.inventoryEntries.filter(e => e.type === (kind === 'spells' ? 'spell' : kind === 'magic-items' ? 'magic-item' : 'creature'))) {
         const existing = rows.find(r => r.title.toLowerCase() === e.name.toLowerCase());
         if (existing) { if (!existing.pages.includes(e.page)) existing.pages.push(e.page); }
         else rows.push({ title: e.name, anchor: `p${e.page}`, pages: [e.page] });

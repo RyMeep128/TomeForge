@@ -1,0 +1,76 @@
+<SectionBreak />
+# Find Familiar
+
+Ordinary familiar forms only. Familiars cannot attack. Variant familiars need specific permission; a Pact of the Chain list is not an Arcane Trickster list.
+
+<Creature id="bat-srd51-2014" />
+
+<Creature id="cat-srd51-2014" />
+
+<Creature id="crab-srd51-2014" />
+
+<Creature id="frog-srd51-2014" />
+
+<Creature id="hawk-srd51-2014" />
+
+<Creature id="lizard-srd51-2014" />
+
+<Creature id="octopus-srd51-2014" />
+
+<Creature id="owl-srd51-2014" />
+
+<Creature id="poisonous-snake-srd51-2014" />
+
+<Creature id="quipper-srd51-2014" />
+
+<Creature id="rat-srd51-2014" />
+
+<Creature id="raven-srd51-2014" />
+
+<Creature id="sea-horse-srd51-2014" />
+
+<Creature id="spider-srd51-2014" />
+
+<Creature id="weasel-srd51-2014" />
+
+<SectionBreak />
+# Animate Dead
+
+Include these rules when you learn Animate Dead. The spell determines how creatures are created and controlled.
+
+<Creature id="skeleton-srd51-2014" />
+
+<Creature id="zombie-srd51-2014" />
+
+<SectionBreak />
+# Polymorph Favorites
+
+Optional transformation shortlist. Polymorph uses the target’s level or CR limit, not a Druid Wild Shape limit. Read the spell for mental statistics, equipment, concentration, and reversion. This is not every official Beast.
+
+**Ankylosaurus — reference gap:** MM-2014 p. 79 (guide locator). No complete reusable entry or local source PDF is available.
+
+<Creature id="killer-whale-srd51-2014" />
+
+<Creature id="giant-scorpion-srd51-2014" />
+
+<Creature id="elephant-srd51-2014" />
+
+**Stegosaurus:** this book uses the reviewed MotM p. 96 reprint.
+
+<Creature id="stegosaurus-motm-2014" />
+
+<Creature id="giant-crocodile-srd51-2014" />
+
+**Brontosaurus:** this book uses the reviewed MotM p. 95 reprint.
+
+<Creature id="brontosaurus-motm-2014" />
+
+<Creature id="triceratops-srd51-2014" />
+
+<Creature id="giant-shark-srd51-2014" />
+
+<Creature id="mammoth-srd51-2014" />
+
+<Creature id="giant-ape-srd51-2014" />
+
+<Creature id="tyrannosaurus-rex-srd51-2014" />

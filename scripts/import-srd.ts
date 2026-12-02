@@ -44,6 +44,17 @@ export function normalizeCreature(row: Row, traits: Row[], actions: Row[], attac
       attacks: attacks.filter(t => t.fields.parent === a.pk).map(t => t.fields) }))
       .sort((a, b) => a.order - b.order || a.name.localeCompare(b.name)),
   };
+  // Some upstream mounts contain a zero for every save and skill instead of
+  // null. Only remove this dense placeholder shape when the independent legacy
+  // record explicitly confirms that neither bonus list exists. Sparse +0
+  // bonuses are legitimate and must survive normalization.
+  if (legacy && Object.keys(record.saves).length === 6 && Object.keys(record.skills).length === 18 &&
+      [...Object.values(record.saves), ...Object.values(record.skills)].every(n => n === 0) &&
+      abilities.every(k => legacy.fields[k + '_save'] == null) &&
+      Object.keys(JSON.parse(legacy.fields.skills_json || '{}')).length === 0) {
+    record.saves = {}; record.skills = {};
+    record.provenance.corrections.push('Removed dense all-zero saving throw and skill placeholders; the legacy stat block lists neither bonus section.');
+  }
   return validateContent(record, row.pk) as Creature;
 }
 

@@ -143,6 +143,20 @@ body { color: #2a231b; }
 .page.cover-page p::first-letter { float: none; font: inherit; padding: 0; margin: 0; color: inherit; background: none; }
 .page.cover-page p::first-line { font-variant: normal; }
 
-/* Physical duplex spacers count toward parity but carry no ink. */
-.page.blank-page { background: white !important; border: 0; box-shadow: none; }
+/* Duplex spacers share the normal page parchment, with no text or folio. */
+.page.blank-page { border: 0; box-shadow: none; }
 .page.blank-page::before, .page.blank-page::after { display: none !important; }
+
+.page.cover-page .rogue-cover { background: radial-gradient(ellipse at 50% 58%, #35434d 0%, #101b28 55%, #070e18 100%); }
+.page.cover-page .rogue-cover .cover-titles { top: 1.55in; }
+.page.cover-page .rogue-cover-mark { position: absolute; top: 5.25in; left: 0; right: 0; text-align: center; font: 130pt/1 'BookInsanityRemake'; color: #bfa775; }
+
+.page.cover-page .arcane-trickster-cover .cover-handbook { font-size: 21pt; letter-spacing: .10em; }
+
+/* Magic items use the same measured component/continuation pipeline. */
+.page .magic-item, .page .rules { display: flow-root; margin: 0 0 0.18in; }
+.page .magic-item h3, .page .rules h3 { font-size: 17pt; line-height: 1.12; margin: 0 0 0.05in; color: #58180d; }
+.page .magic-item p, .page .rules p { text-indent: 0; margin: 0 0 0.08in; line-height: 1.24; }
+.page .magic-item .item-source { font-size: 8pt; color: #645944; margin-top: 0.06in; }
+.page .magic-item table, .page .rules table { font-size: 8.5pt; margin: 0.08in 0; }
+.page .magic-item th, .page .magic-item td, .page .rules th, .page .rules td { padding: 3px; vertical-align: top; }

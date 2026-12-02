@@ -1,0 +1,23 @@
+<Include file="../guides/rogue/cover.md" />
+<SectionBreak />
+<TableOfContents />
+
+<Include file="../guides/2014/general/section.brew" />
+<Include file="../guides/2014/combat/section.brew" />
+<Include file="../guides/2014/classes/rogue/section.brew" />
+
+<SectionBreak />
+# Rogue Class and Archetypes
+<OfficialPDF source="PHB-2014" pages="94-98" />
+
+<SectionBreak />
+# Inquisitive, Mastermind, Scout, and Swashbuckler
+<OfficialPDF source="XGtE" pages="44-48" />
+
+<SectionBreak />
+# Steady Aim, Phantom, and Soulknife
+<OfficialPDF source="TCoE" pages="62-64" />
+
+<SectionBreak />
+<Include file="sections/rogue-support.brew" />
+

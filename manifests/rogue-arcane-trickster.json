@@ -1,0 +1,3176 @@
+{
+  "title": "Rogue: Arcane Trickster — 2014 Coverage Inventory",
+  "edition": "2014",
+  "evidence": [
+    {
+      "name": "User-supplied Rogue Class Compendium Printing Guide",
+      "note": "Chat citation IDs cannot be resolved. Corrections are recorded below; no blanket verification claim."
+    },
+    {
+      "book": "PHB-2014",
+      "pages": "94–98, 210–211, selected spell entries",
+      "note": "Local original PDF; registry maps printed page N to PDF sheet N+1."
+    },
+    {
+      "book": "XGtE",
+      "pages": "44–48, 78–85, 149–171",
+      "note": "Local Wizard list checked for class and school; names/pages checked at entries."
+    },
+    {
+      "book": "TCoE",
+      "pages": "62–64, 75, 105–116",
+      "note": "Local spell table, Wizard expansion, and complete spell/spirit presentations."
+    },
+    {
+      "url": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf",
+      "note": "Existing local official SRD PDF checked for the 26 reused SRD creature page locators."
+    },
+    {
+      "url": "https://www.dndbeyond.com/sources/dnd/sae/players-handbook-2014",
+      "note": "Official current 2014 PHB errata; Arcane Trickster replacement exceptions include level 3."
+    },
+    {
+      "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/classes",
+      "note": "Official 2014 Rogue rules; Sneak Attack once per turn."
+    }
+  ],
+  "research": {
+    "spells": "PHB/XGtE/TCoE Wizard metadata through level 4 reviewed locally, including separately marked optional expanded-list choices.",
+    "creatures": "Ordinary familiars, Skeleton/Zombie, and the available Polymorph shortlist; explicit SRD/MotM alternatives retain original-source expectations.",
+    "core": "Use The Rogue Handbook for the complete class and all nine subclasses, equipment, tools, combat, and feats.",
+    "supplements": "Unavailable setting books, Ankylosaurus, and unknown 2023 page locations remain explicit gaps; no all-publication completeness claim."
+  },
+  "entries": [
+    {
+      "kind": "spell",
+      "name": "Absorb Elements",
+      "level": 1,
+      "school": "Abjuration",
+      "access": "ANY",
+      "source": {
+        "book": "XGtE",
+        "page": 150
+      },
+      "status": "source-reviewed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Acid Splash",
+      "level": 0,
+      "school": "Conjuration",
+      "access": "Cantrip",
+      "source": {
+        "book": "PHB-2014",
+        "page": 211
+      },
+      "status": "source-reviewed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Aganazzar's Scorcher",
+      "level": 2,
+      "school": "Evocation",
+      "access": "ANY",
+      "source": {
+        "book": "XGtE",
+        "page": 150
+      },
+      "status": "source-reviewed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Alarm",
+      "level": 1,
+      "school": "Abjuration",
+      "access": "ANY",
+      "source": {
+        "book": "PHB-2014",
+        "page": 211
+      },
+      "status": "source-reviewed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Alter Self",
+      "level": 2,
+      "school": "Transmutation",
+      "access": "ANY",
+      "source": {
+        "book": "PHB-2014",
+        "page": 211
+      },
+      "status": "source-reviewed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Animate Dead",
+      "level": 3,
+      "school": "Necromancy",
+      "access": "ANY",
+      "source": {
+        "book": "PHB-2014",
+        "page": 212
+      },
+      "status": "source-reviewed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Arcane Eye",
+      "level": 4,
+      "school": "Divination",
+      "access": "ANY",
+      "source": {
+        "book": "PHB-2014",
+        "page": 214
+      },
+      "status": "source-reviewed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Arcane Lock",
+      "level": 2,
+      "school": "Abjuration",
+      "access": "ANY",
+      "source": {
+        "book": "PHB-2014",
+        "page": 215
+      },
+      "status": "source-reviewed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Augury",
+      "level": 2,
+      "school": "Divination",
+      "access": "ANY",
+      "source": {
+        "book": "PHB-2014",
+        "page": 215
+      },
+      "status": "source-reviewed",
+      "category": "optional-spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Banishment",
+      "level": 4,
+      "school": "Abjuration",
+      "access": "ANY",
+      "source": {
+        "book": "PHB-2014",
+        "page": 217
+      },
+      "status": "source-reviewed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Bestow Curse",
+      "level": 3,
+      "school": "Necromancy",
+      "access": "ANY",
+      "source": {
+        "book": "PHB-2014",
+        "page": 218
+      },
+      "status": "source-reviewed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Blade Ward",
+      "level": 0,
+      "school": "Abjuration",
+      "access": "Cantrip",
+      "source": {
+        "book": "PHB-2014",
+        "page": 218
+      },
+      "status": "source-reviewed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Blight",
+      "level": 4,
+      "school": "Necromancy",
+      "access": "ANY",
+      "source": {
+        "book": "PHB-2014",
+        "page": 219
+      },
+      "status": "source-reviewed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Blindness/Deafness",
+      "level": 2,
+      "school": "Necromancy",
+      "access": "ANY",
+      "source": {
+        "book": "PHB-2014",
+        "page": 219
+      },
+      "status": "source-reviewed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Blink",
+      "level": 3,
+      "school": "Transmutation",
+      "access": "ANY",
+      "source": {
+        "book": "PHB-2014",
+        "page": 219
+      },
+      "status": "source-reviewed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Blur",
+      "level": 2,
+      "school": "Illusion",
+      "access": "E/I",
+      "source": {
+        "book": "PHB-2014",
+        "page": 219
+      },
+      "status": "source-reviewed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Booming Blade",
+      "level": 0,
+      "school": "Evocation",
+      "access": "Cantrip",
+      "source": {
+        "book": "TCoE",
+        "page": 106
+      },
+      "status": "source-reviewed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Burning Hands",
+      "level": 1,
+      "school": "Evocation",
+      "access": "ANY",
+      "source": {
+        "book": "PHB-2014",
+        "page": 220
+      },
+      "status": "source-reviewed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Catapult",
+      "level": 1,
+      "school": "Transmutation",
+      "access": "ANY",
+      "source": {
+        "book": "XGtE",
+        "page": 150
+      },
+      "status": "source-reviewed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Catnap",
+      "level": 3,
+      "school": "Enchantment",
+      "access": "E/I",
+      "source": {
+        "book": "XGtE",
+        "page": 151
+      },
+      "status": "source-reviewed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Cause Fear",
+      "level": 1,
+      "school": "Necromancy",
+      "access": "ANY",
+      "source": {
+        "book": "XGtE",
+        "page": 151
+      },
+      "status": "source-reviewed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Charm Monster",
+      "level": 4,
+      "school": "Enchantment",
+      "access": "E/I",
+      "source": {
+        "book": "XGtE",
+        "page": 151
+      },
+      "status": "source-reviewed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Charm Person",
+      "level": 1,
+      "school": "Enchantment",
+      "access": "E/I",
+      "source": {
+        "book": "PHB-2014",
+        "page": 221
+      },
+      "status": "source-reviewed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Chill Touch",
+      "level": 0,
+      "school": "Necromancy",
+      "access": "Cantrip",
+      "source": {
+        "book": "PHB-2014",
+        "page": 221
+      },
+      "status": "source-reviewed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Chromatic Orb",
+      "level": 1,
+      "school": "Evocation",
+      "access": "ANY",
+      "source": {
+        "book": "PHB-2014",
+        "page": 221
+      },
+      "status": "source-reviewed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Clairvoyance",
+      "level": 3,
+      "school": "Divination",
+      "access": "ANY",
+      "source": {
+        "book": "PHB-2014",
+        "page": 222
+      },
+      "status": "source-reviewed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Cloud of Daggers",
+      "level": 2,
+      "school": "Conjuration",
+      "access": "ANY",
+      "source": {
+        "book": "PHB-2014",
+        "page": 222
+      },
+      "status": "source-reviewed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Color Spray",
+      "level": 1,
+      "school": "Illusion",
+      "access": "E/I",
+      "source": {
+        "book": "PHB-2014",
+        "page": 222
+      },
+      "status": "source-reviewed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Comprehend Languages",
+      "level": 1,
+      "school": "Divination",
+      "access": "ANY",
+      "source": {
+        "book": "PHB-2014",
+        "page": 224
+      },
+      "status": "source-reviewed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Confusion",
+      "level": 4,
+      "school": "Enchantment",
+      "access": "E/I",
+      "source": {
+        "book": "PHB-2014",
+        "page": 224
+      },
+      "status": "source-reviewed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Conjure Minor Elementals",
+      "level": 4,
+      "school": "Conjuration",
+      "access": "ANY",
+      "source": {
+        "book": "PHB-2014",
+        "page": 226
+      },
+      "status": "source-reviewed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Continual Flame",
+      "level": 2,
+      "school": "Evocation",
+      "access": "ANY",
+      "source": {
+        "book": "PHB-2014",
+        "page": 227
+      },
+      "status": "source-reviewed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Control Flames",
+      "level": 0,
+      "school": "Transmutation",
+      "access": "Cantrip",
+      "source": {
+        "book": "XGtE",
+        "page": 152
+      },
+      "status": "source-reviewed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Control Water",
+      "level": 4,
+      "school": "Transmutation",
+      "access": "ANY",
+      "source": {
+        "book": "PHB-2014",
+        "page": 227
+      },
+      "status": "source-reviewed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Counterspell",
+      "level": 3,
+      "school": "Abjuration",
+      "access": "ANY",
+      "source": {
+        "book": "PHB-2014",
+        "page": 228
+      },
+      "status": "source-reviewed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Create Bonfire",
+      "level": 0,
+      "school": "Conjuration",
+      "access": "Cantrip",
+      "source": {
+        "book": "XGtE",
+        "page": 152
+      },
+      "status": "source-reviewed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Crown of Madness",
+      "level": 2,
+      "school": "Enchantment",
+      "access": "E/I",
+      "source": {
+        "book": "PHB-2014",
+        "page": 229
+      },
+      "status": "source-reviewed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Dancing Lights",
+      "level": 0,
+      "school": "Evocation",
+      "access": "Cantrip",
+      "source": {
+        "book": "PHB-2014",
+        "page": 230
+      },
+      "status": "source-reviewed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Darkness",
+      "level": 2,
+      "school": "Evocation",
+      "access": "ANY",
+      "source": {
+        "book": "PHB-2014",
+        "page": 230
+      },
+      "status": "source-reviewed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Darkvision",
+      "level": 2,
+      "school": "Transmutation",
+      "access": "ANY",
+      "source": {
+        "book": "PHB-2014",
+        "page": 230
+      },
+      "status": "source-reviewed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Detect Magic",
+      "level": 1,
+      "school": "Divination",
+      "access": "ANY",
+      "source": {
+        "book": "PHB-2014",
+        "page": 231
+      },
+      "status": "source-reviewed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Detect Thoughts",
+      "level": 2,
+      "school": "Divination",
+      "access": "ANY",
+      "source": {
+        "book": "PHB-2014",
+        "page": 231
+      },
+      "status": "source-reviewed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Dimension Door",
+      "level": 4,
+      "school": "Conjuration",
+      "access": "ANY",
+      "source": {
+        "book": "PHB-2014",
+        "page": 233
+      },
+      "status": "source-reviewed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Disguise Self",
+      "level": 1,
+      "school": "Illusion",
+      "access": "E/I",
+      "source": {
+        "book": "PHB-2014",
+        "page": 233
+      },
+      "status": "source-reviewed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Dispel Magic",
+      "level": 3,
+      "school": "Abjuration",
+      "access": "ANY",
+      "source": {
+        "book": "PHB-2014",
+        "page": 234
+      },
+      "status": "source-reviewed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Divination",
+      "level": 4,
+      "school": "Divination",
+      "access": "ANY",
+      "source": {
+        "book": "PHB-2014",
+        "page": 234
+      },
+      "status": "source-reviewed",
+      "category": "optional-spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Dragon's Breath",
+      "level": 2,
+      "school": "Transmutation",
+      "access": "ANY",
+      "source": {
+        "book": "XGtE",
+        "page": 154
+      },
+      "status": "source-reviewed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Dust Devil",
+      "level": 2,
+      "school": "Conjuration",
+      "access": "ANY",
+      "source": {
+        "book": "XGtE",
+        "page": 154
+      },
+      "status": "source-reviewed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Earth Tremor",
+      "level": 1,
+      "school": "Evocation",
+      "access": "ANY",
+      "source": {
+        "book": "XGtE",
+        "page": 155
+      },
+      "status": "source-reviewed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Earthbind",
+      "level": 2,
+      "school": "Transmutation",
+      "access": "ANY",
+      "source": {
+        "book": "XGtE",
+        "page": 154
+      },
+      "status": "source-reviewed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Elemental Bane",
+      "level": 4,
+      "school": "Transmutation",
+      "access": "ANY",
+      "source": {
+        "book": "XGtE",
+        "page": 155
+      },
+      "status": "source-reviewed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Enemies Abound",
+      "level": 3,
+      "school": "Enchantment",
+      "access": "E/I",
+      "source": {
+        "book": "XGtE",
+        "page": 155
+      },
+      "status": "source-reviewed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Enhance Ability",
+      "level": 2,
+      "school": "Transmutation",
+      "access": "ANY",
+      "source": {
+        "book": "PHB-2014",
+        "page": 237
+      },
+      "status": "source-reviewed",
+      "category": "optional-spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Enlarge/Reduce",
+      "level": 2,
+      "school": "Transmutation",
+      "access": "ANY",
+      "source": {
+        "book": "PHB-2014",
+        "page": 237
+      },
+      "status": "source-reviewed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Erupting Earth",
+      "level": 3,
+      "school": "Transmutation",
+      "access": "ANY",
+      "source": {
+        "book": "XGtE",
+        "page": 155
+      },
+      "status": "source-reviewed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Black Tentacles",
+      "level": 4,
+      "school": "Conjuration",
+      "access": "ANY",
+      "source": {
+        "book": "PHB-2014",
+        "page": 238
+      },
+      "status": "source-reviewed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Expeditious Retreat",
+      "level": 1,
+      "school": "Transmutation",
+      "access": "ANY",
+      "source": {
+        "book": "PHB-2014",
+        "page": 238
+      },
+      "status": "source-reviewed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Fabricate",
+      "level": 4,
+      "school": "Transmutation",
+      "access": "ANY",
+      "source": {
+        "book": "PHB-2014",
+        "page": 239
+      },
+      "status": "source-reviewed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "False Life",
+      "level": 1,
+      "school": "Necromancy",
+      "access": "ANY",
+      "source": {
+        "book": "PHB-2014",
+        "page": 239
+      },
+      "status": "source-reviewed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Fear",
+      "level": 3,
+      "school": "Illusion",
+      "access": "E/I",
+      "source": {
+        "book": "PHB-2014",
+        "page": 239
+      },
+      "status": "source-reviewed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Feather Fall",
+      "level": 1,
+      "school": "Transmutation",
+      "access": "ANY",
+      "source": {
+        "book": "PHB-2014",
+        "page": 239
+      },
+      "status": "source-reviewed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Feign Death",
+      "level": 3,
+      "school": "Necromancy",
+      "access": "ANY",
+      "source": {
+        "book": "PHB-2014",
+        "page": 240
+      },
+      "status": "source-reviewed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Find Familiar",
+      "level": 1,
+      "school": "Conjuration",
+      "access": "ANY",
+      "source": {
+        "book": "PHB-2014",
+        "page": 240
+      },
+      "status": "source-reviewed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Fire Bolt",
+      "level": 0,
+      "school": "Evocation",
+      "access": "Cantrip",
+      "source": {
+        "book": "PHB-2014",
+        "page": 242
+      },
+      "status": "source-reviewed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Fire Shield",
+      "level": 4,
+      "school": "Evocation",
+      "access": "ANY",
+      "source": {
+        "book": "PHB-2014",
+        "page": 242
+      },
+      "status": "source-reviewed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Fireball",
+      "level": 3,
+      "school": "Evocation",
+      "access": "ANY",
+      "source": {
+        "book": "PHB-2014",
+        "page": 241
+      },
+      "status": "source-reviewed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Flame Arrows",
+      "level": 3,
+      "school": "Transmutation",
+      "access": "ANY",
+      "source": {
+        "book": "XGtE",
+        "page": 156
+      },
+      "status": "source-reviewed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Flaming Sphere",
+      "level": 2,
+      "school": "Conjuration",
+      "access": "ANY",
+      "source": {
+        "book": "PHB-2014",
+        "page": 242
+      },
+      "status": "source-reviewed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Fly",
+      "level": 3,
+      "school": "Transmutation",
+      "access": "ANY",
+      "source": {
+        "book": "PHB-2014",
+        "page": 243
+      },
+      "status": "source-reviewed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Fog Cloud",
+      "level": 1,
+      "school": "Conjuration",
+      "access": "ANY",
+      "source": {
+        "book": "PHB-2014",
+        "page": 243
+      },
+      "status": "source-reviewed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Friends",
+      "level": 0,
+      "school": "Enchantment",
+      "access": "Cantrip",
+      "source": {
+        "book": "PHB-2014",
+        "page": 244
+      },
+      "status": "source-reviewed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Frostbite",
+      "level": 0,
+      "school": "Evocation",
+      "access": "Cantrip",
+      "source": {
+        "book": "XGtE",
+        "page": 156
+      },
+      "status": "source-reviewed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Gaseous Form",
+      "level": 3,
+      "school": "Transmutation",
+      "access": "ANY",
+      "source": {
+        "book": "PHB-2014",
+        "page": 244
+      },
+      "status": "source-reviewed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Gentle Repose",
+      "level": 2,
+      "school": "Necromancy",
+      "access": "ANY",
+      "source": {
+        "book": "PHB-2014",
+        "page": 245
+      },
+      "status": "source-reviewed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Glyph of Warding",
+      "level": 3,
+      "school": "Abjuration",
+      "access": "ANY",
+      "source": {
+        "book": "PHB-2014",
+        "page": 245
+      },
+      "status": "source-reviewed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Grease",
+      "level": 1,
+      "school": "Conjuration",
+      "access": "ANY",
+      "source": {
+        "book": "PHB-2014",
+        "page": 246
+      },
+      "status": "source-reviewed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Greater Invisibility",
+      "level": 4,
+      "school": "Illusion",
+      "access": "E/I",
+      "source": {
+        "book": "PHB-2014",
+        "page": 246
+      },
+      "status": "source-reviewed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Green-Flame Blade",
+      "level": 0,
+      "school": "Evocation",
+      "access": "Cantrip",
+      "source": {
+        "book": "TCoE",
+        "page": 107
+      },
+      "status": "source-reviewed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Gust",
+      "level": 0,
+      "school": "Transmutation",
+      "access": "Cantrip",
+      "source": {
+        "book": "XGtE",
+        "page": 157
+      },
+      "status": "source-reviewed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Gust of Wind",
+      "level": 2,
+      "school": "Evocation",
+      "access": "ANY",
+      "source": {
+        "book": "PHB-2014",
+        "page": 248
+      },
+      "status": "source-reviewed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Hallucinatory Terrain",
+      "level": 4,
+      "school": "Illusion",
+      "access": "E/I",
+      "source": {
+        "book": "PHB-2014",
+        "page": 249
+      },
+      "status": "source-reviewed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Haste",
+      "level": 3,
+      "school": "Transmutation",
+      "access": "ANY",
+      "source": {
+        "book": "PHB-2014",
+        "page": 250
+      },
+      "status": "source-reviewed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Hold Person",
+      "level": 2,
+      "school": "Enchantment",
+      "access": "E/I",
+      "source": {
+        "book": "PHB-2014",
+        "page": 251
+      },
+      "status": "source-reviewed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Hypnotic Pattern",
+      "level": 3,
+      "school": "Illusion",
+      "access": "E/I",
+      "source": {
+        "book": "PHB-2014",
+        "page": 252
+      },
+      "status": "source-reviewed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Ice Knife",
+      "level": 1,
+      "school": "Conjuration",
+      "access": "ANY",
+      "source": {
+        "book": "XGtE",
+        "page": 157
+      },
+      "status": "source-reviewed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Ice Storm",
+      "level": 4,
+      "school": "Evocation",
+      "access": "ANY",
+      "source": {
+        "book": "PHB-2014",
+        "page": 252
+      },
+      "status": "source-reviewed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Identify",
+      "level": 1,
+      "school": "Divination",
+      "access": "ANY",
+      "source": {
+        "book": "PHB-2014",
+        "page": 252
+      },
+      "status": "source-reviewed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Illusory Script",
+      "level": 1,
+      "school": "Illusion",
+      "access": "E/I",
+      "source": {
+        "book": "PHB-2014",
+        "page": 252
+      },
+      "status": "source-reviewed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Infestation",
+      "level": 0,
+      "school": "Conjuration",
+      "access": "Cantrip",
+      "source": {
+        "book": "XGtE",
+        "page": 158
+      },
+      "status": "source-reviewed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Intellect Fortress",
+      "level": 3,
+      "school": "Abjuration",
+      "access": "ANY",
+      "source": {
+        "book": "TCoE",
+        "page": 107
+      },
+      "status": "source-reviewed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Invisibility",
+      "level": 2,
+      "school": "Illusion",
+      "access": "E/I",
+      "source": {
+        "book": "PHB-2014",
+        "page": 254
+      },
+      "status": "source-reviewed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Jump",
+      "level": 1,
+      "school": "Transmutation",
+      "access": "ANY",
+      "source": {
+        "book": "PHB-2014",
+        "page": 254
+      },
+      "status": "source-reviewed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Knock",
+      "level": 2,
+      "school": "Transmutation",
+      "access": "ANY",
+      "source": {
+        "book": "PHB-2014",
+        "page": 254
+      },
+      "status": "source-reviewed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Secret Chest",
+      "level": 4,
+      "school": "Conjuration",
+      "access": "ANY",
+      "source": {
+        "book": "PHB-2014",
+        "page": 254
+      },
+      "status": "source-reviewed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Tiny Hut",
+      "level": 3,
+      "school": "Evocation",
+      "access": "ANY",
+      "source": {
+        "book": "PHB-2014",
+        "page": 255
+      },
+      "status": "source-reviewed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Levitate",
+      "level": 2,
+      "school": "Transmutation",
+      "access": "ANY",
+      "source": {
+        "book": "PHB-2014",
+        "page": 255
+      },
+      "status": "source-reviewed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Life Transference",
+      "level": 3,
+      "school": "Necromancy",
+      "access": "ANY",
+      "source": {
+        "book": "XGtE",
+        "page": 160
+      },
+      "status": "source-reviewed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Light",
+      "level": 0,
+      "school": "Evocation",
+      "access": "Cantrip",
+      "source": {
+        "book": "PHB-2014",
+        "page": 255
+      },
+      "status": "source-reviewed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Lightning Bolt",
+      "level": 3,
+      "school": "Evocation",
+      "access": "ANY",
+      "source": {
+        "book": "PHB-2014",
+        "page": 255
+      },
+      "status": "source-reviewed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Lightning Lure",
+      "level": 0,
+      "school": "Evocation",
+      "access": "Cantrip",
+      "source": {
+        "book": "TCoE",
+        "page": 107
+      },
+      "status": "source-reviewed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Locate Creature",
+      "level": 4,
+      "school": "Divination",
+      "access": "ANY",
+      "source": {
+        "book": "PHB-2014",
+        "page": 256
+      },
+      "status": "source-reviewed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Locate Object",
+      "level": 2,
+      "school": "Divination",
+      "access": "ANY",
+      "source": {
+        "book": "PHB-2014",
+        "page": 256
+      },
+      "status": "source-reviewed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Longstrider",
+      "level": 1,
+      "school": "Transmutation",
+      "access": "ANY",
+      "source": {
+        "book": "PHB-2014",
+        "page": 256
+      },
+      "status": "source-reviewed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Mage Armor",
+      "level": 1,
+      "school": "Abjuration",
+      "access": "ANY",
+      "source": {
+        "book": "PHB-2014",
+        "page": 256
+      },
+      "status": "source-reviewed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Mage Hand",
+      "level": 0,
+      "school": "Conjuration",
+      "access": "Cantrip",
+      "source": {
+        "book": "PHB-2014",
+        "page": 256
+      },
+      "status": "source-reviewed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Magic Circle",
+      "level": 3,
+      "school": "Abjuration",
+      "access": "ANY",
+      "source": {
+        "book": "PHB-2014",
+        "page": 256
+      },
+      "status": "source-reviewed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Magic Missile",
+      "level": 1,
+      "school": "Evocation",
+      "access": "ANY",
+      "source": {
+        "book": "PHB-2014",
+        "page": 257
+      },
+      "status": "source-reviewed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Magic Mouth",
+      "level": 2,
+      "school": "Illusion",
+      "access": "E/I",
+      "source": {
+        "book": "PHB-2014",
+        "page": 257
+      },
+      "status": "source-reviewed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Magic Weapon",
+      "level": 2,
+      "school": "Transmutation",
+      "access": "ANY",
+      "source": {
+        "book": "PHB-2014",
+        "page": 257
+      },
+      "status": "source-reviewed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Major Image",
+      "level": 3,
+      "school": "Illusion",
+      "access": "E/I",
+      "source": {
+        "book": "PHB-2014",
+        "page": 258
+      },
+      "status": "source-reviewed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Maximilian's Earthen Grasp",
+      "level": 2,
+      "school": "Transmutation",
+      "access": "ANY",
+      "source": {
+        "book": "XGtE",
+        "page": 161
+      },
+      "status": "source-reviewed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Acid Arrow",
+      "level": 2,
+      "school": "Evocation",
+      "access": "ANY",
+      "source": {
+        "book": "PHB-2014",
+        "page": 259
+      },
+      "status": "source-reviewed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Melf's Minute Meteors",
+      "level": 3,
+      "school": "Evocation",
+      "access": "ANY",
+      "source": {
+        "book": "XGtE",
+        "page": 161
+      },
+      "status": "source-reviewed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Mending",
+      "level": 0,
+      "school": "Transmutation",
+      "access": "Cantrip",
+      "source": {
+        "book": "PHB-2014",
+        "page": 259
+      },
+      "status": "source-reviewed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Message",
+      "level": 0,
+      "school": "Transmutation",
+      "access": "Cantrip",
+      "source": {
+        "book": "PHB-2014",
+        "page": 259
+      },
+      "status": "source-reviewed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Mind Sliver",
+      "level": 0,
+      "school": "Enchantment",
+      "access": "Cantrip",
+      "source": {
+        "book": "TCoE",
+        "page": 108
+      },
+      "status": "source-reviewed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Mind Spike",
+      "level": 2,
+      "school": "Divination",
+      "access": "ANY",
+      "source": {
+        "book": "XGtE",
+        "page": 162
+      },
+      "status": "source-reviewed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Minor Illusion",
+      "level": 0,
+      "school": "Illusion",
+      "access": "Cantrip",
+      "source": {
+        "book": "PHB-2014",
+        "page": 260
+      },
+      "status": "source-reviewed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Mirror Image",
+      "level": 2,
+      "school": "Illusion",
+      "access": "E/I",
+      "source": {
+        "book": "PHB-2014",
+        "page": 260
+      },
+      "status": "source-reviewed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Misty Step",
+      "level": 2,
+      "school": "Conjuration",
+      "access": "ANY",
+      "source": {
+        "book": "PHB-2014",
+        "page": 260
+      },
+      "status": "source-reviewed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Mold Earth",
+      "level": 0,
+      "school": "Transmutation",
+      "access": "Cantrip",
+      "source": {
+        "book": "XGtE",
+        "page": 162
+      },
+      "status": "source-reviewed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Faithful Hound",
+      "level": 4,
+      "school": "Conjuration",
+      "access": "ANY",
+      "source": {
+        "book": "PHB-2014",
+        "page": 261
+      },
+      "status": "source-reviewed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Private Sanctum",
+      "level": 4,
+      "school": "Abjuration",
+      "access": "ANY",
+      "source": {
+        "book": "PHB-2014",
+        "page": 262
+      },
+      "status": "source-reviewed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Nondetection",
+      "level": 3,
+      "school": "Abjuration",
+      "access": "ANY",
+      "source": {
+        "book": "PHB-2014",
+        "page": 263
+      },
+      "status": "source-reviewed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Arcanist's Magic Aura",
+      "level": 2,
+      "school": "Illusion",
+      "access": "E/I",
+      "source": {
+        "book": "PHB-2014",
+        "page": 263
+      },
+      "status": "source-reviewed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Resilient Sphere",
+      "level": 4,
+      "school": "Evocation",
+      "access": "ANY",
+      "source": {
+        "book": "PHB-2014",
+        "page": 264
+      },
+      "status": "source-reviewed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Phantasmal Force",
+      "level": 2,
+      "school": "Illusion",
+      "access": "E/I",
+      "source": {
+        "book": "PHB-2014",
+        "page": 264
+      },
+      "status": "source-reviewed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Phantasmal Killer",
+      "level": 4,
+      "school": "Illusion",
+      "access": "E/I",
+      "source": {
+        "book": "PHB-2014",
+        "page": 265
+      },
+      "status": "source-reviewed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Phantom Steed",
+      "level": 3,
+      "school": "Illusion",
+      "access": "E/I",
+      "source": {
+        "book": "PHB-2014",
+        "page": 265
+      },
+      "status": "source-reviewed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Poison Spray",
+      "level": 0,
+      "school": "Conjuration",
+      "access": "Cantrip",
+      "source": {
+        "book": "PHB-2014",
+        "page": 266
+      },
+      "status": "source-reviewed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Polymorph",
+      "level": 4,
+      "school": "Transmutation",
+      "access": "ANY",
+      "source": {
+        "book": "PHB-2014",
+        "page": 266
+      },
+      "status": "source-reviewed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Prestidigitation",
+      "level": 0,
+      "school": "Transmutation",
+      "access": "Cantrip",
+      "source": {
+        "book": "PHB-2014",
+        "page": 267
+      },
+      "status": "source-reviewed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Protection from Energy",
+      "level": 3,
+      "school": "Abjuration",
+      "access": "ANY",
+      "source": {
+        "book": "PHB-2014",
+        "page": 270
+      },
+      "status": "source-reviewed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Protection from Evil and Good",
+      "level": 1,
+      "school": "Abjuration",
+      "access": "ANY",
+      "source": {
+        "book": "PHB-2014",
+        "page": 270
+      },
+      "status": "source-reviewed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Pyrotechnics",
+      "level": 2,
+      "school": "Transmutation",
+      "access": "ANY",
+      "source": {
+        "book": "XGtE",
+        "page": 163
+      },
+      "status": "source-reviewed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Ray of Enfeeblement",
+      "level": 2,
+      "school": "Necromancy",
+      "access": "ANY",
+      "source": {
+        "book": "PHB-2014",
+        "page": 271
+      },
+      "status": "source-reviewed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Ray of Frost",
+      "level": 0,
+      "school": "Evocation",
+      "access": "Cantrip",
+      "source": {
+        "book": "PHB-2014",
+        "page": 271
+      },
+      "status": "source-reviewed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Ray of Sickness",
+      "level": 1,
+      "school": "Necromancy",
+      "access": "ANY",
+      "source": {
+        "book": "PHB-2014",
+        "page": 271
+      },
+      "status": "source-reviewed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Remove Curse",
+      "level": 3,
+      "school": "Abjuration",
+      "access": "ANY",
+      "source": {
+        "book": "PHB-2014",
+        "page": 271
+      },
+      "status": "source-reviewed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Rope Trick",
+      "level": 2,
+      "school": "Transmutation",
+      "access": "ANY",
+      "source": {
+        "book": "PHB-2014",
+        "page": 272
+      },
+      "status": "source-reviewed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Scorching Ray",
+      "level": 2,
+      "school": "Evocation",
+      "access": "ANY",
+      "source": {
+        "book": "PHB-2014",
+        "page": 273
+      },
+      "status": "source-reviewed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "See Invisibility",
+      "level": 2,
+      "school": "Divination",
+      "access": "ANY",
+      "source": {
+        "book": "PHB-2014",
+        "page": 274
+      },
+      "status": "source-reviewed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Sending",
+      "level": 3,
+      "school": "Evocation",
+      "access": "ANY",
+      "source": {
+        "book": "PHB-2014",
+        "page": 274
+      },
+      "status": "source-reviewed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Shadow Blade",
+      "level": 2,
+      "school": "Illusion",
+      "access": "E/I",
+      "source": {
+        "book": "XGtE",
+        "page": 164
+      },
+      "status": "source-reviewed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Shape Water",
+      "level": 0,
+      "school": "Transmutation",
+      "access": "Cantrip",
+      "source": {
+        "book": "XGtE",
+        "page": 164
+      },
+      "status": "source-reviewed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Shatter",
+      "level": 2,
+      "school": "Evocation",
+      "access": "ANY",
+      "source": {
+        "book": "PHB-2014",
+        "page": 275
+      },
+      "status": "source-reviewed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Shield",
+      "level": 1,
+      "school": "Abjuration",
+      "access": "ANY",
+      "source": {
+        "book": "PHB-2014",
+        "page": 275
+      },
+      "status": "source-reviewed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Shocking Grasp",
+      "level": 0,
+      "school": "Evocation",
+      "access": "Cantrip",
+      "source": {
+        "book": "PHB-2014",
+        "page": 275
+      },
+      "status": "source-reviewed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Sickening Radiance",
+      "level": 4,
+      "school": "Evocation",
+      "access": "ANY",
+      "source": {
+        "book": "XGtE",
+        "page": 164
+      },
+      "status": "source-reviewed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Silent Image",
+      "level": 1,
+      "school": "Illusion",
+      "access": "E/I",
+      "source": {
+        "book": "PHB-2014",
+        "page": 276
+      },
+      "status": "source-reviewed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Skywrite",
+      "level": 2,
+      "school": "Transmutation",
+      "access": "ANY",
+      "source": {
+        "book": "XGtE",
+        "page": 165
+      },
+      "status": "source-reviewed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Sleep",
+      "level": 1,
+      "school": "Enchantment",
+      "access": "E/I",
+      "source": {
+        "book": "PHB-2014",
+        "page": 276
+      },
+      "status": "source-reviewed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Sleet Storm",
+      "level": 3,
+      "school": "Conjuration",
+      "access": "ANY",
+      "source": {
+        "book": "PHB-2014",
+        "page": 276
+      },
+      "status": "source-reviewed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Slow",
+      "level": 3,
+      "school": "Transmutation",
+      "access": "ANY",
+      "source": {
+        "book": "PHB-2014",
+        "page": 277
+      },
+      "status": "source-reviewed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Snare",
+      "level": 1,
+      "school": "Abjuration",
+      "access": "ANY",
+      "source": {
+        "book": "XGtE",
+        "page": 165
+      },
+      "status": "source-reviewed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Snilloc's Snowball Swarm",
+      "level": 2,
+      "school": "Evocation",
+      "access": "ANY",
+      "source": {
+        "book": "XGtE",
+        "page": 165
+      },
+      "status": "source-reviewed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Speak with Dead",
+      "level": 3,
+      "school": "Necromancy",
+      "access": "ANY",
+      "source": {
+        "book": "PHB-2014",
+        "page": 277
+      },
+      "status": "source-reviewed",
+      "category": "optional-spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Spider Climb",
+      "level": 2,
+      "school": "Transmutation",
+      "access": "ANY",
+      "source": {
+        "book": "PHB-2014",
+        "page": 277
+      },
+      "status": "source-reviewed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Spirit Shroud",
+      "level": 3,
+      "school": "Necromancy",
+      "access": "ANY",
+      "source": {
+        "book": "TCoE",
+        "page": 108
+      },
+      "status": "source-reviewed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Stinking Cloud",
+      "level": 3,
+      "school": "Conjuration",
+      "access": "ANY",
+      "source": {
+        "book": "PHB-2014",
+        "page": 278
+      },
+      "status": "source-reviewed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Stone Shape",
+      "level": 4,
+      "school": "Transmutation",
+      "access": "ANY",
+      "source": {
+        "book": "PHB-2014",
+        "page": 278
+      },
+      "status": "source-reviewed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Stoneskin",
+      "level": 4,
+      "school": "Abjuration",
+      "access": "ANY",
+      "source": {
+        "book": "PHB-2014",
+        "page": 278
+      },
+      "status": "source-reviewed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Storm Sphere",
+      "level": 4,
+      "school": "Evocation",
+      "access": "ANY",
+      "source": {
+        "book": "XGtE",
+        "page": 166
+      },
+      "status": "source-reviewed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Suggestion",
+      "level": 2,
+      "school": "Enchantment",
+      "access": "E/I",
+      "source": {
+        "book": "PHB-2014",
+        "page": 279
+      },
+      "status": "source-reviewed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Summon Aberration",
+      "level": 4,
+      "school": "Conjuration",
+      "access": "ANY",
+      "source": {
+        "book": "TCoE",
+        "page": 109
+      },
+      "status": "source-reviewed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Summon Construct",
+      "level": 4,
+      "school": "Conjuration",
+      "access": "ANY",
+      "source": {
+        "book": "TCoE",
+        "page": 111
+      },
+      "status": "source-reviewed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Summon Elemental",
+      "level": 4,
+      "school": "Conjuration",
+      "access": "ANY",
+      "source": {
+        "book": "TCoE",
+        "page": 111
+      },
+      "status": "source-reviewed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Summon Fey",
+      "level": 3,
+      "school": "Conjuration",
+      "access": "ANY",
+      "source": {
+        "book": "TCoE",
+        "page": 112
+      },
+      "status": "source-reviewed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Summon Greater Demon",
+      "level": 4,
+      "school": "Conjuration",
+      "access": "ANY",
+      "source": {
+        "book": "XGtE",
+        "page": 166
+      },
+      "status": "source-reviewed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Summon Lesser Demons",
+      "level": 3,
+      "school": "Conjuration",
+      "access": "ANY",
+      "source": {
+        "book": "XGtE",
+        "page": 167
+      },
+      "status": "source-reviewed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Summon Shadowspawn",
+      "level": 3,
+      "school": "Conjuration",
+      "access": "ANY",
+      "source": {
+        "book": "TCoE",
+        "page": 113
+      },
+      "status": "source-reviewed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Summon Undead",
+      "level": 3,
+      "school": "Necromancy",
+      "access": "ANY",
+      "source": {
+        "book": "TCoE",
+        "page": 114
+      },
+      "status": "source-reviewed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Sword Burst",
+      "level": 0,
+      "school": "Conjuration",
+      "access": "Cantrip",
+      "source": {
+        "book": "TCoE",
+        "page": 115
+      },
+      "status": "source-reviewed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Tasha's Caustic Brew",
+      "level": 1,
+      "school": "Evocation",
+      "access": "ANY",
+      "source": {
+        "book": "TCoE",
+        "page": 115
+      },
+      "status": "source-reviewed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Hideous Laughter",
+      "level": 1,
+      "school": "Enchantment",
+      "access": "E/I",
+      "source": {
+        "book": "PHB-2014",
+        "page": 280
+      },
+      "status": "source-reviewed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Tasha's Mind Whip",
+      "level": 2,
+      "school": "Enchantment",
+      "access": "E/I",
+      "source": {
+        "book": "TCoE",
+        "page": 115
+      },
+      "status": "source-reviewed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Floating Disk",
+      "level": 1,
+      "school": "Conjuration",
+      "access": "ANY",
+      "source": {
+        "book": "PHB-2014",
+        "page": 282
+      },
+      "status": "source-reviewed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Thunder Step",
+      "level": 3,
+      "school": "Conjuration",
+      "access": "ANY",
+      "source": {
+        "book": "XGtE",
+        "page": 168
+      },
+      "status": "source-reviewed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Thunderclap",
+      "level": 0,
+      "school": "Evocation",
+      "access": "Cantrip",
+      "source": {
+        "book": "XGtE",
+        "page": 168
+      },
+      "status": "source-reviewed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Thunderwave",
+      "level": 1,
+      "school": "Evocation",
+      "access": "ANY",
+      "source": {
+        "book": "PHB-2014",
+        "page": 282
+      },
+      "status": "source-reviewed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Tidal Wave",
+      "level": 3,
+      "school": "Conjuration",
+      "access": "ANY",
+      "source": {
+        "book": "XGtE",
+        "page": 168
+      },
+      "status": "source-reviewed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Tiny Servant",
+      "level": 3,
+      "school": "Transmutation",
+      "access": "ANY",
+      "source": {
+        "book": "XGtE",
+        "page": 168
+      },
+      "status": "source-reviewed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Toll the Dead",
+      "level": 0,
+      "school": "Necromancy",
+      "access": "Cantrip",
+      "source": {
+        "book": "XGtE",
+        "page": 169
+      },
+      "status": "source-reviewed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Tongues",
+      "level": 3,
+      "school": "Divination",
+      "access": "ANY",
+      "source": {
+        "book": "PHB-2014",
+        "page": 283
+      },
+      "status": "source-reviewed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "True Strike",
+      "level": 0,
+      "school": "Divination",
+      "access": "Cantrip",
+      "source": {
+        "book": "PHB-2014",
+        "page": 284
+      },
+      "status": "source-reviewed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Unseen Servant",
+      "level": 1,
+      "school": "Conjuration",
+      "access": "ANY",
+      "source": {
+        "book": "PHB-2014",
+        "page": 284
+      },
+      "status": "source-reviewed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Vampiric Touch",
+      "level": 3,
+      "school": "Necromancy",
+      "access": "ANY",
+      "source": {
+        "book": "PHB-2014",
+        "page": 285
+      },
+      "status": "source-reviewed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Vitriolic Sphere",
+      "level": 4,
+      "school": "Evocation",
+      "access": "ANY",
+      "source": {
+        "book": "XGtE",
+        "page": 170
+      },
+      "status": "source-reviewed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Wall of Fire",
+      "level": 4,
+      "school": "Evocation",
+      "access": "ANY",
+      "source": {
+        "book": "PHB-2014",
+        "page": 285
+      },
+      "status": "source-reviewed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Wall of Sand",
+      "level": 3,
+      "school": "Evocation",
+      "access": "ANY",
+      "source": {
+        "book": "XGtE",
+        "page": 170
+      },
+      "status": "source-reviewed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Wall of Water",
+      "level": 3,
+      "school": "Evocation",
+      "access": "ANY",
+      "source": {
+        "book": "XGtE",
+        "page": 170
+      },
+      "status": "source-reviewed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Warding Wind",
+      "level": 2,
+      "school": "Evocation",
+      "access": "ANY",
+      "source": {
+        "book": "XGtE",
+        "page": 170
+      },
+      "status": "source-reviewed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Water Breathing",
+      "level": 3,
+      "school": "Transmutation",
+      "access": "ANY",
+      "source": {
+        "book": "PHB-2014",
+        "page": 287
+      },
+      "status": "source-reviewed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Watery Sphere",
+      "level": 4,
+      "school": "Conjuration",
+      "access": "ANY",
+      "source": {
+        "book": "XGtE",
+        "page": 170
+      },
+      "status": "source-reviewed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Web",
+      "level": 2,
+      "school": "Conjuration",
+      "access": "ANY",
+      "source": {
+        "book": "PHB-2014",
+        "page": 287
+      },
+      "status": "source-reviewed",
+      "category": "spells"
+    },
+    {
+      "kind": "spell",
+      "name": "Witch Bolt",
+      "level": 1,
+      "school": "Evocation",
+      "access": "ANY",
+      "source": {
+        "book": "PHB-2014",
+        "page": 289
+      },
+      "status": "source-reviewed",
+      "category": "spells"
+    },
+    {
+      "kind": "creature",
+      "name": "Bat",
+      "source": {
+        "book": "MM-2014",
+        "page": 318
+      },
+      "status": "guide-listed",
+      "category": "creatures",
+      "acceptedReprints": [
+        {
+          "book": "SRD 5.1",
+          "page": 367,
+          "note": "Reusable SRD creature; SRD locator reviewed locally. MM page is the supplied guide’s print locator, not independently verified against a local MM."
+        }
+      ]
+    },
+    {
+      "kind": "creature",
+      "name": "Cat",
+      "source": {
+        "book": "MM-2014",
+        "page": 320
+      },
+      "status": "guide-listed",
+      "category": "creatures",
+      "acceptedReprints": [
+        {
+          "book": "SRD 5.1",
+          "page": 369,
+          "note": "Reusable SRD creature; SRD locator reviewed locally. MM page is the supplied guide’s print locator, not independently verified against a local MM."
+        }
+      ]
+    },
+    {
+      "kind": "creature",
+      "name": "Crab",
+      "source": {
+        "book": "MM-2014",
+        "page": 320
+      },
+      "status": "guide-listed",
+      "category": "creatures",
+      "acceptedReprints": [
+        {
+          "book": "SRD 5.1",
+          "page": 370,
+          "note": "Reusable SRD creature; SRD locator reviewed locally. MM page is the supplied guide’s print locator, not independently verified against a local MM."
+        }
+      ]
+    },
+    {
+      "kind": "creature",
+      "name": "Frog",
+      "source": {
+        "book": "MM-2014",
+        "page": 322
+      },
+      "status": "guide-listed",
+      "category": "creatures",
+      "acceptedReprints": [
+        {
+          "book": "SRD 5.1",
+          "page": 372,
+          "note": "Reusable SRD creature; SRD locator reviewed locally. MM page is the supplied guide’s print locator, not independently verified against a local MM."
+        }
+      ]
+    },
+    {
+      "kind": "creature",
+      "name": "Hawk",
+      "source": {
+        "book": "MM-2014",
+        "page": 330
+      },
+      "status": "guide-listed",
+      "category": "creatures",
+      "acceptedReprints": [
+        {
+          "book": "SRD 5.1",
+          "page": 382,
+          "note": "Reusable SRD creature; SRD locator reviewed locally. MM page is the supplied guide’s print locator, not independently verified against a local MM."
+        }
+      ]
+    },
+    {
+      "kind": "creature",
+      "name": "Lizard",
+      "source": {
+        "book": "MM-2014",
+        "page": 332
+      },
+      "status": "guide-listed",
+      "category": "creatures",
+      "acceptedReprints": [
+        {
+          "book": "SRD 5.1",
+          "page": 383,
+          "note": "Reusable SRD creature; SRD locator reviewed locally. MM page is the supplied guide’s print locator, not independently verified against a local MM."
+        }
+      ]
+    },
+    {
+      "kind": "creature",
+      "name": "Octopus",
+      "source": {
+        "book": "MM-2014",
+        "page": 333
+      },
+      "status": "guide-listed",
+      "category": "creatures",
+      "acceptedReprints": [
+        {
+          "book": "SRD 5.1",
+          "page": 384,
+          "note": "Reusable SRD creature; SRD locator reviewed locally. MM page is the supplied guide’s print locator, not independently verified against a local MM."
+        }
+      ]
+    },
+    {
+      "kind": "creature",
+      "name": "Owl",
+      "source": {
+        "book": "MM-2014",
+        "page": 333
+      },
+      "status": "guide-listed",
+      "category": "creatures",
+      "acceptedReprints": [
+        {
+          "book": "SRD 5.1",
+          "page": 385,
+          "note": "Reusable SRD creature; SRD locator reviewed locally. MM page is the supplied guide’s print locator, not independently verified against a local MM."
+        }
+      ]
+    },
+    {
+      "kind": "creature",
+      "name": "Poisonous Snake",
+      "source": {
+        "book": "MM-2014",
+        "page": 334
+      },
+      "status": "guide-listed",
+      "category": "creatures",
+      "acceptedReprints": [
+        {
+          "book": "SRD 5.1",
+          "page": 386,
+          "note": "Reusable SRD creature; SRD locator reviewed locally. MM page is the supplied guide’s print locator, not independently verified against a local MM."
+        }
+      ]
+    },
+    {
+      "kind": "creature",
+      "name": "Quipper",
+      "source": {
+        "book": "MM-2014",
+        "page": 335
+      },
+      "status": "guide-listed",
+      "category": "creatures",
+      "acceptedReprints": [
+        {
+          "book": "SRD 5.1",
+          "page": 387,
+          "note": "Reusable SRD creature; SRD locator reviewed locally. MM page is the supplied guide’s print locator, not independently verified against a local MM."
+        }
+      ]
+    },
+    {
+      "kind": "creature",
+      "name": "Rat",
+      "source": {
+        "book": "MM-2014",
+        "page": 335
+      },
+      "status": "guide-listed",
+      "category": "creatures",
+      "acceptedReprints": [
+        {
+          "book": "SRD 5.1",
+          "page": 387,
+          "note": "Reusable SRD creature; SRD locator reviewed locally. MM page is the supplied guide’s print locator, not independently verified against a local MM."
+        }
+      ]
+    },
+    {
+      "kind": "creature",
+      "name": "Raven",
+      "source": {
+        "book": "MM-2014",
+        "page": 335
+      },
+      "status": "guide-listed",
+      "category": "creatures",
+      "acceptedReprints": [
+        {
+          "book": "SRD 5.1",
+          "page": 387,
+          "note": "Reusable SRD creature; SRD locator reviewed locally. MM page is the supplied guide’s print locator, not independently verified against a local MM."
+        }
+      ]
+    },
+    {
+      "kind": "creature",
+      "name": "Sea Horse",
+      "source": {
+        "book": "MM-2014",
+        "page": 337
+      },
+      "status": "guide-listed",
+      "category": "creatures",
+      "acceptedReprints": [
+        {
+          "book": "SRD 5.1",
+          "page": 389,
+          "note": "Reusable SRD creature; SRD locator reviewed locally. MM page is the supplied guide’s print locator, not independently verified against a local MM."
+        }
+      ]
+    },
+    {
+      "kind": "creature",
+      "name": "Spider",
+      "source": {
+        "book": "MM-2014",
+        "page": 337
+      },
+      "status": "guide-listed",
+      "category": "creatures",
+      "acceptedReprints": [
+        {
+          "book": "SRD 5.1",
+          "page": 389,
+          "note": "Reusable SRD creature; SRD locator reviewed locally. MM page is the supplied guide’s print locator, not independently verified against a local MM."
+        }
+      ]
+    },
+    {
+      "kind": "creature",
+      "name": "Weasel",
+      "source": {
+        "book": "MM-2014",
+        "page": 340
+      },
+      "status": "guide-listed",
+      "category": "creatures",
+      "acceptedReprints": [
+        {
+          "book": "SRD 5.1",
+          "page": 392,
+          "note": "Reusable SRD creature; SRD locator reviewed locally. MM page is the supplied guide’s print locator, not independently verified against a local MM."
+        }
+      ]
+    },
+    {
+      "kind": "creature",
+      "name": "Skeleton",
+      "source": {
+        "book": "MM-2014",
+        "page": 272
+      },
+      "status": "guide-listed",
+      "category": "creatures",
+      "acceptedReprints": [
+        {
+          "book": "SRD 5.1",
+          "page": 346,
+          "note": "Reusable SRD creature; SRD locator reviewed locally. MM page is the supplied guide’s print locator, not independently verified against a local MM."
+        }
+      ]
+    },
+    {
+      "kind": "creature",
+      "name": "Zombie",
+      "source": {
+        "book": "MM-2014",
+        "page": 316
+      },
+      "status": "guide-listed",
+      "category": "creatures",
+      "acceptedReprints": [
+        {
+          "book": "SRD 5.1",
+          "page": 356,
+          "note": "Reusable SRD creature; SRD locator reviewed locally. MM page is the supplied guide’s print locator, not independently verified against a local MM."
+        }
+      ]
+    },
+    {
+      "kind": "creature",
+      "name": "Ankylosaurus",
+      "source": {
+        "book": "MM-2014",
+        "page": 79
+      },
+      "status": "guide-listed",
+      "category": "creatures"
+    },
+    {
+      "kind": "creature",
+      "name": "Killer Whale",
+      "source": {
+        "book": "MM-2014",
+        "page": 331
+      },
+      "status": "guide-listed",
+      "category": "creatures",
+      "acceptedReprints": [
+        {
+          "book": "SRD 5.1",
+          "page": 383,
+          "note": "Reusable SRD creature; SRD locator reviewed locally. MM page is the supplied guide’s print locator, not independently verified against a local MM."
+        }
+      ]
+    },
+    {
+      "kind": "creature",
+      "name": "Giant Scorpion",
+      "source": {
+        "book": "MM-2014",
+        "page": 327
+      },
+      "status": "guide-listed",
+      "category": "creatures",
+      "acceptedReprints": [
+        {
+          "book": "SRD 5.1",
+          "page": 378,
+          "note": "Reusable SRD creature; SRD locator reviewed locally. MM page is the supplied guide’s print locator, not independently verified against a local MM."
+        }
+      ]
+    },
+    {
+      "kind": "creature",
+      "name": "Elephant",
+      "source": {
+        "book": "MM-2014",
+        "page": 322
+      },
+      "status": "guide-listed",
+      "category": "creatures",
+      "acceptedReprints": [
+        {
+          "book": "SRD 5.1",
+          "page": 371,
+          "note": "Reusable SRD creature; SRD locator reviewed locally. MM page is the supplied guide’s print locator, not independently verified against a local MM."
+        }
+      ]
+    },
+    {
+      "kind": "creature",
+      "name": "Stegosaurus",
+      "source": {
+        "book": "VGM",
+        "page": 140
+      },
+      "status": "guide-listed",
+      "category": "creatures",
+      "acceptedReprints": [
+        {
+          "book": "MotM",
+          "page": 96,
+          "note": "Reviewed 2022 reprint, 2014 engine; not a verbatim Volo transcription."
+        }
+      ]
+    },
+    {
+      "kind": "creature",
+      "name": "Giant Crocodile",
+      "source": {
+        "book": "MM-2014",
+        "page": 324
+      },
+      "status": "guide-listed",
+      "category": "creatures",
+      "acceptedReprints": [
+        {
+          "book": "SRD 5.1",
+          "page": 374,
+          "note": "Reusable SRD creature; SRD locator reviewed locally. MM page is the supplied guide’s print locator, not independently verified against a local MM."
+        }
+      ]
+    },
+    {
+      "kind": "creature",
+      "name": "Brontosaurus",
+      "source": {
+        "book": "VGM",
+        "page": 139
+      },
+      "status": "guide-listed",
+      "category": "creatures",
+      "acceptedReprints": [
+        {
+          "book": "MotM",
+          "page": 95,
+          "note": "Reviewed 2022 reprint, 2014 engine; not a verbatim Volo transcription."
+        }
+      ]
+    },
+    {
+      "kind": "creature",
+      "name": "Triceratops",
+      "source": {
+        "book": "MM-2014",
+        "page": 80
+      },
+      "status": "guide-listed",
+      "category": "creatures",
+      "acceptedReprints": [
+        {
+          "book": "SRD 5.1",
+          "page": 279,
+          "note": "Reusable SRD creature; SRD locator reviewed locally. MM page is the supplied guide’s print locator, not independently verified against a local MM."
+        }
+      ]
+    },
+    {
+      "kind": "creature",
+      "name": "Giant Shark",
+      "source": {
+        "book": "MM-2014",
+        "page": 328
+      },
+      "status": "guide-listed",
+      "category": "creatures",
+      "acceptedReprints": [
+        {
+          "book": "SRD 5.1",
+          "page": 379,
+          "note": "Reusable SRD creature; SRD locator reviewed locally. MM page is the supplied guide’s print locator, not independently verified against a local MM."
+        }
+      ]
+    },
+    {
+      "kind": "creature",
+      "name": "Mammoth",
+      "source": {
+        "book": "MM-2014",
+        "page": 332
+      },
+      "status": "guide-listed",
+      "category": "creatures",
+      "acceptedReprints": [
+        {
+          "book": "SRD 5.1",
+          "page": 384,
+          "note": "Reusable SRD creature; SRD locator reviewed locally. MM page is the supplied guide’s print locator, not independently verified against a local MM."
+        }
+      ]
+    },
+    {
+      "kind": "creature",
+      "name": "Giant Ape",
+      "source": {
+        "book": "MM-2014",
+        "page": 323
+      },
+      "status": "guide-listed",
+      "category": "creatures",
+      "acceptedReprints": [
+        {
+          "book": "SRD 5.1",
+          "page": 373,
+          "note": "Reusable SRD creature; SRD locator reviewed locally. MM page is the supplied guide’s print locator, not independently verified against a local MM."
+        }
+      ]
+    },
+    {
+      "kind": "creature",
+      "name": "Tyrannosaurus Rex",
+      "source": {
+        "book": "MM-2014",
+        "page": 80
+      },
+      "status": "guide-listed",
+      "category": "creatures",
+      "acceptedReprints": [
+        {
+          "book": "SRD 5.1",
+          "page": 279,
+          "note": "Reusable SRD creature; SRD locator reviewed locally. MM page is the supplied guide’s print locator, not independently verified against a local MM."
+        }
+      ]
+    },
+    {
+      "kind": "rules",
+      "name": "Setting spells",
+      "source": {
+        "book": "SCC",
+        "pages": "37-38"
+      },
+      "status": "guide-listed",
+      "category": "optional-missing"
+    },
+    {
+      "kind": "rules",
+      "name": "Acquisitions Incorporated spells",
+      "source": {
+        "book": "AI",
+        "pages": "75-77"
+      },
+      "status": "guide-listed",
+      "category": "optional-missing"
+    },
+    {
+      "kind": "rules",
+      "name": "Fizban Wizard spells",
+      "source": {
+        "book": "FToD",
+        "pages": "19-21"
+      },
+      "status": "guide-listed",
+      "category": "optional-missing"
+    },
+    {
+      "kind": "rules",
+      "name": "Air Bubble",
+      "source": {
+        "book": "AAG",
+        "pages": "22"
+      },
+      "status": "guide-listed",
+      "category": "optional-missing"
+    },
+    {
+      "kind": "rules",
+      "name": "Dunamancy spells",
+      "source": {
+        "book": "EGtW"
+      },
+      "status": "unverified",
+      "category": "optional-missing"
+    },
+    {
+      "kind": "rules",
+      "name": "2023 Book of Many Things spells",
+      "source": {
+        "book": "BMT"
+      },
+      "status": "unverified",
+      "category": "optional-missing"
+    },
+    {
+      "kind": "rules",
+      "name": "2023 Planescape spells",
+      "source": {
+        "book": "SatO"
+      },
+      "status": "unverified",
+      "category": "optional-missing"
+    },
+    {
+      "kind": "rules",
+      "name": "Spellcasting rules",
+      "source": {
+        "book": "PHB-2014",
+        "pages": "201-205"
+      },
+      "status": "source-reviewed",
+      "category": "rules"
+    },
+    {
+      "kind": "rules",
+      "name": "Wizard spell list",
+      "source": {
+        "book": "PHB-2014",
+        "pages": "210-211"
+      },
+      "status": "source-reviewed",
+      "category": "rules"
+    },
+    {
+      "kind": "rules",
+      "name": "Optional expanded Wizard choices",
+      "source": {
+        "book": "TCoE",
+        "pages": "75"
+      },
+      "status": "source-reviewed",
+      "category": "rules"
+    }
+  ]
+}

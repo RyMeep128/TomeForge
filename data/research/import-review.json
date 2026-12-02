@@ -1,9 +1,32 @@
 {
   "sourceRevision": "7d21c969d9290259a04ab678addc6c758f4ffa03",
   "excludedCreatureIds": [
-    { "id": "srd_donkey", "reason": "Incomplete alias/variant row: missing hit dice and inherited traits. Use the complete Mule stat block where the rules call for it; do not invent a separate Donkey stat block." },
-    { "id": "srd_elf-drow", "reason": "Incomplete alias row: missing hit dice and placeholder CR 0. The complete Drow record is imported separately." },
-    { "id": "srd_gnome-deep-svirfneblin", "reason": "Incomplete alias row: missing hit dice and placeholder CR 0. The complete Deep Gnome (Svirfneblin) record is imported separately." }
+    {
+      "id": "srd_donkey",
+      "reason": "Incomplete alias/variant row: missing hit dice and inherited traits. Use the complete Mule stat block where the rules call for it; do not invent a separate Donkey stat block."
+    },
+    {
+      "id": "srd_elf-drow",
+      "reason": "Incomplete alias row: missing hit dice and placeholder CR 0. The complete Drow record is imported separately."
+    },
+    {
+      "id": "srd_gnome-deep-svirfneblin",
+      "reason": "Incomplete alias row: missing hit dice and placeholder CR 0. The complete Deep Gnome (Svirfneblin) record is imported separately."
+    }
   ],
-  "note": "All 325 raw rows are preserved. Only the 322 complete records are publishable; excluded rows are visible in audit diagnostics."
+  "note": "All 325 raw rows are preserved. Only the 322 complete records are publishable; excluded rows are visible in audit diagnostics.",
+  "normalizationCorrections": [
+    {
+      "ids": [
+        "srd_camel",
+        "srd_draft-horse",
+        "srd_elephant",
+        "srd_mule",
+        "srd_pony",
+        "srd_riding-horse",
+        "srd_warhorse"
+      ],
+      "note": "Dense upstream all-zero save/skill matrices are placeholders. Independent legacy rows have no saving throw or skill bonuses. Normalization removes the matrices only with that corroboration, retaining legitimate sparse +0 values. Elephant was additionally checked in the official SRD 5.1 p. 371 during Rogue PDF review."
+    }
+  ]
 }

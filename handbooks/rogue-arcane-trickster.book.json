@@ -1,0 +1,9 @@
+{
+  "title": "Rogue: Arcane Trickster",
+  "inventory": "manifests/rogue-arcane-trickster.json",
+  "sourceRegistry": "sourcebooks/registry.local.json",
+  "tocDepth": 1,
+  "privateLibraryRoots": [
+    "private/content"
+  ]
+}

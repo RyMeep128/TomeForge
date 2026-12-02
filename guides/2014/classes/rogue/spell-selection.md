@@ -10,6 +10,8 @@ As an illustrative level-three package, take Mage Hand, Minor Illusion, and Ray 
 
 Disguise Self changes appearance within its limits; it does not supply a perfect physical disguise. Silent Image creates a visual illusion with rules for movement and examination. A familiar scouts under the spell's limits and cannot attack. None promises automatic success on an infiltration.
 
+\column
+
 ## Read the selector
 
 The spell selector lists **Cantrip**, **E/I**, or **ANY**. E/I means an enchantment or illusion option for normal selections. ANY means another Wizard school requiring an unrestricted selection. Every leveled spell still needs an appropriate slot level and an available known-spell selection.
