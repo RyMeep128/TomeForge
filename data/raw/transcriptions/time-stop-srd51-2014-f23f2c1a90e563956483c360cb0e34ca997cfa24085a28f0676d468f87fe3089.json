@@ -1,0 +1,67 @@
+{
+  "id": "time-stop-srd51-2014",
+  "name": "Time Stop",
+  "edition": "2014",
+  "level": 9,
+  "school": "Transmutation",
+  "classes": [
+    "Sorcerer",
+    "Wizard"
+  ],
+  "castingTime": "1 action",
+  "range": "Self",
+  "components": {
+    "verbal": true,
+    "somatic": false,
+    "material": false,
+    "description": ""
+  },
+  "duration": "Instantaneous",
+  "concentration": false,
+  "ritual": false,
+  "description": "You briefly stop the flow of time for everyone but yourself. No time passes for other creatures, while you take 1d4 + 1 turns in a row, during which you can use actions and move as normal. This spell ends if one of the actions you use during this period, or any effects that you create during this period, affects a creature other than you or an object being worn or carried by someone other than you. In addition, the spell ends if you move to a place more than 1,000 feet from the location where you cast it.",
+  "higherLevel": "",
+  "source": {
+    "book": "SRD 5.1",
+    "page": 187
+  },
+  "provenance": {
+    "provider": "Open5e",
+    "upstreamId": "srd_time-stop",
+    "url": "https://github.com/open5e/open5e-api/blob/7d21c969d9290259a04ab678addc6c758f4ffa03/data/v2/wizards-of-the-coast/srd-2014/Spell.json",
+    "revision": "7d21c969d9290259a04ab678addc6c758f4ffa03",
+    "license": "CC-BY-4.0",
+    "corrections": []
+  },
+  "kind": "spell",
+  "availability": [
+    {
+      "class": "Sorcerer",
+      "kind": "base"
+    },
+    {
+      "class": "Wizard",
+      "kind": "base"
+    }
+  ],
+  "sourcePages": [
+    187
+  ],
+  "reviewStatus": "reviewed",
+  "reviewEvidence": {
+    "source": {
+      "book": "SRD 5.1",
+      "sha256": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+      "pages": [
+        187
+      ],
+      "url": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf"
+    },
+    "contentHash": "510784f7e78d2371088619948deaac4a2a364b50e515c80dbd28b270da965de7",
+    "method": "Full official digital-source comparison; source images inspected for discrepancies and tables.",
+    "checks": [
+      "Every casting field compared to the official entry; formatting-only punctuation/case ignored.",
+      "Full description and scaling compared in source order, not a word-presence count."
+    ]
+  }
+}

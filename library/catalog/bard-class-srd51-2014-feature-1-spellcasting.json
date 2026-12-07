@@ -1,0 +1,101 @@
+{
+  "id": "bard-class-srd51-2014-feature-1-spellcasting",
+  "name": "Spellcasting",
+  "type": "feature",
+  "subtype": null,
+  "ruleset": "2014",
+  "schemaVersion": 1,
+  "source": {
+    "book": "SRD 5.1",
+    "bookCode": "SRD51",
+    "pages": [
+      11,
+      12,
+      13
+    ],
+    "publisher": "Wizards of the Coast",
+    "publicationYear": null
+  },
+  "origin": "official",
+  "author": null,
+  "license": {
+    "type": "CC-BY-4.0",
+    "redistributable": true
+  },
+  "tags": null,
+  "aliases": [],
+  "relationships": [
+    {
+      "type": "belongs_to",
+      "targetId": "bard-class-srd51-2014",
+      "conditions": [],
+      "external": false
+    }
+  ],
+  "replaces": null,
+  "replacedBy": null,
+  "status": {
+    "transcribed": true,
+    "reviewed": true,
+    "verified": false
+  },
+  "unknowns": {
+    "content.parentSubclassId": "not_extracted",
+    "content.prerequisites": "not_extracted",
+    "content.grantedSpellIds": "not_extracted",
+    "content.relatedCreatureIds": "not_extracted",
+    "content.resource": "not_extracted",
+    "content.recharge": "not_extracted",
+    "content.activationType": "not_extracted",
+    "source.publicationYear": "not_extracted",
+    "author": "not_extracted",
+    "subtype": "not_extracted",
+    "tags": "not_extracted",
+    "replaces": "not_extracted",
+    "replacedBy": "not_extracted"
+  },
+  "enrichment": {
+    "version": 1,
+    "inputHash": "cfdfe07c8fe7c8a70158dc865e5405c4c05e2c6b00c6ad5bb87d0c89eaa34a31",
+    "verifiedFields": [
+      "content.requiredLevel"
+    ],
+    "evidence": [
+      {
+        "field": "content.requiredLevel",
+        "sourceHash": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+        "pages": [
+          11,
+          12,
+          13
+        ],
+        "method": "Exact class progression row in reviewed transcription"
+      }
+    ]
+  },
+  "provenance": {
+    "provider": "Official SRD PDF",
+    "upstreamId": "SRD 5.1:11:Bard",
+    "url": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf",
+    "revision": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+    "license": "CC-BY-4.0",
+    "corrections": [
+      "Normalized line wraps; reconstructed reading order. Machine extraction requires source-image review."
+    ]
+  },
+  "transcription": null,
+  "sections": [],
+  "tables": [],
+  "content": {
+    "parentClassId": "bard-class-srd51-2014",
+    "parentSubclassId": null,
+    "requiredLevel": 1,
+    "prerequisites": null,
+    "grantedSpellIds": null,
+    "relatedCreatureIds": null,
+    "resource": null,
+    "recharge": null,
+    "activationType": null,
+    "description": "You have learned to untangle and reshape the fabric of reality in harmony with your wishes and music.\n\nYour spells are part of your vast repertoire, magic that you can tune to different situations.\n\n#### Cantrips\n\nYou know two cantrips of your choice from the bard spell list. You learn additional bard cantrips of your choice at higher levels, as shown in the Cantrips Known column of the Bard table.\n\n#### Spell Slots\n\nThe Bard table shows how many spell slots you have to cast your spells of 1st level and higher. To cast one of these spells, you must expend a slot of the spell’s level or higher. You regain all expended spell slots when you finish a long rest. For example, if you know the 1st--level spell cure wounds and have a 1st--level and a 2nd--level spell slot available, you can cast cure wounds using either slot.\n\n#### Spells Known of 1st Level and Higher\n\nYou know four 1st--level spells of your choice from the bard spell list. The Spells Known column of the Bard table shows when you learn more bard spells of your choice. Each of these spells must be of a level for which you have spell slots, as shown on the table. For instance, when you reach 3rd level in this class, you can learn one new spell of 1st or 2nd level. Additionally, when you gain a level in this class, you can choose one of the bard spells you know and replace it with another spell from the bard spell list, which also must be of a level for which you have spell slots.\n\n#### Spellcasting Ability\n\nCharisma is your spellcasting ability for your bard spells. Your magic comes from the heart and soul you pour into the performance of your music or oration. You use your Charisma whenever a spell refers to your spellcasting ability. In addition, you use your Charisma modifier when setting the saving throw DC for a bard spell you cast and when making an attack roll with one.\n\nSpell save DC = 8 + your proficiency bonus + your Charisma modifier\n\nSpell attack modifier = your proficiency bonus + your Charisma modifier\n\n#### Ritual Casting\n\nYou can cast any bard spell you know as a ritual if that spell has the ritual tag.\n\n#### Spellcasting Focus\n\nYou can use a musical instrument (see “Equipment”) as a spellcasting focus for your bard spells."
+  }
+}

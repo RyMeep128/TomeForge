@@ -1,0 +1,37 @@
+{
+  "kind": "magic-item",
+  "id": "cape-of-the-mountebank-srd51-2014",
+  "name": "Cape of the Mountebank",
+  "edition": "2014",
+  "source": {
+    "book": "SRD 5.1",
+    "page": 213
+  },
+  "category": "Wondrous item",
+  "rarity": "rare",
+  "rarityOptions": [
+    "rare"
+  ],
+  "attunement": {
+    "required": false,
+    "requirement": ""
+  },
+  "body": "This cape smells faintly of brimstone. While wearing it, you can use it to cast the _dimension door_ spell as an action. This property of the cape can't be used again until the next dawn.\n\nWhen you disappear, you leave behind a cloud of smoke, and you appear in a similar cloud of smoke at your destination. The smoke lightly obscures the space you left and the space you appear in, and it dissipates at the end of your next turn. A light or stronger wind disperses the smoke.",
+  "aliases": [],
+  "reprints": [],
+  "srd51Status": "SRD/SKIP",
+  "reviewStatus": "transcribed",
+  "provenance": {
+    "provider": "Open5e",
+    "upstreamId": "cape-of-the-mountebank",
+    "url": "https://raw.githubusercontent.com/open5e/open5e-api/7d21c969d9290259a04ab678addc6c758f4ffa03/data/v1/wotc-srd/MagicItem.json",
+    "revision": "7d21c969d9290259a04ab678addc6c758f4ffa03",
+    "license": "CC-BY-4.0",
+    "corrections": []
+  },
+  "sourceComparison": {
+    "url": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf",
+    "page": 213,
+    "method": "Official metadata and normalized full-entry token comparison; documented corrections applied."
+  }
+}

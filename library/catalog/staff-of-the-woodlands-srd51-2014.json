@@ -1,0 +1,153 @@
+{
+  "id": "staff-of-the-woodlands-srd51-2014",
+  "name": "Staff of the Woodlands",
+  "type": "magic_item",
+  "subtype": null,
+  "ruleset": "2014",
+  "schemaVersion": 1,
+  "source": {
+    "book": "SRD 5.1",
+    "bookCode": "SRD51",
+    "pages": [
+      245
+    ],
+    "publisher": "Wizards of the Coast",
+    "publicationYear": null
+  },
+  "origin": "official",
+  "author": null,
+  "license": {
+    "type": "CC-BY-4.0",
+    "redistributable": true
+  },
+  "tags": null,
+  "aliases": [],
+  "relationships": [],
+  "replaces": null,
+  "replacedBy": null,
+  "status": {
+    "transcribed": true,
+    "reviewed": true,
+    "verified": false
+  },
+  "unknowns": {
+    "content.baseItemId": "not_extracted",
+    "content.charges.ability": "not_extracted",
+    "content.charges.perLevel": "not_extracted",
+    "content.recharge": "not_extracted",
+    "content.weight": "not_extracted",
+    "content.valueGP": "not_extracted",
+    "content.grantedSpellIds": "not_extracted",
+    "content.relatedCreatureIds": "not_extracted",
+    "content.cursed": "not_extracted",
+    "content.sentient": "not_extracted",
+    "content.consumable": "not_extracted",
+    "content.properties": "not_extracted",
+    "source.publicationYear": "not_extracted",
+    "author": "not_extracted",
+    "subtype": "not_extracted",
+    "tags": "not_extracted",
+    "replaces": "not_extracted",
+    "replacedBy": "not_extracted"
+  },
+  "enrichment": {
+    "version": 1,
+    "inputHash": "76c95787ffcea6691052cb746667088e45159cec30ac451d006fa2ebfab6e1b8",
+    "verifiedFields": [],
+    "evidence": []
+  },
+  "provenance": {
+    "provider": "Open5e",
+    "upstreamId": "staff-of-the-woodlands",
+    "url": "https://raw.githubusercontent.com/open5e/open5e-api/7d21c969d9290259a04ab678addc6c758f4ffa03/data/v1/wotc-srd/MagicItem.json",
+    "revision": "7d21c969d9290259a04ab678addc6c758f4ffa03",
+    "license": "CC-BY-4.0",
+    "corrections": []
+  },
+  "transcription": {
+    "kind": "magic-item",
+    "id": "staff-of-the-woodlands-srd51-2014",
+    "name": "Staff of the Woodlands",
+    "edition": "2014",
+    "source": {
+      "book": "SRD 5.1",
+      "page": 245
+    },
+    "category": "Staff",
+    "rarity": "rare",
+    "rarityOptions": [
+      "rare"
+    ],
+    "attunement": {
+      "required": true,
+      "requirement": "by a druid"
+    },
+    "body": "This staff can be wielded as a magic quarterstaff that grants a +2 bonus to attack and damage rolls made with it. While holding it, you have a +2 bonus to spell attack rolls.\n\nThe staff has 10 charges for the following properties. It regains 1d6 + 4 expended charges daily at dawn. If you expend the last charge, roll a d20. On a 1, the staff loses its properties and becomes a nonmagical quarterstaff.\n\n**_Spells_**. You can use an action to expend 1 or more of the staff's charges to cast one of the following spells from it, using your spell save DC: _animal friendship_ (1 charge), _awaken_ (5 charges), _barkskin_ (2 charges), _locate animals or plants_ (2 charges), _speak with animals_ (1 charge), _speak with plants_ (3 charges), or _wall of thorns_ (6 charges).\n\nYou can also use an action to cast the _pass without trace_ spell from the staff without using any charges. **_Tree Form_**. You can use an action to plant one end of the staff in fertile earth and expend 1 charge to transform the staff into a healthy tree. The tree is 60 feet tall and has a 5-foot-diameter trunk, and its branches at the top spread out in a 20-foot radius.\n\nThe tree appears ordinary but radiates a faint aura of transmutation magic if targeted by _detect magic_. While touching the tree and using another action to speak its command word, you return the staff to its normal form. Any creature in the tree falls when it reverts to a staff.",
+    "aliases": [],
+    "reprints": [],
+    "srd51Status": "SRD/SKIP",
+    "reviewStatus": "reviewed",
+    "provenance": {
+      "provider": "Open5e",
+      "upstreamId": "staff-of-the-woodlands",
+      "url": "https://raw.githubusercontent.com/open5e/open5e-api/7d21c969d9290259a04ab678addc6c758f4ffa03/data/v1/wotc-srd/MagicItem.json",
+      "revision": "7d21c969d9290259a04ab678addc6c758f4ffa03",
+      "license": "CC-BY-4.0",
+      "corrections": []
+    },
+    "sourceComparison": {
+      "url": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf",
+      "page": 245,
+      "method": "Official metadata and normalized full-entry token comparison; documented corrections applied."
+    },
+    "sourcePages": [
+      245
+    ],
+    "reviewEvidence": {
+      "source": {
+        "book": "SRD 5.1",
+        "sha256": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+        "pages": [
+          245
+        ],
+        "url": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf"
+      },
+      "contentHash": "80ff6b7e3fc05177cb123cd48e5233505bae6c37b98dc8eab4131e2901212512",
+      "method": "Whole-entry source comparison with separate image review of non-linear tables and stat panels.",
+      "checks": [
+        "Category, rarity, and attunement compared to complete official metadata.",
+        "Complete ordered source wording, quantities, dice, and signs compared."
+      ]
+    }
+  },
+  "sections": [],
+  "tables": [],
+  "content": {
+    "itemType": "Staff",
+    "rarity": "rare",
+    "requiresAttunement": true,
+    "attunementRequirements": [
+      {
+        "op": "text",
+        "text": "by a druid"
+      }
+    ],
+    "baseItemId": null,
+    "charges": {
+      "amount": 10,
+      "ability": null,
+      "perLevel": null,
+      "description": "has 10 charges"
+    },
+    "recharge": null,
+    "weight": null,
+    "valueGP": null,
+    "grantedSpellIds": null,
+    "relatedCreatureIds": null,
+    "cursed": null,
+    "sentient": null,
+    "consumable": null,
+    "properties": null,
+    "description": "This staff can be wielded as a magic quarterstaff that grants a +2 bonus to attack and damage rolls made with it. While holding it, you have a +2 bonus to spell attack rolls.\n\nThe staff has 10 charges for the following properties. It regains 1d6 + 4 expended charges daily at dawn. If you expend the last charge, roll a d20. On a 1, the staff loses its properties and becomes a nonmagical quarterstaff.\n\n**_Spells_**. You can use an action to expend 1 or more of the staff's charges to cast one of the following spells from it, using your spell save DC: _animal friendship_ (1 charge), _awaken_ (5 charges), _barkskin_ (2 charges), _locate animals or plants_ (2 charges), _speak with animals_ (1 charge), _speak with plants_ (3 charges), or _wall of thorns_ (6 charges).\n\nYou can also use an action to cast the _pass without trace_ spell from the staff without using any charges. **_Tree Form_**. You can use an action to plant one end of the staff in fertile earth and expend 1 charge to transform the staff into a healthy tree. The tree is 60 feet tall and has a 5-foot-diameter trunk, and its branches at the top spread out in a 20-foot radius.\n\nThe tree appears ordinary but radiates a faint aura of transmutation magic if targeted by _detect magic_. While touching the tree and using another action to speak its command word, you return the staff to its normal form. Any creature in the tree falls when it reverts to a staff."
+  }
+}

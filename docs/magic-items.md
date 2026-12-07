@@ -5,8 +5,9 @@ insertions are disabled in its book configuration. Source PDFs are extraction
 and verification inputs only.
 
 The current local collection contains **335 item records**: 240 SRD 5.1 entries,
-48 Xanathar entries, and 47 Tasha entries. Most remain marked `transcribed` rather
-than `reviewed`; see the generated coverage report before relying on the wording.
+48 Xanathar entries, and 47 Tasha entries. All 335 have source-image review
+evidence bound to their source hashes and corrected content. The four Xanathar
+buying, crafting, scribing and selling rules are reviewed as well.
 The full collection through December 2023 remains incomplete.
 
 ## Build and sorting

@@ -4,7 +4,8 @@
   "name": "Ice Mephit",
   "edition": "2014",
   "source": {
-    "book": "SRD 5.1"
+    "book": "SRD 5.1",
+    "page": 331
   },
   "provenance": {
     "provider": "Open5e",
@@ -15,7 +16,7 @@
     "corrections": []
   },
   "size": "Small",
-  "type": "Elemental (Mephits)",
+  "type": "Elemental",
   "alignment": "neutral evil",
   "cr": 0.5,
   "armorClass": 11,
@@ -62,7 +63,7 @@
   "traits": [
     {
       "name": "Death Burst",
-      "description": "When the mephit dies, it explodes in a burst of jagged ice. Each creature within 5 ft. of it must make a DC 10 Dexterity saving throw, taking 4 (1d8) slashing damage on a failed save, or half as much damage on a successful one."
+      "description": "When the mephit dies, it explodes in a burst of jagged ice. Each creature within 5 feet of it must make a DC 10 Dexterity saving throw, taking 4 (1d8) slashing damage on a failed save, or half as much damage on a successful one."
     },
     {
       "name": "False Appearance",
@@ -70,19 +71,19 @@
     },
     {
       "name": "Innate Spellcasting (1/Day)",
-      "description": "The mephit can innately cast _fog cloud_, requiring no material components. Its innate spellcasting ability is Charisma."
+      "description": "The mephit can innately cast fog cloud, requiring no material components. Its innate spellcasting ability is Charisma."
     }
   ],
   "actions": [
     {
       "name": "Claws",
-      "description": "Melee Weapon Attack: +3 to hit, reach 5 ft., one creature. Hit: 3 (1d4 + 1) slashing damage plus 2 (1d4) cold damage.",
       "section": "ACTION",
       "order": 0,
+      "description": "Melee Weapon Attack: +3 to hit, reach 5 ft., one creature. Hit: 3 (1d4 + 1) slashing damage plus 2 (1d4) cold damage.",
       "attacks": [
         {
           "attack_type": "WEAPON",
-          "damage_bonus": null,
+          "damage_bonus": 1,
           "damage_die_count": 1,
           "damage_die_type": "D4",
           "damage_type": "slashing",
@@ -102,11 +103,36 @@
       ]
     },
     {
-      "name": "Frost Breath",
-      "description": "The mephit exhales a 15-foot cone of cold air. Each creature in that area must succeed on a DC 10 Dexterity saving throw, taking 5 (2d4) cold damage on a failed save, or half as much damage on a successful one.",
+      "name": "Frost Breath (Recharge 6)",
       "section": "ACTION",
       "order": 1,
+      "description": "The mephit exhales a 15--- foot cone of cold air. Each creature in that area must succeed on a DC 10 Dexterity saving throw, taking 5 (2d4) cold damage on a failed save, or half as much damage on a successful one.",
       "attacks": []
     }
-  ]
+  ],
+  "typeLine": "Small elemental, neutral evil",
+  "experiencePoints": 100,
+  "sourcePages": [
+    331
+  ],
+  "reviewStatus": "reviewed",
+  "reviewEvidence": {
+    "source": {
+      "book": "SRD 5.1",
+      "sha256": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+      "pages": [
+        331
+      ],
+      "url": "https://media.wizards.com/2023/downloads/dnd/SRD_CC_v5.1.pdf"
+    },
+    "contentHash": "c455b28a323ae1250aba1a8274d4da553be9d7cc5570c742acfabca340673dd9",
+    "method": "Complete field-by-field and ordered digital source comparison; source-image review of substantive differences and variants.",
+    "checks": [
+      "Every source stat block located independently by printed heading and column order.",
+      "All ability scores and printed modifiers, AC, HP/dice, movement, saves, skills, defenses, senses, languages, CR and XP compared.",
+      "Complete feature wording and usage limits retained in source order with separate action, reaction, and legendary-action sections.",
+      "Printed discrepancies checked on source images: bear attacks, dragon movement, Solar death threshold, devil CR/immunities, swarm skills, NPC HP/skills, Kraken attacks, Purple Worm attacks, Assassin damage and Harpy/Werewolf wording.",
+      "Structured attack hit bonuses, reach, ranges, and primary damage synchronized with source text."
+    ]
+  }
 }

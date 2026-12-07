@@ -4,6 +4,7 @@ import { pathToFileURL } from 'node:url';
 import { ROOT, readJson, verifySources } from '../compiler/files.js';
 import { normalizeSpell } from './import-sample.js';
 import { validateContent, type Creature, type Spell } from '../compiler/model.js';
+import { loadSourceReviews, applySourceReview } from '../compiler/review.js';
 
 type Row = { pk: string; fields: Record<string, any> };
 export const nameKey = (name: string) => name.toLowerCase().replace(/[^a-z0-9]/g, '');
@@ -59,6 +60,7 @@ export function normalizeCreature(row: Row, traits: Row[], actions: Row[], attac
 }
 
 export async function importSrd(root = ROOT) {
+  const reviews = await loadSourceReviews(root);
   await verifySources(root);
   const base = path.join(root, 'data/open5e/srd-2014');
   const [rawSpells, creatures, traits, actions, attacks, legacy] = await Promise.all(
@@ -84,7 +86,7 @@ export async function importSrd(root = ROOT) {
   });
   for (const [kind, records] of [['spells', spells], ['creatures', creatureRecords]] as const) {
     const dest = path.join(root, 'library/imported/open5e', kind); await mkdir(dest, { recursive: true });
-    for (const record of records) await writeFile(path.join(dest, `${record.id}.json`), JSON.stringify(record, null, 2) + '\n');
+    for (const record of records) await writeFile(path.join(dest, `${record.id}.json`), JSON.stringify(applySourceReview(record, reviews), null, 2) + '\n');
   }
   console.log(`Imported ${spells.length} spells and ${creatureRecords.length} creatures (2014 SRD).`);
 }

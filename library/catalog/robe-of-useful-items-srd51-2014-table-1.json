@@ -1,0 +1,130 @@
+{
+  "id": "robe-of-useful-items-srd51-2014-table-1",
+  "name": "Robe of Useful Items: table 1",
+  "type": "table",
+  "subtype": null,
+  "ruleset": "2014",
+  "schemaVersion": 1,
+  "source": {
+    "book": "SRD 5.1",
+    "bookCode": "SRD51",
+    "pages": [
+      239
+    ],
+    "publisher": "Wizards of the Coast",
+    "publicationYear": null
+  },
+  "origin": "official",
+  "author": null,
+  "license": {
+    "type": "CC-BY-4.0",
+    "redistributable": true
+  },
+  "tags": null,
+  "aliases": [],
+  "relationships": [
+    {
+      "type": "belongs_to",
+      "targetId": "robe-of-useful-items-srd51-2014",
+      "external": false,
+      "conditions": []
+    }
+  ],
+  "replaces": null,
+  "replacedBy": null,
+  "status": {
+    "transcribed": true,
+    "reviewed": true,
+    "verified": false
+  },
+  "unknowns": {
+    "content.caption": "not_extracted",
+    "source.publicationYear": "not_extracted",
+    "author": "not_extracted",
+    "subtype": "not_extracted",
+    "tags": "not_extracted",
+    "replaces": "not_extracted",
+    "replacedBy": "not_extracted"
+  },
+  "enrichment": {
+    "version": 1,
+    "inputHash": "9acc0e6a59a6f828a87b45ec59cdac40c8938912091ccfaa2a4c48e4e7744c4a",
+    "verifiedFields": [],
+    "evidence": []
+  },
+  "provenance": {
+    "provider": "Open5e",
+    "upstreamId": "robe-of-useful-items",
+    "url": "https://raw.githubusercontent.com/open5e/open5e-api/7d21c969d9290259a04ab678addc6c758f4ffa03/data/v1/wotc-srd/MagicItem.json",
+    "revision": "7d21c969d9290259a04ab678addc6c758f4ffa03",
+    "license": "CC-BY-4.0",
+    "corrections": []
+  },
+  "transcription": null,
+  "sections": [],
+  "tables": [],
+  "content": {
+    "caption": null,
+    "columns": [
+      "d100",
+      "Patch"
+    ],
+    "rows": [
+      [
+        "01-08",
+        "Bag of 100 gp"
+      ],
+      [
+        "09-15",
+        "Silver coffer (1 foot long, 6 inches wide and deep) worth 500 gp"
+      ],
+      [
+        "16-22",
+        "Iron door (up to 10 feet wide and 10 feet high, barred on one side of your choice), which you can place in an opening you can reach; it conforms to fit the opening, attaching and hinging itself"
+      ],
+      [
+        "23-30",
+        "10 gems worth 100 gp each"
+      ],
+      [
+        "31-44",
+        "Wooden ladder (24 feet long)"
+      ],
+      [
+        "45-51",
+        "A riding horse with saddle bags"
+      ],
+      [
+        "52-59",
+        "Pit (a cube 10 feet on a side), which you can place on the ground within 10 feet of you"
+      ],
+      [
+        "60-68",
+        "4 potions of healing"
+      ],
+      [
+        "69-75",
+        "Rowboat (12 feet long)"
+      ],
+      [
+        "76-83",
+        "Spell scroll containing one spell of 1st to 3rd level"
+      ],
+      [
+        "84-90",
+        "2 mastiffs"
+      ],
+      [
+        "91-96",
+        "Window (2 feet by 4 feet, up to 2 feet deep), which you can place on a vertical surface you can reach"
+      ],
+      [
+        "97-100",
+        "Portable ram"
+      ]
+    ],
+    "markdown": "| d100   | Patch                                                                                                                                                                                             |\n|--------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|\n| 01-08  | Bag of 100 gp                                                                                                                                                                                     |\n| 09-15  | Silver coffer (1 foot long, 6 inches wide and deep) worth 500 gp                                                                                                                                  |\n| 16-22  | Iron door (up to 10 feet wide and 10 feet high, barred on one side of your choice), which you can place in an opening you can reach; it conforms to fit the opening, attaching and hinging itself |\n| 23-30  | 10 gems worth 100 gp each                                                                                                                                                                         |\n| 31-44  | Wooden ladder (24 feet long) |\n| 45-51 | A riding horse with saddle bags                                                                                                                                |\n| 52-59  | Pit (a cube 10 feet on a side), which you can place on the ground within 10 feet of you                                                                                                           |\n| 60-68  | 4 potions of healing                                                                                                                                                                              |\n| 69-75  | Rowboat (12 feet long)                                                                                                                                                                            |\n| 76-83  | Spell scroll containing one spell of 1st to 3rd level                                                                                                                                             |\n| 84-90  | 2 mastiffs                                                                                                                                                                                        |\n| 91-96  | Window (2 feet by 4 feet, up to 2 feet deep), which you can place on a vertical surface you can reach                                                                                             |\n| 97-100 | Portable ram                                                                                                                                                                                      |",
+    "parentSectionId": "robe-of-useful-items-srd51-2014",
+    "description": "| d100   | Patch                                                                                                                                                                                             |\n|--------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|\n| 01-08  | Bag of 100 gp                                                                                                                                                                                     |\n| 09-15  | Silver coffer (1 foot long, 6 inches wide and deep) worth 500 gp                                                                                                                                  |\n| 16-22  | Iron door (up to 10 feet wide and 10 feet high, barred on one side of your choice), which you can place in an opening you can reach; it conforms to fit the opening, attaching and hinging itself |\n| 23-30  | 10 gems worth 100 gp each                                                                                                                                                                         |\n| 31-44  | Wooden ladder (24 feet long) |\n| 45-51 | A riding horse with saddle bags                                                                                                                                |\n| 52-59  | Pit (a cube 10 feet on a side), which you can place on the ground within 10 feet of you                                                                                                           |\n| 60-68  | 4 potions of healing                                                                                                                                                                              |\n| 69-75  | Rowboat (12 feet long)                                                                                                                                                                            |\n| 76-83  | Spell scroll containing one spell of 1st to 3rd level                                                                                                                                             |\n| 84-90  | 2 mastiffs                                                                                                                                                                                        |\n| 91-96  | Window (2 feet by 4 feet, up to 2 feet deep), which you can place on a vertical surface you can reach                                                                                             |\n| 97-100 | Portable ram                                                                                                                                                                                      |"
+  }
+}

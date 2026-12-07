@@ -4,7 +4,8 @@
   "name": "Zombie",
   "edition": "2014",
   "source": {
-    "book": "SRD 5.1"
+    "book": "SRD 5.1",
+    "page": 356
   },
   "provenance": {
     "provider": "Open5e",
@@ -15,7 +16,7 @@
     "corrections": []
   },
   "size": "Medium",
-  "type": "Undead (Zombies)",
+  "type": "Undead",
   "alignment": "neutral evil",
   "cr": 0.25,
   "armorClass": 8,
@@ -41,30 +42,34 @@
   "skills": {},
   "defenses": [
     {
+      "label": "Damage Immunities",
+      "text": "poison"
+    },
+    {
       "label": "Condition Immunities",
       "text": "poisoned"
     }
   ],
   "senses": "darkvision 60 ft., passive Perception 8",
-  "languages": "understands the languages it knew in life but can't speak",
+  "languages": "understands the languages it knew in life but can’t speak",
   "description": "",
   "legendaryDescription": "",
   "traits": [
     {
       "name": "Undead Fortitude",
-      "description": "If damage reduces the zombie to 0 hit points, it must make a Constitution saving throw with a DC of 5+the damage taken, unless the damage is radiant or from a critical hit. On a success, the zombie drops to 1 hit point instead."
+      "description": "If damage reduces the zombie to 0 hit points, it must make a Constitution saving throw with a DC of 5 + the damage taken, unless the damage is radiant or from a critical hit. On a success, the zombie drops to 1 hit point instead."
     }
   ],
   "actions": [
     {
       "name": "Slam",
-      "description": "Melee Weapon Attack: +3 to hit, reach 5 ft., one target. Hit: 4 (1d6 + 1) bludgeoning damage.",
       "section": "ACTION",
       "order": 0,
+      "description": "Melee Weapon Attack: +3 to hit, reach 5 ft., one target. Hit: 4 (1d6 + 1) bludgeoning damage.",
       "attacks": [
         {
           "attack_type": "WEAPON",
-          "damage_bonus": null,
+          "damage_bonus": 1,
           "damage_die_count": 1,
           "damage_die_type": "D6",
           "damage_type": "bludgeoning",
@@ -83,5 +88,32 @@
         }
       ]
     }
-  ]
+  ],
+  "typeLine": "Medium undead, neutral evil",
+  "experiencePoints": 50,
+  "sourcePages": [
+    356,
+    357
+  ],
+  "reviewStatus": "reviewed",
+  "reviewEvidence": {
+    "source": {
+      "book": "SRD 5.1",
+      "sha256": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+      "pages": [
+        356,
+        357
+      ],
+      "url": "https://media.wizards.com/2023/downloads/dnd/SRD_CC_v5.1.pdf"
+    },
+    "contentHash": "e8971b4fec2fa1aae38cb23c5721fe98a85894d191ec235cd4796721059bad44",
+    "method": "Complete field-by-field and ordered digital source comparison; source-image review of substantive differences and variants.",
+    "checks": [
+      "Every source stat block located independently by printed heading and column order.",
+      "All ability scores and printed modifiers, AC, HP/dice, movement, saves, skills, defenses, senses, languages, CR and XP compared.",
+      "Complete feature wording and usage limits retained in source order with separate action, reaction, and legendary-action sections.",
+      "Printed discrepancies checked on source images: bear attacks, dragon movement, Solar death threshold, devil CR/immunities, swarm skills, NPC HP/skills, Kraken attacks, Purple Worm attacks, Assassin damage and Harpy/Werewolf wording.",
+      "Structured attack hit bonuses, reach, ranges, and primary damage synchronized with source text."
+    ]
+  }
 }

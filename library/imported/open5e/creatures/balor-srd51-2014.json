@@ -4,7 +4,8 @@
   "name": "Balor",
   "edition": "2014",
   "source": {
-    "book": "SRD 5.1"
+    "book": "SRD 5.1",
+    "page": 270
   },
   "provenance": {
     "provider": "Open5e",
@@ -15,7 +16,7 @@
     "corrections": []
   },
   "size": "Huge",
-  "type": "Fiend (Demons)",
+  "type": "Fiend (demon)",
   "alignment": "chaotic evil",
   "cr": 19,
   "armorClass": 19,
@@ -64,11 +65,11 @@
   "traits": [
     {
       "name": "Death Throes",
-      "description": "When the balor dies, it explodes, and each creature within 30 feet of it must make a DC 20 Dexterity saving throw, taking 70 (20d6) fire damage on a failed save, or half as much damage on a successful one. The explosion ignites flammable objects in that area that aren't being worn or carried, and it destroys the balor's weapons."
+      "description": "When the balor dies, it explodes, and each creature within 30 feet of it must make a DC 20 Dexterity saving throw, taking 70 (20d6) fire damage on a failed save, or half as much damage on a successful one. The explosion ignites flammable objects in that area that aren’t being worn or carried, and it destroys the balor’s weapons."
     },
     {
       "name": "Fire Aura",
-      "description": "At the start of each of the balor's turns, each creature within 5 feet of it takes 10 (3d6) fire damage, and flammable objects in the aura that aren't being worn or carried ignite. A creature that touches the balor or hits it with a melee attack while within 5 feet of it takes 10 (3d6) fire damage."
+      "description": "At the start of each of the balor’s turns, each creature within 5 feet of it takes 10 (3d6) fire damage, and flammable objects in the aura that aren’t being worn or carried ignite. A creature that touches the balor or hits it with a melee attack while within 5 feet of it takes 10 (3d6) fire damage."
     },
     {
       "name": "Magic Resistance",
@@ -76,26 +77,26 @@
     },
     {
       "name": "Magic Weapons",
-      "description": "The balor's weapon attacks are magical."
+      "description": "The balor’s weapon attacks are magical."
     }
   ],
   "actions": [
     {
       "name": "Multiattack",
-      "description": "The balor makes two attacks: one with its longsword and one with its whip.",
       "section": "ACTION",
       "order": 0,
+      "description": "The balor makes two attacks: one with its longsword and one with its whip.",
       "attacks": []
     },
     {
       "name": "Longsword",
-      "description": "Melee Weapon Attack: +14 to hit, reach 10 ft., one target. Hit: 21 (3d8 + 8) slashing damage plus 13 (3d8) lightning damage. If the balor scores a critical hit, it rolls damage dice three times, instead of twice.",
       "section": "ACTION",
       "order": 1,
+      "description": "Melee Weapon Attack: +14 to hit, reach 10 ft., one target. Hit: 21 (3d8 + 8) slashing damage plus 13 (3d8) lightning damage. If the balor scores a critical hit, it rolls damage dice three times, instead of twice.",
       "attacks": [
         {
           "attack_type": "WEAPON",
-          "damage_bonus": null,
+          "damage_bonus": 8,
           "damage_die_count": 3,
           "damage_die_type": "D8",
           "damage_type": "slashing",
@@ -116,13 +117,13 @@
     },
     {
       "name": "Whip",
-      "description": "Melee Weapon Attack: +14 to hit, reach 30 ft., one target. Hit: 15 (2d6 + 8) slashing damage plus 10 (3d6) fire damage, and the target must succeed on a DC 20 Strength saving throw or be pulled up to 25 feet toward the balor.",
       "section": "ACTION",
       "order": 2,
+      "description": "Melee Weapon Attack: +14 to hit, reach 30 ft., one target. Hit: 15 (2d6 + 8) slashing damage plus 10 (3d6) fire damage, and the target must succeed on a DC 20 Strength saving throw or be pulled up to 25 feet toward the balor.",
       "attacks": [
         {
           "attack_type": "WEAPON",
-          "damage_bonus": null,
+          "damage_bonus": 8,
           "damage_die_count": 2,
           "damage_die_type": "D6",
           "damage_type": "slashing",
@@ -143,10 +144,35 @@
     },
     {
       "name": "Teleport",
-      "description": "The balor magically teleports, along with any equipment it is wearing or carrying, up to 120 feet to an unoccupied space it can see.",
       "section": "ACTION",
       "order": 3,
+      "description": "The balor magically teleports, along with any equipment it is wearing or carrying, up to 120 feet to an unoccupied space it can see.",
       "attacks": []
     }
-  ]
+  ],
+  "typeLine": "Huge fiend (demon), chaotic evil",
+  "experiencePoints": 22000,
+  "sourcePages": [
+    270
+  ],
+  "reviewStatus": "reviewed",
+  "reviewEvidence": {
+    "source": {
+      "book": "SRD 5.1",
+      "sha256": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+      "pages": [
+        270
+      ],
+      "url": "https://media.wizards.com/2023/downloads/dnd/SRD_CC_v5.1.pdf"
+    },
+    "contentHash": "6f993752e90bb21723d8b3cc450a50c8dc47ccf74bbc8114dcf35d6264cc86c0",
+    "method": "Complete field-by-field and ordered digital source comparison; source-image review of substantive differences and variants.",
+    "checks": [
+      "Every source stat block located independently by printed heading and column order.",
+      "All ability scores and printed modifiers, AC, HP/dice, movement, saves, skills, defenses, senses, languages, CR and XP compared.",
+      "Complete feature wording and usage limits retained in source order with separate action, reaction, and legendary-action sections.",
+      "Printed discrepancies checked on source images: bear attacks, dragon movement, Solar death threshold, devil CR/immunities, swarm skills, NPC HP/skills, Kraken attacks, Purple Worm attacks, Assassin damage and Harpy/Werewolf wording.",
+      "Structured attack hit bonuses, reach, ranges, and primary damage synchronized with source text."
+    ]
+  }
 }

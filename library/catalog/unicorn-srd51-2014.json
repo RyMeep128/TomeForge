@@ -1,0 +1,383 @@
+{
+  "id": "unicorn-srd51-2014",
+  "name": "Unicorn",
+  "type": "creature",
+  "subtype": null,
+  "ruleset": "2014",
+  "schemaVersion": 1,
+  "source": {
+    "book": "SRD 5.1",
+    "bookCode": "SRD51",
+    "pages": [
+      351,
+      352
+    ],
+    "publisher": "Wizards of the Coast",
+    "publicationYear": null
+  },
+  "origin": "official",
+  "author": null,
+  "license": {
+    "type": "CC-BY-4.0",
+    "redistributable": true
+  },
+  "tags": null,
+  "aliases": null,
+  "relationships": [],
+  "replaces": null,
+  "replacedBy": null,
+  "status": {
+    "transcribed": true,
+    "reviewed": true,
+    "verified": false
+  },
+  "unknowns": {
+    "content.proficiencyBonus": "not_extracted",
+    "content.habitats": "not_extracted",
+    "source.publicationYear": "not_extracted",
+    "author": "not_extracted",
+    "subtype": "not_extracted",
+    "tags": "not_extracted",
+    "aliases": "not_extracted",
+    "replaces": "not_extracted",
+    "replacedBy": "not_extracted"
+  },
+  "enrichment": {
+    "version": 1,
+    "inputHash": "17936a42393d624bdda05d777184c3f780fbef66871c7a0296fb8bbe0fa962fd",
+    "verifiedFields": [],
+    "evidence": []
+  },
+  "provenance": {
+    "provider": "Open5e",
+    "upstreamId": "srd_unicorn",
+    "url": "https://github.com/open5e/open5e-api/tree/7d21c969d9290259a04ab678addc6c758f4ffa03/data/v2/wizards-of-the-coast/srd-2014",
+    "revision": "7d21c969d9290259a04ab678addc6c758f4ffa03",
+    "license": "CC-BY-4.0",
+    "corrections": []
+  },
+  "transcription": {
+    "kind": "creature",
+    "id": "unicorn-srd51-2014",
+    "name": "Unicorn",
+    "edition": "2014",
+    "source": {
+      "book": "SRD 5.1",
+      "page": 351
+    },
+    "provenance": {
+      "provider": "Open5e",
+      "upstreamId": "srd_unicorn",
+      "url": "https://github.com/open5e/open5e-api/tree/7d21c969d9290259a04ab678addc6c758f4ffa03/data/v2/wizards-of-the-coast/srd-2014",
+      "revision": "7d21c969d9290259a04ab678addc6c758f4ffa03",
+      "license": "CC-BY-4.0",
+      "corrections": []
+    },
+    "size": "Large",
+    "type": "Celestial",
+    "alignment": "lawful good",
+    "cr": 5,
+    "armorClass": 12,
+    "armorDetail": "",
+    "hitPoints": 67,
+    "hitDice": "9d10+18",
+    "speed": {
+      "walk": 50
+    },
+    "hover": false,
+    "swarm": false,
+    "abilities": {
+      "strength": 18,
+      "dexterity": 14,
+      "constitution": 15,
+      "intelligence": 11,
+      "wisdom": 17,
+      "charisma": 16
+    },
+    "saves": {},
+    "skills": {},
+    "defenses": [
+      {
+        "label": "Damage Immunities",
+        "text": "poison"
+      },
+      {
+        "label": "Condition Immunities",
+        "text": "charmed, paralyzed, poisoned"
+      }
+    ],
+    "senses": "darkvision 60 ft., passive Perception 13",
+    "languages": "Celestial, Elvish, Sylvan, telepathy 60 ft.",
+    "description": "",
+    "legendaryDescription": "The unicorn can take 3 legendary actions, choosing from the options below. Only one legendary action option can be used at a time and only at the end of another creature’s turn. The unicorn regains spent legendary actions at the start of its turn.",
+    "traits": [
+      {
+        "name": "Charge",
+        "description": "If the unicorn moves at least 20 feet straight toward a target and then hits it with a horn attack on the same turn, the target takes an extra 9 (2d8) piercing damage. If the target is a creature, it must succeed on a DC 15 Strength saving throw or be knocked prone."
+      },
+      {
+        "name": "Innate Spellcasting",
+        "description": "The unicorn’s innate spellcasting ability is Charisma (spell save DC 14). The unicorn can innately cast the following spells, requiring no components: At will: detect evil and good, druidcraft, pass without trace 1/day each: calm emotions, dispel evil and good, entangle"
+      },
+      {
+        "name": "Magic Resistance",
+        "description": "The unicorn has advantage on saving throws against spells and other magical effects."
+      },
+      {
+        "name": "Magic Weapons",
+        "description": "The unicorn’s weapon attacks are magical."
+      }
+    ],
+    "actions": [
+      {
+        "name": "Multiattack",
+        "section": "ACTION",
+        "order": 0,
+        "description": "The unicorn makes two attacks: one with its hooves and one with its horn.",
+        "attacks": []
+      },
+      {
+        "name": "Hooves",
+        "section": "ACTION",
+        "order": 1,
+        "description": "Melee Weapon Attack: +7 to hit, reach 5 ft., one target. Hit: 11 (2d6 + 4) bludgeoning damage.",
+        "attacks": [
+          {
+            "attack_type": "WEAPON",
+            "damage_bonus": 4,
+            "damage_die_count": 2,
+            "damage_die_type": "D6",
+            "damage_type": "bludgeoning",
+            "distance_unit": null,
+            "extra_damage_bonus": null,
+            "extra_damage_die_count": null,
+            "extra_damage_die_type": null,
+            "extra_damage_type": null,
+            "long_range": null,
+            "name": "Hooves attack",
+            "parent": "srd_unicorn_hooves",
+            "range": null,
+            "reach": 5,
+            "target_creature_only": false,
+            "to_hit_mod": 7
+          }
+        ]
+      },
+      {
+        "name": "Horn",
+        "section": "ACTION",
+        "order": 2,
+        "description": "Melee Weapon Attack: +7 to hit, reach 5 ft., one target. Hit: 8 (1d8 + 4) piercing damage.",
+        "attacks": [
+          {
+            "attack_type": "WEAPON",
+            "damage_bonus": 4,
+            "damage_die_count": 1,
+            "damage_die_type": "D8",
+            "damage_type": "piercing",
+            "distance_unit": null,
+            "extra_damage_bonus": null,
+            "extra_damage_die_count": null,
+            "extra_damage_die_type": null,
+            "extra_damage_type": null,
+            "long_range": null,
+            "name": "Horn attack",
+            "parent": "srd_unicorn_horn",
+            "range": null,
+            "reach": 5,
+            "target_creature_only": false,
+            "to_hit_mod": 7
+          }
+        ]
+      },
+      {
+        "name": "Healing Touch (3/Day)",
+        "section": "ACTION",
+        "order": 3,
+        "description": "The unicorn touches another creature with its horn. The target magically regains 11 (2d8 + 2) hit points. In addition, the touch removes all diseases and neutralizes all poisons afflicting the target.",
+        "attacks": []
+      },
+      {
+        "name": "Teleport (1/Day)",
+        "section": "ACTION",
+        "order": 4,
+        "description": "The unicorn magically teleports itself and up to three willing creatures it can see within 5 feet of it, along with any equipment they are wearing or carrying, to a location the unicorn is familiar with, up to 1 mile away.",
+        "attacks": []
+      },
+      {
+        "name": "Hooves",
+        "section": "LEGENDARY_ACTION",
+        "order": 0,
+        "description": "The unicorn makes one attack with its hooves.",
+        "attacks": []
+      },
+      {
+        "name": "Shimmering Shield",
+        "section": "LEGENDARY_ACTION",
+        "order": 1,
+        "cost": 2,
+        "description": "The unicorn creates a shimmering, magical field around itself or another creature it can see within 60 feet of it. The target gains a +2 bonus to AC until the end of the unicorn’s next turn.",
+        "attacks": []
+      },
+      {
+        "name": "Heal Self",
+        "section": "LEGENDARY_ACTION",
+        "order": 2,
+        "cost": 3,
+        "description": "The unicorn magically regains 11 (2d8 + 2) hit points.",
+        "attacks": []
+      }
+    ],
+    "typeLine": "Large celestial, lawful good",
+    "experiencePoints": 1800,
+    "sourcePages": [
+      351,
+      352
+    ],
+    "reviewStatus": "reviewed",
+    "reviewEvidence": {
+      "source": {
+        "book": "SRD 5.1",
+        "sha256": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+        "pages": [
+          351,
+          352
+        ],
+        "url": "https://media.wizards.com/2023/downloads/dnd/SRD_CC_v5.1.pdf"
+      },
+      "contentHash": "a7572d88d29e9b8b05fdcbbef7f86ad6acf32df37c9ade5ad5d988ba002b6d05",
+      "method": "Complete field-by-field and ordered digital source comparison; source-image review of substantive differences and variants.",
+      "checks": [
+        "Every source stat block located independently by printed heading and column order.",
+        "All ability scores and printed modifiers, AC, HP/dice, movement, saves, skills, defenses, senses, languages, CR and XP compared.",
+        "Complete feature wording and usage limits retained in source order with separate action, reaction, and legendary-action sections.",
+        "Printed discrepancies checked on source images: bear attacks, dragon movement, Solar death threshold, devil CR/immunities, swarm skills, NPC HP/skills, Kraken attacks, Purple Worm attacks, Assassin damage and Harpy/Werewolf wording.",
+        "Structured attack hit bonuses, reach, ranges, and primary damage synchronized with source text."
+      ]
+    }
+  },
+  "sections": [],
+  "tables": [],
+  "content": {
+    "size": "Large",
+    "creatureType": "Celestial",
+    "creatureSubtypes": [],
+    "alignment": "lawful good",
+    "challengeRating": 5,
+    "experiencePoints": 1800,
+    "proficiencyBonus": null,
+    "armorClass": {
+      "value": 12,
+      "description": ""
+    },
+    "hitPoints": {
+      "average": 67,
+      "dice": "9d10+18",
+      "description": "67 (9d10+18)"
+    },
+    "speed": {
+      "walk": 50,
+      "fly": 0,
+      "swim": 0,
+      "burrow": 0,
+      "climb": 0
+    },
+    "hover": false,
+    "swarm": false,
+    "abilityScores": {
+      "strength": 18,
+      "dexterity": 14,
+      "constitution": 15,
+      "intelligence": 11,
+      "wisdom": 17,
+      "charisma": 16
+    },
+    "savingThrows": {},
+    "skills": {},
+    "damageImmunities": [
+      "poison"
+    ],
+    "damageResistances": [],
+    "damageVulnerabilities": [],
+    "conditionImmunities": [
+      "charmed",
+      "paralyzed",
+      "poisoned"
+    ],
+    "senses": {
+      "description": "darkvision 60 ft., passive Perception 13"
+    },
+    "languages": [
+      "Celestial",
+      "Elvish",
+      "Sylvan",
+      "telepathy 60 ft."
+    ],
+    "habitats": null,
+    "traits": [
+      {
+        "name": "Charge",
+        "description": "If the unicorn moves at least 20 feet straight toward a target and then hits it with a horn attack on the same turn, the target takes an extra 9 (2d8) piercing damage. If the target is a creature, it must succeed on a DC 15 Strength saving throw or be knocked prone."
+      },
+      {
+        "name": "Innate Spellcasting",
+        "description": "The unicorn’s innate spellcasting ability is Charisma (spell save DC 14). The unicorn can innately cast the following spells, requiring no components: At will: detect evil and good, druidcraft, pass without trace 1/day each: calm emotions, dispel evil and good, entangle"
+      },
+      {
+        "name": "Magic Resistance",
+        "description": "The unicorn has advantage on saving throws against spells and other magical effects."
+      },
+      {
+        "name": "Magic Weapons",
+        "description": "The unicorn’s weapon attacks are magical."
+      }
+    ],
+    "actions": [
+      {
+        "name": "Multiattack",
+        "description": "The unicorn makes two attacks: one with its hooves and one with its horn."
+      },
+      {
+        "name": "Hooves",
+        "description": "Melee Weapon Attack: +7 to hit, reach 5 ft., one target. Hit: 11 (2d6 + 4) bludgeoning damage."
+      },
+      {
+        "name": "Horn",
+        "description": "Melee Weapon Attack: +7 to hit, reach 5 ft., one target. Hit: 8 (1d8 + 4) piercing damage."
+      },
+      {
+        "name": "Healing Touch (3/Day)",
+        "description": "The unicorn touches another creature with its horn. The target magically regains 11 (2d8 + 2) hit points. In addition, the touch removes all diseases and neutralizes all poisons afflicting the target."
+      },
+      {
+        "name": "Teleport (1/Day)",
+        "description": "The unicorn magically teleports itself and up to three willing creatures it can see within 5 feet of it, along with any equipment they are wearing or carrying, to a location the unicorn is familiar with, up to 1 mile away."
+      }
+    ],
+    "bonusActions": [],
+    "reactions": [],
+    "legendaryActions": [
+      {
+        "name": "Hooves",
+        "description": "The unicorn makes one attack with its hooves."
+      },
+      {
+        "name": "Shimmering Shield",
+        "description": "The unicorn creates a shimmering, magical field around itself or another creature it can see within 60 feet of it. The target gains a +2 bonus to AC until the end of the unicorn’s next turn."
+      },
+      {
+        "name": "Heal Self",
+        "description": "The unicorn magically regains 11 (2d8 + 2) hit points."
+      }
+    ],
+    "mythicActions": [],
+    "lairActions": [],
+    "spellcasting": [
+      {
+        "name": "Innate Spellcasting",
+        "description": "The unicorn’s innate spellcasting ability is Charisma (spell save DC 14). The unicorn can innately cast the following spells, requiring no components: At will: detect evil and good, druidcraft, pass without trace 1/day each: calm emotions, dispel evil and good, entangle"
+      }
+    ],
+    "description": ""
+  }
+}

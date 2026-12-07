@@ -1,0 +1,312 @@
+{
+  "id": "bandit-captain-srd51-2014",
+  "name": "Bandit Captain",
+  "type": "creature",
+  "subtype": null,
+  "ruleset": "2014",
+  "schemaVersion": 1,
+  "source": {
+    "book": "SRD 5.1",
+    "bookCode": "SRD51",
+    "pages": [
+      397
+    ],
+    "publisher": "Wizards of the Coast",
+    "publicationYear": null
+  },
+  "origin": "official",
+  "author": null,
+  "license": {
+    "type": "CC-BY-4.0",
+    "redistributable": true
+  },
+  "tags": null,
+  "aliases": null,
+  "relationships": [],
+  "replaces": null,
+  "replacedBy": null,
+  "status": {
+    "transcribed": true,
+    "reviewed": true,
+    "verified": false
+  },
+  "unknowns": {
+    "content.proficiencyBonus": "not_extracted",
+    "content.habitats": "not_extracted",
+    "source.publicationYear": "not_extracted",
+    "author": "not_extracted",
+    "subtype": "not_extracted",
+    "tags": "not_extracted",
+    "aliases": "not_extracted",
+    "replaces": "not_extracted",
+    "replacedBy": "not_extracted"
+  },
+  "enrichment": {
+    "version": 1,
+    "inputHash": "4f9b66b92505618472b0b24f5a7b4e4c99a6c1bbb14c8c3b92baa98503da1d54",
+    "verifiedFields": [],
+    "evidence": []
+  },
+  "provenance": {
+    "provider": "Open5e",
+    "upstreamId": "srd_bandit-captain",
+    "url": "https://github.com/open5e/open5e-api/tree/7d21c969d9290259a04ab678addc6c758f4ffa03/data/v2/wizards-of-the-coast/srd-2014",
+    "revision": "7d21c969d9290259a04ab678addc6c758f4ffa03",
+    "license": "CC-BY-4.0",
+    "corrections": []
+  },
+  "transcription": {
+    "kind": "creature",
+    "id": "bandit-captain-srd51-2014",
+    "name": "Bandit Captain",
+    "edition": "2014",
+    "source": {
+      "book": "SRD 5.1",
+      "page": 397
+    },
+    "provenance": {
+      "provider": "Open5e",
+      "upstreamId": "srd_bandit-captain",
+      "url": "https://github.com/open5e/open5e-api/tree/7d21c969d9290259a04ab678addc6c758f4ffa03/data/v2/wizards-of-the-coast/srd-2014",
+      "revision": "7d21c969d9290259a04ab678addc6c758f4ffa03",
+      "license": "CC-BY-4.0",
+      "corrections": []
+    },
+    "size": "Medium",
+    "type": "Humanoid (any race)",
+    "alignment": "any non-lawful alignment",
+    "cr": 2,
+    "armorClass": 15,
+    "armorDetail": "studded leather",
+    "hitPoints": 65,
+    "hitDice": "10d8+20",
+    "speed": {
+      "walk": 30
+    },
+    "hover": false,
+    "swarm": false,
+    "abilities": {
+      "strength": 15,
+      "dexterity": 16,
+      "constitution": 14,
+      "intelligence": 14,
+      "wisdom": 11,
+      "charisma": 14
+    },
+    "saves": {
+      "Strength": 4,
+      "Dexterity": 5,
+      "Wisdom": 2
+    },
+    "skills": {
+      "Athletics": 4,
+      "Deception": 4
+    },
+    "defenses": [],
+    "senses": "passive Perception 10",
+    "languages": "any two languages",
+    "description": "It takes a strong personality, ruthless cunning, and a silver tongue to keep a gang of bandits in line. The bandit captain has these qualities in spades. In addition to managing a crew of selfish malcontents, the pirate captain is a variation of the bandit captain, with a ship to protect and command. To keep the crew in line, the captain must mete out rewards and punishment on a regular basis. More than treasure, a bandit captain or pirate captain craves infamy. A prisoner who appeals to the captain’s vanity or ego is more likely to be treated fairly than a prisoner who does not or claims not to know anything of the captain’s colorful reputation.",
+    "legendaryDescription": "",
+    "traits": [],
+    "actions": [
+      {
+        "name": "Multiattack",
+        "section": "ACTION",
+        "order": 0,
+        "description": "The captain makes three melee attacks: two with its scimitar and one with its dagger. Or the captain makes two ranged attacks with its daggers.",
+        "attacks": []
+      },
+      {
+        "name": "Scimitar",
+        "section": "ACTION",
+        "order": 1,
+        "description": "Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 6 (1d6 + 3) slashing damage.",
+        "attacks": [
+          {
+            "attack_type": "WEAPON",
+            "damage_bonus": 3,
+            "damage_die_count": 1,
+            "damage_die_type": "D6",
+            "damage_type": "slashing",
+            "distance_unit": null,
+            "extra_damage_bonus": null,
+            "extra_damage_die_count": null,
+            "extra_damage_die_type": null,
+            "extra_damage_type": null,
+            "long_range": null,
+            "name": "Scimitar attack",
+            "parent": "srd_bandit-captain_scimitar",
+            "range": null,
+            "reach": 5,
+            "target_creature_only": false,
+            "to_hit_mod": 5
+          }
+        ]
+      },
+      {
+        "name": "Dagger",
+        "section": "ACTION",
+        "order": 2,
+        "description": "Melee or Ranged Weapon Attack: +5 to hit, reach 5 ft. or range 20/60 ft., one target. Hit: 5 (1d4 + 3) piercing damage.",
+        "attacks": [
+          {
+            "attack_type": "WEAPON",
+            "damage_bonus": 3,
+            "damage_die_count": 1,
+            "damage_die_type": "D4",
+            "damage_type": "piercing",
+            "distance_unit": null,
+            "extra_damage_bonus": null,
+            "extra_damage_die_count": null,
+            "extra_damage_die_type": null,
+            "extra_damage_type": null,
+            "long_range": 60,
+            "name": "Dagger Melee attack",
+            "parent": "srd_bandit-captain_dagger",
+            "range": 20,
+            "reach": 5,
+            "target_creature_only": false,
+            "to_hit_mod": 5
+          },
+          {
+            "attack_type": "WEAPON",
+            "damage_bonus": 3,
+            "damage_die_count": 1,
+            "damage_die_type": "D4",
+            "damage_type": "piercing",
+            "distance_unit": null,
+            "extra_damage_bonus": null,
+            "extra_damage_die_count": null,
+            "extra_damage_die_type": null,
+            "extra_damage_type": null,
+            "long_range": 60,
+            "name": "Dagger Ranged attack",
+            "parent": "srd_bandit-captain_dagger",
+            "range": 20,
+            "reach": 5,
+            "target_creature_only": false,
+            "to_hit_mod": 5
+          }
+        ]
+      },
+      {
+        "name": "Parry",
+        "section": "REACTION",
+        "order": 0,
+        "description": "The captain adds 2 to its AC against one melee attack that would hit it. To do so, the captain must see the attacker and be wielding a melee weapon.",
+        "attacks": []
+      }
+    ],
+    "typeLine": "Medium humanoid (any race), any non-lawful alignment",
+    "experiencePoints": 450,
+    "sourcePages": [
+      397
+    ],
+    "reviewStatus": "reviewed",
+    "reviewEvidence": {
+      "source": {
+        "book": "SRD 5.1",
+        "sha256": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+        "pages": [
+          397
+        ],
+        "url": "https://media.wizards.com/2023/downloads/dnd/SRD_CC_v5.1.pdf"
+      },
+      "contentHash": "2ee4de2e8e6ce3906b003e55690ae32d2980f034f2c7a050813d58d48028109d",
+      "method": "Complete field-by-field and ordered digital source comparison; source-image review of substantive differences and variants.",
+      "checks": [
+        "Every source stat block located independently by printed heading and column order.",
+        "All ability scores and printed modifiers, AC, HP/dice, movement, saves, skills, defenses, senses, languages, CR and XP compared.",
+        "Complete feature wording and usage limits retained in source order with separate action, reaction, and legendary-action sections.",
+        "Printed discrepancies checked on source images: bear attacks, dragon movement, Solar death threshold, devil CR/immunities, swarm skills, NPC HP/skills, Kraken attacks, Purple Worm attacks, Assassin damage and Harpy/Werewolf wording.",
+        "Structured attack hit bonuses, reach, ranges, and primary damage synchronized with source text."
+      ]
+    }
+  },
+  "sections": [],
+  "tables": [],
+  "content": {
+    "size": "Medium",
+    "creatureType": "Humanoid",
+    "creatureSubtypes": [
+      "any race"
+    ],
+    "alignment": "any non-lawful alignment",
+    "challengeRating": 2,
+    "experiencePoints": 450,
+    "proficiencyBonus": null,
+    "armorClass": {
+      "value": 15,
+      "description": "studded leather"
+    },
+    "hitPoints": {
+      "average": 65,
+      "dice": "10d8+20",
+      "description": "65 (10d8+20)"
+    },
+    "speed": {
+      "walk": 30,
+      "fly": 0,
+      "swim": 0,
+      "burrow": 0,
+      "climb": 0
+    },
+    "hover": false,
+    "swarm": false,
+    "abilityScores": {
+      "strength": 15,
+      "dexterity": 16,
+      "constitution": 14,
+      "intelligence": 14,
+      "wisdom": 11,
+      "charisma": 14
+    },
+    "savingThrows": {
+      "Strength": 4,
+      "Dexterity": 5,
+      "Wisdom": 2
+    },
+    "skills": {
+      "Athletics": 4,
+      "Deception": 4
+    },
+    "damageImmunities": [],
+    "damageResistances": [],
+    "damageVulnerabilities": [],
+    "conditionImmunities": [],
+    "senses": {
+      "description": "passive Perception 10"
+    },
+    "languages": [
+      "any two languages"
+    ],
+    "habitats": null,
+    "traits": [],
+    "actions": [
+      {
+        "name": "Multiattack",
+        "description": "The captain makes three melee attacks: two with its scimitar and one with its dagger. Or the captain makes two ranged attacks with its daggers."
+      },
+      {
+        "name": "Scimitar",
+        "description": "Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 6 (1d6 + 3) slashing damage."
+      },
+      {
+        "name": "Dagger",
+        "description": "Melee or Ranged Weapon Attack: +5 to hit, reach 5 ft. or range 20/60 ft., one target. Hit: 5 (1d4 + 3) piercing damage."
+      }
+    ],
+    "bonusActions": [],
+    "reactions": [
+      {
+        "name": "Parry",
+        "description": "The captain adds 2 to its AC against one melee attack that would hit it. To do so, the captain must see the attacker and be wielding a melee weapon."
+      }
+    ],
+    "legendaryActions": [],
+    "mythicActions": [],
+    "lairActions": [],
+    "spellcasting": [],
+    "description": "It takes a strong personality, ruthless cunning, and a silver tongue to keep a gang of bandits in line. The bandit captain has these qualities in spades. In addition to managing a crew of selfish malcontents, the pirate captain is a variation of the bandit captain, with a ship to protect and command. To keep the crew in line, the captain must mete out rewards and punishment on a regular basis. More than treasure, a bandit captain or pirate captain craves infamy. A prisoner who appeals to the captain’s vanity or ego is more likely to be treated fairly than a prisoner who does not or claims not to know anything of the captain’s colorful reputation."
+  }
+}

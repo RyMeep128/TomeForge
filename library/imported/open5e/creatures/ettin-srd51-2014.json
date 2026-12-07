@@ -4,7 +4,8 @@
   "name": "Ettin",
   "edition": "2014",
   "source": {
-    "book": "SRD 5.1"
+    "book": "SRD 5.1",
+    "page": 308
   },
   "provenance": {
     "provider": "Open5e",
@@ -51,26 +52,26 @@
     },
     {
       "name": "Wakeful",
-      "description": "When one of the ettin's heads is asleep, its other head is awake."
+      "description": "When one of the ettin’s heads is asleep, its other head is awake."
     }
   ],
   "actions": [
     {
       "name": "Multiattack",
-      "description": "The ettin makes two attacks: one with its battleaxe and one with its morningstar.",
       "section": "ACTION",
       "order": 0,
+      "description": "The ettin makes two attacks: one with its battleaxe and one with its morningstar.",
       "attacks": []
     },
     {
       "name": "Battleaxe",
-      "description": "Melee Weapon Attack: +7 to hit, reach 5 ft., one target. Hit: 14 (2d8 + 5) slashing damage.",
       "section": "ACTION",
       "order": 1,
+      "description": "Melee Weapon Attack: +7 to hit, reach 5 ft., one target. Hit: 14 (2d8 + 5) slashing damage.",
       "attacks": [
         {
           "attack_type": "WEAPON",
-          "damage_bonus": null,
+          "damage_bonus": 5,
           "damage_die_count": 2,
           "damage_die_type": "D8",
           "damage_type": "slashing",
@@ -91,13 +92,13 @@
     },
     {
       "name": "Morningstar",
-      "description": "Melee Weapon Attack: +7 to hit, reach 5 ft., one target. Hit: 14 (2d8 + 5) piercing damage.",
       "section": "ACTION",
       "order": 2,
+      "description": "Melee Weapon Attack: +7 to hit, reach 5 ft., one target. Hit: 14 (2d8 + 5) piercing damage.",
       "attacks": [
         {
           "attack_type": "WEAPON",
-          "damage_bonus": null,
+          "damage_bonus": 5,
           "damage_die_count": 2,
           "damage_die_type": "D8",
           "damage_type": "piercing",
@@ -116,5 +117,30 @@
         }
       ]
     }
-  ]
+  ],
+  "typeLine": "Large giant, chaotic evil",
+  "experiencePoints": 1100,
+  "sourcePages": [
+    308
+  ],
+  "reviewStatus": "reviewed",
+  "reviewEvidence": {
+    "source": {
+      "book": "SRD 5.1",
+      "sha256": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+      "pages": [
+        308
+      ],
+      "url": "https://media.wizards.com/2023/downloads/dnd/SRD_CC_v5.1.pdf"
+    },
+    "contentHash": "4238e1687ce10bd65ab5c0675fd1618d73bb14f7528d5cabcaac47ab8896b99d",
+    "method": "Complete field-by-field and ordered digital source comparison; source-image review of substantive differences and variants.",
+    "checks": [
+      "Every source stat block located independently by printed heading and column order.",
+      "All ability scores and printed modifiers, AC, HP/dice, movement, saves, skills, defenses, senses, languages, CR and XP compared.",
+      "Complete feature wording and usage limits retained in source order with separate action, reaction, and legendary-action sections.",
+      "Printed discrepancies checked on source images: bear attacks, dragon movement, Solar death threshold, devil CR/immunities, swarm skills, NPC HP/skills, Kraken attacks, Purple Worm attacks, Assassin damage and Harpy/Werewolf wording.",
+      "Structured attack hit bonuses, reach, ranges, and primary damage synchronized with source text."
+    ]
+  }
 }

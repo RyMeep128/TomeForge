@@ -1,0 +1,405 @@
+{
+  "id": "solar-srd51-2014",
+  "name": "Solar",
+  "type": "creature",
+  "subtype": null,
+  "ruleset": "2014",
+  "schemaVersion": 1,
+  "source": {
+    "book": "SRD 5.1",
+    "bookCode": "SRD51",
+    "pages": [
+      262,
+      263
+    ],
+    "publisher": "Wizards of the Coast",
+    "publicationYear": null
+  },
+  "origin": "official",
+  "author": null,
+  "license": {
+    "type": "CC-BY-4.0",
+    "redistributable": true
+  },
+  "tags": null,
+  "aliases": null,
+  "relationships": [],
+  "replaces": null,
+  "replacedBy": null,
+  "status": {
+    "transcribed": true,
+    "reviewed": true,
+    "verified": false
+  },
+  "unknowns": {
+    "content.proficiencyBonus": "not_extracted",
+    "content.habitats": "not_extracted",
+    "source.publicationYear": "not_extracted",
+    "author": "not_extracted",
+    "subtype": "not_extracted",
+    "tags": "not_extracted",
+    "aliases": "not_extracted",
+    "replaces": "not_extracted",
+    "replacedBy": "not_extracted"
+  },
+  "enrichment": {
+    "version": 1,
+    "inputHash": "903c409091be0cdb5bcb499e3bb91055758478be317bce385348a2b44c1e603a",
+    "verifiedFields": [],
+    "evidence": []
+  },
+  "provenance": {
+    "provider": "Open5e",
+    "upstreamId": "srd_solar",
+    "url": "https://github.com/open5e/open5e-api/tree/7d21c969d9290259a04ab678addc6c758f4ffa03/data/v2/wizards-of-the-coast/srd-2014",
+    "revision": "7d21c969d9290259a04ab678addc6c758f4ffa03",
+    "license": "CC-BY-4.0",
+    "corrections": []
+  },
+  "transcription": {
+    "kind": "creature",
+    "id": "solar-srd51-2014",
+    "name": "Solar",
+    "edition": "2014",
+    "source": {
+      "book": "SRD 5.1",
+      "page": 262
+    },
+    "provenance": {
+      "provider": "Open5e",
+      "upstreamId": "srd_solar",
+      "url": "https://github.com/open5e/open5e-api/tree/7d21c969d9290259a04ab678addc6c758f4ffa03/data/v2/wizards-of-the-coast/srd-2014",
+      "revision": "7d21c969d9290259a04ab678addc6c758f4ffa03",
+      "license": "CC-BY-4.0",
+      "corrections": []
+    },
+    "size": "Large",
+    "type": "Celestial",
+    "alignment": "lawful good",
+    "cr": 21,
+    "armorClass": 21,
+    "armorDetail": "natural armor",
+    "hitPoints": 243,
+    "hitDice": "18d10+144",
+    "speed": {
+      "walk": 50,
+      "fly": 150
+    },
+    "hover": false,
+    "swarm": false,
+    "abilities": {
+      "strength": 26,
+      "dexterity": 22,
+      "constitution": 26,
+      "intelligence": 25,
+      "wisdom": 25,
+      "charisma": 30
+    },
+    "saves": {
+      "Intelligence": 14,
+      "Wisdom": 14,
+      "Charisma": 17
+    },
+    "skills": {
+      "Perception": 14
+    },
+    "defenses": [
+      {
+        "label": "Damage Resistances",
+        "text": "radiant; bludgeoning, piercing, and slashing from nonmagical attacks"
+      },
+      {
+        "label": "Damage Immunities",
+        "text": "necrotic, poison"
+      },
+      {
+        "label": "Condition Immunities",
+        "text": "charmed, exhaustion, frightened, poisoned"
+      }
+    ],
+    "senses": "truesight 120 ft., passive Perception 24",
+    "languages": "all, telepathy 120 ft.",
+    "description": "",
+    "legendaryDescription": "The solar can take 3 legendary actions, choosing from the options below. Only one legendary action option can be used at a time and only at the end of another creature’s turn. The solar regains spent legendary actions at the start of its turn.",
+    "traits": [
+      {
+        "name": "Angelic Weapons",
+        "description": "The solar’s weapon attacks are magical. When the solar hits with any weapon, the weapon deals an extra 6d8 radiant damage (included in the attack)."
+      },
+      {
+        "name": "Divine Awareness",
+        "description": "The solar knows if it hears a lie."
+      },
+      {
+        "name": "Innate Spellcasting",
+        "description": "The solar’s spellcasting ability is Charisma (spell save DC 25). It can innately cast the following spells, requiring no material components: At will: detect evil and good, invisibility (self only) 3/day each: blade barrier, dispel evil and good, resurrection 1/day each: commune, control weather"
+      },
+      {
+        "name": "Magic Resistance",
+        "description": "The solar has advantage on saving throws against spells and other magical effects."
+      }
+    ],
+    "actions": [
+      {
+        "name": "Multiattack",
+        "section": "ACTION",
+        "order": 0,
+        "description": "The solar makes two greatsword attacks.",
+        "attacks": []
+      },
+      {
+        "name": "Greatsword",
+        "section": "ACTION",
+        "order": 1,
+        "description": "Melee Weapon Attack: +15 to hit, reach 5 ft., one target. Hit: 22 (4d6 + 8) slashing damage plus 27 (6d8) radiant damage.",
+        "attacks": [
+          {
+            "attack_type": "WEAPON",
+            "damage_bonus": 8,
+            "damage_die_count": 4,
+            "damage_die_type": "D6",
+            "damage_type": "slashing",
+            "distance_unit": null,
+            "extra_damage_bonus": null,
+            "extra_damage_die_count": null,
+            "extra_damage_die_type": null,
+            "extra_damage_type": "radiant",
+            "long_range": null,
+            "name": "Greatsword attack",
+            "parent": "srd_solar_greatsword",
+            "range": null,
+            "reach": 5,
+            "target_creature_only": false,
+            "to_hit_mod": 15
+          }
+        ]
+      },
+      {
+        "name": "Slaying Longbow",
+        "section": "ACTION",
+        "order": 2,
+        "description": "Ranged Weapon Attack: +13 to hit, range 150/600 ft., one target. Hit: 15 (2d8 + 6) piercing damage plus 27 (6d8) radiant damage. If the target is a creature that has 100 hit points or fewer, it must succeed on a DC 15 Constitution saving throw or die.",
+        "attacks": [
+          {
+            "attack_type": "WEAPON",
+            "damage_bonus": 6,
+            "damage_die_count": 2,
+            "damage_die_type": "D8",
+            "damage_type": "piercing",
+            "distance_unit": null,
+            "extra_damage_bonus": null,
+            "extra_damage_die_count": null,
+            "extra_damage_die_type": null,
+            "extra_damage_type": "radiant",
+            "long_range": 600,
+            "name": "Slaying Longbow attack",
+            "parent": "srd_solar_slaying-longbow",
+            "range": 150,
+            "reach": null,
+            "target_creature_only": false,
+            "to_hit_mod": 13
+          }
+        ]
+      },
+      {
+        "name": "Flying Sword",
+        "section": "ACTION",
+        "order": 3,
+        "description": "The solar releases its greatsword to hover magically in an unoccupied space within 5 feet of it. If the solar can see the sword, the solar can mentally command it as a bonus action to fly up to 50 feet and either make one attack against a target or return to the solar’s hands. If the hovering sword is targeted by any effect, the solar is considered to be holding it. The hovering sword falls if the solar dies.",
+        "attacks": []
+      },
+      {
+        "name": "Healing Touch (4/Day)",
+        "section": "ACTION",
+        "order": 4,
+        "description": "The solar touches another creature. The target magically regains 40 (8d8 + 4) hit points and is freed from any curse, disease, poison, blindness, or deafness.",
+        "attacks": []
+      },
+      {
+        "name": "Teleport",
+        "section": "LEGENDARY_ACTION",
+        "order": 0,
+        "description": "The solar magically teleports, along with any equipment it is wearing or carrying, up to 120 feet to an unoccupied space it can see.",
+        "attacks": []
+      },
+      {
+        "name": "Searing Burst",
+        "section": "LEGENDARY_ACTION",
+        "order": 1,
+        "cost": 2,
+        "description": "The solar emits magical, divine energy. Each creature of its choice in a 10---foot radius must make a DC 23 Dexterity saving throw, taking 14 (4d6) fire damage plus 14 (4d6) radiant damage on a failed save, or half as much damage on a successful one.",
+        "attacks": []
+      },
+      {
+        "name": "Blinding Gaze",
+        "section": "LEGENDARY_ACTION",
+        "order": 2,
+        "cost": 3,
+        "description": "The solar targets one creature it can see within 30 feet of it. If the target can see it, the target must succeed on a DC 15 Constitution saving throw or be blinded until magic such as the lesser restoration spell removes the blindness.",
+        "attacks": []
+      }
+    ],
+    "typeLine": "Large celestial, lawful good",
+    "experiencePoints": 33000,
+    "sourcePages": [
+      262,
+      263
+    ],
+    "reviewStatus": "reviewed",
+    "reviewEvidence": {
+      "source": {
+        "book": "SRD 5.1",
+        "sha256": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+        "pages": [
+          262,
+          263
+        ],
+        "url": "https://media.wizards.com/2023/downloads/dnd/SRD_CC_v5.1.pdf"
+      },
+      "contentHash": "3e1f8b660259def772fef37997a87829df1f05f72f45438d9bc68774f94cd8e8",
+      "method": "Complete field-by-field and ordered digital source comparison; source-image review of substantive differences and variants.",
+      "checks": [
+        "Every source stat block located independently by printed heading and column order.",
+        "All ability scores and printed modifiers, AC, HP/dice, movement, saves, skills, defenses, senses, languages, CR and XP compared.",
+        "Complete feature wording and usage limits retained in source order with separate action, reaction, and legendary-action sections.",
+        "Printed discrepancies checked on source images: bear attacks, dragon movement, Solar death threshold, devil CR/immunities, swarm skills, NPC HP/skills, Kraken attacks, Purple Worm attacks, Assassin damage and Harpy/Werewolf wording.",
+        "Structured attack hit bonuses, reach, ranges, and primary damage synchronized with source text."
+      ]
+    }
+  },
+  "sections": [],
+  "tables": [],
+  "content": {
+    "size": "Large",
+    "creatureType": "Celestial",
+    "creatureSubtypes": [],
+    "alignment": "lawful good",
+    "challengeRating": 21,
+    "experiencePoints": 33000,
+    "proficiencyBonus": null,
+    "armorClass": {
+      "value": 21,
+      "description": "natural armor"
+    },
+    "hitPoints": {
+      "average": 243,
+      "dice": "18d10+144",
+      "description": "243 (18d10+144)"
+    },
+    "speed": {
+      "walk": 50,
+      "fly": 150,
+      "swim": 0,
+      "burrow": 0,
+      "climb": 0
+    },
+    "hover": false,
+    "swarm": false,
+    "abilityScores": {
+      "strength": 26,
+      "dexterity": 22,
+      "constitution": 26,
+      "intelligence": 25,
+      "wisdom": 25,
+      "charisma": 30
+    },
+    "savingThrows": {
+      "Intelligence": 14,
+      "Wisdom": 14,
+      "Charisma": 17
+    },
+    "skills": {
+      "Perception": 14
+    },
+    "damageImmunities": [
+      "necrotic",
+      "poison"
+    ],
+    "damageResistances": [
+      "radiant",
+      "bludgeoning",
+      "piercing",
+      "and slashing from nonmagical attacks"
+    ],
+    "damageVulnerabilities": [],
+    "conditionImmunities": [
+      "charmed",
+      "exhaustion",
+      "frightened",
+      "poisoned"
+    ],
+    "senses": {
+      "description": "truesight 120 ft., passive Perception 24"
+    },
+    "languages": [
+      "all",
+      "telepathy 120 ft."
+    ],
+    "habitats": null,
+    "traits": [
+      {
+        "name": "Angelic Weapons",
+        "description": "The solar’s weapon attacks are magical. When the solar hits with any weapon, the weapon deals an extra 6d8 radiant damage (included in the attack)."
+      },
+      {
+        "name": "Divine Awareness",
+        "description": "The solar knows if it hears a lie."
+      },
+      {
+        "name": "Innate Spellcasting",
+        "description": "The solar’s spellcasting ability is Charisma (spell save DC 25). It can innately cast the following spells, requiring no material components: At will: detect evil and good, invisibility (self only) 3/day each: blade barrier, dispel evil and good, resurrection 1/day each: commune, control weather"
+      },
+      {
+        "name": "Magic Resistance",
+        "description": "The solar has advantage on saving throws against spells and other magical effects."
+      }
+    ],
+    "actions": [
+      {
+        "name": "Multiattack",
+        "description": "The solar makes two greatsword attacks."
+      },
+      {
+        "name": "Greatsword",
+        "description": "Melee Weapon Attack: +15 to hit, reach 5 ft., one target. Hit: 22 (4d6 + 8) slashing damage plus 27 (6d8) radiant damage."
+      },
+      {
+        "name": "Slaying Longbow",
+        "description": "Ranged Weapon Attack: +13 to hit, range 150/600 ft., one target. Hit: 15 (2d8 + 6) piercing damage plus 27 (6d8) radiant damage. If the target is a creature that has 100 hit points or fewer, it must succeed on a DC 15 Constitution saving throw or die."
+      },
+      {
+        "name": "Flying Sword",
+        "description": "The solar releases its greatsword to hover magically in an unoccupied space within 5 feet of it. If the solar can see the sword, the solar can mentally command it as a bonus action to fly up to 50 feet and either make one attack against a target or return to the solar’s hands. If the hovering sword is targeted by any effect, the solar is considered to be holding it. The hovering sword falls if the solar dies."
+      },
+      {
+        "name": "Healing Touch (4/Day)",
+        "description": "The solar touches another creature. The target magically regains 40 (8d8 + 4) hit points and is freed from any curse, disease, poison, blindness, or deafness."
+      }
+    ],
+    "bonusActions": [],
+    "reactions": [],
+    "legendaryActions": [
+      {
+        "name": "Teleport",
+        "description": "The solar magically teleports, along with any equipment it is wearing or carrying, up to 120 feet to an unoccupied space it can see."
+      },
+      {
+        "name": "Searing Burst",
+        "description": "The solar emits magical, divine energy. Each creature of its choice in a 10---foot radius must make a DC 23 Dexterity saving throw, taking 14 (4d6) fire damage plus 14 (4d6) radiant damage on a failed save, or half as much damage on a successful one."
+      },
+      {
+        "name": "Blinding Gaze",
+        "description": "The solar targets one creature it can see within 30 feet of it. If the target can see it, the target must succeed on a DC 15 Constitution saving throw or be blinded until magic such as the lesser restoration spell removes the blindness."
+      }
+    ],
+    "mythicActions": [],
+    "lairActions": [],
+    "spellcasting": [
+      {
+        "name": "Innate Spellcasting",
+        "description": "The solar’s spellcasting ability is Charisma (spell save DC 25). It can innately cast the following spells, requiring no material components: At will: detect evil and good, invisibility (self only) 3/day each: blade barrier, dispel evil and good, resurrection 1/day each: commune, control weather"
+      }
+    ],
+    "description": ""
+  }
+}

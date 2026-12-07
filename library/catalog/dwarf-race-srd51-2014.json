@@ -1,0 +1,232 @@
+{
+  "id": "dwarf-race-srd51-2014",
+  "name": "Dwarf",
+  "type": "race",
+  "subtype": null,
+  "ruleset": "2014",
+  "schemaVersion": 1,
+  "source": {
+    "book": "SRD 5.1",
+    "bookCode": "SRD51",
+    "pages": [
+      3,
+      4
+    ],
+    "publisher": "Wizards of the Coast",
+    "publicationYear": null
+  },
+  "origin": "official",
+  "author": null,
+  "license": {
+    "type": "CC-BY-4.0",
+    "redistributable": true
+  },
+  "tags": null,
+  "aliases": null,
+  "relationships": [
+    {
+      "type": "references",
+      "targetId": "dwarf-race-srd51-2014-subrace-hill-dwarf",
+      "conditions": [],
+      "external": false
+    },
+    {
+      "type": "grants",
+      "targetId": "dwarf-race-srd51-2014-feature-unknown-darkvision",
+      "conditions": [],
+      "external": false
+    },
+    {
+      "type": "grants",
+      "targetId": "dwarf-race-srd51-2014-feature-unknown-dwarven-resilience",
+      "conditions": [],
+      "external": false
+    },
+    {
+      "type": "grants",
+      "targetId": "dwarf-race-srd51-2014-feature-unknown-dwarven-combat-training",
+      "conditions": [],
+      "external": false
+    },
+    {
+      "type": "grants",
+      "targetId": "dwarf-race-srd51-2014-feature-unknown-tool-proficiency",
+      "conditions": [],
+      "external": false
+    },
+    {
+      "type": "grants",
+      "targetId": "dwarf-race-srd51-2014-feature-unknown-stonecunning",
+      "conditions": [],
+      "external": false
+    }
+  ],
+  "replaces": null,
+  "replacedBy": null,
+  "status": {
+    "transcribed": true,
+    "reviewed": true,
+    "verified": false
+  },
+  "unknowns": {
+    "content.parentRaceId": "not_extracted",
+    "content.creatureType": "not_extracted",
+    "content.speed.fly": "not_extracted",
+    "content.speed.swim": "not_extracted",
+    "content.speed.climb": "not_extracted",
+    "content.speed.burrow": "not_extracted",
+    "content.abilityScoreBonuses.0.choose": "not_extracted",
+    "content.abilityScoreBonuses.1.choose": "not_extracted",
+    "content.grantedSpellIds": "not_extracted",
+    "content.proficiencies": "not_extracted",
+    "source.publicationYear": "not_extracted",
+    "author": "not_extracted",
+    "subtype": "not_extracted",
+    "tags": "not_extracted",
+    "aliases": "not_extracted",
+    "replaces": "not_extracted",
+    "replacedBy": "not_extracted",
+    "content.traits.0.level": "not_extracted",
+    "content.traits.1.level": "not_extracted",
+    "content.traits.2.level": "not_extracted",
+    "content.traits.3.level": "not_extracted",
+    "content.traits.4.level": "not_extracted"
+  },
+  "enrichment": {
+    "version": 1,
+    "inputHash": "02d8c855d307a723159d892e90993c358c6e1e4d76e503d805e4e7e4d7dbab0a",
+    "verifiedFields": [],
+    "evidence": []
+  },
+  "provenance": {
+    "provider": "Official SRD PDF",
+    "upstreamId": "SRD 5.1:3:Dwarf",
+    "url": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf",
+    "revision": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+    "license": "CC-BY-4.0",
+    "corrections": [
+      "Normalized line wraps; reconstructed reading order. Machine extraction requires source-image review."
+    ]
+  },
+  "transcription": {
+    "kind": "race",
+    "id": "dwarf-race-srd51-2014",
+    "name": "Dwarf",
+    "edition": "2014",
+    "source": {
+      "book": "SRD 5.1",
+      "page": 3
+    },
+    "sourcePages": [
+      3,
+      4
+    ],
+    "reviewStatus": "reviewed",
+    "body": "#### Dwarf Traits\n\nYour dwarf character has an assortment of inborn abilities, part and parcel of dwarven nature.\n\n**Ability Score Increase.** Your Constitution score increases by 2.\n\n**Age.** Dwarves mature at the same rate as humans, but they’re considered young until they reach the age of 50. On average, they live about 350 years.\n\n**Alignment.** Most dwarves are lawful, believing firmly in the benefits of a well--ordered society. They tend toward good as well, with a strong sense of fair play and a belief that everyone deserves to share in the benefits of a just order.\n\n**Size.** Dwarves stand between 4 and 5 feet tall and average about 150 pounds. Your size is Medium.\n\n**Speed.** Your base walking speed is 25 feet. Your speed is not reduced by wearing heavy armor.\n\n**Darkvision.** Accustomed to life underground, you have superior vision in dark and dim conditions. You can see in dim light within 60 feet of you as if it were bright light, and in darkness as if it were dim light. You can’t discern color in darkness, only shades of gray.\n\n**Dwarven Resilience.** You have advantage on saving throws against poison, and you have resistance against poison damage.\n\n**Dwarven Combat Training.** You have proficiency with the battleaxe, handaxe, light hammer, and warhammer.\n\n**Tool Proficiency.** You gain proficiency with the artisan’s tools of your choice: smith’s tools, brewer’s supplies, or mason’s tools.\n\n**Stonecunning.** Whenever you make an Intelligence (History) check related to the origin of stonework, you are considered proficient in the History skill and add double your proficiency bonus to the check, instead of your normal proficiency bonus.\n\n**Languages.** You can speak, read, and write Common and Dwarvish. Dwarvish is full of hard consonants and guttural sounds, and those characteristics spill over into whatever other language a dwarf might speak.\n\n#### Hill Dwarf\n\nAs a hill dwarf, you have keen senses, deep intuition, and remarkable resilience.\n\n**Ability Score Increase.** Your Wisdom score increases by 1.\n\n**Dwarven Toughness.** Your hit point maximum increases by 1, and it increases by 1 every time you gain a level.",
+    "provenance": {
+      "provider": "Official SRD PDF",
+      "upstreamId": "SRD 5.1:3:Dwarf",
+      "url": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf",
+      "revision": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+      "license": "CC-BY-4.0",
+      "corrections": [
+        "Normalized line wraps; reconstructed reading order. Machine extraction requires source-image review."
+      ]
+    },
+    "reviewEvidence": {
+      "source": {
+        "book": "SRD 5.1",
+        "sha256": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+        "pages": [
+          3,
+          4
+        ],
+        "url": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf"
+      },
+      "contentHash": "952b56643aa4c741bf4e2ee7b06da95c23e0977820457ae4030f783bccc268e5",
+      "method": "Complete ordered digital source comparison for an entry without non-linear tables.",
+      "checks": [
+        "Full source heading and exact section boundaries checked.",
+        "Complete ordered wording, numbers, dice, and arithmetic signs match the official source.",
+        "No table cells are inferred or excluded from this entry."
+      ]
+    }
+  },
+  "sections": [
+    {
+      "heading": "Dwarf Traits",
+      "depth": 4,
+      "markdown": "Your dwarf character has an assortment of inborn abilities, part and parcel of dwarven nature.\n\n**Ability Score Increase.** Your Constitution score increases by 2.\n\n**Age.** Dwarves mature at the same rate as humans, but they’re considered young until they reach the age of 50. On average, they live about 350 years.\n\n**Alignment.** Most dwarves are lawful, believing firmly in the benefits of a well--ordered society. They tend toward good as well, with a strong sense of fair play and a belief that everyone deserves to share in the benefits of a just order.\n\n**Size.** Dwarves stand between 4 and 5 feet tall and average about 150 pounds. Your size is Medium.\n\n**Speed.** Your base walking speed is 25 feet. Your speed is not reduced by wearing heavy armor.\n\n**Darkvision.** Accustomed to life underground, you have superior vision in dark and dim conditions. You can see in dim light within 60 feet of you as if it were bright light, and in darkness as if it were dim light. You can’t discern color in darkness, only shades of gray.\n\n**Dwarven Resilience.** You have advantage on saving throws against poison, and you have resistance against poison damage.\n\n**Dwarven Combat Training.** You have proficiency with the battleaxe, handaxe, light hammer, and warhammer.\n\n**Tool Proficiency.** You gain proficiency with the artisan’s tools of your choice: smith’s tools, brewer’s supplies, or mason’s tools.\n\n**Stonecunning.** Whenever you make an Intelligence (History) check related to the origin of stonework, you are considered proficient in the History skill and add double your proficiency bonus to the check, instead of your normal proficiency bonus.\n\n**Languages.** You can speak, read, and write Common and Dwarvish. Dwarvish is full of hard consonants and guttural sounds, and those characteristics spill over into whatever other language a dwarf might speak."
+    },
+    {
+      "heading": "Hill Dwarf",
+      "depth": 4,
+      "markdown": "As a hill dwarf, you have keen senses, deep intuition, and remarkable resilience.\n\n**Ability Score Increase.** Your Wisdom score increases by 1.\n\n**Dwarven Toughness.** Your hit point maximum increases by 1, and it increases by 1 every time you gain a level."
+    }
+  ],
+  "tables": [],
+  "content": {
+    "parentRaceId": null,
+    "subraceIds": [
+      "dwarf-race-srd51-2014-subrace-hill-dwarf"
+    ],
+    "creatureType": null,
+    "sizes": [
+      "Medium"
+    ],
+    "speed": {
+      "walk": 25,
+      "fly": null,
+      "swim": null,
+      "climb": null,
+      "burrow": null
+    },
+    "abilityScoreBonuses": [
+      {
+        "abilities": [
+          "constitution"
+        ],
+        "amount": 2,
+        "choose": null,
+        "description": "Your Constitution score increases by 2"
+      },
+      {
+        "abilities": [
+          "wisdom"
+        ],
+        "amount": 1,
+        "choose": null,
+        "description": "Your Wisdom score increases by 1"
+      }
+    ],
+    "languages": [
+      "Common",
+      "Dwarvish"
+    ],
+    "traits": [
+      {
+        "level": null,
+        "featureId": "dwarf-race-srd51-2014-feature-unknown-darkvision"
+      },
+      {
+        "level": null,
+        "featureId": "dwarf-race-srd51-2014-feature-unknown-dwarven-resilience"
+      },
+      {
+        "level": null,
+        "featureId": "dwarf-race-srd51-2014-feature-unknown-dwarven-combat-training"
+      },
+      {
+        "level": null,
+        "featureId": "dwarf-race-srd51-2014-feature-unknown-tool-proficiency"
+      },
+      {
+        "level": null,
+        "featureId": "dwarf-race-srd51-2014-feature-unknown-stonecunning"
+      }
+    ],
+    "grantedSpellIds": null,
+    "proficiencies": null,
+    "description": "#### Dwarf Traits\n\nYour dwarf character has an assortment of inborn abilities, part and parcel of dwarven nature.\n\n**Ability Score Increase.** Your Constitution score increases by 2.\n\n**Age.** Dwarves mature at the same rate as humans, but they’re considered young until they reach the age of 50. On average, they live about 350 years.\n\n**Alignment.** Most dwarves are lawful, believing firmly in the benefits of a well--ordered society. They tend toward good as well, with a strong sense of fair play and a belief that everyone deserves to share in the benefits of a just order.\n\n**Size.** Dwarves stand between 4 and 5 feet tall and average about 150 pounds. Your size is Medium.\n\n**Speed.** Your base walking speed is 25 feet. Your speed is not reduced by wearing heavy armor.\n\n**Darkvision.** Accustomed to life underground, you have superior vision in dark and dim conditions. You can see in dim light within 60 feet of you as if it were bright light, and in darkness as if it were dim light. You can’t discern color in darkness, only shades of gray.\n\n**Dwarven Resilience.** You have advantage on saving throws against poison, and you have resistance against poison damage.\n\n**Dwarven Combat Training.** You have proficiency with the battleaxe, handaxe, light hammer, and warhammer.\n\n**Tool Proficiency.** You gain proficiency with the artisan’s tools of your choice: smith’s tools, brewer’s supplies, or mason’s tools.\n\n**Stonecunning.** Whenever you make an Intelligence (History) check related to the origin of stonework, you are considered proficient in the History skill and add double your proficiency bonus to the check, instead of your normal proficiency bonus.\n\n**Languages.** You can speak, read, and write Common and Dwarvish. Dwarvish is full of hard consonants and guttural sounds, and those characteristics spill over into whatever other language a dwarf might speak.\n\n#### Hill Dwarf\n\nAs a hill dwarf, you have keen senses, deep intuition, and remarkable resilience.\n\n**Ability Score Increase.** Your Wisdom score increases by 1.\n\n**Dwarven Toughness.** Your hit point maximum increases by 1, and it increases by 1 every time you gain a level."
+  }
+}

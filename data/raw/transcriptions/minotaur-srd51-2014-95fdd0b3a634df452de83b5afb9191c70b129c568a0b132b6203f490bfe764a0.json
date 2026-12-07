@@ -1,0 +1,143 @@
+{
+  "kind": "creature",
+  "id": "minotaur-srd51-2014",
+  "name": "Minotaur",
+  "edition": "2014",
+  "source": {
+    "book": "SRD 5.1",
+    "page": 333
+  },
+  "provenance": {
+    "provider": "Open5e",
+    "upstreamId": "srd_minotaur",
+    "url": "https://github.com/open5e/open5e-api/tree/7d21c969d9290259a04ab678addc6c758f4ffa03/data/v2/wizards-of-the-coast/srd-2014",
+    "revision": "7d21c969d9290259a04ab678addc6c758f4ffa03",
+    "license": "CC-BY-4.0",
+    "corrections": []
+  },
+  "size": "Large",
+  "type": "Monstrosity",
+  "alignment": "chaotic evil",
+  "cr": 3,
+  "armorClass": 14,
+  "armorDetail": "natural armor",
+  "hitPoints": 76,
+  "hitDice": "9d10+27",
+  "speed": {
+    "walk": 40
+  },
+  "hover": false,
+  "swarm": false,
+  "abilities": {
+    "strength": 18,
+    "dexterity": 11,
+    "constitution": 16,
+    "intelligence": 6,
+    "wisdom": 16,
+    "charisma": 9
+  },
+  "saves": {},
+  "skills": {
+    "Perception": 7
+  },
+  "defenses": [],
+  "senses": "darkvision 60 ft., passive Perception 17",
+  "languages": "Abyssal",
+  "description": "",
+  "legendaryDescription": "",
+  "traits": [
+    {
+      "name": "Charge",
+      "description": "If the minotaur moves at least 10 feet straight toward a target and then hits it with a gore attack on the same turn, the target takes an extra 9 (2d8) piercing damage. If the target is a creature, it must succeed on a DC 14 Strength saving throw or be pushed up to 10 feet away and knocked prone."
+    },
+    {
+      "name": "Labyrinthine Recall",
+      "description": "The minotaur can perfectly recall any path it has traveled."
+    },
+    {
+      "name": "Reckless",
+      "description": "At the start of its turn, the minotaur can gain advantage on all melee weapon attack rolls it makes during that turn, but attack rolls against it have advantage until the start of its next turn."
+    }
+  ],
+  "actions": [
+    {
+      "name": "Greataxe",
+      "section": "ACTION",
+      "order": 0,
+      "description": "Melee Weapon Attack: +6 to hit, reach 5 ft., one target. Hit: 17 (2d12 + 4) slashing damage.",
+      "attacks": [
+        {
+          "attack_type": "WEAPON",
+          "damage_bonus": 4,
+          "damage_die_count": 2,
+          "damage_die_type": "D12",
+          "damage_type": "slashing",
+          "distance_unit": null,
+          "extra_damage_bonus": null,
+          "extra_damage_die_count": null,
+          "extra_damage_die_type": null,
+          "extra_damage_type": null,
+          "long_range": null,
+          "name": "Greataxe attack",
+          "parent": "srd_minotaur_greataxe",
+          "range": null,
+          "reach": 5,
+          "target_creature_only": false,
+          "to_hit_mod": 6
+        }
+      ]
+    },
+    {
+      "name": "Gore",
+      "section": "ACTION",
+      "order": 1,
+      "description": "Melee Weapon Attack: +6 to hit, reach 5 ft., one target. Hit: 13 (2d8 + 4) piercing damage.",
+      "attacks": [
+        {
+          "attack_type": "WEAPON",
+          "damage_bonus": 4,
+          "damage_die_count": 2,
+          "damage_die_type": "D8",
+          "damage_type": "piercing",
+          "distance_unit": null,
+          "extra_damage_bonus": null,
+          "extra_damage_die_count": null,
+          "extra_damage_die_type": null,
+          "extra_damage_type": null,
+          "long_range": null,
+          "name": "Gore attack",
+          "parent": "srd_minotaur_gore",
+          "range": null,
+          "reach": 5,
+          "target_creature_only": false,
+          "to_hit_mod": 6
+        }
+      ]
+    }
+  ],
+  "typeLine": "Large monstrosity, chaotic evil",
+  "experiencePoints": 700,
+  "sourcePages": [
+    333
+  ],
+  "reviewStatus": "reviewed",
+  "reviewEvidence": {
+    "source": {
+      "book": "SRD 5.1",
+      "sha256": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+      "pages": [
+        333
+      ],
+      "url": "https://media.wizards.com/2023/downloads/dnd/SRD_CC_v5.1.pdf"
+    },
+    "contentHash": "7c03e05e116f037e5c0fe0c8945c9b4fcf1340166bed32644df6088b252638fc",
+    "method": "Complete field-by-field and ordered digital source comparison; source-image review of substantive differences and variants.",
+    "checks": [
+      "Every source stat block located independently by printed heading and column order.",
+      "All ability scores and printed modifiers, AC, HP/dice, movement, saves, skills, defenses, senses, languages, CR and XP compared.",
+      "Complete feature wording and usage limits retained in source order with separate action, reaction, and legendary-action sections.",
+      "Printed discrepancies checked on source images: bear attacks, dragon movement, Solar death threshold, devil CR/immunities, swarm skills, NPC HP/skills, Kraken attacks, Purple Worm attacks, Assassin damage and Harpy/Werewolf wording.",
+      "Structured attack hit bonuses, reach, ranges, and primary damage synchronized with source text."
+    ]
+  }
+}

@@ -4,7 +4,8 @@
   "name": "Commoner",
   "edition": "2014",
   "source": {
-    "book": "SRD 5.1"
+    "book": "SRD 5.1",
+    "page": 398
   },
   "provenance": {
     "provider": "Open5e",
@@ -15,7 +16,7 @@
     "corrections": []
   },
   "size": "Medium",
-  "type": "Humanoid",
+  "type": "Humanoid (any race)",
   "alignment": "any alignment",
   "cr": 0,
   "armorClass": 10,
@@ -40,21 +41,21 @@
   "defenses": [],
   "senses": "passive Perception 10",
   "languages": "any one language (usually Common)",
-  "description": "**Commoners** include peasants, serfs, slaves, servants, pilgrims, merchants, artisans, and hermits.",
+  "description": "Commoners include peasants, serfs, slaves, servants, pilgrims, merchants, artisans, and hermits.",
   "legendaryDescription": "",
   "traits": [],
   "actions": [
     {
       "name": "Club",
-      "description": "Melee Weapon Attack: +2 to hit, reach 5 ft., one target. Hit: 2 (1d4) bludgeoning damage.",
       "section": "ACTION",
       "order": 0,
+      "description": "Melee Weapon Attack: +2 to hit, reach 5 ft., one target. Hit: 2 (1d4) bludgeoning damage.",
       "attacks": [
         {
           "attack_type": "WEAPON",
-          "damage_bonus": null,
-          "damage_die_count": null,
-          "damage_die_type": null,
+          "damage_bonus": 0,
+          "damage_die_count": 1,
+          "damage_die_type": "D4",
           "damage_type": "bludgeoning",
           "distance_unit": null,
           "extra_damage_bonus": null,
@@ -71,5 +72,30 @@
         }
       ]
     }
-  ]
+  ],
+  "typeLine": "Medium humanoid (any race), any alignment",
+  "experiencePoints": 10,
+  "sourcePages": [
+    398
+  ],
+  "reviewStatus": "reviewed",
+  "reviewEvidence": {
+    "source": {
+      "book": "SRD 5.1",
+      "sha256": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+      "pages": [
+        398
+      ],
+      "url": "https://media.wizards.com/2023/downloads/dnd/SRD_CC_v5.1.pdf"
+    },
+    "contentHash": "70ca43321dfd06f20c56ebe4d602ce4fdae37fe08d8e384cf5fb10a261d82450",
+    "method": "Complete field-by-field and ordered digital source comparison; source-image review of substantive differences and variants.",
+    "checks": [
+      "Every source stat block located independently by printed heading and column order.",
+      "All ability scores and printed modifiers, AC, HP/dice, movement, saves, skills, defenses, senses, languages, CR and XP compared.",
+      "Complete feature wording and usage limits retained in source order with separate action, reaction, and legendary-action sections.",
+      "Printed discrepancies checked on source images: bear attacks, dragon movement, Solar death threshold, devil CR/immunities, swarm skills, NPC HP/skills, Kraken attacks, Purple Worm attacks, Assassin damage and Harpy/Werewolf wording.",
+      "Structured attack hit bonuses, reach, ranges, and primary damage synchronized with source text."
+    ]
+  }
 }

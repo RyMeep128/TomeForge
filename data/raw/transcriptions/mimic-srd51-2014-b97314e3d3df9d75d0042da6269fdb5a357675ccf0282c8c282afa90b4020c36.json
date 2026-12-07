@@ -1,0 +1,158 @@
+{
+  "kind": "creature",
+  "id": "mimic-srd51-2014",
+  "name": "Mimic",
+  "edition": "2014",
+  "source": {
+    "book": "SRD 5.1",
+    "page": 332
+  },
+  "provenance": {
+    "provider": "Open5e",
+    "upstreamId": "srd_mimic",
+    "url": "https://github.com/open5e/open5e-api/tree/7d21c969d9290259a04ab678addc6c758f4ffa03/data/v2/wizards-of-the-coast/srd-2014",
+    "revision": "7d21c969d9290259a04ab678addc6c758f4ffa03",
+    "license": "CC-BY-4.0",
+    "corrections": []
+  },
+  "size": "Medium",
+  "type": "Monstrosity (shapechanger)",
+  "alignment": "neutral",
+  "cr": 2,
+  "armorClass": 12,
+  "armorDetail": "natural armor",
+  "hitPoints": 58,
+  "hitDice": "9d8+18",
+  "speed": {
+    "walk": 15
+  },
+  "hover": false,
+  "swarm": false,
+  "abilities": {
+    "strength": 17,
+    "dexterity": 12,
+    "constitution": 15,
+    "intelligence": 5,
+    "wisdom": 13,
+    "charisma": 8
+  },
+  "saves": {},
+  "skills": {
+    "Stealth": 5
+  },
+  "defenses": [
+    {
+      "label": "Damage Immunities",
+      "text": "acid"
+    },
+    {
+      "label": "Condition Immunities",
+      "text": "prone"
+    }
+  ],
+  "senses": "darkvision 60 ft., passive Perception 11",
+  "languages": "—",
+  "description": "",
+  "legendaryDescription": "",
+  "traits": [
+    {
+      "name": "Shapechanger",
+      "description": "The mimic can use its action to polymorph into an object or back into its true, amorphous form. Its statistics are the same in each form. Any equipment it is wearing or carrying isn’t transformed. It reverts to its true form if it dies."
+    },
+    {
+      "name": "Adhesive (Object Form Only)",
+      "description": "The mimic adheres to anything that touches it. A Huge or smaller creature adhered to the mimic is also grappled by it (escape DC 13). Ability checks made to escape this grapple have disadvantage."
+    },
+    {
+      "name": "False Appearance (Object Form Only)",
+      "description": "While the mimic remains motionless, it is indistinguishable from an ordinary object."
+    },
+    {
+      "name": "Grappler",
+      "description": "The mimic has advantage on attack rolls against any creature grappled by it."
+    }
+  ],
+  "actions": [
+    {
+      "name": "Pseudopod",
+      "section": "ACTION",
+      "order": 0,
+      "description": "Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 7 (1d8 + 3) bludgeoning damage. If the mimic is in object form, the target is subjected to its Adhesive trait.",
+      "attacks": [
+        {
+          "attack_type": "WEAPON",
+          "damage_bonus": 3,
+          "damage_die_count": 1,
+          "damage_die_type": "D8",
+          "damage_type": "bludgeoning",
+          "distance_unit": null,
+          "extra_damage_bonus": null,
+          "extra_damage_die_count": null,
+          "extra_damage_die_type": null,
+          "extra_damage_type": null,
+          "long_range": null,
+          "name": "Pseudopod attack",
+          "parent": "srd_mimic_pseudopod",
+          "range": null,
+          "reach": 5,
+          "target_creature_only": false,
+          "to_hit_mod": 5
+        }
+      ]
+    },
+    {
+      "name": "Bite",
+      "section": "ACTION",
+      "order": 1,
+      "description": "Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 7 (1d8 + 3) piercing damage plus 4 (1d8) acid damage.",
+      "attacks": [
+        {
+          "attack_type": "WEAPON",
+          "damage_bonus": 3,
+          "damage_die_count": 1,
+          "damage_die_type": "D8",
+          "damage_type": "piercing",
+          "distance_unit": null,
+          "extra_damage_bonus": null,
+          "extra_damage_die_count": null,
+          "extra_damage_die_type": null,
+          "extra_damage_type": "acid",
+          "long_range": null,
+          "name": "Bite attack",
+          "parent": "srd_mimic_bite",
+          "range": null,
+          "reach": 5,
+          "target_creature_only": false,
+          "to_hit_mod": 5
+        }
+      ]
+    }
+  ],
+  "typeLine": "Medium monstrosity (shapechanger), neutral",
+  "experiencePoints": 450,
+  "sourcePages": [
+    332,
+    333
+  ],
+  "reviewStatus": "reviewed",
+  "reviewEvidence": {
+    "source": {
+      "book": "SRD 5.1",
+      "sha256": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+      "pages": [
+        332,
+        333
+      ],
+      "url": "https://media.wizards.com/2023/downloads/dnd/SRD_CC_v5.1.pdf"
+    },
+    "contentHash": "2ecf37ae44bfa6af7788efd3f3f4ed7547561f2ae4331272081a66b442f7b91a",
+    "method": "Complete field-by-field and ordered digital source comparison; source-image review of substantive differences and variants.",
+    "checks": [
+      "Every source stat block located independently by printed heading and column order.",
+      "All ability scores and printed modifiers, AC, HP/dice, movement, saves, skills, defenses, senses, languages, CR and XP compared.",
+      "Complete feature wording and usage limits retained in source order with separate action, reaction, and legendary-action sections.",
+      "Printed discrepancies checked on source images: bear attacks, dragon movement, Solar death threshold, devil CR/immunities, swarm skills, NPC HP/skills, Kraken attacks, Purple Worm attacks, Assassin damage and Harpy/Werewolf wording.",
+      "Structured attack hit bonuses, reach, ranges, and primary damage synchronized with source text."
+    ]
+  }
+}

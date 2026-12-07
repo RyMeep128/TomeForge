@@ -1,0 +1,921 @@
+{
+  "id": "spell-lists-rules-srd51-2014",
+  "name": "Spell Lists",
+  "type": "rule",
+  "subtype": null,
+  "ruleset": "2014",
+  "schemaVersion": 1,
+  "source": {
+    "book": "SRD 5.1",
+    "bookCode": "SRD51",
+    "pages": [
+      105,
+      106,
+      107,
+      108,
+      109,
+      110,
+      111,
+      112,
+      113
+    ],
+    "publisher": "Wizards of the Coast",
+    "publicationYear": null
+  },
+  "origin": "official",
+  "author": null,
+  "license": {
+    "type": "CC-BY-4.0",
+    "redistributable": true
+  },
+  "tags": null,
+  "aliases": null,
+  "relationships": [],
+  "replaces": null,
+  "replacedBy": null,
+  "status": {
+    "transcribed": true,
+    "reviewed": true,
+    "verified": false
+  },
+  "unknowns": {
+    "content.category": "not_extracted",
+    "content.parentSectionId": "not_extracted",
+    "content.relatedClassIds": "not_extracted",
+    "content.relatedRecordIds": "not_extracted",
+    "source.publicationYear": "not_extracted",
+    "author": "not_extracted",
+    "subtype": "not_extracted",
+    "tags": "not_extracted",
+    "aliases": "not_extracted",
+    "replaces": "not_extracted",
+    "replacedBy": "not_extracted"
+  },
+  "enrichment": {
+    "version": 1,
+    "inputHash": "87872c1b411c852d19388c21802d4044cdabc0655b5c88c233d9d61eb186af81",
+    "verifiedFields": [],
+    "evidence": []
+  },
+  "provenance": {
+    "provider": "Official SRD PDF",
+    "upstreamId": "SRD 5.1:105:Spell Lists",
+    "url": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf",
+    "revision": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+    "license": "CC-BY-4.0",
+    "corrections": [
+      "Normalized line wraps; reconstructed reading order. Machine extraction requires source-image review."
+    ]
+  },
+  "transcription": {
+    "kind": "rules",
+    "id": "spell-lists-rules-srd51-2014",
+    "name": "Spell Lists",
+    "edition": "2014",
+    "source": {
+      "book": "SRD 5.1",
+      "page": 105
+    },
+    "sourcePages": [
+      105,
+      106,
+      107,
+      108,
+      109,
+      110,
+      111,
+      112,
+      113
+    ],
+    "reviewStatus": "reviewed",
+    "body": "#### Bard Spells\n\n#### Cantrips (0 Level)\n\nDancing Lights Light Mage Hand Mending Message Minor Illusion Prestidigitation True Strike Vicious Mockery\n\n#### 1st Level\n\nAnimal Friendship Bane Charm Person Comprehend Languages Cure Wounds Detect Magic Disguise Self Faerie Fire Feather Fall Healing Word Heroism Hideous Laughter Identify Illusory Script Longstrider Silent Image Sleep Speak with Animals Thunderwave Unseen Servant\n\n#### 2nd Level\n\nAnimal Messenger Blindness/Deafness Calm Emotions Detect Thoughts Enhance Ability Enthrall Heat Metal Hold Person Invisibility Knock Lesser Restoration Locate Animals or Plants Locate Object Magic Mouth See Invisibility Shatter Silence Suggestion Zone of Truth\n\n#### 3rd Level\n\nBestow Curse Clairvoyance Dispel Magic Fear Glyph of Warding Hypnotic Pattern Major Image Nondetection Plant Growth Sending Speak with Dead Speak with Plants Stinking Cloud Tiny Hut Tongues\n\n#### 4th Level\n\nCompulsion Confusion Dimension Door Freedom of Movement Greater Invisibility Hallucinatory Terrain Locate Creature Polymorph\n\n#### 5th Level\n\nAnimate Objects Awaken Dominate Person Dream Geas Greater Restoration Hold Monster Legend Lore Mass Cure Wounds Mislead Modify Memory Planar Binding Raise Dead Scrying Seeming Teleportation Circle\n\n#### 6th Level\n\nEyebite Find the Path Guards and Wards Irresistible Dance Mass Suggestion Programmed Illusion True Seeing\n\n#### 7th Level\n\nArcane Sword Etherealness Forcecage Magnificent Mansion Mirage Arcane Project Image Regenerate Resurrection Symbol Teleport\n\n#### 8th Level\n\nDominate Monster Feeblemind Glibness Mind Blank Power Word Stun\n\n#### 9th Level\n\nForesight Power Word Kill True Polymorph\n\n#### Cleric Spells\n\n#### Cantrips (0 Level)\n\nGuidance Light Mending Resistance Sacred Flame Spare the Dying Thaumaturgy\n\n#### 1st Level\n\nBane Bless Command Create or Destroy Water Cure Wounds Detect Evil and Good Detect Magic Detect Poison and Disease Guiding Bolt Healing Word Inflict Wounds Protection from Evil and Good Purify Food and Drink Sanctuary Shield of Faith\n\n#### 2nd Level\n\nAid Augury Blindness/Deafness Calm Emotions Continual Flame Enhance Ability Find Traps Gentle Repose Hold Person Lesser Restoration Locate Object Prayer of Healing Protection from Poison Silence Spiritual Weapon Warding Bond Zone of Truth\n\n#### 3rd Level\n\nAnimate Dead Beacon of Hope Bestow Curse Clairvoyance Create Food and Water Daylight Dispel Magic Glyph of Warding Magic Circle Mass Healing Word Meld into Stone Protection from Energy Remove Curse Revivify Sending Speak with Dead Spirit Guardians Tongues Water Walk\n\n#### 4th Level\n\nBanishment Control Water Death Ward Divination Freedom of Movement Guardian of Faith Locate Creature Stone Shape\n\n#### 5th Level\n\nCommune Contagion Dispel Evil and Good Flame Strike Geas Greater Restoration Hallow Insect Plague Legend Lore Mass Cure Wounds Planar Binding Raise Dead Scrying\n\n#### 6th Level\n\nBlade Barrier Create Undead Find the Path Forbiddance Harm Heal Heroes’ Feast Planar Ally True Seeing Word of Recall\n\n#### 7th Level\n\nConjure Celestial Divine Word Etherealness Fire Storm Plane Shift Regenerate Resurrection Symbol\n\n#### 8th Level\n\nAntimagic Field Control Weather Earthquake Holy Aura\n\n#### 9th Level\n\nAstral Projection Gate Mass Heal True Resurrection\n\n#### Druid Spells\n\n#### Cantrips (0 Level)\n\nDruidcraft Guidance Mending Poison Spray Produce Flame Resistance Shillelagh\n\n#### 1st Level\n\nAnimal Friendship Charm Person Create or Destroy Water Cure Wounds Detect Magic Detect Poison and Disease Entangle Faerie Fire Fog Cloud Goodberry Healing Word Jump Longstrider Purify Food and Drink Speak with Animals Thunderwave\n\n#### 2nd Level\n\nAnimal Messenger Barkskin Darkvision Enhance Ability Find Traps Flame Blade Flaming Sphere Gust of Wind Heat Metal Hold Person Lesser Restoration Locate Animals or Plants Locate Object Moonbeam Pass without Trace Protection from Poison Spike Growth\n\n#### 3rd Level\n\nCall Lightning Conjure Animals Daylight Dispel Magic Meld into Stone Plant Growth Protection from Energy Sleet Storm Speak with Plants Water Breathing Water Walk Wind Wall\n\n#### 4th Level\n\nBlight Confusion Conjure Minor Elementals Conjure Woodland Beings Control Water Dominate Beast Freedom of Movement Giant Insect Hallucinatory Terrain Ice Storm Locate Creature Polymorph Stone Shape Stoneskin Wall of Fire\n\n#### 5th Level\n\nAntilife Shell Awaken Commune with Nature Conjure Elemental Contagion Geas Greater Restoration Insect Plague Mass Cure Wounds Planar Binding Reincarnate Scrying Tree Stride Wall of Stone\n\n#### 6th Level\n\nConjure Fey Find the Path Heal Heroes’ Feast Move Earth Sunbeam Transport via Plants Wall of Thorns Wind Walk\n\n#### 7th Level\n\nFire Storm Mirage Arcane Plane Shift Regenerate Reverse Gravity\n\n#### 8th Level\n\nAnimal Shapes Antipathy/Sympathy Control Weather Earthquake Feeblemind Sunburst\n\n#### 9th Level\n\nForesight Shapechange Storm of Vengeance True Resurrection\n\n#### Paladin Spells\n\n#### 1st Level\n\nBless Command Cure Wounds Detect Evil and Good Detect Magic Detect Poison and Disease Divine Favor Heroism Protection from Evil and Good Purify Food and Drink Shield of Faith\n\n#### 2nd Level\n\nAid Branding Smite Find Steed Lesser Restoration Locate Object Magic Weapon Protection from Poison Zone of Truth\n\n#### 3rd Level\n\nCreate Food and Water Daylight Dispel Magic Magic Circle Remove Curse Revivify\n\n#### 4th Level\n\nBanishment Death Ward Locate Creature\n\n#### 5th Level\n\nDispel Evil and Good Geas Raise Dead\n\n#### Ranger Spells\n\n#### 1st Level\n\nAlarm Animal Friendship Cure Wounds Detect Magic Detect Poison and Disease Fog Cloud Goodberry Hunter's Mark Jump Longstrider Speak with Animals\n\n#### 2nd Level\n\nAnimal Messenger Barkskin Darkvision Find Traps Lesser Restoration Locate Animals or Plants Locate Object Pass without Trace Protection from Poison Silence Spike Growth\n\n#### 3rd Level\n\nConjure Animals Daylight Nondetection Plant Growth Protection from Energy Speak with Plants Water Breathing Water Walk Wind Wall\n\n#### 4th Level\n\nConjure Woodland Beings Freedom of Movement Locate Creature Stoneskin\n\n#### 5th Level\n\nCommune with Nature Tree Stride\n\n#### Sorcerer Spells\n\n#### Cantrips (0 Level)\n\nAcid Splash Chill Touch Dancing Lights Fire Bolt Light Mage Hand Mending Message Minor Illusion Poison Spray Prestidigitation Ray of Frost Shocking Grasp True Strike\n\n#### 1st Level\n\nBurning Hands Charm Person Color Spray Comprehend Languages Detect Magic Disguise Self Expeditious Retreat False Life Feather Fall Fog Cloud Jump Mage Armor Magic Missile Shield Silent Image Sleep Thunderwave\n\n#### 2nd Level\n\nAlter Self Blindness/Deafness Blur Darkness Darkvision Detect Thoughts Enhance Ability Enlarge/Reduce Gust of Wind Hold Person Invisibility Knock Levitate Mirror Image Misty Step Scorching Ray See Invisibility Shatter Spider Climb Suggestion Web\n\n#### 3rd Level\n\nBlink Clairvoyance Counterspell Daylight Dispel Magic Fear Fireball Fly Gaseous Form Haste Hypnotic Pattern Lightning Bolt Major Image Protection from Energy Sleet Storm Slow Stinking Cloud Tongues Water Breathing Water Walk\n\n#### 4th Level\n\nBanishment Blight Confusion Dimension Door Dominate Beast Greater Invisibility Ice Storm Polymorph Stoneskin Wall of Fire\n\n#### 5th Level\n\nAnimate Objects Cloudkill Cone of Cold Creation Dominate Person Hold Monster Insect Plague Seeming Telekinesis Teleportation Circle Wall of Stone\n\n#### 6th Level\n\nChain Lightning Circle of Death Disintegrate Eyebite Globe of Invulnerability Mass Suggestion Move Earth Sunbeam True Seeing\n\n#### 7th Level\n\nDelayed Blast Fireball Etherealness Finger of Death Fire Storm Plane Shift Prismatic Spray Reverse Gravity Teleport\n\n#### 8th Level\n\nDominate Monster Earthquake Incendiary Cloud Power Word Stun Sunburst\n\n#### 9th Level\n\nGate Meteor Swarm Power Word Kill Time Stop Wish\n\n#### Warlock Spells\n\n#### Cantrips (0 Level)\n\nChill Touch Eldritch Blast Mage Hand Minor Illusion Poison Spray Prestidigitation True Strike\n\n#### 1st Level\n\nCharm Person Comprehend Languages Expeditious Retreat Hellish Rebuke Illusory Script Protection from Evil and Good Unseen Servant\n\n#### 2nd Level\n\nDarkness Enthrall Hold Person Invisibility Mirror Image Misty Step Ray of Enfeeblement Shatter Spider Climb Suggestion\n\n#### 3rd Level\n\nCounterspell Dispel Magic Fear Fly Gaseous Form Hypnotic Pattern Magic Circle Major Image Remove Curse Tongues Vampiric Touch\n\n#### 4th Level\n\nBanishment Blight Dimension Door Hallucinatory Terrain\n\n#### 5th Level\n\nContact Other Plane Dream Hold Monster Scrying\n\n#### 6th Level\n\nCircle of Death Conjure Fey Create Undead Eyebite Flesh to Stone Mass Suggestion True Seeing\n\n#### 7th Level\n\nEtherealness Finger of Death Forcecage Plane Shift\n\n#### 8th Level\n\nDemiplane Dominate Monster Feeblemind Glibness Power Word Stun\n\n#### 9th Level\n\nAstral Projection Foresight Imprisonment Power Word Kill True Polymorph\n\n#### Wizard Spells\n\n#### Cantrips (0 Level)\n\nAcid Splash Chill Touch Dancing Lights Fire Bolt Light Mage Hand Mending Message Minor Illusion Poison Spray Prestidigitation Ray of Frost Shocking Grasp True Strike\n\n#### 1st Level\n\nAlarm Burning Hands Charm Person Color Spray Comprehend Languages Detect Magic Disguise Self Expeditious Retreat False Life Feather Fall Find Familiar Floating Disk Fog Cloud Grease Hideous Laughter Identify Illusory Script Jump Longstrider Mage Armor Magic Missile Protection from Evil and Good Shield Silent Image Sleep Thunderwave Unseen Servant\n\n#### 2nd Level\n\nAcid Arrow Alter Self Arcane Lock Arcanist’s Magic Aura Blindness/Deafness Blur Continual Flame Darkness Darkvision Detect Thoughts Enlarge/Reduce Flaming Sphere Gentle Repose Gust of Wind Hold Person Invisibility Knock Levitate Locate Object Magic Mouth Magic Weapon Mirror Image Misty Step Ray of Enfeeblement Rope Trick Scorching Ray See Invisibility Shatter Spider Climb Suggestion Web\n\n#### 3rd Level\n\nAnimate Dead Bestow Curse Blink Clairvoyance Counterspell Dispel Magic Fear Fireball Fly Gaseous Form Glyph of Warding Haste Hypnotic Pattern Lightning Bolt Magic Circle Major Image Nondetection Phantom Steed Protection from Energy Remove Curse Sending Sleet Storm Slow Stinking Cloud Tiny Hut Tongues Vampiric Touch Water Breathing\n\n#### 4th Level\n\nArcane Eye Banishment Black Tentacles Blight Confusion Conjure Minor Elementals Control Water Dimension Door Fabricate Faithful Hound Fire Shield Greater Invisibility Hallucinatory Terrain Ice Storm Locate Creature Phantasmal Killer Polymorph Private Sanctum Resilient Sphere Secret Chest Stone Shape Stoneskin Wall of Fire\n\n#### 5th Level\n\nAnimate Objects Arcane Hand Cloudkill Cone of Cold Conjure Elemental Contact Other Plane Creation Dominate Person Dream Geas Hold Monster Legend Lore Mislead Modify Memory Passwall Planar Binding Scrying Seeming Telekinesis Telepathic Bond Teleportation Circle Wall of Force Wall of Stone\n\n#### 6th Level\n\nChain Lightning Circle of Death Contingency Create Undead Disintegrate Eyebite Flesh to Stone Freezing Sphere Globe of Invulnerability Guards and Wards Instant Summons Irresistible Dance Magic Jar Mass Suggestion Move Earth Programmed Illusion Sunbeam True Seeing Wall of Ice\n\n#### 7th Level\n\nArcane Sword Delayed Blast Fireball Etherealness Finger of Death Forcecage Magnificent Mansion Mirage Arcane Plane Shift Prismatic Spray Project Image Reverse Gravity Sequester Simulacrum Symbol Teleport\n\n#### 8th Level\n\nAntimagic Field Antipathy/Sympathy Clone Control Weather Demiplane Dominate Monster Feeblemind Incendiary Cloud Maze Mind Blank Power Word Stun Sunburst\n\n#### 9th Level\n\nAstral Projection Foresight Gate Imprisonment Meteor Swarm Power Word Kill Prismatic Wall Shapechange Time Stop True Polymorph Weird Wish",
+    "provenance": {
+      "provider": "Official SRD PDF",
+      "upstreamId": "SRD 5.1:105:Spell Lists",
+      "url": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf",
+      "revision": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+      "license": "CC-BY-4.0",
+      "corrections": [
+        "Normalized line wraps; reconstructed reading order. Machine extraction requires source-image review."
+      ]
+    },
+    "reviewEvidence": {
+      "source": {
+        "book": "SRD 5.1",
+        "sha256": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+        "pages": [
+          105,
+          106,
+          107,
+          108,
+          109,
+          110,
+          111,
+          112,
+          113
+        ],
+        "url": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf"
+      },
+      "contentHash": "e0e8d7c543f7937cfde2896ab4601a717d966baa2a38991e148b1b0158ce4894",
+      "method": "Complete ordered digital source comparison for an entry without non-linear tables.",
+      "checks": [
+        "Full source heading and exact section boundaries checked.",
+        "Complete ordered wording, numbers, dice, and arithmetic signs match the official source.",
+        "No table cells are inferred or excluded from this entry."
+      ]
+    }
+  },
+  "sections": [
+    {
+      "heading": "Bard Spells",
+      "depth": 4,
+      "markdown": ""
+    },
+    {
+      "heading": "Cantrips (0 Level)",
+      "depth": 4,
+      "markdown": "Dancing Lights Light Mage Hand Mending Message Minor Illusion Prestidigitation True Strike Vicious Mockery"
+    },
+    {
+      "heading": "1st Level",
+      "depth": 4,
+      "markdown": "Animal Friendship Bane Charm Person Comprehend Languages Cure Wounds Detect Magic Disguise Self Faerie Fire Feather Fall Healing Word Heroism Hideous Laughter Identify Illusory Script Longstrider Silent Image Sleep Speak with Animals Thunderwave Unseen Servant"
+    },
+    {
+      "heading": "2nd Level",
+      "depth": 4,
+      "markdown": "Animal Messenger Blindness/Deafness Calm Emotions Detect Thoughts Enhance Ability Enthrall Heat Metal Hold Person Invisibility Knock Lesser Restoration Locate Animals or Plants Locate Object Magic Mouth See Invisibility Shatter Silence Suggestion Zone of Truth"
+    },
+    {
+      "heading": "3rd Level",
+      "depth": 4,
+      "markdown": "Bestow Curse Clairvoyance Dispel Magic Fear Glyph of Warding Hypnotic Pattern Major Image Nondetection Plant Growth Sending Speak with Dead Speak with Plants Stinking Cloud Tiny Hut Tongues"
+    },
+    {
+      "heading": "4th Level",
+      "depth": 4,
+      "markdown": "Compulsion Confusion Dimension Door Freedom of Movement Greater Invisibility Hallucinatory Terrain Locate Creature Polymorph"
+    },
+    {
+      "heading": "5th Level",
+      "depth": 4,
+      "markdown": "Animate Objects Awaken Dominate Person Dream Geas Greater Restoration Hold Monster Legend Lore Mass Cure Wounds Mislead Modify Memory Planar Binding Raise Dead Scrying Seeming Teleportation Circle"
+    },
+    {
+      "heading": "6th Level",
+      "depth": 4,
+      "markdown": "Eyebite Find the Path Guards and Wards Irresistible Dance Mass Suggestion Programmed Illusion True Seeing"
+    },
+    {
+      "heading": "7th Level",
+      "depth": 4,
+      "markdown": "Arcane Sword Etherealness Forcecage Magnificent Mansion Mirage Arcane Project Image Regenerate Resurrection Symbol Teleport"
+    },
+    {
+      "heading": "8th Level",
+      "depth": 4,
+      "markdown": "Dominate Monster Feeblemind Glibness Mind Blank Power Word Stun"
+    },
+    {
+      "heading": "9th Level",
+      "depth": 4,
+      "markdown": "Foresight Power Word Kill True Polymorph"
+    },
+    {
+      "heading": "Cleric Spells",
+      "depth": 4,
+      "markdown": ""
+    },
+    {
+      "heading": "Cantrips (0 Level)",
+      "depth": 4,
+      "markdown": "Guidance Light Mending Resistance Sacred Flame Spare the Dying Thaumaturgy"
+    },
+    {
+      "heading": "1st Level",
+      "depth": 4,
+      "markdown": "Bane Bless Command Create or Destroy Water Cure Wounds Detect Evil and Good Detect Magic Detect Poison and Disease Guiding Bolt Healing Word Inflict Wounds Protection from Evil and Good Purify Food and Drink Sanctuary Shield of Faith"
+    },
+    {
+      "heading": "2nd Level",
+      "depth": 4,
+      "markdown": "Aid Augury Blindness/Deafness Calm Emotions Continual Flame Enhance Ability Find Traps Gentle Repose Hold Person Lesser Restoration Locate Object Prayer of Healing Protection from Poison Silence Spiritual Weapon Warding Bond Zone of Truth"
+    },
+    {
+      "heading": "3rd Level",
+      "depth": 4,
+      "markdown": "Animate Dead Beacon of Hope Bestow Curse Clairvoyance Create Food and Water Daylight Dispel Magic Glyph of Warding Magic Circle Mass Healing Word Meld into Stone Protection from Energy Remove Curse Revivify Sending Speak with Dead Spirit Guardians Tongues Water Walk"
+    },
+    {
+      "heading": "4th Level",
+      "depth": 4,
+      "markdown": "Banishment Control Water Death Ward Divination Freedom of Movement Guardian of Faith Locate Creature Stone Shape"
+    },
+    {
+      "heading": "5th Level",
+      "depth": 4,
+      "markdown": "Commune Contagion Dispel Evil and Good Flame Strike Geas Greater Restoration Hallow Insect Plague Legend Lore Mass Cure Wounds Planar Binding Raise Dead Scrying"
+    },
+    {
+      "heading": "6th Level",
+      "depth": 4,
+      "markdown": "Blade Barrier Create Undead Find the Path Forbiddance Harm Heal Heroes’ Feast Planar Ally True Seeing Word of Recall"
+    },
+    {
+      "heading": "7th Level",
+      "depth": 4,
+      "markdown": "Conjure Celestial Divine Word Etherealness Fire Storm Plane Shift Regenerate Resurrection Symbol"
+    },
+    {
+      "heading": "8th Level",
+      "depth": 4,
+      "markdown": "Antimagic Field Control Weather Earthquake Holy Aura"
+    },
+    {
+      "heading": "9th Level",
+      "depth": 4,
+      "markdown": "Astral Projection Gate Mass Heal True Resurrection"
+    },
+    {
+      "heading": "Druid Spells",
+      "depth": 4,
+      "markdown": ""
+    },
+    {
+      "heading": "Cantrips (0 Level)",
+      "depth": 4,
+      "markdown": "Druidcraft Guidance Mending Poison Spray Produce Flame Resistance Shillelagh"
+    },
+    {
+      "heading": "1st Level",
+      "depth": 4,
+      "markdown": "Animal Friendship Charm Person Create or Destroy Water Cure Wounds Detect Magic Detect Poison and Disease Entangle Faerie Fire Fog Cloud Goodberry Healing Word Jump Longstrider Purify Food and Drink Speak with Animals Thunderwave"
+    },
+    {
+      "heading": "2nd Level",
+      "depth": 4,
+      "markdown": "Animal Messenger Barkskin Darkvision Enhance Ability Find Traps Flame Blade Flaming Sphere Gust of Wind Heat Metal Hold Person Lesser Restoration Locate Animals or Plants Locate Object Moonbeam Pass without Trace Protection from Poison Spike Growth"
+    },
+    {
+      "heading": "3rd Level",
+      "depth": 4,
+      "markdown": "Call Lightning Conjure Animals Daylight Dispel Magic Meld into Stone Plant Growth Protection from Energy Sleet Storm Speak with Plants Water Breathing Water Walk Wind Wall"
+    },
+    {
+      "heading": "4th Level",
+      "depth": 4,
+      "markdown": "Blight Confusion Conjure Minor Elementals Conjure Woodland Beings Control Water Dominate Beast Freedom of Movement Giant Insect Hallucinatory Terrain Ice Storm Locate Creature Polymorph Stone Shape Stoneskin Wall of Fire"
+    },
+    {
+      "heading": "5th Level",
+      "depth": 4,
+      "markdown": "Antilife Shell Awaken Commune with Nature Conjure Elemental Contagion Geas Greater Restoration Insect Plague Mass Cure Wounds Planar Binding Reincarnate Scrying Tree Stride Wall of Stone"
+    },
+    {
+      "heading": "6th Level",
+      "depth": 4,
+      "markdown": "Conjure Fey Find the Path Heal Heroes’ Feast Move Earth Sunbeam Transport via Plants Wall of Thorns Wind Walk"
+    },
+    {
+      "heading": "7th Level",
+      "depth": 4,
+      "markdown": "Fire Storm Mirage Arcane Plane Shift Regenerate Reverse Gravity"
+    },
+    {
+      "heading": "8th Level",
+      "depth": 4,
+      "markdown": "Animal Shapes Antipathy/Sympathy Control Weather Earthquake Feeblemind Sunburst"
+    },
+    {
+      "heading": "9th Level",
+      "depth": 4,
+      "markdown": "Foresight Shapechange Storm of Vengeance True Resurrection"
+    },
+    {
+      "heading": "Paladin Spells",
+      "depth": 4,
+      "markdown": ""
+    },
+    {
+      "heading": "1st Level",
+      "depth": 4,
+      "markdown": "Bless Command Cure Wounds Detect Evil and Good Detect Magic Detect Poison and Disease Divine Favor Heroism Protection from Evil and Good Purify Food and Drink Shield of Faith"
+    },
+    {
+      "heading": "2nd Level",
+      "depth": 4,
+      "markdown": "Aid Branding Smite Find Steed Lesser Restoration Locate Object Magic Weapon Protection from Poison Zone of Truth"
+    },
+    {
+      "heading": "3rd Level",
+      "depth": 4,
+      "markdown": "Create Food and Water Daylight Dispel Magic Magic Circle Remove Curse Revivify"
+    },
+    {
+      "heading": "4th Level",
+      "depth": 4,
+      "markdown": "Banishment Death Ward Locate Creature"
+    },
+    {
+      "heading": "5th Level",
+      "depth": 4,
+      "markdown": "Dispel Evil and Good Geas Raise Dead"
+    },
+    {
+      "heading": "Ranger Spells",
+      "depth": 4,
+      "markdown": ""
+    },
+    {
+      "heading": "1st Level",
+      "depth": 4,
+      "markdown": "Alarm Animal Friendship Cure Wounds Detect Magic Detect Poison and Disease Fog Cloud Goodberry Hunter's Mark Jump Longstrider Speak with Animals"
+    },
+    {
+      "heading": "2nd Level",
+      "depth": 4,
+      "markdown": "Animal Messenger Barkskin Darkvision Find Traps Lesser Restoration Locate Animals or Plants Locate Object Pass without Trace Protection from Poison Silence Spike Growth"
+    },
+    {
+      "heading": "3rd Level",
+      "depth": 4,
+      "markdown": "Conjure Animals Daylight Nondetection Plant Growth Protection from Energy Speak with Plants Water Breathing Water Walk Wind Wall"
+    },
+    {
+      "heading": "4th Level",
+      "depth": 4,
+      "markdown": "Conjure Woodland Beings Freedom of Movement Locate Creature Stoneskin"
+    },
+    {
+      "heading": "5th Level",
+      "depth": 4,
+      "markdown": "Commune with Nature Tree Stride"
+    },
+    {
+      "heading": "Sorcerer Spells",
+      "depth": 4,
+      "markdown": ""
+    },
+    {
+      "heading": "Cantrips (0 Level)",
+      "depth": 4,
+      "markdown": "Acid Splash Chill Touch Dancing Lights Fire Bolt Light Mage Hand Mending Message Minor Illusion Poison Spray Prestidigitation Ray of Frost Shocking Grasp True Strike"
+    },
+    {
+      "heading": "1st Level",
+      "depth": 4,
+      "markdown": "Burning Hands Charm Person Color Spray Comprehend Languages Detect Magic Disguise Self Expeditious Retreat False Life Feather Fall Fog Cloud Jump Mage Armor Magic Missile Shield Silent Image Sleep Thunderwave"
+    },
+    {
+      "heading": "2nd Level",
+      "depth": 4,
+      "markdown": "Alter Self Blindness/Deafness Blur Darkness Darkvision Detect Thoughts Enhance Ability Enlarge/Reduce Gust of Wind Hold Person Invisibility Knock Levitate Mirror Image Misty Step Scorching Ray See Invisibility Shatter Spider Climb Suggestion Web"
+    },
+    {
+      "heading": "3rd Level",
+      "depth": 4,
+      "markdown": "Blink Clairvoyance Counterspell Daylight Dispel Magic Fear Fireball Fly Gaseous Form Haste Hypnotic Pattern Lightning Bolt Major Image Protection from Energy Sleet Storm Slow Stinking Cloud Tongues Water Breathing Water Walk"
+    },
+    {
+      "heading": "4th Level",
+      "depth": 4,
+      "markdown": "Banishment Blight Confusion Dimension Door Dominate Beast Greater Invisibility Ice Storm Polymorph Stoneskin Wall of Fire"
+    },
+    {
+      "heading": "5th Level",
+      "depth": 4,
+      "markdown": "Animate Objects Cloudkill Cone of Cold Creation Dominate Person Hold Monster Insect Plague Seeming Telekinesis Teleportation Circle Wall of Stone"
+    },
+    {
+      "heading": "6th Level",
+      "depth": 4,
+      "markdown": "Chain Lightning Circle of Death Disintegrate Eyebite Globe of Invulnerability Mass Suggestion Move Earth Sunbeam True Seeing"
+    },
+    {
+      "heading": "7th Level",
+      "depth": 4,
+      "markdown": "Delayed Blast Fireball Etherealness Finger of Death Fire Storm Plane Shift Prismatic Spray Reverse Gravity Teleport"
+    },
+    {
+      "heading": "8th Level",
+      "depth": 4,
+      "markdown": "Dominate Monster Earthquake Incendiary Cloud Power Word Stun Sunburst"
+    },
+    {
+      "heading": "9th Level",
+      "depth": 4,
+      "markdown": "Gate Meteor Swarm Power Word Kill Time Stop Wish"
+    },
+    {
+      "heading": "Warlock Spells",
+      "depth": 4,
+      "markdown": ""
+    },
+    {
+      "heading": "Cantrips (0 Level)",
+      "depth": 4,
+      "markdown": "Chill Touch Eldritch Blast Mage Hand Minor Illusion Poison Spray Prestidigitation True Strike"
+    },
+    {
+      "heading": "1st Level",
+      "depth": 4,
+      "markdown": "Charm Person Comprehend Languages Expeditious Retreat Hellish Rebuke Illusory Script Protection from Evil and Good Unseen Servant"
+    },
+    {
+      "heading": "2nd Level",
+      "depth": 4,
+      "markdown": "Darkness Enthrall Hold Person Invisibility Mirror Image Misty Step Ray of Enfeeblement Shatter Spider Climb Suggestion"
+    },
+    {
+      "heading": "3rd Level",
+      "depth": 4,
+      "markdown": "Counterspell Dispel Magic Fear Fly Gaseous Form Hypnotic Pattern Magic Circle Major Image Remove Curse Tongues Vampiric Touch"
+    },
+    {
+      "heading": "4th Level",
+      "depth": 4,
+      "markdown": "Banishment Blight Dimension Door Hallucinatory Terrain"
+    },
+    {
+      "heading": "5th Level",
+      "depth": 4,
+      "markdown": "Contact Other Plane Dream Hold Monster Scrying"
+    },
+    {
+      "heading": "6th Level",
+      "depth": 4,
+      "markdown": "Circle of Death Conjure Fey Create Undead Eyebite Flesh to Stone Mass Suggestion True Seeing"
+    },
+    {
+      "heading": "7th Level",
+      "depth": 4,
+      "markdown": "Etherealness Finger of Death Forcecage Plane Shift"
+    },
+    {
+      "heading": "8th Level",
+      "depth": 4,
+      "markdown": "Demiplane Dominate Monster Feeblemind Glibness Power Word Stun"
+    },
+    {
+      "heading": "9th Level",
+      "depth": 4,
+      "markdown": "Astral Projection Foresight Imprisonment Power Word Kill True Polymorph"
+    },
+    {
+      "heading": "Wizard Spells",
+      "depth": 4,
+      "markdown": ""
+    },
+    {
+      "heading": "Cantrips (0 Level)",
+      "depth": 4,
+      "markdown": "Acid Splash Chill Touch Dancing Lights Fire Bolt Light Mage Hand Mending Message Minor Illusion Poison Spray Prestidigitation Ray of Frost Shocking Grasp True Strike"
+    },
+    {
+      "heading": "1st Level",
+      "depth": 4,
+      "markdown": "Alarm Burning Hands Charm Person Color Spray Comprehend Languages Detect Magic Disguise Self Expeditious Retreat False Life Feather Fall Find Familiar Floating Disk Fog Cloud Grease Hideous Laughter Identify Illusory Script Jump Longstrider Mage Armor Magic Missile Protection from Evil and Good Shield Silent Image Sleep Thunderwave Unseen Servant"
+    },
+    {
+      "heading": "2nd Level",
+      "depth": 4,
+      "markdown": "Acid Arrow Alter Self Arcane Lock Arcanist’s Magic Aura Blindness/Deafness Blur Continual Flame Darkness Darkvision Detect Thoughts Enlarge/Reduce Flaming Sphere Gentle Repose Gust of Wind Hold Person Invisibility Knock Levitate Locate Object Magic Mouth Magic Weapon Mirror Image Misty Step Ray of Enfeeblement Rope Trick Scorching Ray See Invisibility Shatter Spider Climb Suggestion Web"
+    },
+    {
+      "heading": "3rd Level",
+      "depth": 4,
+      "markdown": "Animate Dead Bestow Curse Blink Clairvoyance Counterspell Dispel Magic Fear Fireball Fly Gaseous Form Glyph of Warding Haste Hypnotic Pattern Lightning Bolt Magic Circle Major Image Nondetection Phantom Steed Protection from Energy Remove Curse Sending Sleet Storm Slow Stinking Cloud Tiny Hut Tongues Vampiric Touch Water Breathing"
+    },
+    {
+      "heading": "4th Level",
+      "depth": 4,
+      "markdown": "Arcane Eye Banishment Black Tentacles Blight Confusion Conjure Minor Elementals Control Water Dimension Door Fabricate Faithful Hound Fire Shield Greater Invisibility Hallucinatory Terrain Ice Storm Locate Creature Phantasmal Killer Polymorph Private Sanctum Resilient Sphere Secret Chest Stone Shape Stoneskin Wall of Fire"
+    },
+    {
+      "heading": "5th Level",
+      "depth": 4,
+      "markdown": "Animate Objects Arcane Hand Cloudkill Cone of Cold Conjure Elemental Contact Other Plane Creation Dominate Person Dream Geas Hold Monster Legend Lore Mislead Modify Memory Passwall Planar Binding Scrying Seeming Telekinesis Telepathic Bond Teleportation Circle Wall of Force Wall of Stone"
+    },
+    {
+      "heading": "6th Level",
+      "depth": 4,
+      "markdown": "Chain Lightning Circle of Death Contingency Create Undead Disintegrate Eyebite Flesh to Stone Freezing Sphere Globe of Invulnerability Guards and Wards Instant Summons Irresistible Dance Magic Jar Mass Suggestion Move Earth Programmed Illusion Sunbeam True Seeing Wall of Ice"
+    },
+    {
+      "heading": "7th Level",
+      "depth": 4,
+      "markdown": "Arcane Sword Delayed Blast Fireball Etherealness Finger of Death Forcecage Magnificent Mansion Mirage Arcane Plane Shift Prismatic Spray Project Image Reverse Gravity Sequester Simulacrum Symbol Teleport"
+    },
+    {
+      "heading": "8th Level",
+      "depth": 4,
+      "markdown": "Antimagic Field Antipathy/Sympathy Clone Control Weather Demiplane Dominate Monster Feeblemind Incendiary Cloud Maze Mind Blank Power Word Stun Sunburst"
+    },
+    {
+      "heading": "9th Level",
+      "depth": 4,
+      "markdown": "Astral Projection Foresight Gate Imprisonment Meteor Swarm Power Word Kill Prismatic Wall Shapechange Time Stop True Polymorph Weird Wish"
+    }
+  ],
+  "tables": [],
+  "content": {
+    "category": null,
+    "parentSectionId": null,
+    "relatedClassIds": null,
+    "relatedRecordIds": null,
+    "sections": [
+      {
+        "heading": "Bard Spells",
+        "depth": 4,
+        "markdown": ""
+      },
+      {
+        "heading": "Cantrips (0 Level)",
+        "depth": 4,
+        "markdown": "Dancing Lights Light Mage Hand Mending Message Minor Illusion Prestidigitation True Strike Vicious Mockery"
+      },
+      {
+        "heading": "1st Level",
+        "depth": 4,
+        "markdown": "Animal Friendship Bane Charm Person Comprehend Languages Cure Wounds Detect Magic Disguise Self Faerie Fire Feather Fall Healing Word Heroism Hideous Laughter Identify Illusory Script Longstrider Silent Image Sleep Speak with Animals Thunderwave Unseen Servant"
+      },
+      {
+        "heading": "2nd Level",
+        "depth": 4,
+        "markdown": "Animal Messenger Blindness/Deafness Calm Emotions Detect Thoughts Enhance Ability Enthrall Heat Metal Hold Person Invisibility Knock Lesser Restoration Locate Animals or Plants Locate Object Magic Mouth See Invisibility Shatter Silence Suggestion Zone of Truth"
+      },
+      {
+        "heading": "3rd Level",
+        "depth": 4,
+        "markdown": "Bestow Curse Clairvoyance Dispel Magic Fear Glyph of Warding Hypnotic Pattern Major Image Nondetection Plant Growth Sending Speak with Dead Speak with Plants Stinking Cloud Tiny Hut Tongues"
+      },
+      {
+        "heading": "4th Level",
+        "depth": 4,
+        "markdown": "Compulsion Confusion Dimension Door Freedom of Movement Greater Invisibility Hallucinatory Terrain Locate Creature Polymorph"
+      },
+      {
+        "heading": "5th Level",
+        "depth": 4,
+        "markdown": "Animate Objects Awaken Dominate Person Dream Geas Greater Restoration Hold Monster Legend Lore Mass Cure Wounds Mislead Modify Memory Planar Binding Raise Dead Scrying Seeming Teleportation Circle"
+      },
+      {
+        "heading": "6th Level",
+        "depth": 4,
+        "markdown": "Eyebite Find the Path Guards and Wards Irresistible Dance Mass Suggestion Programmed Illusion True Seeing"
+      },
+      {
+        "heading": "7th Level",
+        "depth": 4,
+        "markdown": "Arcane Sword Etherealness Forcecage Magnificent Mansion Mirage Arcane Project Image Regenerate Resurrection Symbol Teleport"
+      },
+      {
+        "heading": "8th Level",
+        "depth": 4,
+        "markdown": "Dominate Monster Feeblemind Glibness Mind Blank Power Word Stun"
+      },
+      {
+        "heading": "9th Level",
+        "depth": 4,
+        "markdown": "Foresight Power Word Kill True Polymorph"
+      },
+      {
+        "heading": "Cleric Spells",
+        "depth": 4,
+        "markdown": ""
+      },
+      {
+        "heading": "Cantrips (0 Level)",
+        "depth": 4,
+        "markdown": "Guidance Light Mending Resistance Sacred Flame Spare the Dying Thaumaturgy"
+      },
+      {
+        "heading": "1st Level",
+        "depth": 4,
+        "markdown": "Bane Bless Command Create or Destroy Water Cure Wounds Detect Evil and Good Detect Magic Detect Poison and Disease Guiding Bolt Healing Word Inflict Wounds Protection from Evil and Good Purify Food and Drink Sanctuary Shield of Faith"
+      },
+      {
+        "heading": "2nd Level",
+        "depth": 4,
+        "markdown": "Aid Augury Blindness/Deafness Calm Emotions Continual Flame Enhance Ability Find Traps Gentle Repose Hold Person Lesser Restoration Locate Object Prayer of Healing Protection from Poison Silence Spiritual Weapon Warding Bond Zone of Truth"
+      },
+      {
+        "heading": "3rd Level",
+        "depth": 4,
+        "markdown": "Animate Dead Beacon of Hope Bestow Curse Clairvoyance Create Food and Water Daylight Dispel Magic Glyph of Warding Magic Circle Mass Healing Word Meld into Stone Protection from Energy Remove Curse Revivify Sending Speak with Dead Spirit Guardians Tongues Water Walk"
+      },
+      {
+        "heading": "4th Level",
+        "depth": 4,
+        "markdown": "Banishment Control Water Death Ward Divination Freedom of Movement Guardian of Faith Locate Creature Stone Shape"
+      },
+      {
+        "heading": "5th Level",
+        "depth": 4,
+        "markdown": "Commune Contagion Dispel Evil and Good Flame Strike Geas Greater Restoration Hallow Insect Plague Legend Lore Mass Cure Wounds Planar Binding Raise Dead Scrying"
+      },
+      {
+        "heading": "6th Level",
+        "depth": 4,
+        "markdown": "Blade Barrier Create Undead Find the Path Forbiddance Harm Heal Heroes’ Feast Planar Ally True Seeing Word of Recall"
+      },
+      {
+        "heading": "7th Level",
+        "depth": 4,
+        "markdown": "Conjure Celestial Divine Word Etherealness Fire Storm Plane Shift Regenerate Resurrection Symbol"
+      },
+      {
+        "heading": "8th Level",
+        "depth": 4,
+        "markdown": "Antimagic Field Control Weather Earthquake Holy Aura"
+      },
+      {
+        "heading": "9th Level",
+        "depth": 4,
+        "markdown": "Astral Projection Gate Mass Heal True Resurrection"
+      },
+      {
+        "heading": "Druid Spells",
+        "depth": 4,
+        "markdown": ""
+      },
+      {
+        "heading": "Cantrips (0 Level)",
+        "depth": 4,
+        "markdown": "Druidcraft Guidance Mending Poison Spray Produce Flame Resistance Shillelagh"
+      },
+      {
+        "heading": "1st Level",
+        "depth": 4,
+        "markdown": "Animal Friendship Charm Person Create or Destroy Water Cure Wounds Detect Magic Detect Poison and Disease Entangle Faerie Fire Fog Cloud Goodberry Healing Word Jump Longstrider Purify Food and Drink Speak with Animals Thunderwave"
+      },
+      {
+        "heading": "2nd Level",
+        "depth": 4,
+        "markdown": "Animal Messenger Barkskin Darkvision Enhance Ability Find Traps Flame Blade Flaming Sphere Gust of Wind Heat Metal Hold Person Lesser Restoration Locate Animals or Plants Locate Object Moonbeam Pass without Trace Protection from Poison Spike Growth"
+      },
+      {
+        "heading": "3rd Level",
+        "depth": 4,
+        "markdown": "Call Lightning Conjure Animals Daylight Dispel Magic Meld into Stone Plant Growth Protection from Energy Sleet Storm Speak with Plants Water Breathing Water Walk Wind Wall"
+      },
+      {
+        "heading": "4th Level",
+        "depth": 4,
+        "markdown": "Blight Confusion Conjure Minor Elementals Conjure Woodland Beings Control Water Dominate Beast Freedom of Movement Giant Insect Hallucinatory Terrain Ice Storm Locate Creature Polymorph Stone Shape Stoneskin Wall of Fire"
+      },
+      {
+        "heading": "5th Level",
+        "depth": 4,
+        "markdown": "Antilife Shell Awaken Commune with Nature Conjure Elemental Contagion Geas Greater Restoration Insect Plague Mass Cure Wounds Planar Binding Reincarnate Scrying Tree Stride Wall of Stone"
+      },
+      {
+        "heading": "6th Level",
+        "depth": 4,
+        "markdown": "Conjure Fey Find the Path Heal Heroes’ Feast Move Earth Sunbeam Transport via Plants Wall of Thorns Wind Walk"
+      },
+      {
+        "heading": "7th Level",
+        "depth": 4,
+        "markdown": "Fire Storm Mirage Arcane Plane Shift Regenerate Reverse Gravity"
+      },
+      {
+        "heading": "8th Level",
+        "depth": 4,
+        "markdown": "Animal Shapes Antipathy/Sympathy Control Weather Earthquake Feeblemind Sunburst"
+      },
+      {
+        "heading": "9th Level",
+        "depth": 4,
+        "markdown": "Foresight Shapechange Storm of Vengeance True Resurrection"
+      },
+      {
+        "heading": "Paladin Spells",
+        "depth": 4,
+        "markdown": ""
+      },
+      {
+        "heading": "1st Level",
+        "depth": 4,
+        "markdown": "Bless Command Cure Wounds Detect Evil and Good Detect Magic Detect Poison and Disease Divine Favor Heroism Protection from Evil and Good Purify Food and Drink Shield of Faith"
+      },
+      {
+        "heading": "2nd Level",
+        "depth": 4,
+        "markdown": "Aid Branding Smite Find Steed Lesser Restoration Locate Object Magic Weapon Protection from Poison Zone of Truth"
+      },
+      {
+        "heading": "3rd Level",
+        "depth": 4,
+        "markdown": "Create Food and Water Daylight Dispel Magic Magic Circle Remove Curse Revivify"
+      },
+      {
+        "heading": "4th Level",
+        "depth": 4,
+        "markdown": "Banishment Death Ward Locate Creature"
+      },
+      {
+        "heading": "5th Level",
+        "depth": 4,
+        "markdown": "Dispel Evil and Good Geas Raise Dead"
+      },
+      {
+        "heading": "Ranger Spells",
+        "depth": 4,
+        "markdown": ""
+      },
+      {
+        "heading": "1st Level",
+        "depth": 4,
+        "markdown": "Alarm Animal Friendship Cure Wounds Detect Magic Detect Poison and Disease Fog Cloud Goodberry Hunter's Mark Jump Longstrider Speak with Animals"
+      },
+      {
+        "heading": "2nd Level",
+        "depth": 4,
+        "markdown": "Animal Messenger Barkskin Darkvision Find Traps Lesser Restoration Locate Animals or Plants Locate Object Pass without Trace Protection from Poison Silence Spike Growth"
+      },
+      {
+        "heading": "3rd Level",
+        "depth": 4,
+        "markdown": "Conjure Animals Daylight Nondetection Plant Growth Protection from Energy Speak with Plants Water Breathing Water Walk Wind Wall"
+      },
+      {
+        "heading": "4th Level",
+        "depth": 4,
+        "markdown": "Conjure Woodland Beings Freedom of Movement Locate Creature Stoneskin"
+      },
+      {
+        "heading": "5th Level",
+        "depth": 4,
+        "markdown": "Commune with Nature Tree Stride"
+      },
+      {
+        "heading": "Sorcerer Spells",
+        "depth": 4,
+        "markdown": ""
+      },
+      {
+        "heading": "Cantrips (0 Level)",
+        "depth": 4,
+        "markdown": "Acid Splash Chill Touch Dancing Lights Fire Bolt Light Mage Hand Mending Message Minor Illusion Poison Spray Prestidigitation Ray of Frost Shocking Grasp True Strike"
+      },
+      {
+        "heading": "1st Level",
+        "depth": 4,
+        "markdown": "Burning Hands Charm Person Color Spray Comprehend Languages Detect Magic Disguise Self Expeditious Retreat False Life Feather Fall Fog Cloud Jump Mage Armor Magic Missile Shield Silent Image Sleep Thunderwave"
+      },
+      {
+        "heading": "2nd Level",
+        "depth": 4,
+        "markdown": "Alter Self Blindness/Deafness Blur Darkness Darkvision Detect Thoughts Enhance Ability Enlarge/Reduce Gust of Wind Hold Person Invisibility Knock Levitate Mirror Image Misty Step Scorching Ray See Invisibility Shatter Spider Climb Suggestion Web"
+      },
+      {
+        "heading": "3rd Level",
+        "depth": 4,
+        "markdown": "Blink Clairvoyance Counterspell Daylight Dispel Magic Fear Fireball Fly Gaseous Form Haste Hypnotic Pattern Lightning Bolt Major Image Protection from Energy Sleet Storm Slow Stinking Cloud Tongues Water Breathing Water Walk"
+      },
+      {
+        "heading": "4th Level",
+        "depth": 4,
+        "markdown": "Banishment Blight Confusion Dimension Door Dominate Beast Greater Invisibility Ice Storm Polymorph Stoneskin Wall of Fire"
+      },
+      {
+        "heading": "5th Level",
+        "depth": 4,
+        "markdown": "Animate Objects Cloudkill Cone of Cold Creation Dominate Person Hold Monster Insect Plague Seeming Telekinesis Teleportation Circle Wall of Stone"
+      },
+      {
+        "heading": "6th Level",
+        "depth": 4,
+        "markdown": "Chain Lightning Circle of Death Disintegrate Eyebite Globe of Invulnerability Mass Suggestion Move Earth Sunbeam True Seeing"
+      },
+      {
+        "heading": "7th Level",
+        "depth": 4,
+        "markdown": "Delayed Blast Fireball Etherealness Finger of Death Fire Storm Plane Shift Prismatic Spray Reverse Gravity Teleport"
+      },
+      {
+        "heading": "8th Level",
+        "depth": 4,
+        "markdown": "Dominate Monster Earthquake Incendiary Cloud Power Word Stun Sunburst"
+      },
+      {
+        "heading": "9th Level",
+        "depth": 4,
+        "markdown": "Gate Meteor Swarm Power Word Kill Time Stop Wish"
+      },
+      {
+        "heading": "Warlock Spells",
+        "depth": 4,
+        "markdown": ""
+      },
+      {
+        "heading": "Cantrips (0 Level)",
+        "depth": 4,
+        "markdown": "Chill Touch Eldritch Blast Mage Hand Minor Illusion Poison Spray Prestidigitation True Strike"
+      },
+      {
+        "heading": "1st Level",
+        "depth": 4,
+        "markdown": "Charm Person Comprehend Languages Expeditious Retreat Hellish Rebuke Illusory Script Protection from Evil and Good Unseen Servant"
+      },
+      {
+        "heading": "2nd Level",
+        "depth": 4,
+        "markdown": "Darkness Enthrall Hold Person Invisibility Mirror Image Misty Step Ray of Enfeeblement Shatter Spider Climb Suggestion"
+      },
+      {
+        "heading": "3rd Level",
+        "depth": 4,
+        "markdown": "Counterspell Dispel Magic Fear Fly Gaseous Form Hypnotic Pattern Magic Circle Major Image Remove Curse Tongues Vampiric Touch"
+      },
+      {
+        "heading": "4th Level",
+        "depth": 4,
+        "markdown": "Banishment Blight Dimension Door Hallucinatory Terrain"
+      },
+      {
+        "heading": "5th Level",
+        "depth": 4,
+        "markdown": "Contact Other Plane Dream Hold Monster Scrying"
+      },
+      {
+        "heading": "6th Level",
+        "depth": 4,
+        "markdown": "Circle of Death Conjure Fey Create Undead Eyebite Flesh to Stone Mass Suggestion True Seeing"
+      },
+      {
+        "heading": "7th Level",
+        "depth": 4,
+        "markdown": "Etherealness Finger of Death Forcecage Plane Shift"
+      },
+      {
+        "heading": "8th Level",
+        "depth": 4,
+        "markdown": "Demiplane Dominate Monster Feeblemind Glibness Power Word Stun"
+      },
+      {
+        "heading": "9th Level",
+        "depth": 4,
+        "markdown": "Astral Projection Foresight Imprisonment Power Word Kill True Polymorph"
+      },
+      {
+        "heading": "Wizard Spells",
+        "depth": 4,
+        "markdown": ""
+      },
+      {
+        "heading": "Cantrips (0 Level)",
+        "depth": 4,
+        "markdown": "Acid Splash Chill Touch Dancing Lights Fire Bolt Light Mage Hand Mending Message Minor Illusion Poison Spray Prestidigitation Ray of Frost Shocking Grasp True Strike"
+      },
+      {
+        "heading": "1st Level",
+        "depth": 4,
+        "markdown": "Alarm Burning Hands Charm Person Color Spray Comprehend Languages Detect Magic Disguise Self Expeditious Retreat False Life Feather Fall Find Familiar Floating Disk Fog Cloud Grease Hideous Laughter Identify Illusory Script Jump Longstrider Mage Armor Magic Missile Protection from Evil and Good Shield Silent Image Sleep Thunderwave Unseen Servant"
+      },
+      {
+        "heading": "2nd Level",
+        "depth": 4,
+        "markdown": "Acid Arrow Alter Self Arcane Lock Arcanist’s Magic Aura Blindness/Deafness Blur Continual Flame Darkness Darkvision Detect Thoughts Enlarge/Reduce Flaming Sphere Gentle Repose Gust of Wind Hold Person Invisibility Knock Levitate Locate Object Magic Mouth Magic Weapon Mirror Image Misty Step Ray of Enfeeblement Rope Trick Scorching Ray See Invisibility Shatter Spider Climb Suggestion Web"
+      },
+      {
+        "heading": "3rd Level",
+        "depth": 4,
+        "markdown": "Animate Dead Bestow Curse Blink Clairvoyance Counterspell Dispel Magic Fear Fireball Fly Gaseous Form Glyph of Warding Haste Hypnotic Pattern Lightning Bolt Magic Circle Major Image Nondetection Phantom Steed Protection from Energy Remove Curse Sending Sleet Storm Slow Stinking Cloud Tiny Hut Tongues Vampiric Touch Water Breathing"
+      },
+      {
+        "heading": "4th Level",
+        "depth": 4,
+        "markdown": "Arcane Eye Banishment Black Tentacles Blight Confusion Conjure Minor Elementals Control Water Dimension Door Fabricate Faithful Hound Fire Shield Greater Invisibility Hallucinatory Terrain Ice Storm Locate Creature Phantasmal Killer Polymorph Private Sanctum Resilient Sphere Secret Chest Stone Shape Stoneskin Wall of Fire"
+      },
+      {
+        "heading": "5th Level",
+        "depth": 4,
+        "markdown": "Animate Objects Arcane Hand Cloudkill Cone of Cold Conjure Elemental Contact Other Plane Creation Dominate Person Dream Geas Hold Monster Legend Lore Mislead Modify Memory Passwall Planar Binding Scrying Seeming Telekinesis Telepathic Bond Teleportation Circle Wall of Force Wall of Stone"
+      },
+      {
+        "heading": "6th Level",
+        "depth": 4,
+        "markdown": "Chain Lightning Circle of Death Contingency Create Undead Disintegrate Eyebite Flesh to Stone Freezing Sphere Globe of Invulnerability Guards and Wards Instant Summons Irresistible Dance Magic Jar Mass Suggestion Move Earth Programmed Illusion Sunbeam True Seeing Wall of Ice"
+      },
+      {
+        "heading": "7th Level",
+        "depth": 4,
+        "markdown": "Arcane Sword Delayed Blast Fireball Etherealness Finger of Death Forcecage Magnificent Mansion Mirage Arcane Plane Shift Prismatic Spray Project Image Reverse Gravity Sequester Simulacrum Symbol Teleport"
+      },
+      {
+        "heading": "8th Level",
+        "depth": 4,
+        "markdown": "Antimagic Field Antipathy/Sympathy Clone Control Weather Demiplane Dominate Monster Feeblemind Incendiary Cloud Maze Mind Blank Power Word Stun Sunburst"
+      },
+      {
+        "heading": "9th Level",
+        "depth": 4,
+        "markdown": "Astral Projection Foresight Gate Imprisonment Meteor Swarm Power Word Kill Prismatic Wall Shapechange Time Stop True Polymorph Weird Wish"
+      }
+    ],
+    "tables": [],
+    "description": "#### Bard Spells\n\n#### Cantrips (0 Level)\n\nDancing Lights Light Mage Hand Mending Message Minor Illusion Prestidigitation True Strike Vicious Mockery\n\n#### 1st Level\n\nAnimal Friendship Bane Charm Person Comprehend Languages Cure Wounds Detect Magic Disguise Self Faerie Fire Feather Fall Healing Word Heroism Hideous Laughter Identify Illusory Script Longstrider Silent Image Sleep Speak with Animals Thunderwave Unseen Servant\n\n#### 2nd Level\n\nAnimal Messenger Blindness/Deafness Calm Emotions Detect Thoughts Enhance Ability Enthrall Heat Metal Hold Person Invisibility Knock Lesser Restoration Locate Animals or Plants Locate Object Magic Mouth See Invisibility Shatter Silence Suggestion Zone of Truth\n\n#### 3rd Level\n\nBestow Curse Clairvoyance Dispel Magic Fear Glyph of Warding Hypnotic Pattern Major Image Nondetection Plant Growth Sending Speak with Dead Speak with Plants Stinking Cloud Tiny Hut Tongues\n\n#### 4th Level\n\nCompulsion Confusion Dimension Door Freedom of Movement Greater Invisibility Hallucinatory Terrain Locate Creature Polymorph\n\n#### 5th Level\n\nAnimate Objects Awaken Dominate Person Dream Geas Greater Restoration Hold Monster Legend Lore Mass Cure Wounds Mislead Modify Memory Planar Binding Raise Dead Scrying Seeming Teleportation Circle\n\n#### 6th Level\n\nEyebite Find the Path Guards and Wards Irresistible Dance Mass Suggestion Programmed Illusion True Seeing\n\n#### 7th Level\n\nArcane Sword Etherealness Forcecage Magnificent Mansion Mirage Arcane Project Image Regenerate Resurrection Symbol Teleport\n\n#### 8th Level\n\nDominate Monster Feeblemind Glibness Mind Blank Power Word Stun\n\n#### 9th Level\n\nForesight Power Word Kill True Polymorph\n\n#### Cleric Spells\n\n#### Cantrips (0 Level)\n\nGuidance Light Mending Resistance Sacred Flame Spare the Dying Thaumaturgy\n\n#### 1st Level\n\nBane Bless Command Create or Destroy Water Cure Wounds Detect Evil and Good Detect Magic Detect Poison and Disease Guiding Bolt Healing Word Inflict Wounds Protection from Evil and Good Purify Food and Drink Sanctuary Shield of Faith\n\n#### 2nd Level\n\nAid Augury Blindness/Deafness Calm Emotions Continual Flame Enhance Ability Find Traps Gentle Repose Hold Person Lesser Restoration Locate Object Prayer of Healing Protection from Poison Silence Spiritual Weapon Warding Bond Zone of Truth\n\n#### 3rd Level\n\nAnimate Dead Beacon of Hope Bestow Curse Clairvoyance Create Food and Water Daylight Dispel Magic Glyph of Warding Magic Circle Mass Healing Word Meld into Stone Protection from Energy Remove Curse Revivify Sending Speak with Dead Spirit Guardians Tongues Water Walk\n\n#### 4th Level\n\nBanishment Control Water Death Ward Divination Freedom of Movement Guardian of Faith Locate Creature Stone Shape\n\n#### 5th Level\n\nCommune Contagion Dispel Evil and Good Flame Strike Geas Greater Restoration Hallow Insect Plague Legend Lore Mass Cure Wounds Planar Binding Raise Dead Scrying\n\n#### 6th Level\n\nBlade Barrier Create Undead Find the Path Forbiddance Harm Heal Heroes’ Feast Planar Ally True Seeing Word of Recall\n\n#### 7th Level\n\nConjure Celestial Divine Word Etherealness Fire Storm Plane Shift Regenerate Resurrection Symbol\n\n#### 8th Level\n\nAntimagic Field Control Weather Earthquake Holy Aura\n\n#### 9th Level\n\nAstral Projection Gate Mass Heal True Resurrection\n\n#### Druid Spells\n\n#### Cantrips (0 Level)\n\nDruidcraft Guidance Mending Poison Spray Produce Flame Resistance Shillelagh\n\n#### 1st Level\n\nAnimal Friendship Charm Person Create or Destroy Water Cure Wounds Detect Magic Detect Poison and Disease Entangle Faerie Fire Fog Cloud Goodberry Healing Word Jump Longstrider Purify Food and Drink Speak with Animals Thunderwave\n\n#### 2nd Level\n\nAnimal Messenger Barkskin Darkvision Enhance Ability Find Traps Flame Blade Flaming Sphere Gust of Wind Heat Metal Hold Person Lesser Restoration Locate Animals or Plants Locate Object Moonbeam Pass without Trace Protection from Poison Spike Growth\n\n#### 3rd Level\n\nCall Lightning Conjure Animals Daylight Dispel Magic Meld into Stone Plant Growth Protection from Energy Sleet Storm Speak with Plants Water Breathing Water Walk Wind Wall\n\n#### 4th Level\n\nBlight Confusion Conjure Minor Elementals Conjure Woodland Beings Control Water Dominate Beast Freedom of Movement Giant Insect Hallucinatory Terrain Ice Storm Locate Creature Polymorph Stone Shape Stoneskin Wall of Fire\n\n#### 5th Level\n\nAntilife Shell Awaken Commune with Nature Conjure Elemental Contagion Geas Greater Restoration Insect Plague Mass Cure Wounds Planar Binding Reincarnate Scrying Tree Stride Wall of Stone\n\n#### 6th Level\n\nConjure Fey Find the Path Heal Heroes’ Feast Move Earth Sunbeam Transport via Plants Wall of Thorns Wind Walk\n\n#### 7th Level\n\nFire Storm Mirage Arcane Plane Shift Regenerate Reverse Gravity\n\n#### 8th Level\n\nAnimal Shapes Antipathy/Sympathy Control Weather Earthquake Feeblemind Sunburst\n\n#### 9th Level\n\nForesight Shapechange Storm of Vengeance True Resurrection\n\n#### Paladin Spells\n\n#### 1st Level\n\nBless Command Cure Wounds Detect Evil and Good Detect Magic Detect Poison and Disease Divine Favor Heroism Protection from Evil and Good Purify Food and Drink Shield of Faith\n\n#### 2nd Level\n\nAid Branding Smite Find Steed Lesser Restoration Locate Object Magic Weapon Protection from Poison Zone of Truth\n\n#### 3rd Level\n\nCreate Food and Water Daylight Dispel Magic Magic Circle Remove Curse Revivify\n\n#### 4th Level\n\nBanishment Death Ward Locate Creature\n\n#### 5th Level\n\nDispel Evil and Good Geas Raise Dead\n\n#### Ranger Spells\n\n#### 1st Level\n\nAlarm Animal Friendship Cure Wounds Detect Magic Detect Poison and Disease Fog Cloud Goodberry Hunter's Mark Jump Longstrider Speak with Animals\n\n#### 2nd Level\n\nAnimal Messenger Barkskin Darkvision Find Traps Lesser Restoration Locate Animals or Plants Locate Object Pass without Trace Protection from Poison Silence Spike Growth\n\n#### 3rd Level\n\nConjure Animals Daylight Nondetection Plant Growth Protection from Energy Speak with Plants Water Breathing Water Walk Wind Wall\n\n#### 4th Level\n\nConjure Woodland Beings Freedom of Movement Locate Creature Stoneskin\n\n#### 5th Level\n\nCommune with Nature Tree Stride\n\n#### Sorcerer Spells\n\n#### Cantrips (0 Level)\n\nAcid Splash Chill Touch Dancing Lights Fire Bolt Light Mage Hand Mending Message Minor Illusion Poison Spray Prestidigitation Ray of Frost Shocking Grasp True Strike\n\n#### 1st Level\n\nBurning Hands Charm Person Color Spray Comprehend Languages Detect Magic Disguise Self Expeditious Retreat False Life Feather Fall Fog Cloud Jump Mage Armor Magic Missile Shield Silent Image Sleep Thunderwave\n\n#### 2nd Level\n\nAlter Self Blindness/Deafness Blur Darkness Darkvision Detect Thoughts Enhance Ability Enlarge/Reduce Gust of Wind Hold Person Invisibility Knock Levitate Mirror Image Misty Step Scorching Ray See Invisibility Shatter Spider Climb Suggestion Web\n\n#### 3rd Level\n\nBlink Clairvoyance Counterspell Daylight Dispel Magic Fear Fireball Fly Gaseous Form Haste Hypnotic Pattern Lightning Bolt Major Image Protection from Energy Sleet Storm Slow Stinking Cloud Tongues Water Breathing Water Walk\n\n#### 4th Level\n\nBanishment Blight Confusion Dimension Door Dominate Beast Greater Invisibility Ice Storm Polymorph Stoneskin Wall of Fire\n\n#### 5th Level\n\nAnimate Objects Cloudkill Cone of Cold Creation Dominate Person Hold Monster Insect Plague Seeming Telekinesis Teleportation Circle Wall of Stone\n\n#### 6th Level\n\nChain Lightning Circle of Death Disintegrate Eyebite Globe of Invulnerability Mass Suggestion Move Earth Sunbeam True Seeing\n\n#### 7th Level\n\nDelayed Blast Fireball Etherealness Finger of Death Fire Storm Plane Shift Prismatic Spray Reverse Gravity Teleport\n\n#### 8th Level\n\nDominate Monster Earthquake Incendiary Cloud Power Word Stun Sunburst\n\n#### 9th Level\n\nGate Meteor Swarm Power Word Kill Time Stop Wish\n\n#### Warlock Spells\n\n#### Cantrips (0 Level)\n\nChill Touch Eldritch Blast Mage Hand Minor Illusion Poison Spray Prestidigitation True Strike\n\n#### 1st Level\n\nCharm Person Comprehend Languages Expeditious Retreat Hellish Rebuke Illusory Script Protection from Evil and Good Unseen Servant\n\n#### 2nd Level\n\nDarkness Enthrall Hold Person Invisibility Mirror Image Misty Step Ray of Enfeeblement Shatter Spider Climb Suggestion\n\n#### 3rd Level\n\nCounterspell Dispel Magic Fear Fly Gaseous Form Hypnotic Pattern Magic Circle Major Image Remove Curse Tongues Vampiric Touch\n\n#### 4th Level\n\nBanishment Blight Dimension Door Hallucinatory Terrain\n\n#### 5th Level\n\nContact Other Plane Dream Hold Monster Scrying\n\n#### 6th Level\n\nCircle of Death Conjure Fey Create Undead Eyebite Flesh to Stone Mass Suggestion True Seeing\n\n#### 7th Level\n\nEtherealness Finger of Death Forcecage Plane Shift\n\n#### 8th Level\n\nDemiplane Dominate Monster Feeblemind Glibness Power Word Stun\n\n#### 9th Level\n\nAstral Projection Foresight Imprisonment Power Word Kill True Polymorph\n\n#### Wizard Spells\n\n#### Cantrips (0 Level)\n\nAcid Splash Chill Touch Dancing Lights Fire Bolt Light Mage Hand Mending Message Minor Illusion Poison Spray Prestidigitation Ray of Frost Shocking Grasp True Strike\n\n#### 1st Level\n\nAlarm Burning Hands Charm Person Color Spray Comprehend Languages Detect Magic Disguise Self Expeditious Retreat False Life Feather Fall Find Familiar Floating Disk Fog Cloud Grease Hideous Laughter Identify Illusory Script Jump Longstrider Mage Armor Magic Missile Protection from Evil and Good Shield Silent Image Sleep Thunderwave Unseen Servant\n\n#### 2nd Level\n\nAcid Arrow Alter Self Arcane Lock Arcanist’s Magic Aura Blindness/Deafness Blur Continual Flame Darkness Darkvision Detect Thoughts Enlarge/Reduce Flaming Sphere Gentle Repose Gust of Wind Hold Person Invisibility Knock Levitate Locate Object Magic Mouth Magic Weapon Mirror Image Misty Step Ray of Enfeeblement Rope Trick Scorching Ray See Invisibility Shatter Spider Climb Suggestion Web\n\n#### 3rd Level\n\nAnimate Dead Bestow Curse Blink Clairvoyance Counterspell Dispel Magic Fear Fireball Fly Gaseous Form Glyph of Warding Haste Hypnotic Pattern Lightning Bolt Magic Circle Major Image Nondetection Phantom Steed Protection from Energy Remove Curse Sending Sleet Storm Slow Stinking Cloud Tiny Hut Tongues Vampiric Touch Water Breathing\n\n#### 4th Level\n\nArcane Eye Banishment Black Tentacles Blight Confusion Conjure Minor Elementals Control Water Dimension Door Fabricate Faithful Hound Fire Shield Greater Invisibility Hallucinatory Terrain Ice Storm Locate Creature Phantasmal Killer Polymorph Private Sanctum Resilient Sphere Secret Chest Stone Shape Stoneskin Wall of Fire\n\n#### 5th Level\n\nAnimate Objects Arcane Hand Cloudkill Cone of Cold Conjure Elemental Contact Other Plane Creation Dominate Person Dream Geas Hold Monster Legend Lore Mislead Modify Memory Passwall Planar Binding Scrying Seeming Telekinesis Telepathic Bond Teleportation Circle Wall of Force Wall of Stone\n\n#### 6th Level\n\nChain Lightning Circle of Death Contingency Create Undead Disintegrate Eyebite Flesh to Stone Freezing Sphere Globe of Invulnerability Guards and Wards Instant Summons Irresistible Dance Magic Jar Mass Suggestion Move Earth Programmed Illusion Sunbeam True Seeing Wall of Ice\n\n#### 7th Level\n\nArcane Sword Delayed Blast Fireball Etherealness Finger of Death Forcecage Magnificent Mansion Mirage Arcane Plane Shift Prismatic Spray Project Image Reverse Gravity Sequester Simulacrum Symbol Teleport\n\n#### 8th Level\n\nAntimagic Field Antipathy/Sympathy Clone Control Weather Demiplane Dominate Monster Feeblemind Incendiary Cloud Maze Mind Blank Power Word Stun Sunburst\n\n#### 9th Level\n\nAstral Projection Foresight Gate Imprisonment Meteor Swarm Power Word Kill Prismatic Wall Shapechange Time Stop True Polymorph Weird Wish"
+  }
+}

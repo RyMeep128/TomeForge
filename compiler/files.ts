@@ -3,6 +3,7 @@ import { readFile, readdir } from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { validateSpell, validateContent, isSpell, type Spell, type Content } from './model.js';
+import { loadSourceReviews, applySourceReview } from './review.js';
 
 export const ROOT = fileURLToPath(new URL('../', import.meta.url));
 export const sha256 = (data: string | Uint8Array): string => createHash('sha256').update(data).digest('hex');
@@ -42,13 +43,17 @@ export function indexSpells(records: { spell: unknown; file: string }[]): Map<st
 }
 
 export async function loadContent(root = ROOT, extraRoots: string[] = []): Promise<Map<string, Content>> {
+  const reviews = await loadSourceReviews(root, extraRoots.length > 0);
   const records = new Map<string, Content>();
   const origins = new Map<string, string>();
-  for (const dir of [path.join(root, 'library/imported'), path.join(root, 'library/custom'), ...extraRoots]) {
+  for (const dir of [path.join(root, 'library/imported'), path.join(root, 'library/custom'), path.join(root, 'library/homebrew'), ...extraRoots]) {
     let files: string[];
     try { files = await jsonFiles(dir); } catch (e) { if ((e as NodeJS.ErrnoException).code === 'ENOENT') continue; throw e; }
     for (const file of files) {
-      const record = validateContent(await readJson(file), file);
+      const raw: any = await readJson(file);
+      const record = raw.schemaVersion === undefined
+        ? validateContent(applySourceReview(validateContent(raw, file), reviews), file)
+        : (await import('./catalog-io.js')).toLegacyContent((await import('./catalog-schema.js')).validateCatalogRecord(raw, file));
       if (records.has(record.id)) throw new Error(`${file}: duplicate id ${record.id}; also defined in ${origins.get(record.id)}`);
       records.set(record.id, record); origins.set(record.id, file);
     }

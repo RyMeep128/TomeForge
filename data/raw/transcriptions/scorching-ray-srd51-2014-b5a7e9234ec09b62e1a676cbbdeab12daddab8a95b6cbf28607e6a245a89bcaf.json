@@ -1,0 +1,72 @@
+{
+  "id": "scorching-ray-srd51-2014",
+  "name": "Scorching Ray",
+  "edition": "2014",
+  "level": 2,
+  "school": "Evocation",
+  "classes": [
+    "Sorcerer",
+    "Wizard"
+  ],
+  "castingTime": "1 action",
+  "range": "120 feet",
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "material": false,
+    "description": ""
+  },
+  "duration": "Instantaneous",
+  "concentration": false,
+  "ritual": false,
+  "description": "You create three rays of fire and hurl them at targets within range. You can hurl them at one target or several. Make a ranged spell attack for each ray. On a hit, the target takes 2d6 fire damage.",
+  "higherLevel": "When you cast this spell using a spell slot of 3rd level or higher, you create one additional ray for each slot level above 2nd.",
+  "source": {
+    "book": "SRD 5.1",
+    "page": 176
+  },
+  "provenance": {
+    "provider": "Open5e",
+    "upstreamId": "srd_scorching-ray",
+    "url": "https://github.com/open5e/open5e-api/blob/7d21c969d9290259a04ab678addc6c758f4ffa03/data/v2/wizards-of-the-coast/srd-2014/Spell.json",
+    "revision": "7d21c969d9290259a04ab678addc6c758f4ffa03",
+    "license": "CC-BY-4.0",
+    "corrections": []
+  },
+  "kind": "spell",
+  "availability": [
+    {
+      "class": "Sorcerer",
+      "kind": "base"
+    },
+    {
+      "class": "Wizard",
+      "kind": "base"
+    },
+    {
+      "class": "Druid",
+      "kind": "subclass",
+      "grant": "Circle of Wildfire"
+    }
+  ],
+  "sourcePages": [
+    176
+  ],
+  "reviewStatus": "reviewed",
+  "reviewEvidence": {
+    "source": {
+      "book": "SRD 5.1",
+      "sha256": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+      "pages": [
+        176
+      ],
+      "url": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf"
+    },
+    "contentHash": "590afe4d3ffba069a9d46319071a1ac22da31f6734bb40541b2e38d675a6995d",
+    "method": "Full official digital-source comparison; source images inspected for discrepancies and tables.",
+    "checks": [
+      "Every casting field compared to the official entry; formatting-only punctuation/case ignored.",
+      "Full description and scaling compared in source order, not a word-presence count."
+    ]
+  }
+}

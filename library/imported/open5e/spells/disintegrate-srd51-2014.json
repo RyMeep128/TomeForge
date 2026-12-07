@@ -22,7 +22,8 @@
   "description": "A thin green ray springs from your pointing finger to a target that you can see within range. The target can be a creature, an object, or a creation of magical force, such as the wall created by wall of force. A creature targeted by this spell must make a dexterity saving throw. On a failed save, the target takes 10d6 + 40 force damage. If this damage reduces the target to 0 hit points, it is disintegrated. A disintegrated creature and everything it is wearing and carrying, except magic items, are reduced to a pile of fine gray dust. The creature can be restored to life only by means of a true resurrection or a wish spell. This spell automatically disintegrates a Large or smaller nonmagical object or a creation of magical force. If the target is a Huge or larger object or creation of force, this spell disintegrates a 10-foot-cube portion of it. A magic item is unaffected by this spell.",
   "higherLevel": "When you cast this spell using a spell slot of 7th level or higher, the damage increases by 3d6 for each slot level above 6th.",
   "source": {
-    "book": "SRD 5.1"
+    "book": "SRD 5.1",
+    "page": 135
   },
   "provenance": {
     "provider": "Open5e",
@@ -42,5 +43,27 @@
       "class": "Wizard",
       "kind": "base"
     }
-  ]
+  ],
+  "sourcePages": [
+    135,
+    136
+  ],
+  "reviewStatus": "reviewed",
+  "reviewEvidence": {
+    "source": {
+      "book": "SRD 5.1",
+      "sha256": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+      "pages": [
+        135,
+        136
+      ],
+      "url": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf"
+    },
+    "contentHash": "8807b049bc4ba128003d55803c84bf901f43c48720aa2856311c5f6962607bd6",
+    "method": "Full official digital-source comparison; source images inspected for discrepancies and tables.",
+    "checks": [
+      "Every casting field compared to the official entry; formatting-only punctuation/case ignored.",
+      "Full description and scaling compared in source order, not a word-presence count."
+    ]
+  }
 }

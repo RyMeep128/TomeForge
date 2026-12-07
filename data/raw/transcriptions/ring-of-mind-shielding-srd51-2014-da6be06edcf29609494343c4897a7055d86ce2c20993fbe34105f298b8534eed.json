@@ -1,0 +1,56 @@
+{
+  "kind": "magic-item",
+  "id": "ring-of-mind-shielding-srd51-2014",
+  "name": "Ring of Mind Shielding",
+  "edition": "2014",
+  "source": {
+    "book": "SRD 5.1",
+    "page": 236
+  },
+  "category": "Ring",
+  "rarity": "uncommon",
+  "rarityOptions": [
+    "uncommon"
+  ],
+  "attunement": {
+    "required": true,
+    "requirement": ""
+  },
+  "body": "While wearing this ring, you are immune to magic that allows other creatures to read your thoughts, determine whether you are lying, know your alignment, or know your creature type. Creatures can telepathically communicate with you only if you allow it.\n\nYou can use an action to cause the ring to become invisible until you use another action to make it visible, until you remove the ring, or until you die.\n\nIf you die while wearing the ring, your soul enters it, unless it already houses a soul. You can remain in the ring or depart for the afterlife. As long as your soul is in the ring, you can telepathically communicate with any creature wearing it. A wearer can't prevent this telepathic communication.",
+  "aliases": [],
+  "reprints": [],
+  "srd51Status": "SRD/SKIP",
+  "reviewStatus": "reviewed",
+  "provenance": {
+    "provider": "Open5e",
+    "upstreamId": "ring-of-mind-shielding",
+    "url": "https://raw.githubusercontent.com/open5e/open5e-api/7d21c969d9290259a04ab678addc6c758f4ffa03/data/v1/wotc-srd/MagicItem.json",
+    "revision": "7d21c969d9290259a04ab678addc6c758f4ffa03",
+    "license": "CC-BY-4.0",
+    "corrections": []
+  },
+  "sourceComparison": {
+    "url": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf",
+    "page": 236,
+    "method": "Official metadata and normalized full-entry token comparison; documented corrections applied."
+  },
+  "sourcePages": [
+    236
+  ],
+  "reviewEvidence": {
+    "source": {
+      "book": "SRD 5.1",
+      "sha256": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+      "pages": [
+        236
+      ],
+      "url": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf"
+    },
+    "contentHash": "51d01d0f4eec503851e784063dca1551485e136afb5a87e321ef22ba9d216ca9",
+    "method": "Whole-entry source comparison with separate image review of non-linear tables and stat panels.",
+    "checks": [
+      "Category, rarity, and attunement compared to complete official metadata.",
+      "Complete ordered source wording, quantities, dice, and signs compared."
+    ]
+  }
+}

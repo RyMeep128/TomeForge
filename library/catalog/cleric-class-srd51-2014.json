@@ -1,0 +1,1145 @@
+{
+  "id": "cleric-class-srd51-2014",
+  "name": "Cleric",
+  "type": "class",
+  "subtype": null,
+  "ruleset": "2014",
+  "schemaVersion": 1,
+  "source": {
+    "book": "SRD 5.1",
+    "bookCode": "SRD51",
+    "pages": [
+      15,
+      16,
+      17
+    ],
+    "publisher": "Wizards of the Coast",
+    "publicationYear": null
+  },
+  "origin": "official",
+  "author": null,
+  "license": {
+    "type": "CC-BY-4.0",
+    "redistributable": true
+  },
+  "tags": null,
+  "aliases": null,
+  "relationships": [
+    {
+      "type": "references",
+      "targetId": "multiclassing-rules-srd51-2014",
+      "conditions": [],
+      "external": false
+    },
+    {
+      "type": "grants",
+      "targetId": "cleric-class-srd51-2014-feature-1-spellcasting",
+      "conditions": [],
+      "external": false
+    },
+    {
+      "type": "grants",
+      "targetId": "cleric-class-srd51-2014-feature-1-divine-domain",
+      "conditions": [],
+      "external": false
+    },
+    {
+      "type": "grants",
+      "targetId": "cleric-class-srd51-2014-feature-2-channel-divinity",
+      "conditions": [],
+      "external": false
+    },
+    {
+      "type": "grants",
+      "targetId": "cleric-class-srd51-2014-feature-6-channel-divinity",
+      "conditions": [],
+      "external": false
+    },
+    {
+      "type": "grants",
+      "targetId": "cleric-class-srd51-2014-feature-18-channel-divinity",
+      "conditions": [],
+      "external": false
+    },
+    {
+      "type": "grants",
+      "targetId": "cleric-class-srd51-2014-feature-4-ability-score-improvement",
+      "conditions": [],
+      "external": false
+    },
+    {
+      "type": "grants",
+      "targetId": "cleric-class-srd51-2014-feature-8-ability-score-improvement",
+      "conditions": [],
+      "external": false
+    },
+    {
+      "type": "grants",
+      "targetId": "cleric-class-srd51-2014-feature-12-ability-score-improvement",
+      "conditions": [],
+      "external": false
+    },
+    {
+      "type": "grants",
+      "targetId": "cleric-class-srd51-2014-feature-16-ability-score-improvement",
+      "conditions": [],
+      "external": false
+    },
+    {
+      "type": "grants",
+      "targetId": "cleric-class-srd51-2014-feature-19-ability-score-improvement",
+      "conditions": [],
+      "external": false
+    },
+    {
+      "type": "grants",
+      "targetId": "cleric-class-srd51-2014-feature-5-destroy-undead",
+      "conditions": [],
+      "external": false
+    },
+    {
+      "type": "grants",
+      "targetId": "cleric-class-srd51-2014-feature-8-destroy-undead",
+      "conditions": [],
+      "external": false
+    },
+    {
+      "type": "grants",
+      "targetId": "cleric-class-srd51-2014-feature-11-destroy-undead",
+      "conditions": [],
+      "external": false
+    },
+    {
+      "type": "grants",
+      "targetId": "cleric-class-srd51-2014-feature-14-destroy-undead",
+      "conditions": [],
+      "external": false
+    },
+    {
+      "type": "grants",
+      "targetId": "cleric-class-srd51-2014-feature-17-destroy-undead",
+      "conditions": [],
+      "external": false
+    },
+    {
+      "type": "grants",
+      "targetId": "cleric-class-srd51-2014-feature-10-divine-intervention",
+      "conditions": [],
+      "external": false
+    },
+    {
+      "type": "references",
+      "targetId": "cleric-class-srd51-2014-table-1",
+      "conditions": [],
+      "external": false
+    },
+    {
+      "type": "references",
+      "targetId": "cleric-class-srd51-2014-table-2",
+      "conditions": [],
+      "external": false
+    }
+  ],
+  "replaces": null,
+  "replacedBy": null,
+  "status": {
+    "transcribed": true,
+    "reviewed": true,
+    "verified": false
+  },
+  "unknowns": {
+    "content.primaryAbilities": "not_extracted",
+    "content.spellcastingType": "not_extracted",
+    "source.publicationYear": "not_extracted",
+    "author": "not_extracted",
+    "subtype": "not_extracted",
+    "tags": "not_extracted",
+    "aliases": "not_extracted",
+    "replaces": "not_extracted",
+    "replacedBy": "not_extracted"
+  },
+  "enrichment": {
+    "version": 1,
+    "inputHash": "a19186c24acd70ae5ce6d5bb4ebd37a026dbcc2c6f01dc2ddb59e761401e2a85",
+    "verifiedFields": [],
+    "evidence": []
+  },
+  "provenance": {
+    "provider": "Official SRD PDF",
+    "upstreamId": "SRD 5.1:15:Cleric",
+    "url": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf",
+    "revision": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+    "license": "CC-BY-4.0",
+    "corrections": [
+      "Normalized line wraps; reconstructed reading order. Machine extraction requires source-image review."
+    ]
+  },
+  "transcription": {
+    "kind": "class",
+    "id": "cleric-class-srd51-2014",
+    "name": "Cleric",
+    "edition": "2014",
+    "source": {
+      "book": "SRD 5.1",
+      "page": 15
+    },
+    "sourcePages": [
+      15,
+      16,
+      17
+    ],
+    "reviewStatus": "reviewed",
+    "body": "#### Class Features\n\nAs a cleric, you gain the following class features.\n\n#### Hit Points\n\n**Hit Dice:** 1d8 per cleric level\n\n**Hit Points at 1st Level:** 8 + your Constitution modifier\n\n**Hit Points at Higher Levels:** 1d8 (or 5) + your Constitution modifier per cleric level after 1st\n\n#### Proficiencies\n\n**Armor:** Light armor, medium armor, shields\n\n**Weapons:** Simple weapons\n\n**Tools:** None\n\n**Saving Throws:** Wisdom, Charisma\n\n**Skills:** Choose two from History, Insight, Medicine, Persuasion, and Religion\n\n#### Equipment\n\nYou start with the following equipment, in addition to the equipment granted by your background:\n\n- (a) a mace or (b) a warhammer (if proficient)\n- (a) scale mail, (b) leather armor, or (c) chain mail (if proficient)\n- (a) a light crossbow and 20 bolts or (b) any simple weapon\n- (a) a priest’s pack or (b) an explorer’s pack\n- A shield and a holy symbol\n\n| Level | Proficiency Bonus | Features | Cantrips Known | 1st | 2nd | 3rd | 4th | 5th | 6th | 7th | 8th | 9th |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |\n| 1st | +2 | Spellcasting, Divine Domain | 3 | 2 | — | — | — | — | — | — | — | — |\n| 2nd | +2 | Channel Divinity (1/rest), Divine Domain feature | 3 | 3 | — | — | — | — | — | — | — | — |\n| 3rd | +2 | — | 3 | 4 | 2 | — | — | — | — | — | — | — |\n| 4th | +2 | Ability Score Improvement | 4 | 4 | 3 | — | — | — | — | — | — | — |\n| 5th | +3 | Destroy Undead (CR 1/2) | 4 | 4 | 3 | 2 | — | — | — | — | — | — |\n| 6th | +3 | Channel Divinity (2/rest), Divine Domain feature | 4 | 4 | 3 | 3 | — | — | — | — | — | — |\n| 7th | +3 | — | 4 | 4 | 3 | 3 | 1 | — | — | — | — | — |\n| 8th | +3 | Ability Score Improvement, Destroy Undead (CR 1), Divine Domain feature | 4 | 4 | 3 | 3 | 2 | — | — | — | — | — |\n| 9th | +4 | — | 4 | 4 | 3 | 3 | 3 | 1 | — | — | — | — |\n| 10th | +4 | Divine Intervention | 5 | 4 | 3 | 3 | 3 | 2 | — | — | — | — |\n| 11th | +4 | Destroy Undead (CR 2) | 5 | 4 | 3 | 3 | 3 | 2 | 1 | — | — | — |\n| 12th | +4 | Ability Score Improvement | 5 | 4 | 3 | 3 | 3 | 2 | 1 | — | — | — |\n| 13th | +5 | — | 5 | 4 | 3 | 3 | 3 | 2 | 1 | 1 | — | — |\n| 14th | +5 | Destroy Undead (CR 3) | 5 | 4 | 3 | 3 | 3 | 2 | 1 | 1 | — | — |\n| 15th | +5 | — | 5 | 4 | 3 | 3 | 3 | 2 | 1 | 1 | 1 | — |\n| 16th | +5 | Ability Score Improvement | 5 | 4 | 3 | 3 | 3 | 2 | 1 | 1 | 1 | — |\n| 17th | +6 | Destroy Undead (CR 4), Divine Domain feature | 5 | 4 | 3 | 3 | 3 | 2 | 1 | 1 | 1 | 1 |\n| 18th | +6 | Channel Divinity (3/rest) | 5 | 4 | 3 | 3 | 3 | 3 | 1 | 1 | 1 | 1 |\n| 19th | +6 | Ability Score Improvement | 5 | 4 | 3 | 3 | 3 | 3 | 2 | 1 | 1 | 1 |\n| 20th | +6 | Divine Intervention improvement | 5 | 4 | 3 | 3 | 3 | 3 | 2 | 2 | 1 | 1 |\n\n#### Spellcasting\n\nAs a conduit for divine power, you can cast cleric spells.\n\n#### Cantrips\n\nAt 1st level, you know three cantrips of your choice from the cleric spell list. You learn additional cleric cantrips of your choice at higher levels, as shown in the Cantrips Known column of the Cleric table.\n\n#### Preparing and Casting Spells\n\nThe Cleric table shows how many spell slots you have to cast your spells of 1st level and higher. To cast one of these spells, you must expend a slot of the spell’s level or higher. You regain all expended spell slots when you finish a long rest. You prepare the list of cleric spells that are available for you to cast, choosing from the cleric spell list. When you do so, choose a number of cleric spells equal to your Wisdom modifier + your cleric level (minimum of one spell). The spells must be of a level for which you have spell slots. For example, if you are a 3rd--level cleric, you have four 1st--level and two 2nd--level spell slots. With a Wisdom of 16, your list of prepared spells can include six spells of 1st or 2nd level, in any combination. If you prepare the 1st--level spell cure wounds, you can cast it using a 1st--level or 2nd--level slot. Casting the spell doesn’t remove it from your list of prepared spells. You can change your list of prepared spells when you finish a long rest. Preparing a new list of cleric spells requires time spent in prayer and meditation: at least 1 minute per spell level for each spell on your list.\n\n#### Spellcasting Ability\n\nWisdom is your spellcasting ability for your cleric spells. The power of your spells comes from your devotion to your deity. You use your Wisdom whenever a cleric spell refers to your spellcasting ability. In addition, you use your Wisdom modifier when setting the saving throw DC for a cleric spell you cast and when making an attack roll with one.\n\nSpell save DC = 8 + your proficiency bonus + your Wisdom modifier\n\nSpell attack modifier = your proficiency bonus + your Wisdom modifier\n\n#### Ritual Casting\n\nYou can cast a cleric spell as a ritual if that spell has the ritual tag and you have the spell prepared.\n\n#### Spellcasting Focus\n\nYou can use a holy symbol (see “Equipment”) as a spellcasting focus for your cleric spells.\n\n#### Divine Domain\n\nChoose one domain related to your deity, such as Life. Each domain is detailed at the end of the class description, and each one provides examples of gods associated with it. Your choice grants you domain spells and other features when you choose it at 1st level. It also grants you additional ways to use Channel Divinity when you gain that feature at 2nd level, and additional benefits at 6th, 8th, and 17th levels.\n\n#### Domain Spells\n\nEach domain has a list of spells—its domain spells— that you gain at the cleric levels noted in the domain description. Once you gain a domain spell, you always have it prepared, and it doesn’t count against the number of spells you can prepare each day. If you have a domain spell that doesn’t appear on the cleric spell list, the spell is nonetheless a cleric spell for you.\n\n#### Channel Divinity\n\nAt 2nd level, you gain the ability to channel divine energy directly from your deity, using that energy to fuel magical effects. You start with two such effects: Turn Undead and an effect determined by your domain. Some domains grant you additional effects as you advance in levels, as noted in the domain description. When you use your Channel Divinity, you choose which effect to create. You must then finish a short or long rest to use your Channel Divinity again. Some Channel Divinity effects require saving throws. When you use such an effect from this class, the DC equals your cleric spell save DC. Beginning at 6th level, you can use your Channel Divinity twice between rests, and beginning at 18th level, you can use it three times between rests. When you finish a short or long rest, you regain your expended uses.\n\n#### Channel Divinity: Turn Undead\n\nAs an action, you present your holy symbol and speak a prayer censuring the undead. Each undead that can see or hear you within 30 feet of you must make a Wisdom saving throw. If the creature fails its saving throw, it is turned for 1 minute or until it takes any damage. A turned creature must spend its turns trying to move as far away from you as it can, and it can’t willingly move to a space within 30 feet of you. It also can’t take reactions. For its action, it can use only the Dash action or try to escape from an effect that prevents it from moving. If there’s nowhere to move, the creature can use the Dodge action.\n\n#### Ability Score Improvement\n\nWhen you reach 4th level, and again at 8th, 12th, 16th, and 19th level, you can increase one ability score of your choice by 2, or you can increase two ability scores of your choice by 1. As normal, you can’t increase an ability score above 20 using this feature.\n\n#### Destroy Undead\n\nStarting at 5th level, when an undead fails its saving throw against your Turn Undead feature, the creature is instantly destroyed if its challenge rating is at or below a certain threshold, as shown in the Destroy Undead table.\n\n#### Destroy Undead\n\n| Cleric Level | Destroys Undead of CR . . . |\n| --- | --- |\n| 5 | 1/2 or lower |\n| 8 | 1 or lower |\n| 11 | 2 or lower |\n| 14 | 3 or lower |\n| 17 | 4 or lower |\n\n#### Divine Intervention\n\nBeginning at 10th level, you can call on your deity to intervene on your behalf when your need is great. Imploring your deity’s aid requires you to use your action. Describe the assistance you seek, and roll percentile dice. If you roll a number equal to or lower than your cleric level, your deity intervenes. The GM chooses the nature of the intervention; the effect of any cleric spell or cleric domain spell would be appropriate. If your deity intervenes, you can’t use this feature again for 7 days. Otherwise, you can use it again after you finish a long rest. At 20th level, your call for intervention succeeds automatically, no roll required.",
+    "provenance": {
+      "provider": "Official SRD PDF",
+      "upstreamId": "SRD 5.1:15:Cleric",
+      "url": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf",
+      "revision": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+      "license": "CC-BY-4.0",
+      "corrections": [
+        "Normalized line wraps; reconstructed reading order. Machine extraction requires source-image review."
+      ]
+    },
+    "reviewEvidence": {
+      "source": {
+        "book": "SRD 5.1",
+        "sha256": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+        "pages": [
+          15,
+          16,
+          17
+        ],
+        "url": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf"
+      },
+      "contentHash": "cb73ce1e6c82ddad9b748f2a8e37aac96d5821a60e692d9f103754d591aa4e7b",
+      "method": "Full ordered source wording comparison and source-image checked class table cells. Class starting-feature reading order reconstructed across wide tables.",
+      "checks": [
+        "Complete ordered non-table wording compared separately against the official PDF.",
+        "All twenty level rows, feature cells, proficiency bonuses, caster slots, known spells/cantrips, class resources and usage limits checked on source page images.",
+        "Full-width Monk and Warlock columns reconstructed; no column contents may accumulate in level twenty.",
+        "Destroy Undead, Beast Shapes and Creating Spell Slots headers and wrapped cells checked separately on source images.",
+        "Generic Your Spellbook and Sacred Plants/Druids and the Gods sidebars retained with their base classes.",
+        "Reassembled complete hit point, proficiency, and equipment sections before later features; every moved source phrase matched exactly once and character-content conservation was checked."
+      ]
+    }
+  },
+  "sections": [
+    {
+      "heading": "Class Features",
+      "depth": 4,
+      "markdown": "As a cleric, you gain the following class features."
+    },
+    {
+      "heading": "Hit Points",
+      "depth": 4,
+      "markdown": "**Hit Dice:** 1d8 per cleric level\n\n**Hit Points at 1st Level:** 8 + your Constitution modifier\n\n**Hit Points at Higher Levels:** 1d8 (or 5) + your Constitution modifier per cleric level after 1st"
+    },
+    {
+      "heading": "Proficiencies",
+      "depth": 4,
+      "markdown": "**Armor:** Light armor, medium armor, shields\n\n**Weapons:** Simple weapons\n\n**Tools:** None\n\n**Saving Throws:** Wisdom, Charisma\n\n**Skills:** Choose two from History, Insight, Medicine, Persuasion, and Religion"
+    },
+    {
+      "heading": "Equipment",
+      "depth": 4,
+      "markdown": "You start with the following equipment, in addition to the equipment granted by your background:\n\n- (a) a mace or (b) a warhammer (if proficient)\n- (a) scale mail, (b) leather armor, or (c) chain mail (if proficient)\n- (a) a light crossbow and 20 bolts or (b) any simple weapon\n- (a) a priest’s pack or (b) an explorer’s pack\n- A shield and a holy symbol\n\n| Level | Proficiency Bonus | Features | Cantrips Known | 1st | 2nd | 3rd | 4th | 5th | 6th | 7th | 8th | 9th |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |\n| 1st | +2 | Spellcasting, Divine Domain | 3 | 2 | — | — | — | — | — | — | — | — |\n| 2nd | +2 | Channel Divinity (1/rest), Divine Domain feature | 3 | 3 | — | — | — | — | — | — | — | — |\n| 3rd | +2 | — | 3 | 4 | 2 | — | — | — | — | — | — | — |\n| 4th | +2 | Ability Score Improvement | 4 | 4 | 3 | — | — | — | — | — | — | — |\n| 5th | +3 | Destroy Undead (CR 1/2) | 4 | 4 | 3 | 2 | — | — | — | — | — | — |\n| 6th | +3 | Channel Divinity (2/rest), Divine Domain feature | 4 | 4 | 3 | 3 | — | — | — | — | — | — |\n| 7th | +3 | — | 4 | 4 | 3 | 3 | 1 | — | — | — | — | — |\n| 8th | +3 | Ability Score Improvement, Destroy Undead (CR 1), Divine Domain feature | 4 | 4 | 3 | 3 | 2 | — | — | — | — | — |\n| 9th | +4 | — | 4 | 4 | 3 | 3 | 3 | 1 | — | — | — | — |\n| 10th | +4 | Divine Intervention | 5 | 4 | 3 | 3 | 3 | 2 | — | — | — | — |\n| 11th | +4 | Destroy Undead (CR 2) | 5 | 4 | 3 | 3 | 3 | 2 | 1 | — | — | — |\n| 12th | +4 | Ability Score Improvement | 5 | 4 | 3 | 3 | 3 | 2 | 1 | — | — | — |\n| 13th | +5 | — | 5 | 4 | 3 | 3 | 3 | 2 | 1 | 1 | — | — |\n| 14th | +5 | Destroy Undead (CR 3) | 5 | 4 | 3 | 3 | 3 | 2 | 1 | 1 | — | — |\n| 15th | +5 | — | 5 | 4 | 3 | 3 | 3 | 2 | 1 | 1 | 1 | — |\n| 16th | +5 | Ability Score Improvement | 5 | 4 | 3 | 3 | 3 | 2 | 1 | 1 | 1 | — |\n| 17th | +6 | Destroy Undead (CR 4), Divine Domain feature | 5 | 4 | 3 | 3 | 3 | 2 | 1 | 1 | 1 | 1 |\n| 18th | +6 | Channel Divinity (3/rest) | 5 | 4 | 3 | 3 | 3 | 3 | 1 | 1 | 1 | 1 |\n| 19th | +6 | Ability Score Improvement | 5 | 4 | 3 | 3 | 3 | 3 | 2 | 1 | 1 | 1 |\n| 20th | +6 | Divine Intervention improvement | 5 | 4 | 3 | 3 | 3 | 3 | 2 | 2 | 1 | 1 |"
+    },
+    {
+      "heading": "Spellcasting",
+      "depth": 4,
+      "markdown": "As a conduit for divine power, you can cast cleric spells."
+    },
+    {
+      "heading": "Cantrips",
+      "depth": 4,
+      "markdown": "At 1st level, you know three cantrips of your choice from the cleric spell list. You learn additional cleric cantrips of your choice at higher levels, as shown in the Cantrips Known column of the Cleric table."
+    },
+    {
+      "heading": "Preparing and Casting Spells",
+      "depth": 4,
+      "markdown": "The Cleric table shows how many spell slots you have to cast your spells of 1st level and higher. To cast one of these spells, you must expend a slot of the spell’s level or higher. You regain all expended spell slots when you finish a long rest. You prepare the list of cleric spells that are available for you to cast, choosing from the cleric spell list. When you do so, choose a number of cleric spells equal to your Wisdom modifier + your cleric level (minimum of one spell). The spells must be of a level for which you have spell slots. For example, if you are a 3rd--level cleric, you have four 1st--level and two 2nd--level spell slots. With a Wisdom of 16, your list of prepared spells can include six spells of 1st or 2nd level, in any combination. If you prepare the 1st--level spell cure wounds, you can cast it using a 1st--level or 2nd--level slot. Casting the spell doesn’t remove it from your list of prepared spells. You can change your list of prepared spells when you finish a long rest. Preparing a new list of cleric spells requires time spent in prayer and meditation: at least 1 minute per spell level for each spell on your list."
+    },
+    {
+      "heading": "Spellcasting Ability",
+      "depth": 4,
+      "markdown": "Wisdom is your spellcasting ability for your cleric spells. The power of your spells comes from your devotion to your deity. You use your Wisdom whenever a cleric spell refers to your spellcasting ability. In addition, you use your Wisdom modifier when setting the saving throw DC for a cleric spell you cast and when making an attack roll with one.\n\nSpell save DC = 8 + your proficiency bonus + your Wisdom modifier\n\nSpell attack modifier = your proficiency bonus + your Wisdom modifier"
+    },
+    {
+      "heading": "Ritual Casting",
+      "depth": 4,
+      "markdown": "You can cast a cleric spell as a ritual if that spell has the ritual tag and you have the spell prepared."
+    },
+    {
+      "heading": "Spellcasting Focus",
+      "depth": 4,
+      "markdown": "You can use a holy symbol (see “Equipment”) as a spellcasting focus for your cleric spells."
+    },
+    {
+      "heading": "Divine Domain",
+      "depth": 4,
+      "markdown": "Choose one domain related to your deity, such as Life. Each domain is detailed at the end of the class description, and each one provides examples of gods associated with it. Your choice grants you domain spells and other features when you choose it at 1st level. It also grants you additional ways to use Channel Divinity when you gain that feature at 2nd level, and additional benefits at 6th, 8th, and 17th levels."
+    },
+    {
+      "heading": "Domain Spells",
+      "depth": 4,
+      "markdown": "Each domain has a list of spells—its domain spells— that you gain at the cleric levels noted in the domain description. Once you gain a domain spell, you always have it prepared, and it doesn’t count against the number of spells you can prepare each day. If you have a domain spell that doesn’t appear on the cleric spell list, the spell is nonetheless a cleric spell for you."
+    },
+    {
+      "heading": "Channel Divinity",
+      "depth": 4,
+      "markdown": "At 2nd level, you gain the ability to channel divine energy directly from your deity, using that energy to fuel magical effects. You start with two such effects: Turn Undead and an effect determined by your domain. Some domains grant you additional effects as you advance in levels, as noted in the domain description. When you use your Channel Divinity, you choose which effect to create. You must then finish a short or long rest to use your Channel Divinity again. Some Channel Divinity effects require saving throws. When you use such an effect from this class, the DC equals your cleric spell save DC. Beginning at 6th level, you can use your Channel Divinity twice between rests, and beginning at 18th level, you can use it three times between rests. When you finish a short or long rest, you regain your expended uses."
+    },
+    {
+      "heading": "Channel Divinity: Turn Undead",
+      "depth": 4,
+      "markdown": "As an action, you present your holy symbol and speak a prayer censuring the undead. Each undead that can see or hear you within 30 feet of you must make a Wisdom saving throw. If the creature fails its saving throw, it is turned for 1 minute or until it takes any damage. A turned creature must spend its turns trying to move as far away from you as it can, and it can’t willingly move to a space within 30 feet of you. It also can’t take reactions. For its action, it can use only the Dash action or try to escape from an effect that prevents it from moving. If there’s nowhere to move, the creature can use the Dodge action."
+    },
+    {
+      "heading": "Ability Score Improvement",
+      "depth": 4,
+      "markdown": "When you reach 4th level, and again at 8th, 12th, 16th, and 19th level, you can increase one ability score of your choice by 2, or you can increase two ability scores of your choice by 1. As normal, you can’t increase an ability score above 20 using this feature."
+    },
+    {
+      "heading": "Destroy Undead",
+      "depth": 4,
+      "markdown": "Starting at 5th level, when an undead fails its saving throw against your Turn Undead feature, the creature is instantly destroyed if its challenge rating is at or below a certain threshold, as shown in the Destroy Undead table."
+    },
+    {
+      "heading": "Destroy Undead",
+      "depth": 4,
+      "markdown": "| Cleric Level | Destroys Undead of CR . . . |\n| --- | --- |\n| 5 | 1/2 or lower |\n| 8 | 1 or lower |\n| 11 | 2 or lower |\n| 14 | 3 or lower |\n| 17 | 4 or lower |"
+    },
+    {
+      "heading": "Divine Intervention",
+      "depth": 4,
+      "markdown": "Beginning at 10th level, you can call on your deity to intervene on your behalf when your need is great. Imploring your deity’s aid requires you to use your action. Describe the assistance you seek, and roll percentile dice. If you roll a number equal to or lower than your cleric level, your deity intervenes. The GM chooses the nature of the intervention; the effect of any cleric spell or cleric domain spell would be appropriate. If your deity intervenes, you can’t use this feature again for 7 days. Otherwise, you can use it again after you finish a long rest. At 20th level, your call for intervention succeeds automatically, no roll required."
+    }
+  ],
+  "tables": [
+    {
+      "caption": null,
+      "columns": [
+        "Level",
+        "Proficiency Bonus",
+        "Features",
+        "Cantrips Known",
+        "1st",
+        "2nd",
+        "3rd",
+        "4th",
+        "5th",
+        "6th",
+        "7th",
+        "8th",
+        "9th"
+      ],
+      "rows": [
+        [
+          "1st",
+          "+2",
+          "Spellcasting, Divine Domain",
+          "3",
+          "2",
+          "—",
+          "—",
+          "—",
+          "—",
+          "—",
+          "—",
+          "—",
+          "—"
+        ],
+        [
+          "2nd",
+          "+2",
+          "Channel Divinity (1/rest), Divine Domain feature",
+          "3",
+          "3",
+          "—",
+          "—",
+          "—",
+          "—",
+          "—",
+          "—",
+          "—",
+          "—"
+        ],
+        [
+          "3rd",
+          "+2",
+          "—",
+          "3",
+          "4",
+          "2",
+          "—",
+          "—",
+          "—",
+          "—",
+          "—",
+          "—",
+          "—"
+        ],
+        [
+          "4th",
+          "+2",
+          "Ability Score Improvement",
+          "4",
+          "4",
+          "3",
+          "—",
+          "—",
+          "—",
+          "—",
+          "—",
+          "—",
+          "—"
+        ],
+        [
+          "5th",
+          "+3",
+          "Destroy Undead (CR 1/2)",
+          "4",
+          "4",
+          "3",
+          "2",
+          "—",
+          "—",
+          "—",
+          "—",
+          "—",
+          "—"
+        ],
+        [
+          "6th",
+          "+3",
+          "Channel Divinity (2/rest), Divine Domain feature",
+          "4",
+          "4",
+          "3",
+          "3",
+          "—",
+          "—",
+          "—",
+          "—",
+          "—",
+          "—"
+        ],
+        [
+          "7th",
+          "+3",
+          "—",
+          "4",
+          "4",
+          "3",
+          "3",
+          "1",
+          "—",
+          "—",
+          "—",
+          "—",
+          "—"
+        ],
+        [
+          "8th",
+          "+3",
+          "Ability Score Improvement, Destroy Undead (CR 1), Divine Domain feature",
+          "4",
+          "4",
+          "3",
+          "3",
+          "2",
+          "—",
+          "—",
+          "—",
+          "—",
+          "—"
+        ],
+        [
+          "9th",
+          "+4",
+          "—",
+          "4",
+          "4",
+          "3",
+          "3",
+          "3",
+          "1",
+          "—",
+          "—",
+          "—",
+          "—"
+        ],
+        [
+          "10th",
+          "+4",
+          "Divine Intervention",
+          "5",
+          "4",
+          "3",
+          "3",
+          "3",
+          "2",
+          "—",
+          "—",
+          "—",
+          "—"
+        ],
+        [
+          "11th",
+          "+4",
+          "Destroy Undead (CR 2)",
+          "5",
+          "4",
+          "3",
+          "3",
+          "3",
+          "2",
+          "1",
+          "—",
+          "—",
+          "—"
+        ],
+        [
+          "12th",
+          "+4",
+          "Ability Score Improvement",
+          "5",
+          "4",
+          "3",
+          "3",
+          "3",
+          "2",
+          "1",
+          "—",
+          "—",
+          "—"
+        ],
+        [
+          "13th",
+          "+5",
+          "—",
+          "5",
+          "4",
+          "3",
+          "3",
+          "3",
+          "2",
+          "1",
+          "1",
+          "—",
+          "—"
+        ],
+        [
+          "14th",
+          "+5",
+          "Destroy Undead (CR 3)",
+          "5",
+          "4",
+          "3",
+          "3",
+          "3",
+          "2",
+          "1",
+          "1",
+          "—",
+          "—"
+        ],
+        [
+          "15th",
+          "+5",
+          "—",
+          "5",
+          "4",
+          "3",
+          "3",
+          "3",
+          "2",
+          "1",
+          "1",
+          "1",
+          "—"
+        ],
+        [
+          "16th",
+          "+5",
+          "Ability Score Improvement",
+          "5",
+          "4",
+          "3",
+          "3",
+          "3",
+          "2",
+          "1",
+          "1",
+          "1",
+          "—"
+        ],
+        [
+          "17th",
+          "+6",
+          "Destroy Undead (CR 4), Divine Domain feature",
+          "5",
+          "4",
+          "3",
+          "3",
+          "3",
+          "2",
+          "1",
+          "1",
+          "1",
+          "1"
+        ],
+        [
+          "18th",
+          "+6",
+          "Channel Divinity (3/rest)",
+          "5",
+          "4",
+          "3",
+          "3",
+          "3",
+          "3",
+          "1",
+          "1",
+          "1",
+          "1"
+        ],
+        [
+          "19th",
+          "+6",
+          "Ability Score Improvement",
+          "5",
+          "4",
+          "3",
+          "3",
+          "3",
+          "3",
+          "2",
+          "1",
+          "1",
+          "1"
+        ],
+        [
+          "20th",
+          "+6",
+          "Divine Intervention improvement",
+          "5",
+          "4",
+          "3",
+          "3",
+          "3",
+          "3",
+          "2",
+          "2",
+          "1",
+          "1"
+        ]
+      ],
+      "markdown": "| Level | Proficiency Bonus | Features | Cantrips Known | 1st | 2nd | 3rd | 4th | 5th | 6th | 7th | 8th | 9th |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |\n| 1st | +2 | Spellcasting, Divine Domain | 3 | 2 | — | — | — | — | — | — | — | — |\n| 2nd | +2 | Channel Divinity (1/rest), Divine Domain feature | 3 | 3 | — | — | — | — | — | — | — | — |\n| 3rd | +2 | — | 3 | 4 | 2 | — | — | — | — | — | — | — |\n| 4th | +2 | Ability Score Improvement | 4 | 4 | 3 | — | — | — | — | — | — | — |\n| 5th | +3 | Destroy Undead (CR 1/2) | 4 | 4 | 3 | 2 | — | — | — | — | — | — |\n| 6th | +3 | Channel Divinity (2/rest), Divine Domain feature | 4 | 4 | 3 | 3 | — | — | — | — | — | — |\n| 7th | +3 | — | 4 | 4 | 3 | 3 | 1 | — | — | — | — | — |\n| 8th | +3 | Ability Score Improvement, Destroy Undead (CR 1), Divine Domain feature | 4 | 4 | 3 | 3 | 2 | — | — | — | — | — |\n| 9th | +4 | — | 4 | 4 | 3 | 3 | 3 | 1 | — | — | — | — |\n| 10th | +4 | Divine Intervention | 5 | 4 | 3 | 3 | 3 | 2 | — | — | — | — |\n| 11th | +4 | Destroy Undead (CR 2) | 5 | 4 | 3 | 3 | 3 | 2 | 1 | — | — | — |\n| 12th | +4 | Ability Score Improvement | 5 | 4 | 3 | 3 | 3 | 2 | 1 | — | — | — |\n| 13th | +5 | — | 5 | 4 | 3 | 3 | 3 | 2 | 1 | 1 | — | — |\n| 14th | +5 | Destroy Undead (CR 3) | 5 | 4 | 3 | 3 | 3 | 2 | 1 | 1 | — | — |\n| 15th | +5 | — | 5 | 4 | 3 | 3 | 3 | 2 | 1 | 1 | 1 | — |\n| 16th | +5 | Ability Score Improvement | 5 | 4 | 3 | 3 | 3 | 2 | 1 | 1 | 1 | — |\n| 17th | +6 | Destroy Undead (CR 4), Divine Domain feature | 5 | 4 | 3 | 3 | 3 | 2 | 1 | 1 | 1 | 1 |\n| 18th | +6 | Channel Divinity (3/rest) | 5 | 4 | 3 | 3 | 3 | 3 | 1 | 1 | 1 | 1 |\n| 19th | +6 | Ability Score Improvement | 5 | 4 | 3 | 3 | 3 | 3 | 2 | 1 | 1 | 1 |\n| 20th | +6 | Divine Intervention improvement | 5 | 4 | 3 | 3 | 3 | 3 | 2 | 2 | 1 | 1 |\n"
+    },
+    {
+      "caption": null,
+      "columns": [
+        "Cleric Level",
+        "Destroys Undead of CR . . ."
+      ],
+      "rows": [
+        [
+          "5",
+          "1/2 or lower"
+        ],
+        [
+          "8",
+          "1 or lower"
+        ],
+        [
+          "11",
+          "2 or lower"
+        ],
+        [
+          "14",
+          "3 or lower"
+        ],
+        [
+          "17",
+          "4 or lower"
+        ]
+      ],
+      "markdown": "| Cleric Level | Destroys Undead of CR . . . |\n| --- | --- |\n| 5 | 1/2 or lower |\n| 8 | 1 or lower |\n| 11 | 2 or lower |\n| 14 | 3 or lower |\n| 17 | 4 or lower |\n"
+    }
+  ],
+  "content": {
+    "hitDie": 8,
+    "primaryAbilities": null,
+    "savingThrowProficiencies": [
+      "Wisdom",
+      "Charisma"
+    ],
+    "armorProficiencies": [
+      "Light armor",
+      "medium armor",
+      "shields"
+    ],
+    "weaponProficiencies": [
+      "Simple weapons"
+    ],
+    "toolProficiencies": [],
+    "skillProficiencies": {
+      "count": 2,
+      "options": [
+        "History",
+        "Insight",
+        "Medicine",
+        "Persuasion",
+        "Religion"
+      ],
+      "description": "Skills: Choose two from History, Insight, Medicine, Persuasion, and Religion"
+    },
+    "spellcastingAbility": "wisdom",
+    "spellcastingType": null,
+    "subclassSelectionLevel": 1,
+    "subclassIds": [
+      "life-domain-subclass-srd51-2014"
+    ],
+    "features": [
+      {
+        "level": 1,
+        "featureId": "cleric-class-srd51-2014-feature-1-spellcasting"
+      },
+      {
+        "level": 1,
+        "featureId": "cleric-class-srd51-2014-feature-1-divine-domain"
+      },
+      {
+        "level": 2,
+        "featureId": "cleric-class-srd51-2014-feature-2-channel-divinity"
+      },
+      {
+        "level": 6,
+        "featureId": "cleric-class-srd51-2014-feature-6-channel-divinity"
+      },
+      {
+        "level": 18,
+        "featureId": "cleric-class-srd51-2014-feature-18-channel-divinity"
+      },
+      {
+        "level": 4,
+        "featureId": "cleric-class-srd51-2014-feature-4-ability-score-improvement"
+      },
+      {
+        "level": 8,
+        "featureId": "cleric-class-srd51-2014-feature-8-ability-score-improvement"
+      },
+      {
+        "level": 12,
+        "featureId": "cleric-class-srd51-2014-feature-12-ability-score-improvement"
+      },
+      {
+        "level": 16,
+        "featureId": "cleric-class-srd51-2014-feature-16-ability-score-improvement"
+      },
+      {
+        "level": 19,
+        "featureId": "cleric-class-srd51-2014-feature-19-ability-score-improvement"
+      },
+      {
+        "level": 5,
+        "featureId": "cleric-class-srd51-2014-feature-5-destroy-undead"
+      },
+      {
+        "level": 8,
+        "featureId": "cleric-class-srd51-2014-feature-8-destroy-undead"
+      },
+      {
+        "level": 11,
+        "featureId": "cleric-class-srd51-2014-feature-11-destroy-undead"
+      },
+      {
+        "level": 14,
+        "featureId": "cleric-class-srd51-2014-feature-14-destroy-undead"
+      },
+      {
+        "level": 17,
+        "featureId": "cleric-class-srd51-2014-feature-17-destroy-undead"
+      },
+      {
+        "level": 10,
+        "featureId": "cleric-class-srd51-2014-feature-10-divine-intervention"
+      }
+    ],
+    "startingEquipment": [
+      "You start with the following equipment, in addition to the equipment granted by your background:",
+      "- (a) a mace or (b) a warhammer (if proficient)\n- (a) scale mail, (b) leather armor, or (c) chain mail (if proficient)\n- (a) a light crossbow and 20 bolts or (b) any simple weapon\n- (a) a priest’s pack or (b) an explorer’s pack\n- A shield and a holy symbol"
+    ],
+    "multiclassRequirements": [
+      {
+        "op": "ability",
+        "ability": "wisdom",
+        "minimum": 13
+      }
+    ],
+    "progressionTable": [
+      {
+        "level": 1,
+        "cells": {
+          "Level": "1st",
+          "Proficiency Bonus": "+2",
+          "Features": "Spellcasting, Divine Domain",
+          "Cantrips Known": "3",
+          "1st": "2",
+          "2nd": "—",
+          "3rd": "—",
+          "4th": "—",
+          "5th": "—",
+          "6th": "—",
+          "7th": "—",
+          "8th": "—",
+          "9th": "—"
+        }
+      },
+      {
+        "level": 2,
+        "cells": {
+          "Level": "2nd",
+          "Proficiency Bonus": "+2",
+          "Features": "Channel Divinity (1/rest), Divine Domain feature",
+          "Cantrips Known": "3",
+          "1st": "3",
+          "2nd": "—",
+          "3rd": "—",
+          "4th": "—",
+          "5th": "—",
+          "6th": "—",
+          "7th": "—",
+          "8th": "—",
+          "9th": "—"
+        }
+      },
+      {
+        "level": 3,
+        "cells": {
+          "Level": "3rd",
+          "Proficiency Bonus": "+2",
+          "Features": "—",
+          "Cantrips Known": "3",
+          "1st": "4",
+          "2nd": "2",
+          "3rd": "—",
+          "4th": "—",
+          "5th": "—",
+          "6th": "—",
+          "7th": "—",
+          "8th": "—",
+          "9th": "—"
+        }
+      },
+      {
+        "level": 4,
+        "cells": {
+          "Level": "4th",
+          "Proficiency Bonus": "+2",
+          "Features": "Ability Score Improvement",
+          "Cantrips Known": "4",
+          "1st": "4",
+          "2nd": "3",
+          "3rd": "—",
+          "4th": "—",
+          "5th": "—",
+          "6th": "—",
+          "7th": "—",
+          "8th": "—",
+          "9th": "—"
+        }
+      },
+      {
+        "level": 5,
+        "cells": {
+          "Level": "5th",
+          "Proficiency Bonus": "+3",
+          "Features": "Destroy Undead (CR 1/2)",
+          "Cantrips Known": "4",
+          "1st": "4",
+          "2nd": "3",
+          "3rd": "2",
+          "4th": "—",
+          "5th": "—",
+          "6th": "—",
+          "7th": "—",
+          "8th": "—",
+          "9th": "—"
+        }
+      },
+      {
+        "level": 6,
+        "cells": {
+          "Level": "6th",
+          "Proficiency Bonus": "+3",
+          "Features": "Channel Divinity (2/rest), Divine Domain feature",
+          "Cantrips Known": "4",
+          "1st": "4",
+          "2nd": "3",
+          "3rd": "3",
+          "4th": "—",
+          "5th": "—",
+          "6th": "—",
+          "7th": "—",
+          "8th": "—",
+          "9th": "—"
+        }
+      },
+      {
+        "level": 7,
+        "cells": {
+          "Level": "7th",
+          "Proficiency Bonus": "+3",
+          "Features": "—",
+          "Cantrips Known": "4",
+          "1st": "4",
+          "2nd": "3",
+          "3rd": "3",
+          "4th": "1",
+          "5th": "—",
+          "6th": "—",
+          "7th": "—",
+          "8th": "—",
+          "9th": "—"
+        }
+      },
+      {
+        "level": 8,
+        "cells": {
+          "Level": "8th",
+          "Proficiency Bonus": "+3",
+          "Features": "Ability Score Improvement, Destroy Undead (CR 1), Divine Domain feature",
+          "Cantrips Known": "4",
+          "1st": "4",
+          "2nd": "3",
+          "3rd": "3",
+          "4th": "2",
+          "5th": "—",
+          "6th": "—",
+          "7th": "—",
+          "8th": "—",
+          "9th": "—"
+        }
+      },
+      {
+        "level": 9,
+        "cells": {
+          "Level": "9th",
+          "Proficiency Bonus": "+4",
+          "Features": "—",
+          "Cantrips Known": "4",
+          "1st": "4",
+          "2nd": "3",
+          "3rd": "3",
+          "4th": "3",
+          "5th": "1",
+          "6th": "—",
+          "7th": "—",
+          "8th": "—",
+          "9th": "—"
+        }
+      },
+      {
+        "level": 10,
+        "cells": {
+          "Level": "10th",
+          "Proficiency Bonus": "+4",
+          "Features": "Divine Intervention",
+          "Cantrips Known": "5",
+          "1st": "4",
+          "2nd": "3",
+          "3rd": "3",
+          "4th": "3",
+          "5th": "2",
+          "6th": "—",
+          "7th": "—",
+          "8th": "—",
+          "9th": "—"
+        }
+      },
+      {
+        "level": 11,
+        "cells": {
+          "Level": "11th",
+          "Proficiency Bonus": "+4",
+          "Features": "Destroy Undead (CR 2)",
+          "Cantrips Known": "5",
+          "1st": "4",
+          "2nd": "3",
+          "3rd": "3",
+          "4th": "3",
+          "5th": "2",
+          "6th": "1",
+          "7th": "—",
+          "8th": "—",
+          "9th": "—"
+        }
+      },
+      {
+        "level": 12,
+        "cells": {
+          "Level": "12th",
+          "Proficiency Bonus": "+4",
+          "Features": "Ability Score Improvement",
+          "Cantrips Known": "5",
+          "1st": "4",
+          "2nd": "3",
+          "3rd": "3",
+          "4th": "3",
+          "5th": "2",
+          "6th": "1",
+          "7th": "—",
+          "8th": "—",
+          "9th": "—"
+        }
+      },
+      {
+        "level": 13,
+        "cells": {
+          "Level": "13th",
+          "Proficiency Bonus": "+5",
+          "Features": "—",
+          "Cantrips Known": "5",
+          "1st": "4",
+          "2nd": "3",
+          "3rd": "3",
+          "4th": "3",
+          "5th": "2",
+          "6th": "1",
+          "7th": "1",
+          "8th": "—",
+          "9th": "—"
+        }
+      },
+      {
+        "level": 14,
+        "cells": {
+          "Level": "14th",
+          "Proficiency Bonus": "+5",
+          "Features": "Destroy Undead (CR 3)",
+          "Cantrips Known": "5",
+          "1st": "4",
+          "2nd": "3",
+          "3rd": "3",
+          "4th": "3",
+          "5th": "2",
+          "6th": "1",
+          "7th": "1",
+          "8th": "—",
+          "9th": "—"
+        }
+      },
+      {
+        "level": 15,
+        "cells": {
+          "Level": "15th",
+          "Proficiency Bonus": "+5",
+          "Features": "—",
+          "Cantrips Known": "5",
+          "1st": "4",
+          "2nd": "3",
+          "3rd": "3",
+          "4th": "3",
+          "5th": "2",
+          "6th": "1",
+          "7th": "1",
+          "8th": "1",
+          "9th": "—"
+        }
+      },
+      {
+        "level": 16,
+        "cells": {
+          "Level": "16th",
+          "Proficiency Bonus": "+5",
+          "Features": "Ability Score Improvement",
+          "Cantrips Known": "5",
+          "1st": "4",
+          "2nd": "3",
+          "3rd": "3",
+          "4th": "3",
+          "5th": "2",
+          "6th": "1",
+          "7th": "1",
+          "8th": "1",
+          "9th": "—"
+        }
+      },
+      {
+        "level": 17,
+        "cells": {
+          "Level": "17th",
+          "Proficiency Bonus": "+6",
+          "Features": "Destroy Undead (CR 4), Divine Domain feature",
+          "Cantrips Known": "5",
+          "1st": "4",
+          "2nd": "3",
+          "3rd": "3",
+          "4th": "3",
+          "5th": "2",
+          "6th": "1",
+          "7th": "1",
+          "8th": "1",
+          "9th": "1"
+        }
+      },
+      {
+        "level": 18,
+        "cells": {
+          "Level": "18th",
+          "Proficiency Bonus": "+6",
+          "Features": "Channel Divinity (3/rest)",
+          "Cantrips Known": "5",
+          "1st": "4",
+          "2nd": "3",
+          "3rd": "3",
+          "4th": "3",
+          "5th": "3",
+          "6th": "1",
+          "7th": "1",
+          "8th": "1",
+          "9th": "1"
+        }
+      },
+      {
+        "level": 19,
+        "cells": {
+          "Level": "19th",
+          "Proficiency Bonus": "+6",
+          "Features": "Ability Score Improvement",
+          "Cantrips Known": "5",
+          "1st": "4",
+          "2nd": "3",
+          "3rd": "3",
+          "4th": "3",
+          "5th": "3",
+          "6th": "2",
+          "7th": "1",
+          "8th": "1",
+          "9th": "1"
+        }
+      },
+      {
+        "level": 20,
+        "cells": {
+          "Level": "20th",
+          "Proficiency Bonus": "+6",
+          "Features": "Divine Intervention improvement",
+          "Cantrips Known": "5",
+          "1st": "4",
+          "2nd": "3",
+          "3rd": "3",
+          "4th": "3",
+          "5th": "3",
+          "6th": "2",
+          "7th": "2",
+          "8th": "1",
+          "9th": "1"
+        }
+      }
+    ],
+    "description": "#### Class Features\n\nAs a cleric, you gain the following class features.\n\n#### Hit Points\n\n**Hit Dice:** 1d8 per cleric level\n\n**Hit Points at 1st Level:** 8 + your Constitution modifier\n\n**Hit Points at Higher Levels:** 1d8 (or 5) + your Constitution modifier per cleric level after 1st\n\n#### Proficiencies\n\n**Armor:** Light armor, medium armor, shields\n\n**Weapons:** Simple weapons\n\n**Tools:** None\n\n**Saving Throws:** Wisdom, Charisma\n\n**Skills:** Choose two from History, Insight, Medicine, Persuasion, and Religion\n\n#### Equipment\n\nYou start with the following equipment, in addition to the equipment granted by your background:\n\n- (a) a mace or (b) a warhammer (if proficient)\n- (a) scale mail, (b) leather armor, or (c) chain mail (if proficient)\n- (a) a light crossbow and 20 bolts or (b) any simple weapon\n- (a) a priest’s pack or (b) an explorer’s pack\n- A shield and a holy symbol\n\n| Level | Proficiency Bonus | Features | Cantrips Known | 1st | 2nd | 3rd | 4th | 5th | 6th | 7th | 8th | 9th |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |\n| 1st | +2 | Spellcasting, Divine Domain | 3 | 2 | — | — | — | — | — | — | — | — |\n| 2nd | +2 | Channel Divinity (1/rest), Divine Domain feature | 3 | 3 | — | — | — | — | — | — | — | — |\n| 3rd | +2 | — | 3 | 4 | 2 | — | — | — | — | — | — | — |\n| 4th | +2 | Ability Score Improvement | 4 | 4 | 3 | — | — | — | — | — | — | — |\n| 5th | +3 | Destroy Undead (CR 1/2) | 4 | 4 | 3 | 2 | — | — | — | — | — | — |\n| 6th | +3 | Channel Divinity (2/rest), Divine Domain feature | 4 | 4 | 3 | 3 | — | — | — | — | — | — |\n| 7th | +3 | — | 4 | 4 | 3 | 3 | 1 | — | — | — | — | — |\n| 8th | +3 | Ability Score Improvement, Destroy Undead (CR 1), Divine Domain feature | 4 | 4 | 3 | 3 | 2 | — | — | — | — | — |\n| 9th | +4 | — | 4 | 4 | 3 | 3 | 3 | 1 | — | — | — | — |\n| 10th | +4 | Divine Intervention | 5 | 4 | 3 | 3 | 3 | 2 | — | — | — | — |\n| 11th | +4 | Destroy Undead (CR 2) | 5 | 4 | 3 | 3 | 3 | 2 | 1 | — | — | — |\n| 12th | +4 | Ability Score Improvement | 5 | 4 | 3 | 3 | 3 | 2 | 1 | — | — | — |\n| 13th | +5 | — | 5 | 4 | 3 | 3 | 3 | 2 | 1 | 1 | — | — |\n| 14th | +5 | Destroy Undead (CR 3) | 5 | 4 | 3 | 3 | 3 | 2 | 1 | 1 | — | — |\n| 15th | +5 | — | 5 | 4 | 3 | 3 | 3 | 2 | 1 | 1 | 1 | — |\n| 16th | +5 | Ability Score Improvement | 5 | 4 | 3 | 3 | 3 | 2 | 1 | 1 | 1 | — |\n| 17th | +6 | Destroy Undead (CR 4), Divine Domain feature | 5 | 4 | 3 | 3 | 3 | 2 | 1 | 1 | 1 | 1 |\n| 18th | +6 | Channel Divinity (3/rest) | 5 | 4 | 3 | 3 | 3 | 3 | 1 | 1 | 1 | 1 |\n| 19th | +6 | Ability Score Improvement | 5 | 4 | 3 | 3 | 3 | 3 | 2 | 1 | 1 | 1 |\n| 20th | +6 | Divine Intervention improvement | 5 | 4 | 3 | 3 | 3 | 3 | 2 | 2 | 1 | 1 |\n\n#### Spellcasting\n\nAs a conduit for divine power, you can cast cleric spells.\n\n#### Cantrips\n\nAt 1st level, you know three cantrips of your choice from the cleric spell list. You learn additional cleric cantrips of your choice at higher levels, as shown in the Cantrips Known column of the Cleric table.\n\n#### Preparing and Casting Spells\n\nThe Cleric table shows how many spell slots you have to cast your spells of 1st level and higher. To cast one of these spells, you must expend a slot of the spell’s level or higher. You regain all expended spell slots when you finish a long rest. You prepare the list of cleric spells that are available for you to cast, choosing from the cleric spell list. When you do so, choose a number of cleric spells equal to your Wisdom modifier + your cleric level (minimum of one spell). The spells must be of a level for which you have spell slots. For example, if you are a 3rd--level cleric, you have four 1st--level and two 2nd--level spell slots. With a Wisdom of 16, your list of prepared spells can include six spells of 1st or 2nd level, in any combination. If you prepare the 1st--level spell cure wounds, you can cast it using a 1st--level or 2nd--level slot. Casting the spell doesn’t remove it from your list of prepared spells. You can change your list of prepared spells when you finish a long rest. Preparing a new list of cleric spells requires time spent in prayer and meditation: at least 1 minute per spell level for each spell on your list.\n\n#### Spellcasting Ability\n\nWisdom is your spellcasting ability for your cleric spells. The power of your spells comes from your devotion to your deity. You use your Wisdom whenever a cleric spell refers to your spellcasting ability. In addition, you use your Wisdom modifier when setting the saving throw DC for a cleric spell you cast and when making an attack roll with one.\n\nSpell save DC = 8 + your proficiency bonus + your Wisdom modifier\n\nSpell attack modifier = your proficiency bonus + your Wisdom modifier\n\n#### Ritual Casting\n\nYou can cast a cleric spell as a ritual if that spell has the ritual tag and you have the spell prepared.\n\n#### Spellcasting Focus\n\nYou can use a holy symbol (see “Equipment”) as a spellcasting focus for your cleric spells.\n\n#### Divine Domain\n\nChoose one domain related to your deity, such as Life. Each domain is detailed at the end of the class description, and each one provides examples of gods associated with it. Your choice grants you domain spells and other features when you choose it at 1st level. It also grants you additional ways to use Channel Divinity when you gain that feature at 2nd level, and additional benefits at 6th, 8th, and 17th levels.\n\n#### Domain Spells\n\nEach domain has a list of spells—its domain spells— that you gain at the cleric levels noted in the domain description. Once you gain a domain spell, you always have it prepared, and it doesn’t count against the number of spells you can prepare each day. If you have a domain spell that doesn’t appear on the cleric spell list, the spell is nonetheless a cleric spell for you.\n\n#### Channel Divinity\n\nAt 2nd level, you gain the ability to channel divine energy directly from your deity, using that energy to fuel magical effects. You start with two such effects: Turn Undead and an effect determined by your domain. Some domains grant you additional effects as you advance in levels, as noted in the domain description. When you use your Channel Divinity, you choose which effect to create. You must then finish a short or long rest to use your Channel Divinity again. Some Channel Divinity effects require saving throws. When you use such an effect from this class, the DC equals your cleric spell save DC. Beginning at 6th level, you can use your Channel Divinity twice between rests, and beginning at 18th level, you can use it three times between rests. When you finish a short or long rest, you regain your expended uses.\n\n#### Channel Divinity: Turn Undead\n\nAs an action, you present your holy symbol and speak a prayer censuring the undead. Each undead that can see or hear you within 30 feet of you must make a Wisdom saving throw. If the creature fails its saving throw, it is turned for 1 minute or until it takes any damage. A turned creature must spend its turns trying to move as far away from you as it can, and it can’t willingly move to a space within 30 feet of you. It also can’t take reactions. For its action, it can use only the Dash action or try to escape from an effect that prevents it from moving. If there’s nowhere to move, the creature can use the Dodge action.\n\n#### Ability Score Improvement\n\nWhen you reach 4th level, and again at 8th, 12th, 16th, and 19th level, you can increase one ability score of your choice by 2, or you can increase two ability scores of your choice by 1. As normal, you can’t increase an ability score above 20 using this feature.\n\n#### Destroy Undead\n\nStarting at 5th level, when an undead fails its saving throw against your Turn Undead feature, the creature is instantly destroyed if its challenge rating is at or below a certain threshold, as shown in the Destroy Undead table.\n\n#### Destroy Undead\n\n| Cleric Level | Destroys Undead of CR . . . |\n| --- | --- |\n| 5 | 1/2 or lower |\n| 8 | 1 or lower |\n| 11 | 2 or lower |\n| 14 | 3 or lower |\n| 17 | 4 or lower |\n\n#### Divine Intervention\n\nBeginning at 10th level, you can call on your deity to intervene on your behalf when your need is great. Imploring your deity’s aid requires you to use your action. Describe the assistance you seek, and roll percentile dice. If you roll a number equal to or lower than your cleric level, your deity intervenes. The GM chooses the nature of the intervention; the effect of any cleric spell or cleric domain spell would be appropriate. If your deity intervenes, you can’t use this feature again for 7 days. Otherwise, you can use it again after you finish a long rest. At 20th level, your call for intervention succeeds automatically, no roll required."
+  }
+}

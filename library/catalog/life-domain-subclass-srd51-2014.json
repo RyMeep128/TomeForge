@@ -1,0 +1,433 @@
+{
+  "id": "life-domain-subclass-srd51-2014",
+  "name": "Life Domain",
+  "type": "subclass",
+  "subtype": null,
+  "ruleset": "2014",
+  "schemaVersion": 1,
+  "source": {
+    "book": "SRD 5.1",
+    "bookCode": "SRD51",
+    "pages": [
+      17,
+      18
+    ],
+    "publisher": "Wizards of the Coast",
+    "publicationYear": null
+  },
+  "origin": "official",
+  "author": null,
+  "license": {
+    "type": "CC-BY-4.0",
+    "redistributable": true
+  },
+  "tags": null,
+  "aliases": [
+    "Life"
+  ],
+  "relationships": [
+    {
+      "type": "belongs_to",
+      "targetId": "cleric-class-srd51-2014",
+      "conditions": [],
+      "external": false
+    },
+    {
+      "type": "grants",
+      "targetId": "bless-srd51-2014",
+      "external": false,
+      "conditions": [
+        {
+          "op": "text",
+          "text": "Life Domain Spells: bless"
+        }
+      ]
+    },
+    {
+      "type": "grants",
+      "targetId": "cure-wounds-srd51-2014",
+      "external": false,
+      "conditions": [
+        {
+          "op": "text",
+          "text": "Life Domain Spells: cure wounds"
+        }
+      ]
+    },
+    {
+      "type": "grants",
+      "targetId": "lesser-restoration-srd51-2014",
+      "external": false,
+      "conditions": [
+        {
+          "op": "text",
+          "text": "Life Domain Spells: lesser restoration"
+        }
+      ]
+    },
+    {
+      "type": "grants",
+      "targetId": "spiritual-weapon-srd51-2014",
+      "external": false,
+      "conditions": [
+        {
+          "op": "text",
+          "text": "Life Domain Spells: spiritual weapon"
+        }
+      ]
+    },
+    {
+      "type": "grants",
+      "targetId": "beacon-of-hope-srd51-2014",
+      "external": false,
+      "conditions": [
+        {
+          "op": "text",
+          "text": "Life Domain Spells: beacon of hope"
+        }
+      ]
+    },
+    {
+      "type": "grants",
+      "targetId": "revivify-srd51-2014",
+      "external": false,
+      "conditions": [
+        {
+          "op": "text",
+          "text": "Life Domain Spells: revivify"
+        }
+      ]
+    },
+    {
+      "type": "grants",
+      "targetId": "death-ward-srd51-2014",
+      "external": false,
+      "conditions": [
+        {
+          "op": "text",
+          "text": "Life Domain Spells: death ward"
+        }
+      ]
+    },
+    {
+      "type": "grants",
+      "targetId": "guardian-of-faith-srd51-2014",
+      "external": false,
+      "conditions": [
+        {
+          "op": "text",
+          "text": "Life Domain Spells: guardian of faith"
+        }
+      ]
+    },
+    {
+      "type": "grants",
+      "targetId": "mass-cure-wounds-srd51-2014",
+      "external": false,
+      "conditions": [
+        {
+          "op": "text",
+          "text": "Life Domain Spells: mass cure wounds"
+        }
+      ]
+    },
+    {
+      "type": "grants",
+      "targetId": "raise-dead-srd51-2014",
+      "external": false,
+      "conditions": [
+        {
+          "op": "text",
+          "text": "Life Domain Spells: raise dead"
+        }
+      ]
+    },
+    {
+      "type": "grants",
+      "targetId": "life-domain-subclass-srd51-2014-feature-1-bonus-proficiency",
+      "conditions": [],
+      "external": false
+    },
+    {
+      "type": "grants",
+      "targetId": "life-domain-subclass-srd51-2014-feature-1-disciple-of-life",
+      "conditions": [],
+      "external": false
+    },
+    {
+      "type": "grants",
+      "targetId": "life-domain-subclass-srd51-2014-feature-2-channel-divinity-preserve-life",
+      "conditions": [],
+      "external": false
+    },
+    {
+      "type": "grants",
+      "targetId": "life-domain-subclass-srd51-2014-feature-6-blessed-healer",
+      "conditions": [],
+      "external": false
+    },
+    {
+      "type": "grants",
+      "targetId": "life-domain-subclass-srd51-2014-feature-8-divine-strike",
+      "conditions": [],
+      "external": false
+    },
+    {
+      "type": "grants",
+      "targetId": "life-domain-subclass-srd51-2014-feature-17-supreme-healing",
+      "conditions": [],
+      "external": false
+    },
+    {
+      "type": "references",
+      "targetId": "life-domain-subclass-srd51-2014-table-1",
+      "conditions": [],
+      "external": false
+    }
+  ],
+  "replaces": null,
+  "replacedBy": null,
+  "status": {
+    "transcribed": true,
+    "reviewed": true,
+    "verified": false
+  },
+  "unknowns": {
+    "content.expandedSpellList": "not_extracted",
+    "source.publicationYear": "not_extracted",
+    "author": "not_extracted",
+    "subtype": "not_extracted",
+    "tags": "not_extracted",
+    "replaces": "not_extracted",
+    "replacedBy": "not_extracted",
+    "content.spellGrants.0.alwaysPrepared": "not_extracted",
+    "content.spellGrants.1.alwaysPrepared": "not_extracted",
+    "content.spellGrants.2.alwaysPrepared": "not_extracted",
+    "content.spellGrants.3.alwaysPrepared": "not_extracted",
+    "content.spellGrants.4.alwaysPrepared": "not_extracted"
+  },
+  "enrichment": {
+    "version": 1,
+    "inputHash": "2f07e4f9a1eac08097930b188dfcca282368aa6c8788868d93002dd784632796",
+    "verifiedFields": [],
+    "evidence": []
+  },
+  "provenance": {
+    "provider": "Official SRD PDF",
+    "upstreamId": "SRD 5.1:17:Life Domain",
+    "url": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf",
+    "revision": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+    "license": "CC-BY-4.0",
+    "corrections": [
+      "Normalized line wraps; reconstructed reading order. Machine extraction requires source-image review."
+    ]
+  },
+  "transcription": {
+    "kind": "subclass",
+    "id": "life-domain-subclass-srd51-2014",
+    "name": "Life Domain",
+    "edition": "2014",
+    "source": {
+      "book": "SRD 5.1",
+      "page": 17
+    },
+    "sourcePages": [
+      17,
+      18
+    ],
+    "reviewStatus": "reviewed",
+    "body": "The Life domain focuses on the vibrant positive energy—one of the fundamental forces of the universe—that sustains all life. The gods of life promote vitality and health through healing the sick and wounded, caring for those in need, and driving away the forces of death and undeath. Almost any non--evil deity can claim influence over this domain, particularly agricultural deities (such as Chauntea, Arawai, and Demeter), sun gods (such as Lathander, Pelor, and Re--Horakhty), gods of healing or endurance (such as Ilmater, Mishakal, Apollo, and Diancecht), and gods of home and community (such as Hestia, Hathor, and Boldrei).\n\n#### Life Domain Spells\n\n| Cleric Level | Spells |\n| --- | --- |\n| 1st | bless, cure wounds |\n| 3rd | lesser restoration, spiritual weapon |\n| 5th | beacon of hope, revivify |\n| 7th | death ward, guardian of faith |\n| 9th | mass cure wounds, raise dead |\n\n#### Bonus Proficiency\n\nWhen you choose this domain at 1st level, you gain proficiency with heavy armor.\n\n#### Disciple of Life\n\nAlso starting at 1st level, your healing spells are more effective. Whenever you use a spell of 1st level or higher to restore hit points to a creature, the creature regains additional hit points equal to 2 + the spell’s level.\n\n#### Channel Divinity: Preserve Life\n\nStarting at 2nd level, you can use your Channel Divinity to heal the badly injured. As an action, you present your holy symbol and evoke healing energy that can restore a number of hit points equal to five times your cleric level. Choose any creatures within 30 feet of you, and divide those hit points among them. This feature can restore a creature to no more than half of its hit point maximum. You can’t use this feature on an undead or a construct.\n\n#### Blessed Healer\n\nBeginning at 6th level, the healing spells you cast on others heal you as well. When you cast a spell of 1st level or higher that restores hit points to a creature other than you, you regain hit points equal to 2 + the spell’s level.\n\n#### Divine Strike\n\nAt 8th level, you gain the ability to infuse your weapon strikes with divine energy. Once on each of your turns when you hit a creature with a weapon attack, you can cause the attack to deal an extra 1d8 radiant damage to the target. When you reach 14th level, the extra damage increases to 2d8.\n\n#### Supreme Healing\n\nStarting at 17th level, when you would normally roll one or more dice to restore hit points with a spell, you instead use the highest number possible for each die. For example, instead of restoring 2d6 hit points to a creature, you restore 12.",
+    "provenance": {
+      "provider": "Official SRD PDF",
+      "upstreamId": "SRD 5.1:17:Life Domain",
+      "url": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf",
+      "revision": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+      "license": "CC-BY-4.0",
+      "corrections": [
+        "Normalized line wraps; reconstructed reading order. Machine extraction requires source-image review."
+      ]
+    },
+    "reviewEvidence": {
+      "source": {
+        "book": "SRD 5.1",
+        "sha256": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+        "pages": [
+          17,
+          18
+        ],
+        "url": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf"
+      },
+      "contentHash": "9b6b023ae0151a8cdd33bfc853f8d95dfb36434988ff74e41881c11b56c07592",
+      "method": "Complete source wording plus individually image-checked ancestry and subclass spell table cells.",
+      "checks": [
+        "All table headers, every row/cell, saving throw abilities, breath dimensions, spell names and level thresholds checked on source page images.",
+        "Joined split tables and wrapped spell names; promoted table titles to headings without discarding cells.",
+        "Circle spells retain all seven SRD environments and their four rows; no PHB-only environment is invented.",
+        "Generic druid and paladin sidebars retained with their base class records."
+      ]
+    }
+  },
+  "sections": [
+    {
+      "heading": "Life Domain Spells",
+      "depth": 4,
+      "markdown": "| Cleric Level | Spells |\n| --- | --- |\n| 1st | bless, cure wounds |\n| 3rd | lesser restoration, spiritual weapon |\n| 5th | beacon of hope, revivify |\n| 7th | death ward, guardian of faith |\n| 9th | mass cure wounds, raise dead |"
+    },
+    {
+      "heading": "Bonus Proficiency",
+      "depth": 4,
+      "markdown": "When you choose this domain at 1st level, you gain proficiency with heavy armor."
+    },
+    {
+      "heading": "Disciple of Life",
+      "depth": 4,
+      "markdown": "Also starting at 1st level, your healing spells are more effective. Whenever you use a spell of 1st level or higher to restore hit points to a creature, the creature regains additional hit points equal to 2 + the spell’s level."
+    },
+    {
+      "heading": "Channel Divinity: Preserve Life",
+      "depth": 4,
+      "markdown": "Starting at 2nd level, you can use your Channel Divinity to heal the badly injured. As an action, you present your holy symbol and evoke healing energy that can restore a number of hit points equal to five times your cleric level. Choose any creatures within 30 feet of you, and divide those hit points among them. This feature can restore a creature to no more than half of its hit point maximum. You can’t use this feature on an undead or a construct."
+    },
+    {
+      "heading": "Blessed Healer",
+      "depth": 4,
+      "markdown": "Beginning at 6th level, the healing spells you cast on others heal you as well. When you cast a spell of 1st level or higher that restores hit points to a creature other than you, you regain hit points equal to 2 + the spell’s level."
+    },
+    {
+      "heading": "Divine Strike",
+      "depth": 4,
+      "markdown": "At 8th level, you gain the ability to infuse your weapon strikes with divine energy. Once on each of your turns when you hit a creature with a weapon attack, you can cause the attack to deal an extra 1d8 radiant damage to the target. When you reach 14th level, the extra damage increases to 2d8."
+    },
+    {
+      "heading": "Supreme Healing",
+      "depth": 4,
+      "markdown": "Starting at 17th level, when you would normally roll one or more dice to restore hit points with a spell, you instead use the highest number possible for each die. For example, instead of restoring 2d6 hit points to a creature, you restore 12."
+    }
+  ],
+  "tables": [
+    {
+      "caption": null,
+      "columns": [
+        "Cleric Level",
+        "Spells"
+      ],
+      "rows": [
+        [
+          "1st",
+          "bless, cure wounds"
+        ],
+        [
+          "3rd",
+          "lesser restoration, spiritual weapon"
+        ],
+        [
+          "5th",
+          "beacon of hope, revivify"
+        ],
+        [
+          "7th",
+          "death ward, guardian of faith"
+        ],
+        [
+          "9th",
+          "mass cure wounds, raise dead"
+        ]
+      ],
+      "markdown": "| Cleric Level | Spells |\n| --- | --- |\n| 1st | bless, cure wounds |\n| 3rd | lesser restoration, spiritual weapon |\n| 5th | beacon of hope, revivify |\n| 7th | death ward, guardian of faith |\n| 9th | mass cure wounds, raise dead |\n"
+    }
+  ],
+  "content": {
+    "parentClassId": "cleric-class-srd51-2014",
+    "selectionLevel": 1,
+    "features": [
+      {
+        "level": 1,
+        "featureId": "life-domain-subclass-srd51-2014-feature-1-bonus-proficiency"
+      },
+      {
+        "level": 1,
+        "featureId": "life-domain-subclass-srd51-2014-feature-1-disciple-of-life"
+      },
+      {
+        "level": 2,
+        "featureId": "life-domain-subclass-srd51-2014-feature-2-channel-divinity-preserve-life"
+      },
+      {
+        "level": 6,
+        "featureId": "life-domain-subclass-srd51-2014-feature-6-blessed-healer"
+      },
+      {
+        "level": 8,
+        "featureId": "life-domain-subclass-srd51-2014-feature-8-divine-strike"
+      },
+      {
+        "level": 17,
+        "featureId": "life-domain-subclass-srd51-2014-feature-17-supreme-healing"
+      }
+    ],
+    "spellGrants": [
+      {
+        "level": 1,
+        "spellIds": [
+          "bless-srd51-2014",
+          "cure-wounds-srd51-2014"
+        ],
+        "alwaysPrepared": null,
+        "condition": {
+          "op": "text",
+          "text": "Life Domain Spells"
+        }
+      },
+      {
+        "level": 3,
+        "spellIds": [
+          "lesser-restoration-srd51-2014",
+          "spiritual-weapon-srd51-2014"
+        ],
+        "alwaysPrepared": null,
+        "condition": {
+          "op": "text",
+          "text": "Life Domain Spells"
+        }
+      },
+      {
+        "level": 5,
+        "spellIds": [
+          "beacon-of-hope-srd51-2014",
+          "revivify-srd51-2014"
+        ],
+        "alwaysPrepared": null,
+        "condition": {
+          "op": "text",
+          "text": "Life Domain Spells"
+        }
+      },
+      {
+        "level": 7,
+        "spellIds": [
+          "death-ward-srd51-2014",
+          "guardian-of-faith-srd51-2014"
+        ],
+        "alwaysPrepared": null,
+        "condition": {
+          "op": "text",
+          "text": "Life Domain Spells"
+        }
+      },
+      {
+        "level": 9,
+        "spellIds": [
+          "mass-cure-wounds-srd51-2014",
+          "raise-dead-srd51-2014"
+        ],
+        "alwaysPrepared": null,
+        "condition": {
+          "op": "text",
+          "text": "Life Domain Spells"
+        }
+      }
+    ],
+    "expandedSpellList": null,
+    "description": "The Life domain focuses on the vibrant positive energy—one of the fundamental forces of the universe—that sustains all life. The gods of life promote vitality and health through healing the sick and wounded, caring for those in need, and driving away the forces of death and undeath. Almost any non--evil deity can claim influence over this domain, particularly agricultural deities (such as Chauntea, Arawai, and Demeter), sun gods (such as Lathander, Pelor, and Re--Horakhty), gods of healing or endurance (such as Ilmater, Mishakal, Apollo, and Diancecht), and gods of home and community (such as Hestia, Hathor, and Boldrei).\n\n#### Life Domain Spells\n\n| Cleric Level | Spells |\n| --- | --- |\n| 1st | bless, cure wounds |\n| 3rd | lesser restoration, spiritual weapon |\n| 5th | beacon of hope, revivify |\n| 7th | death ward, guardian of faith |\n| 9th | mass cure wounds, raise dead |\n\n#### Bonus Proficiency\n\nWhen you choose this domain at 1st level, you gain proficiency with heavy armor.\n\n#### Disciple of Life\n\nAlso starting at 1st level, your healing spells are more effective. Whenever you use a spell of 1st level or higher to restore hit points to a creature, the creature regains additional hit points equal to 2 + the spell’s level.\n\n#### Channel Divinity: Preserve Life\n\nStarting at 2nd level, you can use your Channel Divinity to heal the badly injured. As an action, you present your holy symbol and evoke healing energy that can restore a number of hit points equal to five times your cleric level. Choose any creatures within 30 feet of you, and divide those hit points among them. This feature can restore a creature to no more than half of its hit point maximum. You can’t use this feature on an undead or a construct.\n\n#### Blessed Healer\n\nBeginning at 6th level, the healing spells you cast on others heal you as well. When you cast a spell of 1st level or higher that restores hit points to a creature other than you, you regain hit points equal to 2 + the spell’s level.\n\n#### Divine Strike\n\nAt 8th level, you gain the ability to infuse your weapon strikes with divine energy. Once on each of your turns when you hit a creature with a weapon attack, you can cause the attack to deal an extra 1d8 radiant damage to the target. When you reach 14th level, the extra damage increases to 2d8.\n\n#### Supreme Healing\n\nStarting at 17th level, when you would normally roll one or more dice to restore hit points with a spell, you instead use the highest number possible for each die. For example, instead of restoring 2d6 hit points to a creature, you restore 12."
+  }
+}

@@ -22,7 +22,8 @@
   "description": "Until the spell ends, when you make a Charisma check, you can replace the number you roll with a 15. Additionally, no matter what you say, magic that would determine if you are telling the truth indicates that you are being truthful.",
   "higherLevel": "",
   "source": {
-    "book": "SRD 5.1"
+    "book": "SRD 5.1",
+    "page": 149
   },
   "provenance": {
     "provider": "Open5e",
@@ -42,5 +43,25 @@
       "class": "Warlock",
       "kind": "base"
     }
-  ]
+  ],
+  "sourcePages": [
+    149
+  ],
+  "reviewStatus": "reviewed",
+  "reviewEvidence": {
+    "source": {
+      "book": "SRD 5.1",
+      "sha256": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+      "pages": [
+        149
+      ],
+      "url": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf"
+    },
+    "contentHash": "e05da8e8aac7f0b268f95c45a760f88c421ada64931fd458c4c4b148191cadd1",
+    "method": "Full official digital-source comparison; source images inspected for discrepancies and tables.",
+    "checks": [
+      "Every casting field compared to the official entry; formatting-only punctuation/case ignored.",
+      "Full description and scaling compared in source order, not a word-presence count."
+    ]
+  }
 }

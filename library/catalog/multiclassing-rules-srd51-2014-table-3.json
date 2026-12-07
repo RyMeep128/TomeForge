@@ -1,0 +1,330 @@
+{
+  "id": "multiclassing-rules-srd51-2014-table-3",
+  "name": "Multiclassing: table 3",
+  "type": "table",
+  "subtype": null,
+  "ruleset": "2014",
+  "schemaVersion": 1,
+  "source": {
+    "book": "SRD 5.1",
+    "bookCode": "SRD51",
+    "pages": [
+      56,
+      57,
+      58
+    ],
+    "publisher": "Wizards of the Coast",
+    "publicationYear": null
+  },
+  "origin": "official",
+  "author": null,
+  "license": {
+    "type": "CC-BY-4.0",
+    "redistributable": true
+  },
+  "tags": null,
+  "aliases": [],
+  "relationships": [
+    {
+      "type": "belongs_to",
+      "targetId": "multiclassing-rules-srd51-2014",
+      "external": false,
+      "conditions": []
+    }
+  ],
+  "replaces": null,
+  "replacedBy": null,
+  "status": {
+    "transcribed": true,
+    "reviewed": true,
+    "verified": false
+  },
+  "unknowns": {
+    "content.caption": "not_extracted",
+    "source.publicationYear": "not_extracted",
+    "author": "not_extracted",
+    "subtype": "not_extracted",
+    "tags": "not_extracted",
+    "replaces": "not_extracted",
+    "replacedBy": "not_extracted"
+  },
+  "enrichment": {
+    "version": 1,
+    "inputHash": "1a0f7785031f83f126c84e97889914e79ef5596c15c6c65d3ecd9394adc21a15",
+    "verifiedFields": [],
+    "evidence": []
+  },
+  "provenance": {
+    "provider": "Official SRD PDF",
+    "upstreamId": "SRD 5.1:56:Multiclassing",
+    "url": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf",
+    "revision": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+    "license": "CC-BY-4.0",
+    "corrections": [
+      "Normalized line wraps; reconstructed reading order. Machine extraction requires source-image review."
+    ]
+  },
+  "transcription": null,
+  "sections": [],
+  "tables": [],
+  "content": {
+    "caption": null,
+    "columns": [
+      "Level",
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th",
+      "7th",
+      "8th",
+      "9th"
+    ],
+    "rows": [
+      [
+        "1st",
+        "2",
+        "—",
+        "—",
+        "—",
+        "—",
+        "—",
+        "—",
+        "—",
+        "—"
+      ],
+      [
+        "2nd",
+        "3",
+        "—",
+        "—",
+        "—",
+        "—",
+        "—",
+        "—",
+        "—",
+        "—"
+      ],
+      [
+        "3rd",
+        "4",
+        "2",
+        "—",
+        "—",
+        "—",
+        "—",
+        "—",
+        "—",
+        "—"
+      ],
+      [
+        "4th",
+        "4",
+        "3",
+        "—",
+        "—",
+        "—",
+        "—",
+        "—",
+        "—",
+        "—"
+      ],
+      [
+        "5th",
+        "4",
+        "3",
+        "2",
+        "—",
+        "—",
+        "—",
+        "—",
+        "—",
+        "—"
+      ],
+      [
+        "6th",
+        "4",
+        "3",
+        "3",
+        "—",
+        "—",
+        "—",
+        "—",
+        "—",
+        "—"
+      ],
+      [
+        "7th",
+        "4",
+        "3",
+        "3",
+        "1",
+        "—",
+        "—",
+        "—",
+        "—",
+        "—"
+      ],
+      [
+        "8th",
+        "4",
+        "3",
+        "3",
+        "2",
+        "—",
+        "—",
+        "—",
+        "—",
+        "—"
+      ],
+      [
+        "9th",
+        "4",
+        "3",
+        "3",
+        "3",
+        "1",
+        "—",
+        "—",
+        "—",
+        "—"
+      ],
+      [
+        "10th",
+        "4",
+        "3",
+        "3",
+        "3",
+        "2",
+        "—",
+        "—",
+        "—",
+        "—"
+      ],
+      [
+        "11th",
+        "4",
+        "3",
+        "3",
+        "3",
+        "2",
+        "1",
+        "—",
+        "—",
+        "—"
+      ],
+      [
+        "12th",
+        "4",
+        "3",
+        "3",
+        "3",
+        "2",
+        "1",
+        "—",
+        "—",
+        "—"
+      ],
+      [
+        "13th",
+        "4",
+        "3",
+        "3",
+        "3",
+        "2",
+        "1",
+        "1",
+        "—",
+        "—"
+      ],
+      [
+        "14th",
+        "4",
+        "3",
+        "3",
+        "3",
+        "2",
+        "1",
+        "1",
+        "—",
+        "—"
+      ],
+      [
+        "15th",
+        "4",
+        "3",
+        "3",
+        "3",
+        "2",
+        "1",
+        "1",
+        "1",
+        "—"
+      ],
+      [
+        "16th",
+        "4",
+        "3",
+        "3",
+        "3",
+        "2",
+        "1",
+        "1",
+        "1",
+        "—"
+      ],
+      [
+        "17th",
+        "4",
+        "3",
+        "3",
+        "3",
+        "2",
+        "1",
+        "1",
+        "1",
+        "1"
+      ],
+      [
+        "18th",
+        "4",
+        "3",
+        "3",
+        "3",
+        "3",
+        "1",
+        "1",
+        "1",
+        "1"
+      ],
+      [
+        "19th",
+        "4",
+        "3",
+        "3",
+        "3",
+        "3",
+        "2",
+        "1",
+        "1",
+        "1"
+      ],
+      [
+        "20th",
+        "4",
+        "3",
+        "3",
+        "3",
+        "3",
+        "2",
+        "2",
+        "1",
+        "1"
+      ]
+    ],
+    "markdown": "| Level | 1st | 2nd | 3rd | 4th | 5th | 6th | 7th | 8th | 9th |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |\n| 1st | 2 | — | — | — | — | — | — | — | — |\n| 2nd | 3 | — | — | — | — | — | — | — | — |\n| 3rd | 4 | 2 | — | — | — | — | — | — | — |\n| 4th | 4 | 3 | — | — | — | — | — | — | — |\n| 5th | 4 | 3 | 2 | — | — | — | — | — | — |\n| 6th | 4 | 3 | 3 | — | — | — | — | — | — |\n| 7th | 4 | 3 | 3 | 1 | — | — | — | — | — |\n| 8th | 4 | 3 | 3 | 2 | — | — | — | — | — |\n| 9th | 4 | 3 | 3 | 3 | 1 | — | — | — | — |\n| 10th | 4 | 3 | 3 | 3 | 2 | — | — | — | — |\n| 11th | 4 | 3 | 3 | 3 | 2 | 1 | — | — | — |\n| 12th | 4 | 3 | 3 | 3 | 2 | 1 | — | — | — |\n| 13th | 4 | 3 | 3 | 3 | 2 | 1 | 1 | — | — |\n| 14th | 4 | 3 | 3 | 3 | 2 | 1 | 1 | — | — |\n| 15th | 4 | 3 | 3 | 3 | 2 | 1 | 1 | 1 | — |\n| 16th | 4 | 3 | 3 | 3 | 2 | 1 | 1 | 1 | — |\n| 17th | 4 | 3 | 3 | 3 | 2 | 1 | 1 | 1 | 1 |\n| 18th | 4 | 3 | 3 | 3 | 3 | 1 | 1 | 1 | 1 |\n| 19th | 4 | 3 | 3 | 3 | 3 | 2 | 1 | 1 | 1 |\n| 20th | 4 | 3 | 3 | 3 | 3 | 2 | 2 | 1 | 1 |",
+    "parentSectionId": "multiclassing-rules-srd51-2014",
+    "description": "| Level | 1st | 2nd | 3rd | 4th | 5th | 6th | 7th | 8th | 9th |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |\n| 1st | 2 | — | — | — | — | — | — | — | — |\n| 2nd | 3 | — | — | — | — | — | — | — | — |\n| 3rd | 4 | 2 | — | — | — | — | — | — | — |\n| 4th | 4 | 3 | — | — | — | — | — | — | — |\n| 5th | 4 | 3 | 2 | — | — | — | — | — | — |\n| 6th | 4 | 3 | 3 | — | — | — | — | — | — |\n| 7th | 4 | 3 | 3 | 1 | — | — | — | — | — |\n| 8th | 4 | 3 | 3 | 2 | — | — | — | — | — |\n| 9th | 4 | 3 | 3 | 3 | 1 | — | — | — | — |\n| 10th | 4 | 3 | 3 | 3 | 2 | — | — | — | — |\n| 11th | 4 | 3 | 3 | 3 | 2 | 1 | — | — | — |\n| 12th | 4 | 3 | 3 | 3 | 2 | 1 | — | — | — |\n| 13th | 4 | 3 | 3 | 3 | 2 | 1 | 1 | — | — |\n| 14th | 4 | 3 | 3 | 3 | 2 | 1 | 1 | — | — |\n| 15th | 4 | 3 | 3 | 3 | 2 | 1 | 1 | 1 | — |\n| 16th | 4 | 3 | 3 | 3 | 2 | 1 | 1 | 1 | — |\n| 17th | 4 | 3 | 3 | 3 | 2 | 1 | 1 | 1 | 1 |\n| 18th | 4 | 3 | 3 | 3 | 3 | 1 | 1 | 1 | 1 |\n| 19th | 4 | 3 | 3 | 3 | 3 | 2 | 1 | 1 | 1 |\n| 20th | 4 | 3 | 3 | 3 | 3 | 2 | 2 | 1 | 1 |"
+  }
+}

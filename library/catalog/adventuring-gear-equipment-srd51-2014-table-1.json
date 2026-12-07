@@ -1,0 +1,600 @@
+{
+  "id": "adventuring-gear-equipment-srd51-2014-table-1",
+  "name": "Adventuring Gear: table 1",
+  "type": "table",
+  "subtype": null,
+  "ruleset": "2014",
+  "schemaVersion": 1,
+  "source": {
+    "book": "SRD 5.1",
+    "bookCode": "SRD51",
+    "pages": [
+      66,
+      67,
+      68,
+      69,
+      70
+    ],
+    "publisher": "Wizards of the Coast",
+    "publicationYear": null
+  },
+  "origin": "official",
+  "author": null,
+  "license": {
+    "type": "CC-BY-4.0",
+    "redistributable": true
+  },
+  "tags": null,
+  "aliases": [],
+  "relationships": [
+    {
+      "type": "belongs_to",
+      "targetId": "adventuring-gear-equipment-srd51-2014",
+      "external": false,
+      "conditions": []
+    }
+  ],
+  "replaces": null,
+  "replacedBy": null,
+  "status": {
+    "transcribed": true,
+    "reviewed": true,
+    "verified": false
+  },
+  "unknowns": {
+    "content.caption": "not_extracted",
+    "source.publicationYear": "not_extracted",
+    "author": "not_extracted",
+    "subtype": "not_extracted",
+    "tags": "not_extracted",
+    "replaces": "not_extracted",
+    "replacedBy": "not_extracted"
+  },
+  "enrichment": {
+    "version": 1,
+    "inputHash": "37d257bdcbd4eaa2b19cb5acc6f0d9cdde6d7b0995de7a3b0bb128e12a789b20",
+    "verifiedFields": [],
+    "evidence": []
+  },
+  "provenance": {
+    "provider": "Official SRD PDF",
+    "upstreamId": "SRD 5.1:66:Adventuring Gear",
+    "url": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf",
+    "revision": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+    "license": "CC-BY-4.0",
+    "corrections": [
+      "Normalized line wraps; reconstructed reading order. Machine extraction requires source-image review."
+    ]
+  },
+  "transcription": null,
+  "sections": [],
+  "tables": [],
+  "content": {
+    "caption": null,
+    "columns": [
+      "Item",
+      "Cost",
+      "Weight"
+    ],
+    "rows": [
+      [
+        "Abacus",
+        "2 gp",
+        "2 lb."
+      ],
+      [
+        "Acid (vial)",
+        "25 gp",
+        "1 lb."
+      ],
+      [
+        "Alchemist’s fire (flask)",
+        "50 gp",
+        "1 lb."
+      ],
+      [
+        "Ammunition",
+        "",
+        ""
+      ],
+      [
+        "Arrows (20)",
+        "1 gp",
+        "1 lb."
+      ],
+      [
+        "Blowgun needles (50)",
+        "1 gp",
+        "1 lb."
+      ],
+      [
+        "Crossbow bolts (20)",
+        "1 gp",
+        "1½ lb."
+      ],
+      [
+        "Sling bullets (20)",
+        "4 cp",
+        "1½ lb."
+      ],
+      [
+        "Antitoxin (vial)",
+        "50 gp",
+        "—"
+      ],
+      [
+        "Arcane focus",
+        "",
+        ""
+      ],
+      [
+        "Crystal",
+        "10 gp",
+        "1 lb."
+      ],
+      [
+        "Orb",
+        "20 gp",
+        "3 lb."
+      ],
+      [
+        "Rod",
+        "10 gp",
+        "2 lb."
+      ],
+      [
+        "Staff",
+        "5 gp",
+        "4 lb."
+      ],
+      [
+        "Wand",
+        "10 gp",
+        "1 lb."
+      ],
+      [
+        "Backpack",
+        "2 gp",
+        "5 lb."
+      ],
+      [
+        "Ball bearings (bag of 1,000)",
+        "1 gp",
+        "2 lb."
+      ],
+      [
+        "Barrel",
+        "2 gp",
+        "70 lb."
+      ],
+      [
+        "Basket",
+        "4 sp",
+        "2 lb."
+      ],
+      [
+        "Bedroll",
+        "1 gp",
+        "7 lb."
+      ],
+      [
+        "Bell",
+        "1 gp",
+        "—"
+      ],
+      [
+        "Blanket",
+        "5 sp",
+        "3 lb."
+      ],
+      [
+        "Block and tackle",
+        "1 gp",
+        "5 lb."
+      ],
+      [
+        "Book",
+        "25 gp",
+        "5 lb."
+      ],
+      [
+        "Bottle, glass",
+        "2 gp",
+        "2 lb."
+      ],
+      [
+        "Bucket",
+        "5 cp",
+        "2 lb."
+      ],
+      [
+        "Caltrops (bag of 20)",
+        "1 gp",
+        "2 lb."
+      ],
+      [
+        "Candle",
+        "1 cp",
+        "—"
+      ],
+      [
+        "Case, crossbow bolt",
+        "1 gp",
+        "1 lb."
+      ],
+      [
+        "Case, map or scroll",
+        "1 gp",
+        "1 lb."
+      ],
+      [
+        "Chain (10 feet)",
+        "5 gp",
+        "10 lb."
+      ],
+      [
+        "Chalk (1 piece)",
+        "1 cp",
+        "—"
+      ],
+      [
+        "Chest",
+        "5 gp",
+        "25 lb."
+      ],
+      [
+        "Climber’s kit",
+        "25 gp",
+        "12 lb."
+      ],
+      [
+        "Clothes, common",
+        "5 sp",
+        "3 lb."
+      ],
+      [
+        "Clothes, costume",
+        "5 gp",
+        "4 lb."
+      ],
+      [
+        "Clothes, fine",
+        "15 gp",
+        "6 lb."
+      ],
+      [
+        "Clothes, traveler’s",
+        "2 gp",
+        "4 lb."
+      ],
+      [
+        "Component pouch",
+        "25 gp",
+        "2 lb."
+      ],
+      [
+        "Crowbar",
+        "2 gp",
+        "5 lb."
+      ],
+      [
+        "Druidic focus",
+        "",
+        ""
+      ],
+      [
+        "Sprig of mistletoe",
+        "1 gp",
+        "—"
+      ],
+      [
+        "Totem",
+        "1 gp",
+        "—"
+      ],
+      [
+        "Wooden staff",
+        "5 gp",
+        "4 lb."
+      ],
+      [
+        "Yew wand",
+        "10 gp",
+        "1 lb."
+      ],
+      [
+        "Fishing tackle",
+        "1 gp",
+        "4 lb."
+      ],
+      [
+        "Flask or tankard",
+        "2 cp",
+        "1 lb."
+      ],
+      [
+        "Grappling hook",
+        "2 gp",
+        "4 lb."
+      ],
+      [
+        "Hammer",
+        "1 gp",
+        "3 lb."
+      ],
+      [
+        "Hammer, sledge",
+        "2 gp",
+        "10 lb."
+      ],
+      [
+        "Healer’s kit",
+        "5 gp",
+        "3 lb."
+      ],
+      [
+        "Holy symbol",
+        "",
+        ""
+      ],
+      [
+        "Amulet",
+        "5 gp",
+        "1 lb."
+      ],
+      [
+        "Emblem",
+        "5 gp",
+        "—"
+      ],
+      [
+        "Reliquary",
+        "5 gp",
+        "2 lb."
+      ],
+      [
+        "Holy water (flask)",
+        "25 gp",
+        "1 lb."
+      ],
+      [
+        "Hourglass",
+        "25 gp",
+        "1 lb."
+      ],
+      [
+        "Hunting trap",
+        "5 gp",
+        "25 lb."
+      ],
+      [
+        "Ink (1 ounce bottle)",
+        "10 gp",
+        "—"
+      ],
+      [
+        "Ink pen",
+        "2 cp",
+        "—"
+      ],
+      [
+        "Jug or pitcher",
+        "2 cp",
+        "4 lb."
+      ],
+      [
+        "Ladder (10-foot)",
+        "1 sp",
+        "25 lb."
+      ],
+      [
+        "Lamp",
+        "5 sp",
+        "1 lb."
+      ],
+      [
+        "Lantern, bullseye",
+        "10 gp",
+        "2 lb."
+      ],
+      [
+        "Lantern, hooded",
+        "5 gp",
+        "2 lb."
+      ],
+      [
+        "Lock",
+        "10 gp",
+        "1 lb."
+      ],
+      [
+        "Magnifying glass",
+        "100 gp",
+        "—"
+      ],
+      [
+        "Manacles",
+        "2 gp",
+        "6 lb."
+      ],
+      [
+        "Mess kit",
+        "2 sp",
+        "1 lb."
+      ],
+      [
+        "Mirror, steel",
+        "5 gp",
+        "1/2 lb."
+      ],
+      [
+        "Oil (flask)",
+        "1 sp",
+        "1 lb."
+      ],
+      [
+        "Paper (one sheet)",
+        "2 sp",
+        "—"
+      ],
+      [
+        "Parchment (one sheet)",
+        "1 sp",
+        "—"
+      ],
+      [
+        "Perfume (vial)",
+        "5 gp",
+        "—"
+      ],
+      [
+        "Pick, miner’s",
+        "2 gp",
+        "10 lb."
+      ],
+      [
+        "Piton",
+        "5 cp",
+        "1/4 lb."
+      ],
+      [
+        "Poison, basic (vial)",
+        "100 gp",
+        "—"
+      ],
+      [
+        "Pole (10-foot)",
+        "5 cp",
+        "7 lb."
+      ],
+      [
+        "Pot, iron",
+        "2 gp",
+        "10 lb."
+      ],
+      [
+        "Potion of healing",
+        "50 gp",
+        "1/2 lb."
+      ],
+      [
+        "Pouch",
+        "5 sp",
+        "1 lb."
+      ],
+      [
+        "Quiver",
+        "1 gp",
+        "1 lb."
+      ],
+      [
+        "Ram, portable",
+        "4 gp",
+        "35 lb."
+      ],
+      [
+        "Rations (1 day)",
+        "5 sp",
+        "2 lb."
+      ],
+      [
+        "Robes",
+        "1 gp",
+        "4 lb."
+      ],
+      [
+        "Rope, hempen (50 feet)",
+        "1 gp",
+        "10 lb."
+      ],
+      [
+        "Rope, silk (50 feet)",
+        "10 gp",
+        "5 lb."
+      ],
+      [
+        "Sack",
+        "1 cp",
+        "1/2 lb."
+      ],
+      [
+        "Scale, merchant’s",
+        "5 gp",
+        "3 lb."
+      ],
+      [
+        "Sealing wax",
+        "5 sp",
+        "—"
+      ],
+      [
+        "Shovel",
+        "2 gp",
+        "5 lb."
+      ],
+      [
+        "Signal whistle",
+        "5 cp",
+        "—"
+      ],
+      [
+        "Signet ring",
+        "5 gp",
+        "—"
+      ],
+      [
+        "Soap",
+        "2 cp",
+        "—"
+      ],
+      [
+        "Spellbook",
+        "50 gp",
+        "3 lb."
+      ],
+      [
+        "Spikes, iron (10)",
+        "1 gp",
+        "5 lb."
+      ],
+      [
+        "Spyglass",
+        "1,000 gp",
+        "1 lb."
+      ],
+      [
+        "Tent, two-person",
+        "2 gp",
+        "20 lb."
+      ],
+      [
+        "Tinderbox",
+        "5 sp",
+        "1 lb."
+      ],
+      [
+        "Torch",
+        "1 cp",
+        "1 lb."
+      ],
+      [
+        "Vial",
+        "1 gp",
+        "—"
+      ],
+      [
+        "Waterskin",
+        "2 sp",
+        "5 lb. (full)"
+      ],
+      [
+        "Whetstone",
+        "1 cp",
+        "1 lb."
+      ]
+    ],
+    "markdown": "| Item | Cost | Weight |\n| --- | --- | --- |\n| Abacus | 2 gp | 2 lb. |\n| Acid (vial) | 25 gp | 1 lb. |\n| Alchemist’s fire (flask) | 50 gp | 1 lb. |\n| Ammunition |  |  |\n| Arrows (20) | 1 gp | 1 lb. |\n| Blowgun needles (50) | 1 gp | 1 lb. |\n| Crossbow bolts (20) | 1 gp | 1½ lb. |\n| Sling bullets (20) | 4 cp | 1½ lb. |\n| Antitoxin (vial) | 50 gp | — |\n| Arcane focus |  |  |\n| Crystal | 10 gp | 1 lb. |\n| Orb | 20 gp | 3 lb. |\n| Rod | 10 gp | 2 lb. |\n| Staff | 5 gp | 4 lb. |\n| Wand | 10 gp | 1 lb. |\n| Backpack | 2 gp | 5 lb. |\n| Ball bearings (bag of 1,000) | 1 gp | 2 lb. |\n| Barrel | 2 gp | 70 lb. |\n| Basket | 4 sp | 2 lb. |\n| Bedroll | 1 gp | 7 lb. |\n| Bell | 1 gp | — |\n| Blanket | 5 sp | 3 lb. |\n| Block and tackle | 1 gp | 5 lb. |\n| Book | 25 gp | 5 lb. |\n| Bottle, glass | 2 gp | 2 lb. |\n| Bucket | 5 cp | 2 lb. |\n| Caltrops (bag of 20) | 1 gp | 2 lb. |\n| Candle | 1 cp | — |\n| Case, crossbow bolt | 1 gp | 1 lb. |\n| Case, map or scroll | 1 gp | 1 lb. |\n| Chain (10 feet) | 5 gp | 10 lb. |\n| Chalk (1 piece) | 1 cp | — |\n| Chest | 5 gp | 25 lb. |\n| Climber’s kit | 25 gp | 12 lb. |\n| Clothes, common | 5 sp | 3 lb. |\n| Clothes, costume | 5 gp | 4 lb. |\n| Clothes, fine | 15 gp | 6 lb. |\n| Clothes, traveler’s | 2 gp | 4 lb. |\n| Component pouch | 25 gp | 2 lb. |\n| Crowbar | 2 gp | 5 lb. |\n| Druidic focus |  |  |\n| Sprig of mistletoe | 1 gp | — |\n| Totem | 1 gp | — |\n| Wooden staff | 5 gp | 4 lb. |\n| Yew wand | 10 gp | 1 lb. |\n| Fishing tackle | 1 gp | 4 lb. |\n| Flask or tankard | 2 cp | 1 lb. |\n| Grappling hook | 2 gp | 4 lb. |\n| Hammer | 1 gp | 3 lb. |\n| Hammer, sledge | 2 gp | 10 lb. |\n| Healer’s kit | 5 gp | 3 lb. |\n| Holy symbol |  |  |\n| Amulet | 5 gp | 1 lb. |\n| Emblem | 5 gp | — |\n| Reliquary | 5 gp | 2 lb. |\n| Holy water (flask) | 25 gp | 1 lb. |\n| Hourglass | 25 gp | 1 lb. |\n| Hunting trap | 5 gp | 25 lb. |\n| Ink (1 ounce bottle) | 10 gp | — |\n| Ink pen | 2 cp | — |\n| Jug or pitcher | 2 cp | 4 lb. |\n| Ladder (10-foot) | 1 sp | 25 lb. |\n| Lamp | 5 sp | 1 lb. |\n| Lantern, bullseye | 10 gp | 2 lb. |\n| Lantern, hooded | 5 gp | 2 lb. |\n| Lock | 10 gp | 1 lb. |\n| Magnifying glass | 100 gp | — |\n| Manacles | 2 gp | 6 lb. |\n| Mess kit | 2 sp | 1 lb. |\n| Mirror, steel | 5 gp | 1/2 lb. |\n| Oil (flask) | 1 sp | 1 lb. |\n| Paper (one sheet) | 2 sp | — |\n| Parchment (one sheet) | 1 sp | — |\n| Perfume (vial) | 5 gp | — |\n| Pick, miner’s | 2 gp | 10 lb. |\n| Piton | 5 cp | 1/4 lb. |\n| Poison, basic (vial) | 100 gp | — |\n| Pole (10-foot) | 5 cp | 7 lb. |\n| Pot, iron | 2 gp | 10 lb. |\n| Potion of healing | 50 gp | 1/2 lb. |\n| Pouch | 5 sp | 1 lb. |\n| Quiver | 1 gp | 1 lb. |\n| Ram, portable | 4 gp | 35 lb. |\n| Rations (1 day) | 5 sp | 2 lb. |\n| Robes | 1 gp | 4 lb. |\n| Rope, hempen (50 feet) | 1 gp | 10 lb. |\n| Rope, silk (50 feet) | 10 gp | 5 lb. |\n| Sack | 1 cp | 1/2 lb. |\n| Scale, merchant’s | 5 gp | 3 lb. |\n| Sealing wax | 5 sp | — |\n| Shovel | 2 gp | 5 lb. |\n| Signal whistle | 5 cp | — |\n| Signet ring | 5 gp | — |\n| Soap | 2 cp | — |\n| Spellbook | 50 gp | 3 lb. |\n| Spikes, iron (10) | 1 gp | 5 lb. |\n| Spyglass | 1,000 gp | 1 lb. |\n| Tent, two-person | 2 gp | 20 lb. |\n| Tinderbox | 5 sp | 1 lb. |\n| Torch | 1 cp | 1 lb. |\n| Vial | 1 gp | — |\n| Waterskin | 2 sp | 5 lb. (full) |\n| Whetstone | 1 cp | 1 lb. |\n",
+    "parentSectionId": "adventuring-gear-equipment-srd51-2014",
+    "description": "| Item | Cost | Weight |\n| --- | --- | --- |\n| Abacus | 2 gp | 2 lb. |\n| Acid (vial) | 25 gp | 1 lb. |\n| Alchemist’s fire (flask) | 50 gp | 1 lb. |\n| Ammunition |  |  |\n| Arrows (20) | 1 gp | 1 lb. |\n| Blowgun needles (50) | 1 gp | 1 lb. |\n| Crossbow bolts (20) | 1 gp | 1½ lb. |\n| Sling bullets (20) | 4 cp | 1½ lb. |\n| Antitoxin (vial) | 50 gp | — |\n| Arcane focus |  |  |\n| Crystal | 10 gp | 1 lb. |\n| Orb | 20 gp | 3 lb. |\n| Rod | 10 gp | 2 lb. |\n| Staff | 5 gp | 4 lb. |\n| Wand | 10 gp | 1 lb. |\n| Backpack | 2 gp | 5 lb. |\n| Ball bearings (bag of 1,000) | 1 gp | 2 lb. |\n| Barrel | 2 gp | 70 lb. |\n| Basket | 4 sp | 2 lb. |\n| Bedroll | 1 gp | 7 lb. |\n| Bell | 1 gp | — |\n| Blanket | 5 sp | 3 lb. |\n| Block and tackle | 1 gp | 5 lb. |\n| Book | 25 gp | 5 lb. |\n| Bottle, glass | 2 gp | 2 lb. |\n| Bucket | 5 cp | 2 lb. |\n| Caltrops (bag of 20) | 1 gp | 2 lb. |\n| Candle | 1 cp | — |\n| Case, crossbow bolt | 1 gp | 1 lb. |\n| Case, map or scroll | 1 gp | 1 lb. |\n| Chain (10 feet) | 5 gp | 10 lb. |\n| Chalk (1 piece) | 1 cp | — |\n| Chest | 5 gp | 25 lb. |\n| Climber’s kit | 25 gp | 12 lb. |\n| Clothes, common | 5 sp | 3 lb. |\n| Clothes, costume | 5 gp | 4 lb. |\n| Clothes, fine | 15 gp | 6 lb. |\n| Clothes, traveler’s | 2 gp | 4 lb. |\n| Component pouch | 25 gp | 2 lb. |\n| Crowbar | 2 gp | 5 lb. |\n| Druidic focus |  |  |\n| Sprig of mistletoe | 1 gp | — |\n| Totem | 1 gp | — |\n| Wooden staff | 5 gp | 4 lb. |\n| Yew wand | 10 gp | 1 lb. |\n| Fishing tackle | 1 gp | 4 lb. |\n| Flask or tankard | 2 cp | 1 lb. |\n| Grappling hook | 2 gp | 4 lb. |\n| Hammer | 1 gp | 3 lb. |\n| Hammer, sledge | 2 gp | 10 lb. |\n| Healer’s kit | 5 gp | 3 lb. |\n| Holy symbol |  |  |\n| Amulet | 5 gp | 1 lb. |\n| Emblem | 5 gp | — |\n| Reliquary | 5 gp | 2 lb. |\n| Holy water (flask) | 25 gp | 1 lb. |\n| Hourglass | 25 gp | 1 lb. |\n| Hunting trap | 5 gp | 25 lb. |\n| Ink (1 ounce bottle) | 10 gp | — |\n| Ink pen | 2 cp | — |\n| Jug or pitcher | 2 cp | 4 lb. |\n| Ladder (10-foot) | 1 sp | 25 lb. |\n| Lamp | 5 sp | 1 lb. |\n| Lantern, bullseye | 10 gp | 2 lb. |\n| Lantern, hooded | 5 gp | 2 lb. |\n| Lock | 10 gp | 1 lb. |\n| Magnifying glass | 100 gp | — |\n| Manacles | 2 gp | 6 lb. |\n| Mess kit | 2 sp | 1 lb. |\n| Mirror, steel | 5 gp | 1/2 lb. |\n| Oil (flask) | 1 sp | 1 lb. |\n| Paper (one sheet) | 2 sp | — |\n| Parchment (one sheet) | 1 sp | — |\n| Perfume (vial) | 5 gp | — |\n| Pick, miner’s | 2 gp | 10 lb. |\n| Piton | 5 cp | 1/4 lb. |\n| Poison, basic (vial) | 100 gp | — |\n| Pole (10-foot) | 5 cp | 7 lb. |\n| Pot, iron | 2 gp | 10 lb. |\n| Potion of healing | 50 gp | 1/2 lb. |\n| Pouch | 5 sp | 1 lb. |\n| Quiver | 1 gp | 1 lb. |\n| Ram, portable | 4 gp | 35 lb. |\n| Rations (1 day) | 5 sp | 2 lb. |\n| Robes | 1 gp | 4 lb. |\n| Rope, hempen (50 feet) | 1 gp | 10 lb. |\n| Rope, silk (50 feet) | 10 gp | 5 lb. |\n| Sack | 1 cp | 1/2 lb. |\n| Scale, merchant’s | 5 gp | 3 lb. |\n| Sealing wax | 5 sp | — |\n| Shovel | 2 gp | 5 lb. |\n| Signal whistle | 5 cp | — |\n| Signet ring | 5 gp | — |\n| Soap | 2 cp | — |\n| Spellbook | 50 gp | 3 lb. |\n| Spikes, iron (10) | 1 gp | 5 lb. |\n| Spyglass | 1,000 gp | 1 lb. |\n| Tent, two-person | 2 gp | 20 lb. |\n| Tinderbox | 5 sp | 1 lb. |\n| Torch | 1 cp | 1 lb. |\n| Vial | 1 gp | — |\n| Waterskin | 2 sp | 5 lb. (full) |\n| Whetstone | 1 cp | 1 lb. |\n"
+  }
+}

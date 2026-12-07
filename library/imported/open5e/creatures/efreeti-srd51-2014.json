@@ -4,7 +4,8 @@
   "name": "Efreeti",
   "edition": "2014",
   "source": {
-    "book": "SRD 5.1"
+    "book": "SRD 5.1",
+    "page": 310
   },
   "provenance": {
     "provider": "Open5e",
@@ -15,7 +16,7 @@
     "corrections": []
   },
   "size": "Large",
-  "type": "Elemental (Genies)",
+  "type": "Elemental",
   "alignment": "lawful evil",
   "cr": 11,
   "armorClass": 17,
@@ -55,30 +56,30 @@
   "traits": [
     {
       "name": "Elemental Demise",
-      "description": "If the efreeti dies, its body disintegrates in a flash of fire and puff of smoke, leaving behind only equipment the djinni was wearing or carrying."
+      "description": "If the efreeti dies, its body disintegrates in a flash of fire and puff of smoke, leaving behind only equipment the efreeti was wearing or carrying."
     },
     {
       "name": "Innate Spellcasting",
-      "description": "The efreeti's innate spell casting ability is Charisma (spell save DC 15, +7 to hit with spell attacks). It can innately cast the following spells, requiring no material components:\n\nAt will: detect magic\n3/day each: enlarge/reduce, tongues\n1/day each: conjure elemental (fire elemental only), gaseous form, invisibility, major image, plane shift, wall of fire"
+      "description": "The efreeti’s innate spellcasting ability is Charisma (spell save DC 15, +7 to hit with spell attacks). It can innately cast the following spells, requiring no material components: At will: detect magic 3/day: enlarge/reduce, tongues 1/day each: conjure elemental (fire elemental only), gaseous form, invisibility, major image, plane shift, wall of fire"
     }
   ],
   "actions": [
     {
       "name": "Multiattack",
-      "description": "The efreeti makes two scimitar attacks or uses its Hurl Flame twice.",
       "section": "ACTION",
       "order": 0,
+      "description": "The efreeti makes two scimitar attacks or uses its Hurl Flame twice.",
       "attacks": []
     },
     {
       "name": "Scimitar",
-      "description": "Melee Weapon Attack: +10 to hit, reach 5 ft., one target. Hit: 13 (2d6 + 6) slashing damage plus 7 (2d6) fire damage.",
       "section": "ACTION",
       "order": 1,
+      "description": "Melee Weapon Attack: +10 to hit, reach 5 ft., one target. Hit: 13 (2d6 + 6) slashing damage plus 7 (2d6) fire damage.",
       "attacks": [
         {
           "attack_type": "WEAPON",
-          "damage_bonus": null,
+          "damage_bonus": 6,
           "damage_die_count": 2,
           "damage_die_type": "D6",
           "damage_type": "slashing",
@@ -99,15 +100,15 @@
     },
     {
       "name": "Hurl Flame",
-      "description": "Ranged Spell Attack: +7 to hit, range 120 ft., one target. Hit: 17 (5d6) fire damage.",
       "section": "ACTION",
       "order": 2,
+      "description": "Ranged Spell Attack: +7 to hit, range 120 ft., one target. Hit: 17 (5d6) fire damage.",
       "attacks": [
         {
           "attack_type": "SPELL",
-          "damage_bonus": null,
-          "damage_die_count": null,
-          "damage_die_type": null,
+          "damage_bonus": 0,
+          "damage_die_count": 5,
+          "damage_die_type": "D6",
           "damage_type": "fire",
           "distance_unit": null,
           "extra_damage_bonus": null,
@@ -124,5 +125,30 @@
         }
       ]
     }
-  ]
+  ],
+  "typeLine": "Large elemental, lawful evil",
+  "experiencePoints": 7200,
+  "sourcePages": [
+    310
+  ],
+  "reviewStatus": "reviewed",
+  "reviewEvidence": {
+    "source": {
+      "book": "SRD 5.1",
+      "sha256": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+      "pages": [
+        310
+      ],
+      "url": "https://media.wizards.com/2023/downloads/dnd/SRD_CC_v5.1.pdf"
+    },
+    "contentHash": "9c0c27cdb7c9a3c8f85a43c440f8971f8b5905d2508f3272b9af2f68f3f764bb",
+    "method": "Complete field-by-field and ordered digital source comparison; source-image review of substantive differences and variants.",
+    "checks": [
+      "Every source stat block located independently by printed heading and column order.",
+      "All ability scores and printed modifiers, AC, HP/dice, movement, saves, skills, defenses, senses, languages, CR and XP compared.",
+      "Complete feature wording and usage limits retained in source order with separate action, reaction, and legendary-action sections.",
+      "Printed discrepancies checked on source images: bear attacks, dragon movement, Solar death threshold, devil CR/immunities, swarm skills, NPC HP/skills, Kraken attacks, Purple Worm attacks, Assassin damage and Harpy/Werewolf wording.",
+      "Structured attack hit bonuses, reach, ranges, and primary damage synchronized with source text."
+    ]
+  }
 }

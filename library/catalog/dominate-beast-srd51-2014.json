@@ -1,0 +1,176 @@
+{
+  "id": "dominate-beast-srd51-2014",
+  "name": "Dominate Beast",
+  "type": "spell",
+  "subtype": null,
+  "ruleset": "2014",
+  "schemaVersion": 1,
+  "source": {
+    "book": "SRD 5.1",
+    "bookCode": "SRD51",
+    "pages": [
+      137
+    ],
+    "publisher": "Wizards of the Coast",
+    "publicationYear": null
+  },
+  "origin": "official",
+  "author": null,
+  "license": {
+    "type": "CC-BY-4.0",
+    "redistributable": true
+  },
+  "tags": null,
+  "aliases": null,
+  "relationships": [
+    {
+      "type": "available_to",
+      "targetId": "druid-class-srd51-2014",
+      "conditions": [],
+      "external": false
+    },
+    {
+      "type": "available_to",
+      "targetId": "sorcerer-class-srd51-2014",
+      "conditions": [],
+      "external": false
+    }
+  ],
+  "replaces": null,
+  "replacedBy": null,
+  "status": {
+    "transcribed": true,
+    "reviewed": true,
+    "verified": false
+  },
+  "unknowns": {
+    "content.components.materialCostGP": "not_extracted",
+    "content.components.materialConsumed": "not_extracted",
+    "content.subclassIds": "not_extracted",
+    "content.damageTypes": "not_extracted",
+    "content.attackType": "not_extracted",
+    "content.conditionsApplied": "not_extracted",
+    "content.summonableCreatureIds": "not_extracted",
+    "source.publicationYear": "not_extracted",
+    "author": "not_extracted",
+    "subtype": "not_extracted",
+    "tags": "not_extracted",
+    "aliases": "not_extracted",
+    "replaces": "not_extracted",
+    "replacedBy": "not_extracted"
+  },
+  "enrichment": {
+    "version": 1,
+    "inputHash": "a465c96d8ea34c7059b6870080978eae6cb29bce78cc9038a26cf888aba93108",
+    "verifiedFields": [],
+    "evidence": []
+  },
+  "provenance": {
+    "provider": "Open5e",
+    "upstreamId": "srd_dominate-beast",
+    "url": "https://github.com/open5e/open5e-api/blob/7d21c969d9290259a04ab678addc6c758f4ffa03/data/v2/wizards-of-the-coast/srd-2014/Spell.json",
+    "revision": "7d21c969d9290259a04ab678addc6c758f4ffa03",
+    "license": "CC-BY-4.0",
+    "corrections": []
+  },
+  "transcription": {
+    "id": "dominate-beast-srd51-2014",
+    "name": "Dominate Beast",
+    "edition": "2014",
+    "level": 4,
+    "school": "Enchantment",
+    "classes": [
+      "Druid",
+      "Sorcerer"
+    ],
+    "castingTime": "1 action",
+    "range": "60 feet",
+    "components": {
+      "verbal": true,
+      "somatic": true,
+      "material": false,
+      "description": ""
+    },
+    "duration": "1 minute",
+    "concentration": true,
+    "ritual": false,
+    "description": "You attempt to beguile a beast that you can see within range. It must succeed on a wisdom saving throw or be charmed by you for the duration. If you or creatures that are friendly to you are fighting it, it has advantage on the saving throw. While the beast is charmed, you have a telepathic link with it as long as the two of you are on the same plane of existence. You can use this telepathic link to issue commands to the creature while you are conscious (no action required), which it does its best to obey. You can specify a simple and general course of action, such as \"Attack that creature,\" \"Run over there,\" or \"Fetch that object.\" If the creature completes the order and doesn't receive further direction from you, it defends and preserves itself to the best of its ability. You can use your action to take total and precise control of the target. Until the end of your next turn, the creature takes only the actions you choose, and doesn't do anything that you don't allow it to do. During this time, you can also cause the creature to use a reaction, but this requires you to use your own reaction as well. Each time the target takes damage, it makes a new wisdom saving throw against the spell. If the saving throw succeeds, the spell ends.",
+    "higherLevel": "When you cast this spell with a 5th-level spell slot, the duration is concentration, up to 10 minutes. When you use a 6th-level spell slot, the duration is concentration, up to 1 hour. When you use a spell slot of 7th level or higher, the duration is concentration, up to 8 hours.",
+    "source": {
+      "book": "SRD 5.1",
+      "page": 137
+    },
+    "provenance": {
+      "provider": "Open5e",
+      "upstreamId": "srd_dominate-beast",
+      "url": "https://github.com/open5e/open5e-api/blob/7d21c969d9290259a04ab678addc6c758f4ffa03/data/v2/wizards-of-the-coast/srd-2014/Spell.json",
+      "revision": "7d21c969d9290259a04ab678addc6c758f4ffa03",
+      "license": "CC-BY-4.0",
+      "corrections": []
+    },
+    "kind": "spell",
+    "availability": [
+      {
+        "class": "Druid",
+        "kind": "base"
+      },
+      {
+        "class": "Sorcerer",
+        "kind": "base"
+      }
+    ],
+    "sourcePages": [
+      137
+    ],
+    "reviewStatus": "reviewed",
+    "reviewEvidence": {
+      "source": {
+        "book": "SRD 5.1",
+        "sha256": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+        "pages": [
+          137
+        ],
+        "url": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf"
+      },
+      "contentHash": "3bf386070c16283aafe7592aff82b71c3b8ed2e013027e2f07b945f8c2d9a7e2",
+      "method": "Full official digital-source comparison; source images inspected for discrepancies and tables.",
+      "checks": [
+        "Every casting field compared to the official entry; formatting-only punctuation/case ignored.",
+        "Full description and scaling compared in source order, not a word-presence count."
+      ]
+    }
+  },
+  "sections": [],
+  "tables": [],
+  "content": {
+    "level": 4,
+    "school": "Enchantment",
+    "castingTime": "1 action",
+    "range": "60 feet",
+    "duration": "1 minute",
+    "concentration": true,
+    "ritual": false,
+    "components": {
+      "verbal": true,
+      "somatic": true,
+      "material": false,
+      "materialDescription": "",
+      "materialCostGP": null,
+      "materialConsumed": null
+    },
+    "classIds": [
+      "druid-class-srd51-2014",
+      "sorcerer-class-srd51-2014"
+    ],
+    "subclassIds": null,
+    "damageTypes": null,
+    "savingThrows": [
+      "wisdom"
+    ],
+    "attackType": null,
+    "conditionsApplied": null,
+    "summonableCreatureIds": null,
+    "higherLevelDescription": "When you cast this spell with a 5th-level spell slot, the duration is concentration, up to 10 minutes. When you use a 6th-level spell slot, the duration is concentration, up to 1 hour. When you use a spell slot of 7th level or higher, the duration is concentration, up to 8 hours.",
+    "description": "You attempt to beguile a beast that you can see within range. It must succeed on a wisdom saving throw or be charmed by you for the duration. If you or creatures that are friendly to you are fighting it, it has advantage on the saving throw. While the beast is charmed, you have a telepathic link with it as long as the two of you are on the same plane of existence. You can use this telepathic link to issue commands to the creature while you are conscious (no action required), which it does its best to obey. You can specify a simple and general course of action, such as \"Attack that creature,\" \"Run over there,\" or \"Fetch that object.\" If the creature completes the order and doesn't receive further direction from you, it defends and preserves itself to the best of its ability. You can use your action to take total and precise control of the target. Until the end of your next turn, the creature takes only the actions you choose, and doesn't do anything that you don't allow it to do. During this time, you can also cause the creature to use a reaction, but this requires you to use your own reaction as well. Each time the target takes damage, it makes a new wisdom saving throw against the spell. If the saving throw succeeds, the spell ends."
+  }
+}

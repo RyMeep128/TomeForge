@@ -4,7 +4,8 @@
   "name": "Hobgoblin",
   "edition": "2014",
   "source": {
-    "book": "SRD 5.1"
+    "book": "SRD 5.1",
+    "page": 322
   },
   "provenance": {
     "provider": "Open5e",
@@ -15,7 +16,7 @@
     "corrections": []
   },
   "size": "Medium",
-  "type": "Humanoid",
+  "type": "Humanoid (goblinoid)",
   "alignment": "lawful evil",
   "cr": 0.5,
   "armorClass": 18,
@@ -45,21 +46,21 @@
   "traits": [
     {
       "name": "Martial Advantage",
-      "description": "Once per turn, the hobgoblin can deal an extra 7 (2d6) damage to a creature it hits with a weapon attack if that creature is within 5 ft. of an ally of the hobgoblin that isn't incapacitated."
+      "description": "Once per turn, the hobgoblin can deal an extra 7 (2d6) damage to a creature it hits with a weapon attack if that creature is within 5 feet of an ally of the hobgoblin that isn’t incapacitated."
     }
   ],
   "actions": [
     {
       "name": "Longsword",
-      "description": "Melee Weapon Attack: +3 to hit, reach 5 ft., one target. Hit: 5 (1d8 + 1) slashing damage, or 6 (1d10 + 1) slashing damage if used with two hands.",
       "section": "ACTION",
       "order": 0,
+      "description": "Melee Weapon Attack: +3 to hit, reach 5 ft., one target. Hit: 5 (1d8 + 1) slashing damage, or 6 (1d10 + 1) slashing damage if used with two hands.",
       "attacks": [
         {
           "attack_type": "WEAPON",
-          "damage_bonus": null,
+          "damage_bonus": 1,
           "damage_die_count": 1,
-          "damage_die_type": "D10",
+          "damage_die_type": "D8",
           "damage_type": "slashing",
           "distance_unit": null,
           "extra_damage_bonus": null,
@@ -78,13 +79,13 @@
     },
     {
       "name": "Longbow",
-      "description": "Ranged Weapon Attack: +3 to hit, range 150/600 ft., one target. Hit: 5 (1d8 + 1) piercing damage.",
       "section": "ACTION",
       "order": 1,
+      "description": "Ranged Weapon Attack: +3 to hit, range 150/600 ft., one target. Hit: 5 (1d8 + 1) piercing damage.",
       "attacks": [
         {
           "attack_type": "WEAPON",
-          "damage_bonus": null,
+          "damage_bonus": 1,
           "damage_die_count": 1,
           "damage_die_type": "D8",
           "damage_type": "piercing",
@@ -103,5 +104,30 @@
         }
       ]
     }
-  ]
+  ],
+  "typeLine": "Medium humanoid (goblinoid), lawful evil",
+  "experiencePoints": 100,
+  "sourcePages": [
+    322
+  ],
+  "reviewStatus": "reviewed",
+  "reviewEvidence": {
+    "source": {
+      "book": "SRD 5.1",
+      "sha256": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+      "pages": [
+        322
+      ],
+      "url": "https://media.wizards.com/2023/downloads/dnd/SRD_CC_v5.1.pdf"
+    },
+    "contentHash": "cd89e6cf93c0b45127dee1a5b40807a6b8c3a63fd6f1627f9bd7b4d17e71d590",
+    "method": "Complete field-by-field and ordered digital source comparison; source-image review of substantive differences and variants.",
+    "checks": [
+      "Every source stat block located independently by printed heading and column order.",
+      "All ability scores and printed modifiers, AC, HP/dice, movement, saves, skills, defenses, senses, languages, CR and XP compared.",
+      "Complete feature wording and usage limits retained in source order with separate action, reaction, and legendary-action sections.",
+      "Printed discrepancies checked on source images: bear attacks, dragon movement, Solar death threshold, devil CR/immunities, swarm skills, NPC HP/skills, Kraken attacks, Purple Worm attacks, Assassin damage and Harpy/Werewolf wording.",
+      "Structured attack hit bonuses, reach, ranges, and primary damage synchronized with source text."
+    ]
+  }
 }

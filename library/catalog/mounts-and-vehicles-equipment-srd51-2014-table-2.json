@@ -1,0 +1,157 @@
+{
+  "id": "mounts-and-vehicles-equipment-srd51-2014-table-2",
+  "name": "Mounts and Vehicles: table 2",
+  "type": "table",
+  "subtype": null,
+  "ruleset": "2014",
+  "schemaVersion": 1,
+  "source": {
+    "book": "SRD 5.1",
+    "bookCode": "SRD51",
+    "pages": [
+      71,
+      72
+    ],
+    "publisher": "Wizards of the Coast",
+    "publicationYear": null
+  },
+  "origin": "official",
+  "author": null,
+  "license": {
+    "type": "CC-BY-4.0",
+    "redistributable": true
+  },
+  "tags": null,
+  "aliases": [],
+  "relationships": [
+    {
+      "type": "belongs_to",
+      "targetId": "mounts-and-vehicles-equipment-srd51-2014",
+      "external": false,
+      "conditions": []
+    }
+  ],
+  "replaces": null,
+  "replacedBy": null,
+  "status": {
+    "transcribed": true,
+    "reviewed": true,
+    "verified": false
+  },
+  "unknowns": {
+    "content.caption": "not_extracted",
+    "source.publicationYear": "not_extracted",
+    "author": "not_extracted",
+    "subtype": "not_extracted",
+    "tags": "not_extracted",
+    "replaces": "not_extracted",
+    "replacedBy": "not_extracted"
+  },
+  "enrichment": {
+    "version": 1,
+    "inputHash": "584c6dec0c93d1c5ebac9c607030a3dc668a7c429ffbdf676527f5b1b3d6de26",
+    "verifiedFields": [],
+    "evidence": []
+  },
+  "provenance": {
+    "provider": "Official SRD PDF",
+    "upstreamId": "SRD 5.1:71:Mounts and Vehicles",
+    "url": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf",
+    "revision": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+    "license": "CC-BY-4.0",
+    "corrections": [
+      "Normalized line wraps; reconstructed reading order. Machine extraction requires source-image review."
+    ]
+  },
+  "transcription": null,
+  "sections": [],
+  "tables": [],
+  "content": {
+    "caption": null,
+    "columns": [
+      "Item",
+      "Cost",
+      "Weight"
+    ],
+    "rows": [
+      [
+        "Barding",
+        "×4",
+        "×2"
+      ],
+      [
+        "Bit and bridle",
+        "2 gp",
+        "1 lb."
+      ],
+      [
+        "Carriage",
+        "100 gp",
+        "600 lb."
+      ],
+      [
+        "Cart",
+        "15 gp",
+        "200 lb."
+      ],
+      [
+        "Chariot",
+        "250 gp",
+        "100 lb."
+      ],
+      [
+        "Feed (per day)",
+        "5 cp",
+        "10 lb."
+      ],
+      [
+        "Saddle",
+        "",
+        ""
+      ],
+      [
+        "Exotic",
+        "60 gp",
+        "40 lb."
+      ],
+      [
+        "Military",
+        "20 gp",
+        "30 lb."
+      ],
+      [
+        "Pack",
+        "5 gp",
+        "15 lb."
+      ],
+      [
+        "Riding",
+        "10 gp",
+        "25 lb."
+      ],
+      [
+        "Saddlebags",
+        "4 gp",
+        "8 lb."
+      ],
+      [
+        "Sled",
+        "20 gp",
+        "300 lb."
+      ],
+      [
+        "Stabling (per day)",
+        "5 sp",
+        "—"
+      ],
+      [
+        "Wagon",
+        "35 gp",
+        "400 lb."
+      ]
+    ],
+    "markdown": "| Item | Cost | Weight |\n| --- | --- | --- |\n| Barding | ×4 | ×2 |\n| Bit and bridle | 2 gp | 1 lb. |\n| Carriage | 100 gp | 600 lb. |\n| Cart | 15 gp | 200 lb. |\n| Chariot | 250 gp | 100 lb. |\n| Feed (per day) | 5 cp | 10 lb. |\n| Saddle |  |  |\n| Exotic | 60 gp | 40 lb. |\n| Military | 20 gp | 30 lb. |\n| Pack | 5 gp | 15 lb. |\n| Riding | 10 gp | 25 lb. |\n| Saddlebags | 4 gp | 8 lb. |\n| Sled | 20 gp | 300 lb. |\n| Stabling (per day) | 5 sp | — |\n| Wagon | 35 gp | 400 lb. |\n",
+    "parentSectionId": "mounts-and-vehicles-equipment-srd51-2014",
+    "description": "| Item | Cost | Weight |\n| --- | --- | --- |\n| Barding | ×4 | ×2 |\n| Bit and bridle | 2 gp | 1 lb. |\n| Carriage | 100 gp | 600 lb. |\n| Cart | 15 gp | 200 lb. |\n| Chariot | 250 gp | 100 lb. |\n| Feed (per day) | 5 cp | 10 lb. |\n| Saddle |  |  |\n| Exotic | 60 gp | 40 lb. |\n| Military | 20 gp | 30 lb. |\n| Pack | 5 gp | 15 lb. |\n| Riding | 10 gp | 25 lb. |\n| Saddlebags | 4 gp | 8 lb. |\n| Sled | 20 gp | 300 lb. |\n| Stabling (per day) | 5 sp | — |\n| Wagon | 35 gp | 400 lb. |\n"
+  }
+}

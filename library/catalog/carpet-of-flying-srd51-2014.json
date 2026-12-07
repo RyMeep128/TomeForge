@@ -1,0 +1,186 @@
+{
+  "id": "carpet-of-flying-srd51-2014",
+  "name": "Carpet of Flying",
+  "type": "magic_item",
+  "subtype": null,
+  "ruleset": "2014",
+  "schemaVersion": 1,
+  "source": {
+    "book": "SRD 5.1",
+    "bookCode": "SRD51",
+    "pages": [
+      213
+    ],
+    "publisher": "Wizards of the Coast",
+    "publicationYear": null
+  },
+  "origin": "official",
+  "author": null,
+  "license": {
+    "type": "CC-BY-4.0",
+    "redistributable": true
+  },
+  "tags": null,
+  "aliases": [],
+  "relationships": [
+    {
+      "type": "references",
+      "targetId": "carpet-of-flying-srd51-2014-table-1",
+      "conditions": [],
+      "external": false
+    }
+  ],
+  "replaces": null,
+  "replacedBy": null,
+  "status": {
+    "transcribed": true,
+    "reviewed": true,
+    "verified": false
+  },
+  "unknowns": {
+    "content.baseItemId": "not_extracted",
+    "content.charges": "not_extracted",
+    "content.recharge": "not_extracted",
+    "content.weight": "not_extracted",
+    "content.valueGP": "not_extracted",
+    "content.grantedSpellIds": "not_extracted",
+    "content.relatedCreatureIds": "not_extracted",
+    "content.cursed": "not_extracted",
+    "content.sentient": "not_extracted",
+    "content.consumable": "not_extracted",
+    "content.properties": "not_extracted",
+    "source.publicationYear": "not_extracted",
+    "author": "not_extracted",
+    "subtype": "not_extracted",
+    "tags": "not_extracted",
+    "replaces": "not_extracted",
+    "replacedBy": "not_extracted"
+  },
+  "enrichment": {
+    "version": 1,
+    "inputHash": "036bffcd2b13da6349294d5760489a2d5992d7ba2d5d73a990ff48b0b10c9797",
+    "verifiedFields": [],
+    "evidence": []
+  },
+  "provenance": {
+    "provider": "Open5e",
+    "upstreamId": "carpet-of-flying",
+    "url": "https://raw.githubusercontent.com/open5e/open5e-api/7d21c969d9290259a04ab678addc6c758f4ffa03/data/v1/wotc-srd/MagicItem.json",
+    "revision": "7d21c969d9290259a04ab678addc6c758f4ffa03",
+    "license": "CC-BY-4.0",
+    "corrections": []
+  },
+  "transcription": {
+    "kind": "magic-item",
+    "id": "carpet-of-flying-srd51-2014",
+    "name": "Carpet of Flying",
+    "edition": "2014",
+    "source": {
+      "book": "SRD 5.1",
+      "page": 213
+    },
+    "category": "Wondrous item",
+    "rarity": "very rare",
+    "rarityOptions": [
+      "very rare"
+    ],
+    "attunement": {
+      "required": false,
+      "requirement": ""
+    },
+    "body": "You can speak the carpet's command word as an action to make the carpet hover and fly. It moves according to your spoken directions, provided that you are within 30 feet of it.\n\nFour sizes of _carpet of flying_ exist. The GM chooses the size of a given carpet or determines it randomly.\n\n| d100   | Size          | Capacity | Flying Speed |\n|--------|---------------|----------|--------------|\n| 01-20  | 3 ft. × 5 ft. | 200 lb.  | 80 feet      |\n| 21-55  | 4 ft. × 6 ft. | 400 lb.  | 60 feet      |\n| 56-80  | 5 ft. × 7 ft. | 600 lb.  | 40 feet      |\n| 81-100 | 6 ft. × 9 ft. | 800 lb.  | 30 feet      |\n\nA carpet can carry up to twice the weight shown on the table, but it flies at half speed if it carries more than its normal capacity.",
+    "aliases": [],
+    "reprints": [],
+    "srd51Status": "SRD/SKIP",
+    "reviewStatus": "reviewed",
+    "provenance": {
+      "provider": "Open5e",
+      "upstreamId": "carpet-of-flying",
+      "url": "https://raw.githubusercontent.com/open5e/open5e-api/7d21c969d9290259a04ab678addc6c758f4ffa03/data/v1/wotc-srd/MagicItem.json",
+      "revision": "7d21c969d9290259a04ab678addc6c758f4ffa03",
+      "license": "CC-BY-4.0",
+      "corrections": []
+    },
+    "sourceComparison": {
+      "url": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf",
+      "page": 213,
+      "method": "Official metadata and normalized full-entry token comparison; documented corrections applied."
+    },
+    "sourcePages": [
+      213
+    ],
+    "reviewEvidence": {
+      "source": {
+        "book": "SRD 5.1",
+        "sha256": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+        "pages": [
+          213
+        ],
+        "url": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf"
+      },
+      "contentHash": "7cb220a49bcb803d4a11aaa883e2f1f9ea74d099a81427982dbc696d65a6ec9d",
+      "method": "Whole-entry source comparison with separate image review of non-linear tables and stat panels.",
+      "checks": [
+        "Category, rarity, and attunement compared to complete official metadata.",
+        "Complete ordered source wording, quantities, dice, and signs compared."
+      ]
+    }
+  },
+  "sections": [],
+  "tables": [
+    {
+      "caption": null,
+      "columns": [
+        "d100",
+        "Size",
+        "Capacity",
+        "Flying Speed"
+      ],
+      "rows": [
+        [
+          "01-20",
+          "3 ft. × 5 ft.",
+          "200 lb.",
+          "80 feet"
+        ],
+        [
+          "21-55",
+          "4 ft. × 6 ft.",
+          "400 lb.",
+          "60 feet"
+        ],
+        [
+          "56-80",
+          "5 ft. × 7 ft.",
+          "600 lb.",
+          "40 feet"
+        ],
+        [
+          "81-100",
+          "6 ft. × 9 ft.",
+          "800 lb.",
+          "30 feet"
+        ]
+      ],
+      "markdown": "| d100   | Size          | Capacity | Flying Speed |\n|--------|---------------|----------|--------------|\n| 01-20  | 3 ft. × 5 ft. | 200 lb.  | 80 feet      |\n| 21-55  | 4 ft. × 6 ft. | 400 lb.  | 60 feet      |\n| 56-80  | 5 ft. × 7 ft. | 600 lb.  | 40 feet      |\n| 81-100 | 6 ft. × 9 ft. | 800 lb.  | 30 feet      |\n"
+    }
+  ],
+  "content": {
+    "itemType": "Wondrous item",
+    "rarity": "very rare",
+    "requiresAttunement": false,
+    "attunementRequirements": [],
+    "baseItemId": null,
+    "charges": null,
+    "recharge": null,
+    "weight": null,
+    "valueGP": null,
+    "grantedSpellIds": null,
+    "relatedCreatureIds": null,
+    "cursed": null,
+    "sentient": null,
+    "consumable": null,
+    "properties": null,
+    "description": "You can speak the carpet's command word as an action to make the carpet hover and fly. It moves according to your spoken directions, provided that you are within 30 feet of it.\n\nFour sizes of _carpet of flying_ exist. The GM chooses the size of a given carpet or determines it randomly.\n\n| d100   | Size          | Capacity | Flying Speed |\n|--------|---------------|----------|--------------|\n| 01-20  | 3 ft. × 5 ft. | 200 lb.  | 80 feet      |\n| 21-55  | 4 ft. × 6 ft. | 400 lb.  | 60 feet      |\n| 56-80  | 5 ft. × 7 ft. | 600 lb.  | 40 feet      |\n| 81-100 | 6 ft. × 9 ft. | 800 lb.  | 30 feet      |\n\nA carpet can carry up to twice the weight shown on the table, but it flies at half speed if it carries more than its normal capacity."
+  }
+}

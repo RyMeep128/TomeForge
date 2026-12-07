@@ -1,0 +1,106 @@
+{
+  "id": "armor-equipment-srd51-2014-armor-1-splint",
+  "name": "Splint",
+  "type": "armor",
+  "subtype": null,
+  "ruleset": "2014",
+  "schemaVersion": 1,
+  "source": {
+    "book": "SRD 5.1",
+    "bookCode": "SRD51",
+    "pages": [
+      62,
+      63,
+      64
+    ],
+    "publisher": "Wizards of the Coast",
+    "publicationYear": null
+  },
+  "origin": "official",
+  "author": null,
+  "license": {
+    "type": "CC-BY-4.0",
+    "redistributable": true
+  },
+  "tags": null,
+  "aliases": [],
+  "relationships": [
+    {
+      "type": "belongs_to",
+      "targetId": "armor-equipment-srd51-2014",
+      "conditions": [],
+      "external": false
+    }
+  ],
+  "replaces": null,
+  "replacedBy": null,
+  "status": {
+    "transcribed": true,
+    "reviewed": true,
+    "verified": false
+  },
+  "unknowns": {
+    "content.properties": "not_extracted",
+    "content.maximumDexterityModifier": "not_extracted",
+    "source.publicationYear": "not_extracted",
+    "author": "not_extracted",
+    "subtype": "not_extracted",
+    "tags": "not_extracted",
+    "replaces": "not_extracted",
+    "replacedBy": "not_extracted"
+  },
+  "enrichment": {
+    "version": 1,
+    "inputHash": "aa879f822f4b9ff8bba7aef8c0facad808c894e6c6d2012b4682a81215be9e31",
+    "verifiedFields": [],
+    "evidence": []
+  },
+  "provenance": {
+    "provider": "Official SRD PDF",
+    "upstreamId": "SRD 5.1:62:Armor",
+    "url": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf",
+    "revision": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+    "license": "CC-BY-4.0",
+    "corrections": [
+      "Normalized line wraps; reconstructed reading order. Machine extraction requires source-image review."
+    ]
+  },
+  "transcription": null,
+  "sections": [],
+  "tables": [
+    {
+      "caption": null,
+      "columns": [
+        "Armor",
+        "Cost",
+        "Armor Class (AC)",
+        "Strength",
+        "Stealth",
+        "Weight"
+      ],
+      "rows": [
+        [
+          "Splint",
+          "200 gp",
+          "17",
+          "Str 15",
+          "Disadvantage",
+          "60 lb."
+        ]
+      ],
+      "markdown": "| Armor | Cost | Armor Class (AC) | Strength | Stealth | Weight |\n| --- | --- | --- | --- | --- | --- |\n| Splint | 200 gp | 17 | Str 15 | Disadvantage | 60 lb. |"
+    }
+  ],
+  "content": {
+    "category": "Heavy Armor",
+    "costGP": 200,
+    "weight": 60,
+    "properties": null,
+    "baseArmorClass": 17,
+    "addsDexterityModifier": false,
+    "maximumDexterityModifier": null,
+    "strengthRequirement": 15,
+    "stealthDisadvantage": true,
+    "description": "| Armor | Cost | Armor Class (AC) | Strength | Stealth | Weight |\n| --- | --- | --- | --- | --- | --- |\n| Splint | 200 gp | 17 | Str 15 | Disadvantage | 60 lb. |"
+  }
+}

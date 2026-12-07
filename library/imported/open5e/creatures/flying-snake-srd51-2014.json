@@ -4,7 +4,8 @@
   "name": "Flying Snake",
   "edition": "2014",
   "source": {
-    "book": "SRD 5.1"
+    "book": "SRD 5.1",
+    "page": 372
   },
   "provenance": {
     "provider": "Open5e",
@@ -42,12 +43,12 @@
   "defenses": [],
   "senses": "blindsight 10 ft., passive Perception 11",
   "languages": "—",
-  "description": "A **flying snake** is a brightly colored, winged serpent found in remote jungles. Tribespeople and cultists sometimes domesticate flying snakes to serve as messengers that deliver scrolls wrapped in their coils.",
+  "description": "A flying snake is a brightly colored, winged serpent found in remote jungles. Tribespeople and cultists sometimes domesticate flying snakes to serve as messengers that deliver scrolls wrapped in their coils.",
   "legendaryDescription": "",
   "traits": [
     {
       "name": "Flyby",
-      "description": "The snake doesn't provoke opportunity attacks when it flies out of an enemy's reach."
+      "description": "The snake doesn’t provoke opportunity attacks when it flies out of an enemy’s reach."
     }
   ],
   "actions": [
@@ -78,5 +79,30 @@
         }
       ]
     }
-  ]
+  ],
+  "typeLine": "Tiny beast, unaligned",
+  "experiencePoints": 25,
+  "sourcePages": [
+    372
+  ],
+  "reviewStatus": "reviewed",
+  "reviewEvidence": {
+    "source": {
+      "book": "SRD 5.1",
+      "sha256": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+      "pages": [
+        372
+      ],
+      "url": "https://media.wizards.com/2023/downloads/dnd/SRD_CC_v5.1.pdf"
+    },
+    "contentHash": "6cd8bc12b93625a912a5c0d3967328b834f99e5562c122e4ba303838f068554d",
+    "method": "Complete field-by-field and ordered digital source comparison; source-image review of substantive differences and variants.",
+    "checks": [
+      "Every source stat block located independently by printed heading and column order.",
+      "All ability scores and printed modifiers, AC, HP/dice, movement, saves, skills, defenses, senses, languages, CR and XP compared.",
+      "Complete feature wording and usage limits retained in source order with separate action, reaction, and legendary-action sections.",
+      "Printed discrepancies checked on source images: bear attacks, dragon movement, Solar death threshold, devil CR/immunities, swarm skills, NPC HP/skills, Kraken attacks, Purple Worm attacks, Assassin damage and Harpy/Werewolf wording.",
+      "Structured attack hit bonuses, reach, ranges, and primary damage synchronized with source text."
+    ]
+  }
 }

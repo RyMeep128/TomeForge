@@ -24,7 +24,8 @@
   "description": "You touch a willing creature and bestow a limited ability to see into the immediate future. For the duration, the target can't be surprised and has advantage on attack rolls, ability checks, and saving throws. Additionally, other creatures have disadvantage on attack rolls against the target for the duration. This spell immediately ends if you cast it again before its duration ends.",
   "higherLevel": "",
   "source": {
-    "book": "SRD 5.1"
+    "book": "SRD 5.1",
+    "page": 147
   },
   "provenance": {
     "provider": "Open5e",
@@ -52,5 +53,25 @@
       "class": "Wizard",
       "kind": "base"
     }
-  ]
+  ],
+  "sourcePages": [
+    147
+  ],
+  "reviewStatus": "reviewed",
+  "reviewEvidence": {
+    "source": {
+      "book": "SRD 5.1",
+      "sha256": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+      "pages": [
+        147
+      ],
+      "url": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf"
+    },
+    "contentHash": "d23ea61421fcc26b6757e0403e7cec054c321170da7187924e9b93fac12eb991",
+    "method": "Full official digital-source comparison; source images inspected for discrepancies and tables.",
+    "checks": [
+      "Every casting field compared to the official entry; formatting-only punctuation/case ignored.",
+      "Full description and scaling compared in source order, not a word-presence count."
+    ]
+  }
 }

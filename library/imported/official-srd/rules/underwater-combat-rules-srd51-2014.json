@@ -1,0 +1,42 @@
+{
+  "kind": "rules",
+  "id": "underwater-combat-rules-srd51-2014",
+  "name": "Underwater Combat",
+  "edition": "2014",
+  "source": {
+    "book": "SRD 5.1",
+    "page": 99
+  },
+  "sourcePages": [
+    99
+  ],
+  "reviewStatus": "reviewed",
+  "body": "When adventurers pursue sahuagin back to their undersea homes, fight off sharks in an ancient shipwreck, or find themselves in a flooded dungeon room, they must fight in a challenging environment. Underwater the following rules apply. When making a melee weapon attack, a creature that doesn’t have a swimming speed (either natural or granted by magic) has disadvantage on the attack roll unless the weapon is a dagger, javelin, shortsword, spear, or trident. A ranged weapon attack automatically misses a target beyond the weapon’s normal range. Even against a target within normal range, the attack roll has disadvantage unless the weapon is a crossbow, a net, or a weapon that is thrown like a javelin (including a spear, trident, or dart). Creatures and objects that are fully immersed in water have resistance to fire damage.",
+  "provenance": {
+    "provider": "Official SRD PDF",
+    "upstreamId": "SRD 5.1:99:Underwater Combat",
+    "url": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf",
+    "revision": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+    "license": "CC-BY-4.0",
+    "corrections": [
+      "Normalized line wraps; reconstructed reading order. Machine extraction requires source-image review."
+    ]
+  },
+  "reviewEvidence": {
+    "source": {
+      "book": "SRD 5.1",
+      "sha256": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+      "pages": [
+        99
+      ],
+      "url": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf"
+    },
+    "contentHash": "0185755fff75bbdfed4b80c9ade8c57da5b83e0f851fa35953a17a23ef16067a",
+    "method": "Complete ordered digital source comparison for an entry without non-linear tables.",
+    "checks": [
+      "Full source heading and exact section boundaries checked.",
+      "Complete ordered wording, numbers, dice, and arithmetic signs match the official source.",
+      "No table cells are inferred or excluded from this entry."
+    ]
+  }
+}

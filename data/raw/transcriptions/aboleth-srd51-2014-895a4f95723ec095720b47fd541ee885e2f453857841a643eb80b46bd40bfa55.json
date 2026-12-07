@@ -1,0 +1,185 @@
+{
+  "kind": "creature",
+  "id": "aboleth-srd51-2014",
+  "name": "Aboleth",
+  "edition": "2014",
+  "source": {
+    "book": "SRD 5.1",
+    "page": 261
+  },
+  "provenance": {
+    "provider": "Open5e",
+    "upstreamId": "srd_aboleth",
+    "url": "https://github.com/open5e/open5e-api/tree/7d21c969d9290259a04ab678addc6c758f4ffa03/data/v2/wizards-of-the-coast/srd-2014",
+    "revision": "7d21c969d9290259a04ab678addc6c758f4ffa03",
+    "license": "CC-BY-4.0",
+    "corrections": []
+  },
+  "size": "Large",
+  "type": "Aberration",
+  "alignment": "lawful evil",
+  "cr": 10,
+  "armorClass": 17,
+  "armorDetail": "natural armor",
+  "hitPoints": 135,
+  "hitDice": "18d10+36",
+  "speed": {
+    "walk": 10,
+    "swim": 40
+  },
+  "hover": false,
+  "swarm": false,
+  "abilities": {
+    "strength": 21,
+    "dexterity": 9,
+    "constitution": 15,
+    "intelligence": 18,
+    "wisdom": 15,
+    "charisma": 18
+  },
+  "saves": {
+    "Constitution": 6,
+    "Intelligence": 8,
+    "Wisdom": 6
+  },
+  "skills": {
+    "History": 12,
+    "Perception": 10
+  },
+  "defenses": [],
+  "senses": "darkvision 120 ft., passive Perception 20",
+  "languages": "Deep Speech, telepathy 120 ft.",
+  "description": "",
+  "legendaryDescription": "The aboleth can take 3 legendary actions, choosing from the options below. Only one legendary action option can be used at a time and only at the end of another creature’s turn. The aboleth regains spent legendary actions at the start of its turn.",
+  "traits": [
+    {
+      "name": "Amphibious",
+      "description": "The aboleth can breathe air and water."
+    },
+    {
+      "name": "Mucous Cloud",
+      "description": "While underwater, the aboleth is surrounded by transformative mucus. A creature that touches the aboleth or that hits it with a melee attack while within 5 feet of it must make a DC 14 Constitution saving throw. On a failure, the creature is diseased for 1d4 hours. The diseased creature can breathe only underwater."
+    },
+    {
+      "name": "Probing Telepathy",
+      "description": "If a creature communicates telepathically with the aboleth, the aboleth learns the creature’s greatest desires if the aboleth can see the creature."
+    }
+  ],
+  "actions": [
+    {
+      "name": "Multiattack",
+      "section": "ACTION",
+      "order": 0,
+      "description": "The aboleth makes three tentacle attacks.",
+      "attacks": []
+    },
+    {
+      "name": "Tentacle",
+      "section": "ACTION",
+      "order": 1,
+      "description": "Melee Weapon Attack: +9 to hit, reach 10 ft., one target. Hit: 12 (2d6 + 5) bludgeoning damage. If the target is a creature, it must succeed on a DC 14 Constitution saving throw or become diseased. The disease has no effect for 1 minute and can be removed by any magic that cures disease. After 1 minute, the diseased creature’s skin becomes translucent and slimy, the creature can’t regain hit points unless it is underwater, and the disease can be removed only by heal or another disease---curing spell of 6th level or higher. When the creature is outside a body of water, it takes 6 (1d12) acid damage every 10 minutes unless moisture is applied to the skin before 10 minutes have passed.",
+      "attacks": [
+        {
+          "attack_type": "WEAPON",
+          "damage_bonus": 5,
+          "damage_die_count": 2,
+          "damage_die_type": "D6",
+          "damage_type": "bludgeoning",
+          "distance_unit": null,
+          "extra_damage_bonus": null,
+          "extra_damage_die_count": null,
+          "extra_damage_die_type": null,
+          "extra_damage_type": null,
+          "long_range": null,
+          "name": "Tentacle attack",
+          "parent": "srd_aboleth_tentacle",
+          "range": null,
+          "reach": 10,
+          "target_creature_only": false,
+          "to_hit_mod": 9
+        }
+      ]
+    },
+    {
+      "name": "Tail",
+      "section": "ACTION",
+      "order": 2,
+      "description": "Melee Weapon Attack: +9 to hit, reach 10 ft. one target. Hit: 15 (3d6 + 5) bludgeoning damage.",
+      "attacks": [
+        {
+          "attack_type": "WEAPON",
+          "damage_bonus": 5,
+          "damage_die_count": 3,
+          "damage_die_type": "D6",
+          "damage_type": "bludgeoning",
+          "distance_unit": null,
+          "extra_damage_bonus": null,
+          "extra_damage_die_count": null,
+          "extra_damage_die_type": null,
+          "extra_damage_type": null,
+          "long_range": null,
+          "name": "Tail attack",
+          "parent": "srd_aboleth_tail",
+          "range": null,
+          "reach": 10,
+          "target_creature_only": false,
+          "to_hit_mod": 9
+        }
+      ]
+    },
+    {
+      "name": "Enslave (3/Day)",
+      "section": "ACTION",
+      "order": 3,
+      "description": "The aboleth targets one creature it can see within 30 feet of it. The target must succeed on a DC 14 Wisdom saving throw or be magically charmed by the aboleth until the aboleth dies or until it is on a different plane of existence from the target. The charmed target is under the aboleth’s control and can’t take reactions, and the aboleth and the target can communicate telepathically with each other over any distance. Whenever the charmed target takes damage, the target can repeat the saving throw. On a success, the effect ends. No more than once every 24 hours, the target can also repeat the saving throw when it is at least 1 mile away from the aboleth.",
+      "attacks": []
+    },
+    {
+      "name": "Detect",
+      "section": "LEGENDARY_ACTION",
+      "order": 0,
+      "description": "The aboleth makes a Wisdom (Perception) check.",
+      "attacks": []
+    },
+    {
+      "name": "Tail Swipe",
+      "section": "LEGENDARY_ACTION",
+      "order": 1,
+      "description": "The aboleth makes one tail attack.",
+      "attacks": []
+    },
+    {
+      "name": "Psychic Drain",
+      "section": "LEGENDARY_ACTION",
+      "order": 2,
+      "cost": 2,
+      "description": "One creature charmed by the aboleth takes 10 (3d6) psychic damage, and the aboleth regains hit points equal to the damage the creature takes.",
+      "attacks": []
+    }
+  ],
+  "typeLine": "Large aberration, lawful evil",
+  "experiencePoints": 5900,
+  "sourcePages": [
+    261
+  ],
+  "reviewStatus": "reviewed",
+  "reviewEvidence": {
+    "source": {
+      "book": "SRD 5.1",
+      "sha256": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+      "pages": [
+        261
+      ],
+      "url": "https://media.wizards.com/2023/downloads/dnd/SRD_CC_v5.1.pdf"
+    },
+    "contentHash": "12e9bcc6379fc48b5d8a436079f0ea2ef136ffa798d453df5767373b47e660c4",
+    "method": "Complete field-by-field and ordered digital source comparison; source-image review of substantive differences and variants.",
+    "checks": [
+      "Every source stat block located independently by printed heading and column order.",
+      "All ability scores and printed modifiers, AC, HP/dice, movement, saves, skills, defenses, senses, languages, CR and XP compared.",
+      "Complete feature wording and usage limits retained in source order with separate action, reaction, and legendary-action sections.",
+      "Printed discrepancies checked on source images: bear attacks, dragon movement, Solar death threshold, devil CR/immunities, swarm skills, NPC HP/skills, Kraken attacks, Purple Worm attacks, Assassin damage and Harpy/Werewolf wording.",
+      "Structured attack hit bonuses, reach, ranges, and primary damage synchronized with source text."
+    ]
+  }
+}

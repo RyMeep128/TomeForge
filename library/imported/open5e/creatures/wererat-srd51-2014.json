@@ -4,7 +4,8 @@
   "name": "Wererat",
   "edition": "2014",
   "source": {
-    "book": "SRD 5.1"
+    "book": "SRD 5.1",
+    "page": 327
   },
   "provenance": {
     "provider": "Open5e",
@@ -15,7 +16,7 @@
     "corrections": []
   },
   "size": "Medium",
-  "type": "Humanoid (Lycanthropes)",
+  "type": "Humanoid (human, shapechanger)",
   "alignment": "lawful evil",
   "cr": 2,
   "armorClass": 12,
@@ -46,37 +47,37 @@
       "text": "bludgeoning, piercing, and slashing from nonmagical attacks not made with silvered weapons"
     }
   ],
-  "senses": "darkvision 60 ft., passive Perception 12",
-  "languages": "Common (can't speak in rat form)",
+  "senses": "darkvision 60 ft. (rat form only), passive Perception 12",
+  "languages": "Common (can’t speak in rat form)",
   "description": "",
   "legendaryDescription": "",
   "traits": [
     {
-      "name": "Keen Smell",
-      "description": "The wererat has advantage on Wisdom (Perception) checks that rely on smell."
+      "name": "Shapechanger",
+      "description": "The wererat can use its action to polymorph into a rat---humanoid hybrid or into a giant rat, or back into its true form, which is humanoid. Its statistics, other than its size, are the same in each form. Any equipment it is wearing or carrying isn’t transformed. It reverts to its true form if it dies."
     },
     {
-      "name": "Shapechanger",
-      "description": "The wererat can use its action to polymorph into a rat-humanoid hybrid or into a giant rat, or back into its true form, which is humanoid. Its statistics, other than its size, are the same in each form. Any equipment it is wearing or carrying isn't transformed. It reverts to its true form if it dies."
+      "name": "Keen Smell",
+      "description": "The wererat has advantage on Wisdom (Perception) checks that rely on smell."
     }
   ],
   "actions": [
     {
-      "name": "Multiattack",
-      "description": "The wererat makes two attacks, only one of which can be a bite.",
+      "name": "Multiattack (Humanoid or Hybrid Form Only)",
       "section": "ACTION",
       "order": 0,
+      "description": "The wererat makes two attacks, only one of which can be a bite.",
       "attacks": []
     },
     {
-      "name": "Bite",
-      "description": "Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 4 (1d4 + 2) piercing damage. If the target is a humanoid, it must succeed on a DC 11 Constitution saving throw or be cursed with wererat lycanthropy.",
+      "name": "Bite (Rat or Hybrid Form Only)",
       "section": "ACTION",
       "order": 1,
+      "description": "Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 4 (1d4 + 2) piercing damage. If the target is a humanoid, it must succeed on a DC 11 Constitution saving throw or be cursed with wererat lycanthropy.",
       "attacks": [
         {
           "attack_type": "WEAPON",
-          "damage_bonus": null,
+          "damage_bonus": 2,
           "damage_die_count": 1,
           "damage_die_type": "D4",
           "damage_type": "piercing",
@@ -96,14 +97,14 @@
       ]
     },
     {
-      "name": "Shortsword",
-      "description": "Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 5 (1d6 + 2) piercing damage.",
+      "name": "Shortsword (Humanoid or Hybrid Form Only)",
       "section": "ACTION",
       "order": 2,
+      "description": "Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 5 (1d6 + 2) piercing damage.",
       "attacks": [
         {
           "attack_type": "WEAPON",
-          "damage_bonus": null,
+          "damage_bonus": 2,
           "damage_die_count": 1,
           "damage_die_type": "D6",
           "damage_type": "piercing",
@@ -123,14 +124,14 @@
       ]
     },
     {
-      "name": "Hand Crossbow",
-      "description": "Ranged Weapon Attack: +4 to hit, range 30/120 ft., one target. Hit: 5 (1d6 + 2) piercing damage.",
+      "name": "Hand Crossbow (Humanoid or Hybrid Form Only)",
       "section": "ACTION",
       "order": 3,
+      "description": "Ranged Weapon Attack: +4 to hit, range 30/120 ft., one target. Hit: 5 (1d6 + 2) piercing damage.",
       "attacks": [
         {
           "attack_type": "WEAPON",
-          "damage_bonus": null,
+          "damage_bonus": 2,
           "damage_die_count": 1,
           "damage_die_type": "D6",
           "damage_type": "piercing",
@@ -149,5 +150,32 @@
         }
       ]
     }
-  ]
+  ],
+  "typeLine": "Medium humanoid (human, shapechanger), lawful evil",
+  "experiencePoints": 450,
+  "sourcePages": [
+    327,
+    328
+  ],
+  "reviewStatus": "reviewed",
+  "reviewEvidence": {
+    "source": {
+      "book": "SRD 5.1",
+      "sha256": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+      "pages": [
+        327,
+        328
+      ],
+      "url": "https://media.wizards.com/2023/downloads/dnd/SRD_CC_v5.1.pdf"
+    },
+    "contentHash": "28487ae1c401f720381145f0b783bb177fafe3ccd5a309ce935a9996a1a2a79d",
+    "method": "Complete field-by-field and ordered digital source comparison; source-image review of substantive differences and variants.",
+    "checks": [
+      "Every source stat block located independently by printed heading and column order.",
+      "All ability scores and printed modifiers, AC, HP/dice, movement, saves, skills, defenses, senses, languages, CR and XP compared.",
+      "Complete feature wording and usage limits retained in source order with separate action, reaction, and legendary-action sections.",
+      "Printed discrepancies checked on source images: bear attacks, dragon movement, Solar death threshold, devil CR/immunities, swarm skills, NPC HP/skills, Kraken attacks, Purple Worm attacks, Assassin damage and Harpy/Werewolf wording.",
+      "Structured attack hit bonuses, reach, ranges, and primary damage synchronized with source text."
+    ]
+  }
 }

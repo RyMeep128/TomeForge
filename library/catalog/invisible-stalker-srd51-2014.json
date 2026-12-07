@@ -1,0 +1,288 @@
+{
+  "id": "invisible-stalker-srd51-2014",
+  "name": "Invisible Stalker",
+  "type": "creature",
+  "subtype": null,
+  "ruleset": "2014",
+  "schemaVersion": 1,
+  "source": {
+    "book": "SRD 5.1",
+    "bookCode": "SRD51",
+    "pages": [
+      323
+    ],
+    "publisher": "Wizards of the Coast",
+    "publicationYear": null
+  },
+  "origin": "official",
+  "author": null,
+  "license": {
+    "type": "CC-BY-4.0",
+    "redistributable": true
+  },
+  "tags": null,
+  "aliases": null,
+  "relationships": [],
+  "replaces": null,
+  "replacedBy": null,
+  "status": {
+    "transcribed": true,
+    "reviewed": true,
+    "verified": false
+  },
+  "unknowns": {
+    "content.proficiencyBonus": "not_extracted",
+    "content.habitats": "not_extracted",
+    "source.publicationYear": "not_extracted",
+    "author": "not_extracted",
+    "subtype": "not_extracted",
+    "tags": "not_extracted",
+    "aliases": "not_extracted",
+    "replaces": "not_extracted",
+    "replacedBy": "not_extracted"
+  },
+  "enrichment": {
+    "version": 1,
+    "inputHash": "48f079feb3054b7d4a5c95a7f01a953af8e03857d4c22af2457eb4d283b85b5b",
+    "verifiedFields": [],
+    "evidence": []
+  },
+  "provenance": {
+    "provider": "Open5e",
+    "upstreamId": "srd_invisible-stalker",
+    "url": "https://github.com/open5e/open5e-api/tree/7d21c969d9290259a04ab678addc6c758f4ffa03/data/v2/wizards-of-the-coast/srd-2014",
+    "revision": "7d21c969d9290259a04ab678addc6c758f4ffa03",
+    "license": "CC-BY-4.0",
+    "corrections": []
+  },
+  "transcription": {
+    "kind": "creature",
+    "id": "invisible-stalker-srd51-2014",
+    "name": "Invisible Stalker",
+    "edition": "2014",
+    "source": {
+      "book": "SRD 5.1",
+      "page": 323
+    },
+    "provenance": {
+      "provider": "Open5e",
+      "upstreamId": "srd_invisible-stalker",
+      "url": "https://github.com/open5e/open5e-api/tree/7d21c969d9290259a04ab678addc6c758f4ffa03/data/v2/wizards-of-the-coast/srd-2014",
+      "revision": "7d21c969d9290259a04ab678addc6c758f4ffa03",
+      "license": "CC-BY-4.0",
+      "corrections": []
+    },
+    "size": "Medium",
+    "type": "Elemental",
+    "alignment": "neutral",
+    "cr": 6,
+    "armorClass": 14,
+    "armorDetail": "",
+    "hitPoints": 104,
+    "hitDice": "16d8+32",
+    "speed": {
+      "walk": 50,
+      "fly": 50
+    },
+    "hover": true,
+    "swarm": false,
+    "abilities": {
+      "strength": 16,
+      "dexterity": 19,
+      "constitution": 14,
+      "intelligence": 10,
+      "wisdom": 15,
+      "charisma": 11
+    },
+    "saves": {},
+    "skills": {
+      "Perception": 8,
+      "Stealth": 10
+    },
+    "defenses": [
+      {
+        "label": "Damage Resistances",
+        "text": "bludgeoning, piercing, and slashing from nonmagical attacks"
+      },
+      {
+        "label": "Damage Immunities",
+        "text": "poison"
+      },
+      {
+        "label": "Condition Immunities",
+        "text": "exhaustion, grappled, paralyzed, petrified, poisoned, prone, restrained, unconscious"
+      }
+    ],
+    "senses": "darkvision 60 ft., passive Perception 18",
+    "languages": "Auran, understands Common but doesn’t speak it",
+    "description": "",
+    "legendaryDescription": "",
+    "traits": [
+      {
+        "name": "Invisibility",
+        "description": "The stalker is invisible."
+      },
+      {
+        "name": "Faultless Tracker",
+        "description": "The stalker is given a quarry by its summoner. The stalker knows the direction and distance to its quarry as long as the two of them are on the same plane of existence. The stalker also knows the location of its summoner."
+      }
+    ],
+    "actions": [
+      {
+        "name": "Multiattack",
+        "section": "ACTION",
+        "order": 0,
+        "description": "The stalker makes two slam attacks.",
+        "attacks": []
+      },
+      {
+        "name": "Slam",
+        "section": "ACTION",
+        "order": 1,
+        "description": "Melee Weapon Attack: +6 to hit, reach 5 ft., one target. Hit: 10 (2d6 + 3) bludgeoning damage.",
+        "attacks": [
+          {
+            "attack_type": "WEAPON",
+            "damage_bonus": 3,
+            "damage_die_count": 2,
+            "damage_die_type": "D6",
+            "damage_type": "bludgeoning",
+            "distance_unit": null,
+            "extra_damage_bonus": null,
+            "extra_damage_die_count": null,
+            "extra_damage_die_type": null,
+            "extra_damage_type": null,
+            "long_range": null,
+            "name": "Slam attack",
+            "parent": "srd_invisible-stalker_slam",
+            "range": null,
+            "reach": 5,
+            "target_creature_only": false,
+            "to_hit_mod": 6
+          }
+        ]
+      }
+    ],
+    "typeLine": "Medium elemental, neutral",
+    "experiencePoints": 2300,
+    "sourcePages": [
+      323
+    ],
+    "reviewStatus": "reviewed",
+    "reviewEvidence": {
+      "source": {
+        "book": "SRD 5.1",
+        "sha256": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+        "pages": [
+          323
+        ],
+        "url": "https://media.wizards.com/2023/downloads/dnd/SRD_CC_v5.1.pdf"
+      },
+      "contentHash": "c529beb74ea456a35a7e727c186e853279261c669c50e12e5f44561558412a75",
+      "method": "Complete field-by-field and ordered digital source comparison; source-image review of substantive differences and variants.",
+      "checks": [
+        "Every source stat block located independently by printed heading and column order.",
+        "All ability scores and printed modifiers, AC, HP/dice, movement, saves, skills, defenses, senses, languages, CR and XP compared.",
+        "Complete feature wording and usage limits retained in source order with separate action, reaction, and legendary-action sections.",
+        "Printed discrepancies checked on source images: bear attacks, dragon movement, Solar death threshold, devil CR/immunities, swarm skills, NPC HP/skills, Kraken attacks, Purple Worm attacks, Assassin damage and Harpy/Werewolf wording.",
+        "Structured attack hit bonuses, reach, ranges, and primary damage synchronized with source text."
+      ]
+    }
+  },
+  "sections": [],
+  "tables": [],
+  "content": {
+    "size": "Medium",
+    "creatureType": "Elemental",
+    "creatureSubtypes": [],
+    "alignment": "neutral",
+    "challengeRating": 6,
+    "experiencePoints": 2300,
+    "proficiencyBonus": null,
+    "armorClass": {
+      "value": 14,
+      "description": ""
+    },
+    "hitPoints": {
+      "average": 104,
+      "dice": "16d8+32",
+      "description": "104 (16d8+32)"
+    },
+    "speed": {
+      "walk": 50,
+      "fly": 50,
+      "swim": 0,
+      "burrow": 0,
+      "climb": 0
+    },
+    "hover": true,
+    "swarm": false,
+    "abilityScores": {
+      "strength": 16,
+      "dexterity": 19,
+      "constitution": 14,
+      "intelligence": 10,
+      "wisdom": 15,
+      "charisma": 11
+    },
+    "savingThrows": {},
+    "skills": {
+      "Perception": 8,
+      "Stealth": 10
+    },
+    "damageImmunities": [
+      "poison"
+    ],
+    "damageResistances": [
+      "bludgeoning",
+      "piercing",
+      "and slashing from nonmagical attacks"
+    ],
+    "damageVulnerabilities": [],
+    "conditionImmunities": [
+      "exhaustion",
+      "grappled",
+      "paralyzed",
+      "petrified",
+      "poisoned",
+      "prone",
+      "restrained",
+      "unconscious"
+    ],
+    "senses": {
+      "description": "darkvision 60 ft., passive Perception 18"
+    },
+    "languages": [
+      "Auran",
+      "understands Common but doesn’t speak it"
+    ],
+    "habitats": null,
+    "traits": [
+      {
+        "name": "Invisibility",
+        "description": "The stalker is invisible."
+      },
+      {
+        "name": "Faultless Tracker",
+        "description": "The stalker is given a quarry by its summoner. The stalker knows the direction and distance to its quarry as long as the two of them are on the same plane of existence. The stalker also knows the location of its summoner."
+      }
+    ],
+    "actions": [
+      {
+        "name": "Multiattack",
+        "description": "The stalker makes two slam attacks."
+      },
+      {
+        "name": "Slam",
+        "description": "Melee Weapon Attack: +6 to hit, reach 5 ft., one target. Hit: 10 (2d6 + 3) bludgeoning damage."
+      }
+    ],
+    "bonusActions": [],
+    "reactions": [],
+    "legendaryActions": [],
+    "mythicActions": [],
+    "lairActions": [],
+    "spellcasting": [],
+    "description": ""
+  }
+}

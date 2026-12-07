@@ -4,7 +4,8 @@
   "name": "Mule",
   "edition": "2014",
   "source": {
-    "book": "SRD 5.1"
+    "book": "SRD 5.1",
+    "page": 384
   },
   "provenance": {
     "provider": "Open5e",
@@ -50,20 +51,20 @@
       "description": "The mule is considered to be a Large animal for the purpose of determining its carrying capacity."
     },
     {
-      "name": "Sure-Footed",
+      "name": "Sure---Footed",
       "description": "The mule has advantage on Strength and Dexterity saving throws made against effects that would knock it prone."
     }
   ],
   "actions": [
     {
       "name": "Hooves",
-      "description": "Melee Weapon Attack: +2 to hit, reach 5 ft., one target. Hit: 4 (1d4 + 2) bludgeoning damage.",
       "section": "ACTION",
       "order": 0,
+      "description": "Melee Weapon Attack: +2 to hit, reach 5 ft., one target. Hit: 4 (1d4 + 2) bludgeoning damage.",
       "attacks": [
         {
           "attack_type": "WEAPON",
-          "damage_bonus": null,
+          "damage_bonus": 2,
           "damage_die_count": 1,
           "damage_die_type": "D4",
           "damage_type": "bludgeoning",
@@ -82,5 +83,30 @@
         }
       ]
     }
-  ]
+  ],
+  "typeLine": "Medium beast, unaligned",
+  "experiencePoints": 25,
+  "sourcePages": [
+    384
+  ],
+  "reviewStatus": "reviewed",
+  "reviewEvidence": {
+    "source": {
+      "book": "SRD 5.1",
+      "sha256": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+      "pages": [
+        384
+      ],
+      "url": "https://media.wizards.com/2023/downloads/dnd/SRD_CC_v5.1.pdf"
+    },
+    "contentHash": "cc0b2aff1d4ddc5b695433aebe2cf9ab424c641d3126f7d21d0a13324048ad9b",
+    "method": "Complete field-by-field and ordered digital source comparison; source-image review of substantive differences and variants.",
+    "checks": [
+      "Every source stat block located independently by printed heading and column order.",
+      "All ability scores and printed modifiers, AC, HP/dice, movement, saves, skills, defenses, senses, languages, CR and XP compared.",
+      "Complete feature wording and usage limits retained in source order with separate action, reaction, and legendary-action sections.",
+      "Printed discrepancies checked on source images: bear attacks, dragon movement, Solar death threshold, devil CR/immunities, swarm skills, NPC HP/skills, Kraken attacks, Purple Worm attacks, Assassin damage and Harpy/Werewolf wording.",
+      "Structured attack hit bonuses, reach, ranges, and primary damage synchronized with source text."
+    ]
+  }
 }

@@ -1,0 +1,142 @@
+{
+  "id": "necklace-of-adaptation-srd51-2014",
+  "name": "Necklace of Adaptation",
+  "type": "magic_item",
+  "subtype": null,
+  "ruleset": "2014",
+  "schemaVersion": 1,
+  "source": {
+    "book": "SRD 5.1",
+    "bookCode": "SRD51",
+    "pages": [
+      231
+    ],
+    "publisher": "Wizards of the Coast",
+    "publicationYear": null
+  },
+  "origin": "official",
+  "author": null,
+  "license": {
+    "type": "CC-BY-4.0",
+    "redistributable": true
+  },
+  "tags": null,
+  "aliases": [],
+  "relationships": [],
+  "replaces": null,
+  "replacedBy": null,
+  "status": {
+    "transcribed": true,
+    "reviewed": true,
+    "verified": false
+  },
+  "unknowns": {
+    "content.baseItemId": "not_extracted",
+    "content.charges": "not_extracted",
+    "content.recharge": "not_extracted",
+    "content.weight": "not_extracted",
+    "content.valueGP": "not_extracted",
+    "content.grantedSpellIds": "not_extracted",
+    "content.relatedCreatureIds": "not_extracted",
+    "content.cursed": "not_extracted",
+    "content.sentient": "not_extracted",
+    "content.consumable": "not_extracted",
+    "content.properties": "not_extracted",
+    "source.publicationYear": "not_extracted",
+    "author": "not_extracted",
+    "subtype": "not_extracted",
+    "tags": "not_extracted",
+    "replaces": "not_extracted",
+    "replacedBy": "not_extracted"
+  },
+  "enrichment": {
+    "version": 1,
+    "inputHash": "31e3d844418dec2b72097425ab711916b5389a3d2cccb21bdf75a1598e4db7b3",
+    "verifiedFields": [],
+    "evidence": []
+  },
+  "provenance": {
+    "provider": "Open5e",
+    "upstreamId": "necklace-of-adaptation",
+    "url": "https://raw.githubusercontent.com/open5e/open5e-api/7d21c969d9290259a04ab678addc6c758f4ffa03/data/v1/wotc-srd/MagicItem.json",
+    "revision": "7d21c969d9290259a04ab678addc6c758f4ffa03",
+    "license": "CC-BY-4.0",
+    "corrections": []
+  },
+  "transcription": {
+    "kind": "magic-item",
+    "id": "necklace-of-adaptation-srd51-2014",
+    "name": "Necklace of Adaptation",
+    "edition": "2014",
+    "source": {
+      "book": "SRD 5.1",
+      "page": 231
+    },
+    "category": "Wondrous item",
+    "rarity": "uncommon",
+    "rarityOptions": [
+      "uncommon"
+    ],
+    "attunement": {
+      "required": true,
+      "requirement": ""
+    },
+    "body": "While wearing this necklace, you can breathe normally in any environment, and you have advantage on saving throws made against harmful gases and vapors (such as _cloudkill_ and _stinking cloud_ effects, inhaled poisons, and the breath weapons of some dragons).",
+    "aliases": [],
+    "reprints": [],
+    "srd51Status": "SRD/SKIP",
+    "reviewStatus": "reviewed",
+    "provenance": {
+      "provider": "Open5e",
+      "upstreamId": "necklace-of-adaptation",
+      "url": "https://raw.githubusercontent.com/open5e/open5e-api/7d21c969d9290259a04ab678addc6c758f4ffa03/data/v1/wotc-srd/MagicItem.json",
+      "revision": "7d21c969d9290259a04ab678addc6c758f4ffa03",
+      "license": "CC-BY-4.0",
+      "corrections": []
+    },
+    "sourceComparison": {
+      "url": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf",
+      "page": 231,
+      "method": "Official metadata and normalized full-entry token comparison; documented corrections applied."
+    },
+    "sourcePages": [
+      231
+    ],
+    "reviewEvidence": {
+      "source": {
+        "book": "SRD 5.1",
+        "sha256": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+        "pages": [
+          231
+        ],
+        "url": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf"
+      },
+      "contentHash": "97901e07661c06e42ad80d4bfc36211523b4054ef78fea9b2ebcf6faa1a8ab79",
+      "method": "Whole-entry source comparison with separate image review of non-linear tables and stat panels.",
+      "checks": [
+        "Category, rarity, and attunement compared to complete official metadata.",
+        "Complete ordered source wording, quantities, dice, and signs compared."
+      ]
+    }
+  },
+  "sections": [],
+  "tables": [],
+  "content": {
+    "itemType": "Wondrous item",
+    "rarity": "uncommon",
+    "requiresAttunement": true,
+    "attunementRequirements": [],
+    "baseItemId": null,
+    "charges": null,
+    "recharge": null,
+    "weight": null,
+    "valueGP": null,
+    "grantedSpellIds": null,
+    "relatedCreatureIds": null,
+    "cursed": null,
+    "sentient": null,
+    "consumable": null,
+    "properties": null,
+    "description": "While wearing this necklace, you can breathe normally in any environment, and you have advantage on saving throws made against harmful gases and vapors (such as _cloudkill_ and _stinking cloud_ effects, inhaled poisons, and the breath weapons of some dragons)."
+  }
+}

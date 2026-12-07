@@ -39,8 +39,21 @@ def source_sheet(book,number):
 
 
 def save(path, value):
+    if path.is_relative_to(ROOT/'private/content') and isinstance(value,dict) and value.get('id'):
+        from source_review import apply,load
+        value=apply(value,load(private=True)['records'])
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(json.dumps(value, ensure_ascii=False, indent=2) + '\n', encoding='utf8')
+
+
+def apply_saved_reviews(folders):
+    """Apply proofs after all extraction stages, never to intermediate records."""
+    from source_review import apply,load
+    reviews={**load()['records'],**load(private=True)['records']}
+    for folder in folders:
+        for path in (ROOT/folder).glob('*.json'):
+            record=json.loads(path.read_text(encoding='utf8'))
+            if record.get('id') in reviews:save(path,apply(record,reviews))
 
 
 def slug(text):
@@ -138,7 +151,7 @@ def markdown_table(page, spec):
     return '\n'.join('| ' + ' | '.join(row) + ' |' for row in rows)
 
 
-def extract_book(file, book, first, last):
+def extract_book(file, book, first, last, frames=None):
     doc = fitz.open(file)
     lines = []
     for number in range(first, last + 1):
@@ -205,6 +218,8 @@ def extract_book(file, book, first, last):
                                          sourceSha256=hashlib.sha256(file.read_bytes()).hexdigest(),
                                          reviewNote='Source-located extraction; OCR and table cells require editorial verification.'))
         records.append(record)
+        if frames is not None:
+            frames.append(dict(id=record['id'],name=name,lines=lines[at:end],metadata=meta))
     return records
 
 
@@ -295,3 +310,4 @@ if __name__ == '__main__':
     main()
     import runpy
     runpy.run_path(str(ROOT/'scripts/review-magic-item-srd.py'), run_name='__main__')
+    apply_saved_reviews(['library/imported/open5e/magic-items','library/imported/official-srd/magic-items'])

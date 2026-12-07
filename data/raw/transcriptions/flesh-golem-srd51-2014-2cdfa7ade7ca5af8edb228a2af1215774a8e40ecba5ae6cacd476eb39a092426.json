@@ -1,0 +1,142 @@
+{
+  "kind": "creature",
+  "id": "flesh-golem-srd51-2014",
+  "name": "Flesh Golem",
+  "edition": "2014",
+  "source": {
+    "book": "SRD 5.1",
+    "page": 316
+  },
+  "provenance": {
+    "provider": "Open5e",
+    "upstreamId": "srd_flesh-golem",
+    "url": "https://github.com/open5e/open5e-api/tree/7d21c969d9290259a04ab678addc6c758f4ffa03/data/v2/wizards-of-the-coast/srd-2014",
+    "revision": "7d21c969d9290259a04ab678addc6c758f4ffa03",
+    "license": "CC-BY-4.0",
+    "corrections": []
+  },
+  "size": "Medium",
+  "type": "Construct",
+  "alignment": "neutral",
+  "cr": 5,
+  "armorClass": 9,
+  "armorDetail": "",
+  "hitPoints": 93,
+  "hitDice": "11d8+44",
+  "speed": {
+    "walk": 30
+  },
+  "hover": false,
+  "swarm": false,
+  "abilities": {
+    "strength": 19,
+    "dexterity": 9,
+    "constitution": 18,
+    "intelligence": 6,
+    "wisdom": 10,
+    "charisma": 5
+  },
+  "saves": {},
+  "skills": {},
+  "defenses": [
+    {
+      "label": "Damage Immunities",
+      "text": "lightning, poison; bludgeoning, piercing, and slashing from nonmagical attacks that aren’t adamantine"
+    },
+    {
+      "label": "Condition Immunities",
+      "text": "charmed, exhaustion, frightened, paralyzed, petrified, poisoned"
+    }
+  ],
+  "senses": "darkvision 60 ft., passive Perception 10",
+  "languages": "understands the languages of its creator but can’t speak",
+  "description": "",
+  "legendaryDescription": "",
+  "traits": [
+    {
+      "name": "Berserk",
+      "description": "Whenever the golem starts its turn with 40 hit points or fewer, roll a d6. On a 6, the golem goes berserk. On each of its turns while berserk, the golem attacks the nearest creature it can see. If no creature is near enough to move to and attack, the golem attacks an object, with preference for an object smaller than itself. Once the golem goes berserk, it continues to do so until it is destroyed or regains all its hit points. The golem’s creator, if within 60 feet of the berserk golem, can try to calm it by speaking firmly and persuasively. The golem must be able to hear its creator, who must take an action to make a DC 15 Charisma (Persuasion) check. If the check succeeds, the golem ceases being berserk. If it takes damage while still at 40 hit points or fewer, the golem might go berserk again."
+    },
+    {
+      "name": "Aversion of Fire",
+      "description": "If the golem takes fire damage, it has disadvantage on attack rolls and ability checks until the end of its next turn."
+    },
+    {
+      "name": "Immutable Form",
+      "description": "The golem is immune to any spell or effect that would alter its form."
+    },
+    {
+      "name": "Lightning Absorption",
+      "description": "Whenever the golem is subjected to lightning damage, it takes no damage and instead regains a number of hit points equal to the lightning damage dealt."
+    },
+    {
+      "name": "Magic Resistance",
+      "description": "The golem has advantage on saving throws against spells and other magical effects."
+    },
+    {
+      "name": "Magic Weapons",
+      "description": "The golem’s weapon attacks are magical."
+    }
+  ],
+  "actions": [
+    {
+      "name": "Multiattack",
+      "section": "ACTION",
+      "order": 0,
+      "description": "The golem makes two slam attacks.",
+      "attacks": []
+    },
+    {
+      "name": "Slam",
+      "section": "ACTION",
+      "order": 1,
+      "description": "Melee Weapon Attack: +7 to hit, reach 5 ft., one target. Hit: 13 (2d8 + 4) bludgeoning damage.",
+      "attacks": [
+        {
+          "attack_type": "WEAPON",
+          "damage_bonus": 4,
+          "damage_die_count": 2,
+          "damage_die_type": "D8",
+          "damage_type": "bludgeoning",
+          "distance_unit": null,
+          "extra_damage_bonus": null,
+          "extra_damage_die_count": null,
+          "extra_damage_die_type": null,
+          "extra_damage_type": null,
+          "long_range": null,
+          "name": "Slam attack",
+          "parent": "srd_flesh-golem_slam",
+          "range": null,
+          "reach": 5,
+          "target_creature_only": false,
+          "to_hit_mod": 7
+        }
+      ]
+    }
+  ],
+  "typeLine": "Medium construct, neutral",
+  "experiencePoints": 1800,
+  "sourcePages": [
+    316
+  ],
+  "reviewStatus": "reviewed",
+  "reviewEvidence": {
+    "source": {
+      "book": "SRD 5.1",
+      "sha256": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+      "pages": [
+        316
+      ],
+      "url": "https://media.wizards.com/2023/downloads/dnd/SRD_CC_v5.1.pdf"
+    },
+    "contentHash": "4fcd9ef8e5cad1c0d525e11017695a29ec2559d00ecd59e396150d7273feec0f",
+    "method": "Complete field-by-field and ordered digital source comparison; source-image review of substantive differences and variants.",
+    "checks": [
+      "Every source stat block located independently by printed heading and column order.",
+      "All ability scores and printed modifiers, AC, HP/dice, movement, saves, skills, defenses, senses, languages, CR and XP compared.",
+      "Complete feature wording and usage limits retained in source order with separate action, reaction, and legendary-action sections.",
+      "Printed discrepancies checked on source images: bear attacks, dragon movement, Solar death threshold, devil CR/immunities, swarm skills, NPC HP/skills, Kraken attacks, Purple Worm attacks, Assassin damage and Harpy/Werewolf wording.",
+      "Structured attack hit bonuses, reach, ranges, and primary damage synchronized with source text."
+    ]
+  }
+}

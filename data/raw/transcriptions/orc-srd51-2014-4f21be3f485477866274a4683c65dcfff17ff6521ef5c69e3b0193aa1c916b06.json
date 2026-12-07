@@ -1,0 +1,154 @@
+{
+  "kind": "creature",
+  "id": "orc-srd51-2014",
+  "name": "Orc",
+  "edition": "2014",
+  "source": {
+    "book": "SRD 5.1",
+    "page": 339
+  },
+  "provenance": {
+    "provider": "Open5e",
+    "upstreamId": "srd_orc",
+    "url": "https://github.com/open5e/open5e-api/tree/7d21c969d9290259a04ab678addc6c758f4ffa03/data/v2/wizards-of-the-coast/srd-2014",
+    "revision": "7d21c969d9290259a04ab678addc6c758f4ffa03",
+    "license": "CC-BY-4.0",
+    "corrections": []
+  },
+  "size": "Medium",
+  "type": "Humanoid (orc)",
+  "alignment": "chaotic evil",
+  "cr": 0.5,
+  "armorClass": 13,
+  "armorDetail": "hide armor",
+  "hitPoints": 15,
+  "hitDice": "2d8+6",
+  "speed": {
+    "walk": 30
+  },
+  "hover": false,
+  "swarm": false,
+  "abilities": {
+    "strength": 16,
+    "dexterity": 12,
+    "constitution": 16,
+    "intelligence": 7,
+    "wisdom": 11,
+    "charisma": 10
+  },
+  "saves": {},
+  "skills": {
+    "Intimidation": 2
+  },
+  "defenses": [],
+  "senses": "darkvision 60 ft., passive Perception 10",
+  "languages": "Common, Orc",
+  "description": "",
+  "legendaryDescription": "",
+  "traits": [
+    {
+      "name": "Aggressive",
+      "description": "As a bonus action, the orc can move up to its speed toward a hostile creature that it can see."
+    }
+  ],
+  "actions": [
+    {
+      "name": "Greataxe",
+      "section": "ACTION",
+      "order": 0,
+      "description": "Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 9 (1d12 + 3) slashing damage.",
+      "attacks": [
+        {
+          "attack_type": "WEAPON",
+          "damage_bonus": 3,
+          "damage_die_count": 1,
+          "damage_die_type": "D12",
+          "damage_type": "slashing",
+          "distance_unit": null,
+          "extra_damage_bonus": null,
+          "extra_damage_die_count": null,
+          "extra_damage_die_type": null,
+          "extra_damage_type": null,
+          "long_range": null,
+          "name": "Greataxe attack",
+          "parent": "srd_orc_greataxe",
+          "range": null,
+          "reach": 5,
+          "target_creature_only": false,
+          "to_hit_mod": 5
+        }
+      ]
+    },
+    {
+      "name": "Javelin",
+      "section": "ACTION",
+      "order": 1,
+      "description": "Melee or Ranged Weapon Attack: +5 to hit, reach 5 ft. or range 30/120 ft., one target. Hit: 6 (1d6 + 3) piercing damage.",
+      "attacks": [
+        {
+          "attack_type": "WEAPON",
+          "damage_bonus": 3,
+          "damage_die_count": 1,
+          "damage_die_type": "D6",
+          "damage_type": "piercing",
+          "distance_unit": null,
+          "extra_damage_bonus": null,
+          "extra_damage_die_count": null,
+          "extra_damage_die_type": null,
+          "extra_damage_type": null,
+          "long_range": 120,
+          "name": "Javelin Melee attack",
+          "parent": "srd_orc_javelin",
+          "range": 30,
+          "reach": 5,
+          "target_creature_only": false,
+          "to_hit_mod": 5
+        },
+        {
+          "attack_type": "WEAPON",
+          "damage_bonus": 3,
+          "damage_die_count": 1,
+          "damage_die_type": "D6",
+          "damage_type": "piercing",
+          "distance_unit": null,
+          "extra_damage_bonus": null,
+          "extra_damage_die_count": null,
+          "extra_damage_die_type": null,
+          "extra_damage_type": null,
+          "long_range": 120,
+          "name": "Javelin Ranged attack",
+          "parent": "srd_orc_javelin",
+          "range": 30,
+          "reach": 5,
+          "target_creature_only": false,
+          "to_hit_mod": 5
+        }
+      ]
+    }
+  ],
+  "typeLine": "Medium humanoid (orc), chaotic evil",
+  "experiencePoints": 100,
+  "sourcePages": [
+    339
+  ],
+  "reviewStatus": "reviewed",
+  "reviewEvidence": {
+    "source": {
+      "book": "SRD 5.1",
+      "sha256": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+      "pages": [
+        339
+      ],
+      "url": "https://media.wizards.com/2023/downloads/dnd/SRD_CC_v5.1.pdf"
+    },
+    "contentHash": "ab2c59d5d0a205c207f248994989d50740f55445f67904d35d2525d850292f7c",
+    "method": "Complete field-by-field and ordered digital source comparison; source-image review of substantive differences and variants.",
+    "checks": [
+      "Every source stat block located independently by printed heading and column order.",
+      "All ability scores and printed modifiers, AC, HP/dice, movement, saves, skills, defenses, senses, languages, CR and XP compared.",
+      "Complete feature wording and usage limits retained in source order with separate action, reaction, and legendary-action sections.",
+      "Printed discrepancies checked on source images: bear attacks, dragon movement, Solar death threshold, devil CR/immunities, swarm skills, NPC HP/skills, Kraken attacks, Purple Worm attacks, Assassin damage and Harpy/Werewolf wording.",
+      "Structured attack hit bonuses, reach, ranges, and primary damage synchronized with source text."
+    ]
+  }
+}

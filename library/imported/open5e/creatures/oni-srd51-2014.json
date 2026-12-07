@@ -4,7 +4,8 @@
   "name": "Oni",
   "edition": "2014",
   "source": {
-    "book": "SRD 5.1"
+    "book": "SRD 5.1",
+    "page": 336
   },
   "provenance": {
     "provider": "Open5e",
@@ -55,11 +56,11 @@
   "traits": [
     {
       "name": "Innate Spellcasting",
-      "description": "The oni's innate spellcasting ability is Charisma (spell save DC 13). The oni can innately cast the following spells, requiring no material components:\n\nAt will: darkness, invisibility\n1/day each: charm person, cone of cold, gaseous form, sleep"
+      "description": "The oni’s innate spellcasting ability is Charisma (spell save DC 13). The oni can innately cast the following spells, requiring no material components: At will: darkness, invisibility 1/day each: charm person, cone of cold, gaseous form, sleep"
     },
     {
       "name": "Magic Weapons",
-      "description": "The oni's weapon attacks are magical."
+      "description": "The oni’s weapon attacks are magical."
     },
     {
       "name": "Regeneration",
@@ -69,20 +70,20 @@
   "actions": [
     {
       "name": "Multiattack",
-      "description": "The oni makes two attacks, either with its claws or its glaive.",
       "section": "ACTION",
       "order": 0,
+      "description": "The oni makes two attacks, either with its claws or its glaive.",
       "attacks": []
     },
     {
-      "name": "Claw",
-      "description": "Melee Weapon Attack: +7 to hit, reach 5 ft., one target. Hit: 8 (1d8 + 4) slashing damage.",
+      "name": "Claw (Oni Form Only)",
       "section": "ACTION",
       "order": 1,
+      "description": "Melee Weapon Attack: +7 to hit, reach 5 ft., one target. Hit: 8 (1d8 + 4) slashing damage.",
       "attacks": [
         {
           "attack_type": "WEAPON",
-          "damage_bonus": null,
+          "damage_bonus": 4,
           "damage_die_count": 1,
           "damage_die_type": "D8",
           "damage_type": "slashing",
@@ -103,14 +104,14 @@
     },
     {
       "name": "Glaive",
-      "description": "Melee Weapon Attack: +7 to hit, reach 10 ft., one target. Hit: 15 (2d10 + 4) slashing damage, or 9 (1d10 + 4) slashing damage in Small or Medium form.",
       "section": "ACTION",
       "order": 2,
+      "description": "Melee Weapon Attack: +7 to hit, reach 10 ft., one target. Hit: 15 (2d10 + 4) slashing damage, or 9 (1d10 + 4) slashing damage in Small or Medium form.",
       "attacks": [
         {
           "attack_type": "WEAPON",
-          "damage_bonus": null,
-          "damage_die_count": 1,
+          "damage_bonus": 4,
+          "damage_die_count": 2,
           "damage_die_type": "D10",
           "damage_type": "slashing",
           "distance_unit": null,
@@ -130,10 +131,37 @@
     },
     {
       "name": "Change Shape",
-      "description": "The oni magically polymorphs into a Small or Medium humanoid, into a Large giant, or back into its true form. Other than its size, its statistics are the same in each form. The only equipment that is transformed is its glaive, which shrinks so that it can be wielded in humanoid form. If the oni dies, it reverts to its true form, and its glaive reverts to its normal size.",
       "section": "ACTION",
       "order": 3,
+      "description": "The oni magically polymorphs into a Small or Medium humanoid, into a Large giant, or back into its true form. Other than its size, its statistics are the same in each form. The only equipment that is transformed is its glaive, which shrinks so that it can be wielded in humanoid form. If the oni dies, it reverts to its true form, and its glaive reverts to its normal size.",
       "attacks": []
     }
-  ]
+  ],
+  "typeLine": "Large giant, lawful evil",
+  "experiencePoints": 2900,
+  "sourcePages": [
+    336,
+    337
+  ],
+  "reviewStatus": "reviewed",
+  "reviewEvidence": {
+    "source": {
+      "book": "SRD 5.1",
+      "sha256": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+      "pages": [
+        336,
+        337
+      ],
+      "url": "https://media.wizards.com/2023/downloads/dnd/SRD_CC_v5.1.pdf"
+    },
+    "contentHash": "d31a9ba2b8bb162d7839298ecd9dfec957b54a5670b721c37a59b4670c4b2bc9",
+    "method": "Complete field-by-field and ordered digital source comparison; source-image review of substantive differences and variants.",
+    "checks": [
+      "Every source stat block located independently by printed heading and column order.",
+      "All ability scores and printed modifiers, AC, HP/dice, movement, saves, skills, defenses, senses, languages, CR and XP compared.",
+      "Complete feature wording and usage limits retained in source order with separate action, reaction, and legendary-action sections.",
+      "Printed discrepancies checked on source images: bear attacks, dragon movement, Solar death threshold, devil CR/immunities, swarm skills, NPC HP/skills, Kraken attacks, Purple Worm attacks, Assassin damage and Harpy/Werewolf wording.",
+      "Structured attack hit bonuses, reach, ranges, and primary damage synchronized with source text."
+    ]
+  }
 }

@@ -4,7 +4,8 @@
   "name": "Androsphinx",
   "edition": "2014",
   "source": {
-    "book": "SRD 5.1"
+    "book": "SRD 5.1",
+    "page": 347
   },
   "provenance": {
     "provider": "Open5e",
@@ -15,7 +16,7 @@
     "corrections": []
   },
   "size": "Large",
-  "type": "Monstrosity (Sphinxes)",
+  "type": "Monstrosity",
   "alignment": "lawful neutral",
   "cr": 17,
   "armorClass": 17,
@@ -60,46 +61,38 @@
   "senses": "truesight 120 ft., passive Perception 20",
   "languages": "Common, Sphinx",
   "description": "",
-  "legendaryDescription": "The sphinx can take 3 legendary actions, choosing from the options below. Only one legendary action option can be used at a time and only at the end of another creature's turn. The sphinx regains spent legendary actions at the start of its turn.",
+  "legendaryDescription": "The sphinx can take 3 legendary actions, choosing from the options below. Only one legendary action option can be used at a time and only at the end of another creature’s turn. The sphinx regains spent legendary actions at the start of its turn.",
   "traits": [
     {
       "name": "Inscrutable",
-      "description": "The sphinx is immune to any effect that would sense its emotions or read its thoughts, as well as any divination spell that it refuses. Wisdom (Insight) checks made to ascertain the sphinx's intentions or sincerity have disadvantage."
+      "description": "The sphinx is immune to any effect that would sense its emotions or read its thoughts, as well as any divination spell that it refuses. Wisdom (Insight) checks made to ascertain the sphinx’s intentions or sincerity have disadvantage."
     },
     {
       "name": "Magic Weapons",
-      "description": "The sphinx's weapon attacks are magical."
+      "description": "The sphinx’s weapon attacks are magical."
     },
     {
       "name": "Spellcasting",
-      "description": "The sphinx is a 12th-level spellcaster. Its spellcasting ability is Wisdom (spell save DC 18, +10 to hit with spell attacks). It requires no material components to cast its spells. The sphinx has the following cleric spells prepared:\n\n* Cantrips (at will): sacred flame, spare the dying, thaumaturgy\n* 1st level (4 slots): command, detect evil and good, detect magic\n* 2nd level (3 slots): lesser restoration, zone of truth\n* 3rd level (3 slots): dispel magic, tongues\n* 4th level (3 slots): banishment, freedom of movement\n* 5th level (2 slots): flame strike, greater restoration\n* 6th level (1 slot): heroes' feast"
+      "description": "The sphinx is a 12th---level spellcaster. Its spellcasting ability is Wisdom (spell save DC 18, +10 to hit with spell attacks). It requires no material components to cast its spells. The sphinx has the following cleric spells prepared: Cantrips (at will): sacred flame, spare the dying, thaumaturgy 1st level (4 slots): command, detect evil and good, detect magic 2nd level (3 slots): lesser restoration, zone of truth 3rd level (3 slots): dispel magic, tongues 4th level (3 slots): banishment, freedom of movement 5th level (2 slots): flame strike, greater restoration 6th level (1 slot): heroes’ feast"
     }
   ],
   "actions": [
     {
-      "name": "Claw Attack",
-      "description": "The sphinx makes one claw attack.",
-      "section": "LEGENDARY_ACTION",
-      "order": 0,
-      "cost": 1,
-      "attacks": []
-    },
-    {
       "name": "Multiattack",
-      "description": "The sphinx makes two claw attacks.",
       "section": "ACTION",
       "order": 0,
+      "description": "The sphinx makes two claw attacks.",
       "attacks": []
     },
     {
       "name": "Claw",
-      "description": "Melee Weapon Attack: +12 to hit, reach 5 ft., one target. Hit: 17 (2d10 + 6) slashing damage.",
       "section": "ACTION",
       "order": 1,
+      "description": "Melee Weapon Attack: +12 to hit, reach 5 ft., one target. Hit: 17 (2d10 + 6) slashing damage.",
       "attacks": [
         {
           "attack_type": "WEAPON",
-          "damage_bonus": null,
+          "damage_bonus": 6,
           "damage_die_count": 2,
           "damage_die_type": "D10",
           "damage_type": "slashing",
@@ -119,27 +112,61 @@
       ]
     },
     {
+      "name": "Roar (3/Day)",
+      "section": "ACTION",
+      "order": 2,
+      "description": "The sphinx emits a magical roar. Each time it roars before finishing a long rest, the roar is louder and the effect is different, as detailed below. Each creature within 500 feet of the sphinx and able to hear the roar must make a saving throw. First Roar. Each creature that fails a DC 18 Wisdom saving throw is frightened for 1 minute. A frightened creature can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success. Second Roar. Each creature that fails a DC 18 Wisdom saving throw is deafened and frightened for 1 minute. A frightened creature is paralyzed and can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success. Third Roar. Each creature makes a DC 18 Constitution saving throw. On a failed save, a creature takes 44 (8d10) thunder damage and is knocked prone. On a successful save, the creature takes half as much damage and isn’t knocked prone.",
+      "attacks": []
+    },
+    {
+      "name": "Claw Attack",
+      "section": "LEGENDARY_ACTION",
+      "order": 0,
+      "description": "The sphinx makes one claw attack.",
+      "attacks": []
+    },
+    {
       "name": "Teleport",
-      "description": "The sphinx magically teleports, along with any equipment it is wearing or carrying, up to 120 feet to an unoccupied space it can see.",
       "section": "LEGENDARY_ACTION",
       "order": 1,
       "cost": 2,
+      "description": "The sphinx magically teleports, along with any equipment it is wearing or carrying, up to 120 feet to an unoccupied space it can see.",
       "attacks": []
     },
     {
       "name": "Cast a Spell",
-      "description": "The sphinx casts a spell from its list of prepared spells, using a spell slot as normal.",
       "section": "LEGENDARY_ACTION",
       "order": 2,
       "cost": 3,
-      "attacks": []
-    },
-    {
-      "name": "Roar",
-      "description": "The sphinx emits a magical roar. Each time it roars before finishing a long rest, the roar is louder and the effect is different, as detailed below. Each creature within 500 feet of the sphinx and able to hear the roar must make a saving throw.\n**First Roar.** Each creature that fails a DC 18 Wisdom saving throw is frightened for 1 minute. A frightened creature can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success.\n**Second Roar.** Each creature that fails a DC 18 Wisdom saving throw is deafened and frightened for 1 minute. A frightened creature is paralyzed and can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success.\n**Third Roar.** Each creature makes a DC 18 Constitution saving throw. On a failed save, a creature takes 44 (8d10) thunder damage and is knocked prone. On a successful save, the creature takes half as much damage and isn't knocked prone.",
-      "section": "ACTION",
-      "order": 2,
+      "description": "The sphinx casts a spell from its list of prepared spells, using a spell slot as normal.",
       "attacks": []
     }
-  ]
+  ],
+  "typeLine": "Large monstrosity, lawful neutral",
+  "experiencePoints": 18000,
+  "sourcePages": [
+    347,
+    348
+  ],
+  "reviewStatus": "reviewed",
+  "reviewEvidence": {
+    "source": {
+      "book": "SRD 5.1",
+      "sha256": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+      "pages": [
+        347,
+        348
+      ],
+      "url": "https://media.wizards.com/2023/downloads/dnd/SRD_CC_v5.1.pdf"
+    },
+    "contentHash": "9afbaebbe1e228225cb8eb2784bb7651a4e8a5241711eed357e142d5bc73566c",
+    "method": "Complete field-by-field and ordered digital source comparison; source-image review of substantive differences and variants.",
+    "checks": [
+      "Every source stat block located independently by printed heading and column order.",
+      "All ability scores and printed modifiers, AC, HP/dice, movement, saves, skills, defenses, senses, languages, CR and XP compared.",
+      "Complete feature wording and usage limits retained in source order with separate action, reaction, and legendary-action sections.",
+      "Printed discrepancies checked on source images: bear attacks, dragon movement, Solar death threshold, devil CR/immunities, swarm skills, NPC HP/skills, Kraken attacks, Purple Worm attacks, Assassin damage and Harpy/Werewolf wording.",
+      "Structured attack hit bonuses, reach, ranges, and primary damage synchronized with source text."
+    ]
+  }
 }

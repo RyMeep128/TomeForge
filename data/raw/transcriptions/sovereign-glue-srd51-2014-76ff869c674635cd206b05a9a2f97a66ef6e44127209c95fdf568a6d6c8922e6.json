@@ -1,0 +1,56 @@
+{
+  "kind": "magic-item",
+  "id": "sovereign-glue-srd51-2014",
+  "name": "Sovereign Glue",
+  "edition": "2014",
+  "source": {
+    "book": "SRD 5.1",
+    "page": 242
+  },
+  "category": "Wondrous item",
+  "rarity": "legendary",
+  "rarityOptions": [
+    "legendary"
+  ],
+  "attunement": {
+    "required": false,
+    "requirement": ""
+  },
+  "body": "This viscous, milky-white substance can form a permanent adhesive bond between any two objects. It must be stored in a jar or flask that has been coated inside with _oil of slipperiness._ When found, a container contains 1d6 + 1 ounces.\n\nOne ounce of the glue can cover a 1-foot square surface. The glue takes 1 minute to set. Once it has done so, the bond it creates can be broken only by the application of _universal solvent_ or _oil of etherealness_, or with a _wish_ spell.",
+  "aliases": [],
+  "reprints": [],
+  "srd51Status": "SRD/SKIP",
+  "reviewStatus": "reviewed",
+  "provenance": {
+    "provider": "Open5e",
+    "upstreamId": "sovereign-glue",
+    "url": "https://raw.githubusercontent.com/open5e/open5e-api/7d21c969d9290259a04ab678addc6c758f4ffa03/data/v1/wotc-srd/MagicItem.json",
+    "revision": "7d21c969d9290259a04ab678addc6c758f4ffa03",
+    "license": "CC-BY-4.0",
+    "corrections": []
+  },
+  "sourceComparison": {
+    "url": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf",
+    "page": 242,
+    "method": "Official metadata and normalized full-entry token comparison; documented corrections applied."
+  },
+  "sourcePages": [
+    242
+  ],
+  "reviewEvidence": {
+    "source": {
+      "book": "SRD 5.1",
+      "sha256": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+      "pages": [
+        242
+      ],
+      "url": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf"
+    },
+    "contentHash": "cd0103a19b53ca426978f8e652424fe94b303c328b89584ee60588ce5d9fc754",
+    "method": "Whole-entry source comparison with separate image review of non-linear tables and stat panels.",
+    "checks": [
+      "Category, rarity, and attunement compared to complete official metadata.",
+      "Complete ordered source wording, quantities, dice, and signs compared."
+    ]
+  }
+}

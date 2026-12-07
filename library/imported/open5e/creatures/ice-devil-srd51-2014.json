@@ -4,7 +4,8 @@
   "name": "Ice Devil",
   "edition": "2014",
   "source": {
-    "book": "SRD 5.1"
+    "book": "SRD 5.1",
+    "page": 277
   },
   "provenance": {
     "provider": "Open5e",
@@ -15,7 +16,7 @@
     "corrections": []
   },
   "size": "Large",
-  "type": "Fiend (Devils)",
+  "type": "Fiend (devil)",
   "alignment": "lawful evil",
   "cr": 14,
   "armorClass": 18,
@@ -45,11 +46,11 @@
   "defenses": [
     {
       "label": "Damage Resistances",
-      "text": "bludgeoning, piercing, and slashing from nonmagical attacks not made with silvered weapons"
+      "text": "bludgeoning, piercing, and slashing from nonmagical attacks that aren’t silvered"
     },
     {
       "label": "Damage Immunities",
-      "text": "fire, poison"
+      "text": "cold, fire, poison"
     },
     {
       "label": "Condition Immunities",
@@ -62,8 +63,8 @@
   "legendaryDescription": "",
   "traits": [
     {
-      "name": "Devil's Sight",
-      "description": "Magical darkness doesn't impede the devil's darkvision."
+      "name": "Devil’s Sight",
+      "description": "Magical darkness doesn’t impede the devil’s darkvision."
     },
     {
       "name": "Magic Resistance",
@@ -73,20 +74,20 @@
   "actions": [
     {
       "name": "Multiattack",
-      "description": "The devil makes three attacks: one with its bite, one with its claws, and one with its tail.",
       "section": "ACTION",
       "order": 0,
+      "description": "The devil makes three attacks: one with its bite, one with its claws, and one with its tail.",
       "attacks": []
     },
     {
       "name": "Bite",
-      "description": "Melee Weapon Attack: +10 to hit, reach 5 ft., one target. Hit: 12 (2d6 + 5) piercing damage plus 10 (3d6) cold damage.",
       "section": "ACTION",
       "order": 1,
+      "description": "Melee Weapon Attack: +10 to hit, reach 5 ft., one target. Hit: 12 (2d6 + 5) piercing damage plus 10 (3d6) cold damage.",
       "attacks": [
         {
           "attack_type": "WEAPON",
-          "damage_bonus": null,
+          "damage_bonus": 5,
           "damage_die_count": 2,
           "damage_die_type": "D6",
           "damage_type": "piercing",
@@ -107,13 +108,13 @@
     },
     {
       "name": "Claws",
-      "description": "Melee Weapon Attack: +10 to hit, reach 5 ft., one target. Hit: 10 (2d4 + 5) slashing damage plus 10 (3d6) cold damage.",
       "section": "ACTION",
       "order": 2,
+      "description": "Melee Weapon Attack: +10 to hit, reach 5 ft., one target. Hit: 10 (2d4 + 5) slashing damage plus 10 (3d6) cold damage.",
       "attacks": [
         {
           "attack_type": "WEAPON",
-          "damage_bonus": null,
+          "damage_bonus": 5,
           "damage_die_count": 2,
           "damage_die_type": "D4",
           "damage_type": "slashing",
@@ -134,13 +135,13 @@
     },
     {
       "name": "Tail",
-      "description": "Melee Weapon Attack: +10 to hit, reach 10 ft., one target. Hit: 12 (2d6 + 5) bludgeoning damage plus 10 (3d6) cold damage.",
       "section": "ACTION",
       "order": 3,
+      "description": "Melee Weapon Attack: +10 to hit, reach 10 ft., one target. Hit: 12 (2d6 + 5) bludgeoning damage plus 10 (3d6) cold damage.",
       "attacks": [
         {
           "attack_type": "WEAPON",
-          "damage_bonus": null,
+          "damage_bonus": 5,
           "damage_die_count": 2,
           "damage_die_type": "D6",
           "damage_type": "bludgeoning",
@@ -160,11 +161,36 @@
       ]
     },
     {
-      "name": "Wall of Ice",
-      "description": "The devil magically forms an opaque wall of ice on a solid surface it can see within 60 feet of it. The wall is 1 foot thick and up to 30 feet long and 10 feet high, or it's a hemispherical dome up to 20 feet in diameter.\nWhen the wall appears, each creature in its space is pushed out of it by the shortest route. The creature chooses which side of the wall to end up on, unless the creature is incapacitated. The creature then makes a DC 17 Dexterity saving throw, taking 35 (10d6) cold damage on a failed save, or half as much damage on a successful one.\nThe wall lasts for 1 minute or until the devil is incapacitated or dies. The wall can be damaged and breached; each 10-foot section has AC 5, 30 hit points, vulnerability to fire damage, and immunity to acid, cold, necrotic, poison, and psychic damage. If a section is destroyed, it leaves behind a sheet of frigid air in the space the wall occupied. Whenever a creature finishes moving through the frigid air on a turn, willingly or otherwise, the creature must make a DC 17 Constitution saving throw, taking 17 (5d6) cold damage on a failed save, or half as much damage on a successful one. The frigid air dissipates when the rest of the wall vanishes.",
+      "name": "Wall of Ice (Recharge 6)",
       "section": "ACTION",
       "order": 4,
+      "description": "The devil magically forms an opaque wall of ice on a solid surface it can see within 60 feet of it. The wall is 1 foot thick and up to 30 feet long and 10 feet high, or it’s a hemispherical dome up to 20 feet in diameter. When the wall appears, each creature in its space is pushed out of it by the shortest route. The creature chooses which side of the wall to end up on, unless the creature is incapacitated. The creature then makes a DC 17 Dexterity saving throw, taking 35 (10d6) cold damage on a failed save, or half as much damage on a successful one. The wall lasts for 1 minute or until the devil is incapacitated or dies. The wall can be damaged and breached; each 10---foot section has AC 5, 30 hit points, vulnerability to fire damage, and immunity to acid, cold, necrotic, poison, and psychic damage. If a section is destroyed, it leaves behind a sheet of frigid air in the space the wall occupied. Whenever a creature finishes moving through the frigid air on a turn, willingly or otherwise, the creature must make a DC 17 Constitution saving throw, taking 17 (5d6) cold damage on a failed save, or half as much damage on a successful one. The frigid air dissipates when the rest of the wall vanishes.",
       "attacks": []
     }
-  ]
+  ],
+  "typeLine": "Large fiend (devil), lawful evil",
+  "experiencePoints": 11500,
+  "sourcePages": [
+    277
+  ],
+  "reviewStatus": "reviewed",
+  "reviewEvidence": {
+    "source": {
+      "book": "SRD 5.1",
+      "sha256": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+      "pages": [
+        277
+      ],
+      "url": "https://media.wizards.com/2023/downloads/dnd/SRD_CC_v5.1.pdf"
+    },
+    "contentHash": "a5bfed807945e6b26291dbbe69605906d26558b3837f0bd4860e68c477a3a26a",
+    "method": "Complete field-by-field and ordered digital source comparison; source-image review of substantive differences and variants.",
+    "checks": [
+      "Every source stat block located independently by printed heading and column order.",
+      "All ability scores and printed modifiers, AC, HP/dice, movement, saves, skills, defenses, senses, languages, CR and XP compared.",
+      "Complete feature wording and usage limits retained in source order with separate action, reaction, and legendary-action sections.",
+      "Printed discrepancies checked on source images: bear attacks, dragon movement, Solar death threshold, devil CR/immunities, swarm skills, NPC HP/skills, Kraken attacks, Purple Worm attacks, Assassin damage and Harpy/Werewolf wording.",
+      "Structured attack hit bonuses, reach, ranges, and primary damage synchronized with source text."
+    ]
+  }
 }

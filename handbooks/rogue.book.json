@@ -1,6 +1,9 @@
 {
-  "title": "The Rogue Handbook \u00e2\u20ac\u201d 2014 Rules",
+  "title": "The Rogue Handbook â€” 2014 Rules",
   "inventory": "manifests/rogue.json",
   "sourceRegistry": "sourcebooks/registry.local.json",
-  "tocDepth": 1
+  "tocDepth": 1,
+  "privateLibraryRoots": [
+    "private/content"
+  ]
 }

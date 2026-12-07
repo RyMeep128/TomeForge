@@ -1,0 +1,821 @@
+{
+  "id": "barbarian-class-srd51-2014",
+  "name": "Barbarian",
+  "type": "class",
+  "subtype": null,
+  "ruleset": "2014",
+  "schemaVersion": 1,
+  "source": {
+    "book": "SRD 5.1",
+    "bookCode": "SRD51",
+    "pages": [
+      8,
+      9
+    ],
+    "publisher": "Wizards of the Coast",
+    "publicationYear": null
+  },
+  "origin": "official",
+  "author": null,
+  "license": {
+    "type": "CC-BY-4.0",
+    "redistributable": true
+  },
+  "tags": null,
+  "aliases": null,
+  "relationships": [
+    {
+      "type": "references",
+      "targetId": "multiclassing-rules-srd51-2014",
+      "conditions": [],
+      "external": false
+    },
+    {
+      "type": "grants",
+      "targetId": "barbarian-class-srd51-2014-feature-1-rage",
+      "conditions": [],
+      "external": false
+    },
+    {
+      "type": "grants",
+      "targetId": "barbarian-class-srd51-2014-feature-1-unarmored-defense",
+      "conditions": [],
+      "external": false
+    },
+    {
+      "type": "grants",
+      "targetId": "barbarian-class-srd51-2014-feature-2-reckless-attack",
+      "conditions": [],
+      "external": false
+    },
+    {
+      "type": "grants",
+      "targetId": "barbarian-class-srd51-2014-feature-2-danger-sense",
+      "conditions": [],
+      "external": false
+    },
+    {
+      "type": "grants",
+      "targetId": "barbarian-class-srd51-2014-feature-3-primal-path",
+      "conditions": [],
+      "external": false
+    },
+    {
+      "type": "grants",
+      "targetId": "barbarian-class-srd51-2014-feature-4-ability-score-improvement",
+      "conditions": [],
+      "external": false
+    },
+    {
+      "type": "grants",
+      "targetId": "barbarian-class-srd51-2014-feature-8-ability-score-improvement",
+      "conditions": [],
+      "external": false
+    },
+    {
+      "type": "grants",
+      "targetId": "barbarian-class-srd51-2014-feature-12-ability-score-improvement",
+      "conditions": [],
+      "external": false
+    },
+    {
+      "type": "grants",
+      "targetId": "barbarian-class-srd51-2014-feature-16-ability-score-improvement",
+      "conditions": [],
+      "external": false
+    },
+    {
+      "type": "grants",
+      "targetId": "barbarian-class-srd51-2014-feature-19-ability-score-improvement",
+      "conditions": [],
+      "external": false
+    },
+    {
+      "type": "grants",
+      "targetId": "barbarian-class-srd51-2014-feature-5-extra-attack",
+      "conditions": [],
+      "external": false
+    },
+    {
+      "type": "grants",
+      "targetId": "barbarian-class-srd51-2014-feature-5-fast-movement",
+      "conditions": [],
+      "external": false
+    },
+    {
+      "type": "grants",
+      "targetId": "barbarian-class-srd51-2014-feature-7-feral-instinct",
+      "conditions": [],
+      "external": false
+    },
+    {
+      "type": "grants",
+      "targetId": "barbarian-class-srd51-2014-feature-9-brutal-critical",
+      "conditions": [],
+      "external": false
+    },
+    {
+      "type": "grants",
+      "targetId": "barbarian-class-srd51-2014-feature-13-brutal-critical",
+      "conditions": [],
+      "external": false
+    },
+    {
+      "type": "grants",
+      "targetId": "barbarian-class-srd51-2014-feature-17-brutal-critical",
+      "conditions": [],
+      "external": false
+    },
+    {
+      "type": "grants",
+      "targetId": "barbarian-class-srd51-2014-feature-11-relentless-rage",
+      "conditions": [],
+      "external": false
+    },
+    {
+      "type": "grants",
+      "targetId": "barbarian-class-srd51-2014-feature-15-persistent-rage",
+      "conditions": [],
+      "external": false
+    },
+    {
+      "type": "grants",
+      "targetId": "barbarian-class-srd51-2014-feature-18-indomitable-might",
+      "conditions": [],
+      "external": false
+    },
+    {
+      "type": "grants",
+      "targetId": "barbarian-class-srd51-2014-feature-20-primal-champion",
+      "conditions": [],
+      "external": false
+    },
+    {
+      "type": "references",
+      "targetId": "barbarian-class-srd51-2014-table-1",
+      "conditions": [],
+      "external": false
+    }
+  ],
+  "replaces": null,
+  "replacedBy": null,
+  "status": {
+    "transcribed": true,
+    "reviewed": true,
+    "verified": false
+  },
+  "unknowns": {
+    "content.primaryAbilities": "not_extracted",
+    "content.spellcastingAbility": "not_extracted",
+    "content.spellcastingType": "not_extracted",
+    "source.publicationYear": "not_extracted",
+    "author": "not_extracted",
+    "subtype": "not_extracted",
+    "tags": "not_extracted",
+    "aliases": "not_extracted",
+    "replaces": "not_extracted",
+    "replacedBy": "not_extracted"
+  },
+  "enrichment": {
+    "version": 1,
+    "inputHash": "f4105861a518726e715ca6ea3f304c3be9465a2b94a69d2427fc4159d64d7ab2",
+    "verifiedFields": [],
+    "evidence": []
+  },
+  "provenance": {
+    "provider": "Official SRD PDF",
+    "upstreamId": "SRD 5.1:8:Barbarian",
+    "url": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf",
+    "revision": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+    "license": "CC-BY-4.0",
+    "corrections": [
+      "Normalized line wraps; reconstructed reading order. Machine extraction requires source-image review."
+    ]
+  },
+  "transcription": {
+    "kind": "class",
+    "id": "barbarian-class-srd51-2014",
+    "name": "Barbarian",
+    "edition": "2014",
+    "source": {
+      "book": "SRD 5.1",
+      "page": 8
+    },
+    "sourcePages": [
+      8,
+      9
+    ],
+    "reviewStatus": "reviewed",
+    "body": "#### Class Features\n\nAs a barbarian, you gain the following class features.\n\n#### Hit Points\n\n**Hit Dice:** 1d12 per barbarian level\n\n**Hit Points at 1st Level:** 12 + your Constitution modifier\n\n**Hit Points at Higher Levels:** 1d12 (or 7) + your Constitution modifier per barbarian level after 1st\n\n#### Proficiencies\n\n**Armor:** Light armor, medium armor, shields\n\n**Weapons:** Simple weapons, martial weapons\n\n**Tools:** None\n\n**Saving Throws:** Strength, Constitution\n\n**Skills:** Choose two from Animal Handling, Athletics, Intimidation, Nature, Perception, and Survival\n\n#### Equipment\n\nYou start with the following equipment, in addition to the equipment granted by your background:\n\n- (a) a greataxe or (b) any martial melee weapon\n- (a) two handaxes or (b) any simple weapon\n- An explorer’s pack and four javelins\n\n| Level | Proficiency Bonus | Features | Rages | Rage Damage |\n| --- | --- | --- | --- | --- |\n| 1st | +2 | Rage, Unarmored Defense | 2 | +2 |\n| 2nd | +2 | Reckless Attack, Danger Sense | 2 | +2 |\n| 3rd | +2 | Primal Path | 3 | +2 |\n| 4th | +2 | Ability Score Improvement | 3 | +2 |\n| 5th | +3 | Extra Attack, Fast Movement | 3 | +2 |\n| 6th | +3 | Path feature | 4 | +2 |\n| 7th | +3 | Feral Instinct | 4 | +2 |\n| 8th | +3 | Ability Score Improvement | 4 | +2 |\n| 9th | +4 | Brutal Critical (1 die) | 4 | +3 |\n| 10th | +4 | Path feature | 4 | +3 |\n| 11th | +4 | Relentless Rage | 4 | +3 |\n| 12th | +4 | Ability Score Improvement | 5 | +3 |\n| 13th | +5 | Brutal Critical (2 dice) | 5 | +3 |\n| 14th | +5 | Path feature | 5 | +3 |\n| 15th | +5 | Persistent Rage | 5 | +3 |\n| 16th | +5 | Ability Score Improvement | 5 | +4 |\n| 17th | +6 | Brutal Critical (3 dice) | 6 | +4 |\n| 18th | +6 | Indomitable Might | 6 | +4 |\n| 19th | +6 | Ability Score Improvement | 6 | +4 |\n| 20th | +6 | Primal Champion | Unlimited | +4 |\n\n#### Rage\n\nIn battle, you fight with primal ferocity. On your turn, you can enter a rage as a bonus action. While raging, you gain the following benefits if you aren’t wearing heavy armor:\n\n- You have advantage on Strength checks and\n\nStrength saving throws.\n\n- When you make a melee weapon attack using\n\nStrength, you gain a bonus to the damage roll that increases as you gain levels as a barbarian, as shown in the Rage Damage column of the Barbarian table.\n\n- You have resistance to bludgeoning, piercing, and\n\nslashing damage. If you are able to cast spells, you can’t cast them or concentrate on them while raging. Your rage lasts for 1 minute. It ends early if you are knocked unconscious or if your turn ends and you haven’t attacked a hostile creature since your last turn or taken damage since then. You can also end your rage on your turn as a bonus action. Once you have raged the number of times shown for your barbarian level in the Rages column of the Barbarian table, you must finish a long rest before you can rage again.\n\n#### Unarmored Defense\n\nWhile you are not wearing any armor, your Armor Class equals 10 + your Dexterity modifier + your Constitution modifier. You can use a shield and still gain this benefit.\n\n#### Reckless Attack\n\nStarting at 2nd level, you can throw aside all concern for defense to attack with fierce desperation. When you make your first attack on your turn, you can decide to attack recklessly. Doing so gives you advantage on melee weapon attack rolls using Strength during this turn, but attack rolls against you have advantage until your next turn.\n\n#### Danger Sense\n\nAt 2nd level, you gain an uncanny sense of when things nearby aren’t as they should be, giving you an edge when you dodge away from danger. You have advantage on Dexterity saving throws against effects that you can see, such as traps and spells. To gain this benefit, you can’t be blinded, deafened, or incapacitated.\n\n#### Primal Path\n\nAt 3rd level, you choose a path that shapes the nature of your rage. Choose the Path of the Berserker or the Path of the Totem Warrior, both detailed at the end of the class description. Your choice grants you features at 3rd level and again at 6th, 10th, and 14th levels.\n\n#### Ability Score Improvement\n\nWhen you reach 4th level, and again at 8th, 12th, 16th, and 19th level, you can increase one ability score of your choice by 2, or you can increase two ability scores of your choice by 1. As normal, you can’t increase an ability score above 20 using this feature.\n\n#### Extra Attack\n\nBeginning at 5th level, you can attack twice, instead of once, whenever you take the Attack action on your turn.\n\n#### Fast Movement\n\nStarting at 5th level, your speed increases by 10 feet while you aren’t wearing heavy armor.\n\n#### Feral Instinct\n\nBy 7th level, your instincts are so honed that you have advantage on initiative rolls. Additionally, if you are surprised at the beginning of combat and aren’t incapacitated, you can act normally on your first turn, but only if you enter your rage before doing anything else on that turn.\n\n#### Brutal Critical\n\nBeginning at 9th level, you can roll one additional weapon damage die when determining the extra damage for a critical hit with a melee attack. This increases to two additional dice at 13th level and three additional dice at 17th level.\n\n#### Relentless Rage\n\nStarting at 11th level, your rage can keep you fighting despite grievous wounds. If you drop to 0 hit points while you’re raging and don’t die outright, you can make a DC 10 Constitution saving throw. If you succeed, you drop to 1 hit point instead. Each time you use this feature after the first, the DC increases by 5. When you finish a short or long rest, the DC resets to 10.\n\n#### Persistent Rage\n\nBeginning at 15th level, your rage is so fierce that it ends early only if you fall unconscious or if you choose to end it.\n\n#### Indomitable Might\n\nBeginning at 18th level, if your total for a Strength check is less than your Strength score, you can use that score in place of the total.\n\n#### Primal Champion\n\nAt 20th level, you embody the power of the wilds. Your Strength and Constitution scores increase by 4. Your maximum for those scores is now 24.",
+    "provenance": {
+      "provider": "Official SRD PDF",
+      "upstreamId": "SRD 5.1:8:Barbarian",
+      "url": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf",
+      "revision": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+      "license": "CC-BY-4.0",
+      "corrections": [
+        "Normalized line wraps; reconstructed reading order. Machine extraction requires source-image review."
+      ]
+    },
+    "reviewEvidence": {
+      "source": {
+        "book": "SRD 5.1",
+        "sha256": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+        "pages": [
+          8,
+          9
+        ],
+        "url": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf"
+      },
+      "contentHash": "791f118fb1b224292f92b434b6ed53ea73abecc0a4053f579d6a71e3a1c6df1a",
+      "method": "Full ordered source wording comparison and source-image checked class table cells. Class starting-feature reading order reconstructed across wide tables.",
+      "checks": [
+        "Complete ordered non-table wording compared separately against the official PDF.",
+        "All twenty level rows, feature cells, proficiency bonuses, caster slots, known spells/cantrips, class resources and usage limits checked on source page images.",
+        "Full-width Monk and Warlock columns reconstructed; no column contents may accumulate in level twenty.",
+        "Destroy Undead, Beast Shapes and Creating Spell Slots headers and wrapped cells checked separately on source images.",
+        "Generic Your Spellbook and Sacred Plants/Druids and the Gods sidebars retained with their base classes.",
+        "Reassembled complete hit point, proficiency, and equipment sections before later features; every moved source phrase matched exactly once and character-content conservation was checked."
+      ]
+    }
+  },
+  "sections": [
+    {
+      "heading": "Class Features",
+      "depth": 4,
+      "markdown": "As a barbarian, you gain the following class features."
+    },
+    {
+      "heading": "Hit Points",
+      "depth": 4,
+      "markdown": "**Hit Dice:** 1d12 per barbarian level\n\n**Hit Points at 1st Level:** 12 + your Constitution modifier\n\n**Hit Points at Higher Levels:** 1d12 (or 7) + your Constitution modifier per barbarian level after 1st"
+    },
+    {
+      "heading": "Proficiencies",
+      "depth": 4,
+      "markdown": "**Armor:** Light armor, medium armor, shields\n\n**Weapons:** Simple weapons, martial weapons\n\n**Tools:** None\n\n**Saving Throws:** Strength, Constitution\n\n**Skills:** Choose two from Animal Handling, Athletics, Intimidation, Nature, Perception, and Survival"
+    },
+    {
+      "heading": "Equipment",
+      "depth": 4,
+      "markdown": "You start with the following equipment, in addition to the equipment granted by your background:\n\n- (a) a greataxe or (b) any martial melee weapon\n- (a) two handaxes or (b) any simple weapon\n- An explorer’s pack and four javelins\n\n| Level | Proficiency Bonus | Features | Rages | Rage Damage |\n| --- | --- | --- | --- | --- |\n| 1st | +2 | Rage, Unarmored Defense | 2 | +2 |\n| 2nd | +2 | Reckless Attack, Danger Sense | 2 | +2 |\n| 3rd | +2 | Primal Path | 3 | +2 |\n| 4th | +2 | Ability Score Improvement | 3 | +2 |\n| 5th | +3 | Extra Attack, Fast Movement | 3 | +2 |\n| 6th | +3 | Path feature | 4 | +2 |\n| 7th | +3 | Feral Instinct | 4 | +2 |\n| 8th | +3 | Ability Score Improvement | 4 | +2 |\n| 9th | +4 | Brutal Critical (1 die) | 4 | +3 |\n| 10th | +4 | Path feature | 4 | +3 |\n| 11th | +4 | Relentless Rage | 4 | +3 |\n| 12th | +4 | Ability Score Improvement | 5 | +3 |\n| 13th | +5 | Brutal Critical (2 dice) | 5 | +3 |\n| 14th | +5 | Path feature | 5 | +3 |\n| 15th | +5 | Persistent Rage | 5 | +3 |\n| 16th | +5 | Ability Score Improvement | 5 | +4 |\n| 17th | +6 | Brutal Critical (3 dice) | 6 | +4 |\n| 18th | +6 | Indomitable Might | 6 | +4 |\n| 19th | +6 | Ability Score Improvement | 6 | +4 |\n| 20th | +6 | Primal Champion | Unlimited | +4 |"
+    },
+    {
+      "heading": "Rage",
+      "depth": 4,
+      "markdown": "In battle, you fight with primal ferocity. On your turn, you can enter a rage as a bonus action. While raging, you gain the following benefits if you aren’t wearing heavy armor:\n\n- You have advantage on Strength checks and\n\nStrength saving throws.\n\n- When you make a melee weapon attack using\n\nStrength, you gain a bonus to the damage roll that increases as you gain levels as a barbarian, as shown in the Rage Damage column of the Barbarian table.\n\n- You have resistance to bludgeoning, piercing, and\n\nslashing damage. If you are able to cast spells, you can’t cast them or concentrate on them while raging. Your rage lasts for 1 minute. It ends early if you are knocked unconscious or if your turn ends and you haven’t attacked a hostile creature since your last turn or taken damage since then. You can also end your rage on your turn as a bonus action. Once you have raged the number of times shown for your barbarian level in the Rages column of the Barbarian table, you must finish a long rest before you can rage again."
+    },
+    {
+      "heading": "Unarmored Defense",
+      "depth": 4,
+      "markdown": "While you are not wearing any armor, your Armor Class equals 10 + your Dexterity modifier + your Constitution modifier. You can use a shield and still gain this benefit."
+    },
+    {
+      "heading": "Reckless Attack",
+      "depth": 4,
+      "markdown": "Starting at 2nd level, you can throw aside all concern for defense to attack with fierce desperation. When you make your first attack on your turn, you can decide to attack recklessly. Doing so gives you advantage on melee weapon attack rolls using Strength during this turn, but attack rolls against you have advantage until your next turn."
+    },
+    {
+      "heading": "Danger Sense",
+      "depth": 4,
+      "markdown": "At 2nd level, you gain an uncanny sense of when things nearby aren’t as they should be, giving you an edge when you dodge away from danger. You have advantage on Dexterity saving throws against effects that you can see, such as traps and spells. To gain this benefit, you can’t be blinded, deafened, or incapacitated."
+    },
+    {
+      "heading": "Primal Path",
+      "depth": 4,
+      "markdown": "At 3rd level, you choose a path that shapes the nature of your rage. Choose the Path of the Berserker or the Path of the Totem Warrior, both detailed at the end of the class description. Your choice grants you features at 3rd level and again at 6th, 10th, and 14th levels."
+    },
+    {
+      "heading": "Ability Score Improvement",
+      "depth": 4,
+      "markdown": "When you reach 4th level, and again at 8th, 12th, 16th, and 19th level, you can increase one ability score of your choice by 2, or you can increase two ability scores of your choice by 1. As normal, you can’t increase an ability score above 20 using this feature."
+    },
+    {
+      "heading": "Extra Attack",
+      "depth": 4,
+      "markdown": "Beginning at 5th level, you can attack twice, instead of once, whenever you take the Attack action on your turn."
+    },
+    {
+      "heading": "Fast Movement",
+      "depth": 4,
+      "markdown": "Starting at 5th level, your speed increases by 10 feet while you aren’t wearing heavy armor."
+    },
+    {
+      "heading": "Feral Instinct",
+      "depth": 4,
+      "markdown": "By 7th level, your instincts are so honed that you have advantage on initiative rolls. Additionally, if you are surprised at the beginning of combat and aren’t incapacitated, you can act normally on your first turn, but only if you enter your rage before doing anything else on that turn."
+    },
+    {
+      "heading": "Brutal Critical",
+      "depth": 4,
+      "markdown": "Beginning at 9th level, you can roll one additional weapon damage die when determining the extra damage for a critical hit with a melee attack. This increases to two additional dice at 13th level and three additional dice at 17th level."
+    },
+    {
+      "heading": "Relentless Rage",
+      "depth": 4,
+      "markdown": "Starting at 11th level, your rage can keep you fighting despite grievous wounds. If you drop to 0 hit points while you’re raging and don’t die outright, you can make a DC 10 Constitution saving throw. If you succeed, you drop to 1 hit point instead. Each time you use this feature after the first, the DC increases by 5. When you finish a short or long rest, the DC resets to 10."
+    },
+    {
+      "heading": "Persistent Rage",
+      "depth": 4,
+      "markdown": "Beginning at 15th level, your rage is so fierce that it ends early only if you fall unconscious or if you choose to end it."
+    },
+    {
+      "heading": "Indomitable Might",
+      "depth": 4,
+      "markdown": "Beginning at 18th level, if your total for a Strength check is less than your Strength score, you can use that score in place of the total."
+    },
+    {
+      "heading": "Primal Champion",
+      "depth": 4,
+      "markdown": "At 20th level, you embody the power of the wilds. Your Strength and Constitution scores increase by 4. Your maximum for those scores is now 24."
+    }
+  ],
+  "tables": [
+    {
+      "caption": null,
+      "columns": [
+        "Level",
+        "Proficiency Bonus",
+        "Features",
+        "Rages",
+        "Rage Damage"
+      ],
+      "rows": [
+        [
+          "1st",
+          "+2",
+          "Rage, Unarmored Defense",
+          "2",
+          "+2"
+        ],
+        [
+          "2nd",
+          "+2",
+          "Reckless Attack, Danger Sense",
+          "2",
+          "+2"
+        ],
+        [
+          "3rd",
+          "+2",
+          "Primal Path",
+          "3",
+          "+2"
+        ],
+        [
+          "4th",
+          "+2",
+          "Ability Score Improvement",
+          "3",
+          "+2"
+        ],
+        [
+          "5th",
+          "+3",
+          "Extra Attack, Fast Movement",
+          "3",
+          "+2"
+        ],
+        [
+          "6th",
+          "+3",
+          "Path feature",
+          "4",
+          "+2"
+        ],
+        [
+          "7th",
+          "+3",
+          "Feral Instinct",
+          "4",
+          "+2"
+        ],
+        [
+          "8th",
+          "+3",
+          "Ability Score Improvement",
+          "4",
+          "+2"
+        ],
+        [
+          "9th",
+          "+4",
+          "Brutal Critical (1 die)",
+          "4",
+          "+3"
+        ],
+        [
+          "10th",
+          "+4",
+          "Path feature",
+          "4",
+          "+3"
+        ],
+        [
+          "11th",
+          "+4",
+          "Relentless Rage",
+          "4",
+          "+3"
+        ],
+        [
+          "12th",
+          "+4",
+          "Ability Score Improvement",
+          "5",
+          "+3"
+        ],
+        [
+          "13th",
+          "+5",
+          "Brutal Critical (2 dice)",
+          "5",
+          "+3"
+        ],
+        [
+          "14th",
+          "+5",
+          "Path feature",
+          "5",
+          "+3"
+        ],
+        [
+          "15th",
+          "+5",
+          "Persistent Rage",
+          "5",
+          "+3"
+        ],
+        [
+          "16th",
+          "+5",
+          "Ability Score Improvement",
+          "5",
+          "+4"
+        ],
+        [
+          "17th",
+          "+6",
+          "Brutal Critical (3 dice)",
+          "6",
+          "+4"
+        ],
+        [
+          "18th",
+          "+6",
+          "Indomitable Might",
+          "6",
+          "+4"
+        ],
+        [
+          "19th",
+          "+6",
+          "Ability Score Improvement",
+          "6",
+          "+4"
+        ],
+        [
+          "20th",
+          "+6",
+          "Primal Champion",
+          "Unlimited",
+          "+4"
+        ]
+      ],
+      "markdown": "| Level | Proficiency Bonus | Features | Rages | Rage Damage |\n| --- | --- | --- | --- | --- |\n| 1st | +2 | Rage, Unarmored Defense | 2 | +2 |\n| 2nd | +2 | Reckless Attack, Danger Sense | 2 | +2 |\n| 3rd | +2 | Primal Path | 3 | +2 |\n| 4th | +2 | Ability Score Improvement | 3 | +2 |\n| 5th | +3 | Extra Attack, Fast Movement | 3 | +2 |\n| 6th | +3 | Path feature | 4 | +2 |\n| 7th | +3 | Feral Instinct | 4 | +2 |\n| 8th | +3 | Ability Score Improvement | 4 | +2 |\n| 9th | +4 | Brutal Critical (1 die) | 4 | +3 |\n| 10th | +4 | Path feature | 4 | +3 |\n| 11th | +4 | Relentless Rage | 4 | +3 |\n| 12th | +4 | Ability Score Improvement | 5 | +3 |\n| 13th | +5 | Brutal Critical (2 dice) | 5 | +3 |\n| 14th | +5 | Path feature | 5 | +3 |\n| 15th | +5 | Persistent Rage | 5 | +3 |\n| 16th | +5 | Ability Score Improvement | 5 | +4 |\n| 17th | +6 | Brutal Critical (3 dice) | 6 | +4 |\n| 18th | +6 | Indomitable Might | 6 | +4 |\n| 19th | +6 | Ability Score Improvement | 6 | +4 |\n| 20th | +6 | Primal Champion | Unlimited | +4 |\n"
+    }
+  ],
+  "content": {
+    "hitDie": 12,
+    "primaryAbilities": null,
+    "savingThrowProficiencies": [
+      "Strength",
+      "Constitution"
+    ],
+    "armorProficiencies": [
+      "Light armor",
+      "medium armor",
+      "shields"
+    ],
+    "weaponProficiencies": [
+      "Simple weapons",
+      "martial weapons"
+    ],
+    "toolProficiencies": [],
+    "skillProficiencies": {
+      "count": 2,
+      "options": [
+        "Animal Handling",
+        "Athletics",
+        "Intimidation",
+        "Nature",
+        "Perception",
+        "Survival"
+      ],
+      "description": "Skills: Choose two from Animal Handling, Athletics, Intimidation, Nature, Perception, and Survival"
+    },
+    "spellcastingAbility": null,
+    "spellcastingType": null,
+    "subclassSelectionLevel": 3,
+    "subclassIds": [
+      "path-of-the-berserker-subclass-srd51-2014"
+    ],
+    "features": [
+      {
+        "level": 1,
+        "featureId": "barbarian-class-srd51-2014-feature-1-rage"
+      },
+      {
+        "level": 1,
+        "featureId": "barbarian-class-srd51-2014-feature-1-unarmored-defense"
+      },
+      {
+        "level": 2,
+        "featureId": "barbarian-class-srd51-2014-feature-2-reckless-attack"
+      },
+      {
+        "level": 2,
+        "featureId": "barbarian-class-srd51-2014-feature-2-danger-sense"
+      },
+      {
+        "level": 3,
+        "featureId": "barbarian-class-srd51-2014-feature-3-primal-path"
+      },
+      {
+        "level": 4,
+        "featureId": "barbarian-class-srd51-2014-feature-4-ability-score-improvement"
+      },
+      {
+        "level": 8,
+        "featureId": "barbarian-class-srd51-2014-feature-8-ability-score-improvement"
+      },
+      {
+        "level": 12,
+        "featureId": "barbarian-class-srd51-2014-feature-12-ability-score-improvement"
+      },
+      {
+        "level": 16,
+        "featureId": "barbarian-class-srd51-2014-feature-16-ability-score-improvement"
+      },
+      {
+        "level": 19,
+        "featureId": "barbarian-class-srd51-2014-feature-19-ability-score-improvement"
+      },
+      {
+        "level": 5,
+        "featureId": "barbarian-class-srd51-2014-feature-5-extra-attack"
+      },
+      {
+        "level": 5,
+        "featureId": "barbarian-class-srd51-2014-feature-5-fast-movement"
+      },
+      {
+        "level": 7,
+        "featureId": "barbarian-class-srd51-2014-feature-7-feral-instinct"
+      },
+      {
+        "level": 9,
+        "featureId": "barbarian-class-srd51-2014-feature-9-brutal-critical"
+      },
+      {
+        "level": 13,
+        "featureId": "barbarian-class-srd51-2014-feature-13-brutal-critical"
+      },
+      {
+        "level": 17,
+        "featureId": "barbarian-class-srd51-2014-feature-17-brutal-critical"
+      },
+      {
+        "level": 11,
+        "featureId": "barbarian-class-srd51-2014-feature-11-relentless-rage"
+      },
+      {
+        "level": 15,
+        "featureId": "barbarian-class-srd51-2014-feature-15-persistent-rage"
+      },
+      {
+        "level": 18,
+        "featureId": "barbarian-class-srd51-2014-feature-18-indomitable-might"
+      },
+      {
+        "level": 20,
+        "featureId": "barbarian-class-srd51-2014-feature-20-primal-champion"
+      }
+    ],
+    "startingEquipment": [
+      "You start with the following equipment, in addition to the equipment granted by your background:",
+      "- (a) a greataxe or (b) any martial melee weapon\n- (a) two handaxes or (b) any simple weapon\n- An explorer’s pack and four javelins"
+    ],
+    "multiclassRequirements": [
+      {
+        "op": "ability",
+        "ability": "strength",
+        "minimum": 13
+      }
+    ],
+    "progressionTable": [
+      {
+        "level": 1,
+        "cells": {
+          "Level": "1st",
+          "Proficiency Bonus": "+2",
+          "Features": "Rage, Unarmored Defense",
+          "Rages": "2",
+          "Rage Damage": "+2"
+        }
+      },
+      {
+        "level": 2,
+        "cells": {
+          "Level": "2nd",
+          "Proficiency Bonus": "+2",
+          "Features": "Reckless Attack, Danger Sense",
+          "Rages": "2",
+          "Rage Damage": "+2"
+        }
+      },
+      {
+        "level": 3,
+        "cells": {
+          "Level": "3rd",
+          "Proficiency Bonus": "+2",
+          "Features": "Primal Path",
+          "Rages": "3",
+          "Rage Damage": "+2"
+        }
+      },
+      {
+        "level": 4,
+        "cells": {
+          "Level": "4th",
+          "Proficiency Bonus": "+2",
+          "Features": "Ability Score Improvement",
+          "Rages": "3",
+          "Rage Damage": "+2"
+        }
+      },
+      {
+        "level": 5,
+        "cells": {
+          "Level": "5th",
+          "Proficiency Bonus": "+3",
+          "Features": "Extra Attack, Fast Movement",
+          "Rages": "3",
+          "Rage Damage": "+2"
+        }
+      },
+      {
+        "level": 6,
+        "cells": {
+          "Level": "6th",
+          "Proficiency Bonus": "+3",
+          "Features": "Path feature",
+          "Rages": "4",
+          "Rage Damage": "+2"
+        }
+      },
+      {
+        "level": 7,
+        "cells": {
+          "Level": "7th",
+          "Proficiency Bonus": "+3",
+          "Features": "Feral Instinct",
+          "Rages": "4",
+          "Rage Damage": "+2"
+        }
+      },
+      {
+        "level": 8,
+        "cells": {
+          "Level": "8th",
+          "Proficiency Bonus": "+3",
+          "Features": "Ability Score Improvement",
+          "Rages": "4",
+          "Rage Damage": "+2"
+        }
+      },
+      {
+        "level": 9,
+        "cells": {
+          "Level": "9th",
+          "Proficiency Bonus": "+4",
+          "Features": "Brutal Critical (1 die)",
+          "Rages": "4",
+          "Rage Damage": "+3"
+        }
+      },
+      {
+        "level": 10,
+        "cells": {
+          "Level": "10th",
+          "Proficiency Bonus": "+4",
+          "Features": "Path feature",
+          "Rages": "4",
+          "Rage Damage": "+3"
+        }
+      },
+      {
+        "level": 11,
+        "cells": {
+          "Level": "11th",
+          "Proficiency Bonus": "+4",
+          "Features": "Relentless Rage",
+          "Rages": "4",
+          "Rage Damage": "+3"
+        }
+      },
+      {
+        "level": 12,
+        "cells": {
+          "Level": "12th",
+          "Proficiency Bonus": "+4",
+          "Features": "Ability Score Improvement",
+          "Rages": "5",
+          "Rage Damage": "+3"
+        }
+      },
+      {
+        "level": 13,
+        "cells": {
+          "Level": "13th",
+          "Proficiency Bonus": "+5",
+          "Features": "Brutal Critical (2 dice)",
+          "Rages": "5",
+          "Rage Damage": "+3"
+        }
+      },
+      {
+        "level": 14,
+        "cells": {
+          "Level": "14th",
+          "Proficiency Bonus": "+5",
+          "Features": "Path feature",
+          "Rages": "5",
+          "Rage Damage": "+3"
+        }
+      },
+      {
+        "level": 15,
+        "cells": {
+          "Level": "15th",
+          "Proficiency Bonus": "+5",
+          "Features": "Persistent Rage",
+          "Rages": "5",
+          "Rage Damage": "+3"
+        }
+      },
+      {
+        "level": 16,
+        "cells": {
+          "Level": "16th",
+          "Proficiency Bonus": "+5",
+          "Features": "Ability Score Improvement",
+          "Rages": "5",
+          "Rage Damage": "+4"
+        }
+      },
+      {
+        "level": 17,
+        "cells": {
+          "Level": "17th",
+          "Proficiency Bonus": "+6",
+          "Features": "Brutal Critical (3 dice)",
+          "Rages": "6",
+          "Rage Damage": "+4"
+        }
+      },
+      {
+        "level": 18,
+        "cells": {
+          "Level": "18th",
+          "Proficiency Bonus": "+6",
+          "Features": "Indomitable Might",
+          "Rages": "6",
+          "Rage Damage": "+4"
+        }
+      },
+      {
+        "level": 19,
+        "cells": {
+          "Level": "19th",
+          "Proficiency Bonus": "+6",
+          "Features": "Ability Score Improvement",
+          "Rages": "6",
+          "Rage Damage": "+4"
+        }
+      },
+      {
+        "level": 20,
+        "cells": {
+          "Level": "20th",
+          "Proficiency Bonus": "+6",
+          "Features": "Primal Champion",
+          "Rages": "Unlimited",
+          "Rage Damage": "+4"
+        }
+      }
+    ],
+    "description": "#### Class Features\n\nAs a barbarian, you gain the following class features.\n\n#### Hit Points\n\n**Hit Dice:** 1d12 per barbarian level\n\n**Hit Points at 1st Level:** 12 + your Constitution modifier\n\n**Hit Points at Higher Levels:** 1d12 (or 7) + your Constitution modifier per barbarian level after 1st\n\n#### Proficiencies\n\n**Armor:** Light armor, medium armor, shields\n\n**Weapons:** Simple weapons, martial weapons\n\n**Tools:** None\n\n**Saving Throws:** Strength, Constitution\n\n**Skills:** Choose two from Animal Handling, Athletics, Intimidation, Nature, Perception, and Survival\n\n#### Equipment\n\nYou start with the following equipment, in addition to the equipment granted by your background:\n\n- (a) a greataxe or (b) any martial melee weapon\n- (a) two handaxes or (b) any simple weapon\n- An explorer’s pack and four javelins\n\n| Level | Proficiency Bonus | Features | Rages | Rage Damage |\n| --- | --- | --- | --- | --- |\n| 1st | +2 | Rage, Unarmored Defense | 2 | +2 |\n| 2nd | +2 | Reckless Attack, Danger Sense | 2 | +2 |\n| 3rd | +2 | Primal Path | 3 | +2 |\n| 4th | +2 | Ability Score Improvement | 3 | +2 |\n| 5th | +3 | Extra Attack, Fast Movement | 3 | +2 |\n| 6th | +3 | Path feature | 4 | +2 |\n| 7th | +3 | Feral Instinct | 4 | +2 |\n| 8th | +3 | Ability Score Improvement | 4 | +2 |\n| 9th | +4 | Brutal Critical (1 die) | 4 | +3 |\n| 10th | +4 | Path feature | 4 | +3 |\n| 11th | +4 | Relentless Rage | 4 | +3 |\n| 12th | +4 | Ability Score Improvement | 5 | +3 |\n| 13th | +5 | Brutal Critical (2 dice) | 5 | +3 |\n| 14th | +5 | Path feature | 5 | +3 |\n| 15th | +5 | Persistent Rage | 5 | +3 |\n| 16th | +5 | Ability Score Improvement | 5 | +4 |\n| 17th | +6 | Brutal Critical (3 dice) | 6 | +4 |\n| 18th | +6 | Indomitable Might | 6 | +4 |\n| 19th | +6 | Ability Score Improvement | 6 | +4 |\n| 20th | +6 | Primal Champion | Unlimited | +4 |\n\n#### Rage\n\nIn battle, you fight with primal ferocity. On your turn, you can enter a rage as a bonus action. While raging, you gain the following benefits if you aren’t wearing heavy armor:\n\n- You have advantage on Strength checks and\n\nStrength saving throws.\n\n- When you make a melee weapon attack using\n\nStrength, you gain a bonus to the damage roll that increases as you gain levels as a barbarian, as shown in the Rage Damage column of the Barbarian table.\n\n- You have resistance to bludgeoning, piercing, and\n\nslashing damage. If you are able to cast spells, you can’t cast them or concentrate on them while raging. Your rage lasts for 1 minute. It ends early if you are knocked unconscious or if your turn ends and you haven’t attacked a hostile creature since your last turn or taken damage since then. You can also end your rage on your turn as a bonus action. Once you have raged the number of times shown for your barbarian level in the Rages column of the Barbarian table, you must finish a long rest before you can rage again.\n\n#### Unarmored Defense\n\nWhile you are not wearing any armor, your Armor Class equals 10 + your Dexterity modifier + your Constitution modifier. You can use a shield and still gain this benefit.\n\n#### Reckless Attack\n\nStarting at 2nd level, you can throw aside all concern for defense to attack with fierce desperation. When you make your first attack on your turn, you can decide to attack recklessly. Doing so gives you advantage on melee weapon attack rolls using Strength during this turn, but attack rolls against you have advantage until your next turn.\n\n#### Danger Sense\n\nAt 2nd level, you gain an uncanny sense of when things nearby aren’t as they should be, giving you an edge when you dodge away from danger. You have advantage on Dexterity saving throws against effects that you can see, such as traps and spells. To gain this benefit, you can’t be blinded, deafened, or incapacitated.\n\n#### Primal Path\n\nAt 3rd level, you choose a path that shapes the nature of your rage. Choose the Path of the Berserker or the Path of the Totem Warrior, both detailed at the end of the class description. Your choice grants you features at 3rd level and again at 6th, 10th, and 14th levels.\n\n#### Ability Score Improvement\n\nWhen you reach 4th level, and again at 8th, 12th, 16th, and 19th level, you can increase one ability score of your choice by 2, or you can increase two ability scores of your choice by 1. As normal, you can’t increase an ability score above 20 using this feature.\n\n#### Extra Attack\n\nBeginning at 5th level, you can attack twice, instead of once, whenever you take the Attack action on your turn.\n\n#### Fast Movement\n\nStarting at 5th level, your speed increases by 10 feet while you aren’t wearing heavy armor.\n\n#### Feral Instinct\n\nBy 7th level, your instincts are so honed that you have advantage on initiative rolls. Additionally, if you are surprised at the beginning of combat and aren’t incapacitated, you can act normally on your first turn, but only if you enter your rage before doing anything else on that turn.\n\n#### Brutal Critical\n\nBeginning at 9th level, you can roll one additional weapon damage die when determining the extra damage for a critical hit with a melee attack. This increases to two additional dice at 13th level and three additional dice at 17th level.\n\n#### Relentless Rage\n\nStarting at 11th level, your rage can keep you fighting despite grievous wounds. If you drop to 0 hit points while you’re raging and don’t die outright, you can make a DC 10 Constitution saving throw. If you succeed, you drop to 1 hit point instead. Each time you use this feature after the first, the DC increases by 5. When you finish a short or long rest, the DC resets to 10.\n\n#### Persistent Rage\n\nBeginning at 15th level, your rage is so fierce that it ends early only if you fall unconscious or if you choose to end it.\n\n#### Indomitable Might\n\nBeginning at 18th level, if your total for a Strength check is less than your Strength score, you can use that score in place of the total.\n\n#### Primal Champion\n\nAt 20th level, you embody the power of the wilds. Your Strength and Constitution scores increase by 4. Your maximum for those scores is now 24."
+  }
+}

@@ -1,0 +1,266 @@
+{
+  "id": "sea-hag-srd51-2014",
+  "name": "Sea Hag",
+  "type": "creature",
+  "subtype": null,
+  "ruleset": "2014",
+  "schemaVersion": 1,
+  "source": {
+    "book": "SRD 5.1",
+    "bookCode": "SRD51",
+    "pages": [
+      320
+    ],
+    "publisher": "Wizards of the Coast",
+    "publicationYear": null
+  },
+  "origin": "official",
+  "author": null,
+  "license": {
+    "type": "CC-BY-4.0",
+    "redistributable": true
+  },
+  "tags": null,
+  "aliases": null,
+  "relationships": [],
+  "replaces": null,
+  "replacedBy": null,
+  "status": {
+    "transcribed": true,
+    "reviewed": true,
+    "verified": false
+  },
+  "unknowns": {
+    "content.proficiencyBonus": "not_extracted",
+    "content.habitats": "not_extracted",
+    "source.publicationYear": "not_extracted",
+    "author": "not_extracted",
+    "subtype": "not_extracted",
+    "tags": "not_extracted",
+    "aliases": "not_extracted",
+    "replaces": "not_extracted",
+    "replacedBy": "not_extracted"
+  },
+  "enrichment": {
+    "version": 1,
+    "inputHash": "c37f27b44531fded5ff67c8f7a05d5c0758cc35a6d51da9c2173fc40b24ee0a0",
+    "verifiedFields": [],
+    "evidence": []
+  },
+  "provenance": {
+    "provider": "Open5e",
+    "upstreamId": "srd_sea-hag",
+    "url": "https://github.com/open5e/open5e-api/tree/7d21c969d9290259a04ab678addc6c758f4ffa03/data/v2/wizards-of-the-coast/srd-2014",
+    "revision": "7d21c969d9290259a04ab678addc6c758f4ffa03",
+    "license": "CC-BY-4.0",
+    "corrections": []
+  },
+  "transcription": {
+    "kind": "creature",
+    "id": "sea-hag-srd51-2014",
+    "name": "Sea Hag",
+    "edition": "2014",
+    "source": {
+      "book": "SRD 5.1",
+      "page": 320
+    },
+    "provenance": {
+      "provider": "Open5e",
+      "upstreamId": "srd_sea-hag",
+      "url": "https://github.com/open5e/open5e-api/tree/7d21c969d9290259a04ab678addc6c758f4ffa03/data/v2/wizards-of-the-coast/srd-2014",
+      "revision": "7d21c969d9290259a04ab678addc6c758f4ffa03",
+      "license": "CC-BY-4.0",
+      "corrections": []
+    },
+    "size": "Medium",
+    "type": "Fey",
+    "alignment": "chaotic evil",
+    "cr": 2,
+    "armorClass": 14,
+    "armorDetail": "natural armor",
+    "hitPoints": 52,
+    "hitDice": "7d8+21",
+    "speed": {
+      "walk": 30,
+      "swim": 40
+    },
+    "hover": false,
+    "swarm": false,
+    "abilities": {
+      "strength": 16,
+      "dexterity": 13,
+      "constitution": 16,
+      "intelligence": 12,
+      "wisdom": 12,
+      "charisma": 13
+    },
+    "saves": {},
+    "skills": {},
+    "defenses": [],
+    "senses": "darkvision 60 ft., passive Perception 11",
+    "languages": "Aquan, Common, Giant",
+    "description": "",
+    "legendaryDescription": "",
+    "traits": [
+      {
+        "name": "Amphibious",
+        "description": "The hag can breathe air and water."
+      },
+      {
+        "name": "Horrific Appearance",
+        "description": "Any humanoid that starts its turn within 30 feet of the hag and can see the hag’s true form must make a DC 11 Wisdom saving throw. On a failed save, the creature is frightened for 1 minute. A creature can repeat the saving throw at the end of each of its turns, with disadvantage if the hag is within line of sight, ending the effect on itself on a success. If a creature’s saving throw is successful or the effect ends for it, the creature is immune to the hag’s Horrific Appearance for the next 24 hours. Unless the target is surprised or the revelation of the hag’s true form is sudden, the target can avert its eyes and avoid making the initial saving throw. Until the start of its next turn, a creature that averts its eyes has disadvantage on attack rolls against the hag."
+      }
+    ],
+    "actions": [
+      {
+        "name": "Claws",
+        "section": "ACTION",
+        "order": 0,
+        "description": "Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 10 (2d6 + 3) slashing damage.",
+        "attacks": [
+          {
+            "attack_type": "WEAPON",
+            "damage_bonus": 3,
+            "damage_die_count": 2,
+            "damage_die_type": "D6",
+            "damage_type": "slashing",
+            "distance_unit": null,
+            "extra_damage_bonus": null,
+            "extra_damage_die_count": null,
+            "extra_damage_die_type": null,
+            "extra_damage_type": null,
+            "long_range": null,
+            "name": "Claws attack",
+            "parent": "srd_sea-hag_claws",
+            "range": null,
+            "reach": 5,
+            "target_creature_only": false,
+            "to_hit_mod": 5
+          }
+        ]
+      },
+      {
+        "name": "Death Glare",
+        "section": "ACTION",
+        "order": 1,
+        "description": "The hag targets one frightened creature she can see within 30 feet of her. If the target can see the hag, it must succeed on a DC 11 Wisdom saving throw against this magic or drop to 0 hit points.",
+        "attacks": []
+      },
+      {
+        "name": "Illusory Appearance",
+        "section": "ACTION",
+        "order": 2,
+        "description": "The hag covers herself and anything she is wearing or carrying with a magical illusion that makes her look like an ugly creature of her general size and humanoid shape. The effect ends if the hag takes a bonus action to end it or if she dies. The changes wrought by this effect fail to hold up to physical inspection. For example, the hag could appear to have no claws, but someone touching her hand might feel the claws. Otherwise, a creature must take an action to visually inspect the illusion and succeed on a DC 16 Intelligence (Investigation) check to discern that the hag is disguised.",
+        "attacks": []
+      }
+    ],
+    "typeLine": "Medium fey, chaotic evil",
+    "experiencePoints": 450,
+    "sourcePages": [
+      320
+    ],
+    "reviewStatus": "reviewed",
+    "reviewEvidence": {
+      "source": {
+        "book": "SRD 5.1",
+        "sha256": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+        "pages": [
+          320
+        ],
+        "url": "https://media.wizards.com/2023/downloads/dnd/SRD_CC_v5.1.pdf"
+      },
+      "contentHash": "3b78f38a755c0ca4d7fc8e305362ddf44779fe61572a202da1cf17b255a93801",
+      "method": "Complete field-by-field and ordered digital source comparison; source-image review of substantive differences and variants.",
+      "checks": [
+        "Every source stat block located independently by printed heading and column order.",
+        "All ability scores and printed modifiers, AC, HP/dice, movement, saves, skills, defenses, senses, languages, CR and XP compared.",
+        "Complete feature wording and usage limits retained in source order with separate action, reaction, and legendary-action sections.",
+        "Printed discrepancies checked on source images: bear attacks, dragon movement, Solar death threshold, devil CR/immunities, swarm skills, NPC HP/skills, Kraken attacks, Purple Worm attacks, Assassin damage and Harpy/Werewolf wording.",
+        "Structured attack hit bonuses, reach, ranges, and primary damage synchronized with source text."
+      ]
+    }
+  },
+  "sections": [],
+  "tables": [],
+  "content": {
+    "size": "Medium",
+    "creatureType": "Fey",
+    "creatureSubtypes": [],
+    "alignment": "chaotic evil",
+    "challengeRating": 2,
+    "experiencePoints": 450,
+    "proficiencyBonus": null,
+    "armorClass": {
+      "value": 14,
+      "description": "natural armor"
+    },
+    "hitPoints": {
+      "average": 52,
+      "dice": "7d8+21",
+      "description": "52 (7d8+21)"
+    },
+    "speed": {
+      "walk": 30,
+      "fly": 0,
+      "swim": 40,
+      "burrow": 0,
+      "climb": 0
+    },
+    "hover": false,
+    "swarm": false,
+    "abilityScores": {
+      "strength": 16,
+      "dexterity": 13,
+      "constitution": 16,
+      "intelligence": 12,
+      "wisdom": 12,
+      "charisma": 13
+    },
+    "savingThrows": {},
+    "skills": {},
+    "damageImmunities": [],
+    "damageResistances": [],
+    "damageVulnerabilities": [],
+    "conditionImmunities": [],
+    "senses": {
+      "description": "darkvision 60 ft., passive Perception 11"
+    },
+    "languages": [
+      "Aquan",
+      "Common",
+      "Giant"
+    ],
+    "habitats": null,
+    "traits": [
+      {
+        "name": "Amphibious",
+        "description": "The hag can breathe air and water."
+      },
+      {
+        "name": "Horrific Appearance",
+        "description": "Any humanoid that starts its turn within 30 feet of the hag and can see the hag’s true form must make a DC 11 Wisdom saving throw. On a failed save, the creature is frightened for 1 minute. A creature can repeat the saving throw at the end of each of its turns, with disadvantage if the hag is within line of sight, ending the effect on itself on a success. If a creature’s saving throw is successful or the effect ends for it, the creature is immune to the hag’s Horrific Appearance for the next 24 hours. Unless the target is surprised or the revelation of the hag’s true form is sudden, the target can avert its eyes and avoid making the initial saving throw. Until the start of its next turn, a creature that averts its eyes has disadvantage on attack rolls against the hag."
+      }
+    ],
+    "actions": [
+      {
+        "name": "Claws",
+        "description": "Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 10 (2d6 + 3) slashing damage."
+      },
+      {
+        "name": "Death Glare",
+        "description": "The hag targets one frightened creature she can see within 30 feet of her. If the target can see the hag, it must succeed on a DC 11 Wisdom saving throw against this magic or drop to 0 hit points."
+      },
+      {
+        "name": "Illusory Appearance",
+        "description": "The hag covers herself and anything she is wearing or carrying with a magical illusion that makes her look like an ugly creature of her general size and humanoid shape. The effect ends if the hag takes a bonus action to end it or if she dies. The changes wrought by this effect fail to hold up to physical inspection. For example, the hag could appear to have no claws, but someone touching her hand might feel the claws. Otherwise, a creature must take an action to visually inspect the illusion and succeed on a DC 16 Intelligence (Investigation) check to discern that the hag is disguised."
+      }
+    ],
+    "bonusActions": [],
+    "reactions": [],
+    "legendaryActions": [],
+    "mythicActions": [],
+    "lairActions": [],
+    "spellcasting": [],
+    "description": ""
+  }
+}

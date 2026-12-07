@@ -2,6 +2,11 @@
 
 ## Pipeline and interfaces
 
+The [versioned 2014 catalog](metadata.md) provides renderer-independent normalized
+records, ID relationships, queries, and homebrew authoring. Catalog exports sit
+alongside the existing source records so hash-bound source reviews and handbook
+IDs remain intact. Metadata verification is separate from transcription review.
+
 Pinned data → normalized content → source-aware composition → Homebrewery HTML
 → measured pagination → physical page map → PDF assembly.
 
@@ -11,8 +16,8 @@ editor, application server/database, cloud account, or converter-generated
 intermediate schema. The renderer's temporary loopback server serves an explicit
 vendor-asset allowlist and denies external browser traffic.
 
-`Content` is a spell, creature, or manually maintained Markdown rules/subclass
-record. Existing records without `kind` retain spell compatibility. Stable
+`Content` is a spell, creature, magic item, or Markdown-backed rules, class,
+subclass, race, background, feat, or equipment record. Existing records without `kind` retain spell compatibility. Stable
 edition/source IDs are unchanged. Imported and manual records are independent;
 duplicate IDs and unsupported editions fail instead of choosing an override.
 `loadContent` supports explicitly configured private roots; `loadLibrary` remains
@@ -21,7 +26,7 @@ the original spell-only compatibility adapter.
 The scanner emits text, typed component, and break tokens with source locations.
 Recursive includes resolve through real paths inside configured content roots,
 retain child locations, and report include chains on failure. Compilation emits
-Markdown blocks, insertion requests, navigation nodes, and explicit breaks.
+Markdown blocks, content references, navigation nodes, and explicit breaks.
 It also returns content references, include inputs, and coverage warnings.
 
 ## Data integration and coverage
@@ -42,7 +47,10 @@ noted upcast ranges. These are candidate selections, not universal legality rule
 The expected-content manifest is independent of imported records. It preserves
 the user's guide inventory, publication/page claims, and unknown pagination.
 Audit reports distinguish structured availability, configured PDF availability,
-actual book inclusion, missing expectations, and unfinished research. Local PDF
+actual book inclusion, missing expectations, and unfinished research. PDF availability
+never satisfies a content expectation. Aggregate expectations explicitly list all
+required record IDs. The global content audit checks source-derived inventories,
+independent category counts, and explicit review status. Local PDF
 availability means the cited sheets exist and map, not that every guide claim or
 printing has been independently rules-reviewed. Raw chat citation tokens do not
 count as independently retrievable evidence.
@@ -64,22 +72,17 @@ printing. Body text is never reduced to make a page fit.
 Navigation is rebuilt using the preceding complete physical page map. Reserved
 navigation page counts only grow, and a stable map is required within eight
 passes. Cross-references and indexes include continuation destinations. The
-physical map counts generated pages, original page placeholders, indexes, and
+physical map counts generated pages, divider backs, indexes, and
 the final credits page. It also governs mirrored margin parity.
 
-Original PDFs are resolved before rendering from a gitignored registry. Printed
-page spans map explicitly to one-based PDF positions. Each original page replaces
-its placeholder in the generated PDF and fits proportionally to the full Letter
-sheet. The source's configured paper color fills unused strips; no additional
-footer band reduces the original. CropBox/rotation are preserved in the
-transformation. A small matching-paper badge carries the final handbook folio
-near the bottom outer corner by default. Generated PDF destinations targeting
-replaced pages are rebound. The registry supports `folioBottom` (24pt default)
-and `folioAlignment` (outer/center); the supplied Xanathar uses center alignment at 16pt
-to avoid both its original footer and low-running body text.
+Source PDF pages are extraction/QA inputs, never handbook composition nodes.
+Compilation rejects `OfficialPDF` at its source file/line, including nested
+includes. The legacy `allowOriginalPDF` option cannot bypass this rule. Existing
+source mapping and low-level assembly helpers remain internal compatibility
+utilities; the compiler cannot emit insertion nodes.
 Hierarchical outlines use final page references.
 
-HTML exports contain final generated layouts and labeled insertion placeholders.
+HTML exports contain the complete generated handbook layout.
 The PDF is the authoritative assembled artifact. The PNG is a first-page browser
 preview; independent Poppler rendering verifies actual PDF appearance.
 
@@ -105,7 +108,7 @@ arithmetic behavior are tested. Upstream Homebrewery files remain unmodified.
 
 ## Boundaries
 
-The Druid reference covers available material and the configured source packets.
+The Druid reference covers available material and the configured private sourcebook records.
 The reusable beginner introduction is integrated into both editions. It does not
 research every publication, apply all historical errata to the entire library
 automatically, or decide DM-dependent availability. Its source review and errata
@@ -116,3 +119,10 @@ TTRPG Convert CLI remains a future adapter for authorized 5etools/Pf2eTools inpu
 Its source selection, templates, homebrew, and reprint handling should be reused
 when that adapter is needed. Open5e import does not require Java or a fabricated
 converter intermediate.
+
+## SRD-first extraction
+
+See [rules-library.md](rules-library.md) for source inventories, private transcription
+roots, correction overrides bound to source hashes, and safe composition migration.
+Machine extraction does not mark records reviewed. Build manifests expose review
+state and source provenance for every selected record.

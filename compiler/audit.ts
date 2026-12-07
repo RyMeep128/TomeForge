@@ -5,17 +5,22 @@ import { ROOT, jsonFiles, readJson } from './files.js';
 import { validateContent, type Content } from './model.js';
 import { compileFile, loadBookConfig } from './compile.js';
 import { mapPrinted, parsePages, type Registry } from './sourcebooks.js';
+import { loadSourceReviews, applySourceReview } from './review.js';
 
 export interface ExpectedEntry {
   kind: string; name: string; category: string; status: string;
   source: { book: string; page?: number; pages?: string };
   acceptedReprints?: { book: string; page: number; note: string }[];
+  /** Explicit components for an aggregate expectation such as Combat rules. */
+  recordIds?: string[];
 }
 export function matchesExpectedSource(record: Content, entry: ExpectedEntry): boolean {
+  if (entry.recordIds) return entry.recordIds.includes(record.id);
   const key = (s: string) => s.toLowerCase().replace(/[^a-z0-9]/g, '');
   return (record.kind ?? 'spell') === entry.kind && key(record.name) === key(entry.name) &&
     [entry.source, ...(entry.acceptedReprints ?? [])].some(source => record.source.book === source.book ||
-      record.source.book === 'SRD 5.1' && source.book === 'PHB-2014');
+      record.source.book === 'SRD 5.1' && source.book === 'PHB-2014') ||
+    (record.kind ?? 'spell') === entry.kind && !!record.equivalentSources?.some(s => s.book === entry.source.book && key(s.name) === key(entry.name));
 }
 export interface Inventory {
   title: string; edition: string; evidence: unknown[]; research: Record<string, string>; entries: ExpectedEntry[];
@@ -24,6 +29,7 @@ const key = (s: string) => s.toLowerCase().replace(/[^a-z0-9]/g, '');
 export async function auditBook(book: string, root = ROOT) {
   const input = book.endsWith('.brew') ? path.resolve(root, book) : path.join(root, 'handbooks', `${book}.brew`);
   const config = await loadBookConfig(input, root);
+  const reviews = await loadSourceReviews(root, !!config.privateLibraryRoots?.length);
   const file = path.resolve(root, config.inventory ?? `manifests/${path.basename(input, '.brew')}.json`);
   const inventory = await readJson<Inventory>(file);
   if (inventory.edition !== '2014' || !Array.isArray(inventory.entries) || !inventory.research || !inventory.evidence?.length) throw new Error(`${file}: expected an independently sourced 2014 inventory with research status`);
@@ -33,7 +39,7 @@ export async function auditBook(book: string, root = ROOT) {
     try { files = await jsonFiles(dir); } catch (e) { if ((e as NodeJS.ErrnoException).code === 'ENOENT') continue; throw e; }
     for (const recordFile of files) {
       try {
-        const c = validateContent(await readJson(recordFile), recordFile);
+        const c = validateContent(applySourceReview(validateContent(await readJson(recordFile), recordFile), reviews), recordFile);
         if (ids.has(c.id)) diagnostics.push(`duplicate id ${c.id}: ${recordFile}`);
         ids.add(c.id); records.push(c);
       } catch (e) { diagnostics.push((e as Error).message); }
@@ -71,11 +77,12 @@ export async function auditBook(book: string, root = ROOT) {
         availableSourcePages = expectedPages.every(p => { const sheet = mapPrinted(source, p); return sheet >= 1 && sheet <= pageCounts.get(pdfFile)!; });
       } catch (e) { diagnostics.push(`${entry.source.book}: ${(e as Error).message}`); }
     }
-    coverage.push({ ...entry, structuredSources: [...new Set(candidates.map(r => r.source.book))], availableStructured: !!candidates.length, availableSourcePages,
-      includedStructured: candidates.some(r => used.has(r.id)),
+    const availableStructured = entry.recordIds ? entry.recordIds.length > 0 && entry.recordIds.every(id => candidates.some(r => r.id === id)) : !!candidates.length;
+    coverage.push({ ...entry, structuredSources: [...new Set(candidates.map(r => r.source.book))], availableStructured, availableSourcePages,
+      includedStructured: availableStructured && (entry.recordIds ? candidates.every(r => used.has(r.id)) : candidates.some(r => used.has(r.id))),
       includedSourcePages: availableSourcePages && expectedPages.every(p => supplied.get(entry.source.book)?.has(p)),
-      missing: !candidates.length && (config.allowOriginalPDF === false || !availableSourcePages),
-      unverified: entry.status === 'unverified' || !expectedPages.length || candidates.some(r => r.kind === 'magic-item' && r.reviewStatus !== 'reviewed'),
+      missing: !availableStructured,
+      unverified: entry.status === 'unverified' || !expectedPages.length || candidates.some(r => r.reviewStatus === 'transcribed' || r.kind === 'magic-item' && r.reviewStatus !== 'reviewed'),
     });
   }
   const review = await readJson<{ excludedCreatureIds: { id: string; reason: string }[] }>(path.join(root, 'data/research/import-review.json'));

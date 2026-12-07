@@ -1,0 +1,148 @@
+{
+  "id": "ammunition-1-2-or-3-srd51-2014",
+  "name": "Ammunition, +1, +2, or +3",
+  "type": "magic_item",
+  "subtype": null,
+  "ruleset": "2014",
+  "schemaVersion": 1,
+  "source": {
+    "book": "SRD 5.1",
+    "bookCode": "SRD51",
+    "pages": [
+      207
+    ],
+    "publisher": "Wizards of the Coast",
+    "publicationYear": null
+  },
+  "origin": "official",
+  "author": null,
+  "license": {
+    "type": "CC-BY-4.0",
+    "redistributable": true
+  },
+  "tags": null,
+  "aliases": [],
+  "relationships": [],
+  "replaces": null,
+  "replacedBy": null,
+  "status": {
+    "transcribed": true,
+    "reviewed": true,
+    "verified": false
+  },
+  "unknowns": {
+    "content.baseItemId": "not_extracted",
+    "content.charges": "not_extracted",
+    "content.recharge": "not_extracted",
+    "content.weight": "not_extracted",
+    "content.valueGP": "not_extracted",
+    "content.grantedSpellIds": "not_extracted",
+    "content.relatedCreatureIds": "not_extracted",
+    "content.cursed": "not_extracted",
+    "content.sentient": "not_extracted",
+    "content.consumable": "not_extracted",
+    "content.properties": "not_extracted",
+    "source.publicationYear": "not_extracted",
+    "author": "not_extracted",
+    "subtype": "not_extracted",
+    "tags": "not_extracted",
+    "replaces": "not_extracted",
+    "replacedBy": "not_extracted"
+  },
+  "enrichment": {
+    "version": 1,
+    "inputHash": "730d97aacbe4d730ae4b0017a7b5d1eedc5d8e0a2108c11cd6c8097ab70ebc19",
+    "verifiedFields": [],
+    "evidence": []
+  },
+  "provenance": {
+    "provider": "Official SRD PDF",
+    "upstreamId": "Ammunition, +1, +2, or +3",
+    "url": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf",
+    "revision": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+    "license": "CC-BY-4.0",
+    "corrections": [
+      "Filled a missing Open5e family from the official SRD; compared complete entry and rarity bonuses."
+    ]
+  },
+  "transcription": {
+    "kind": "magic-item",
+    "id": "ammunition-1-2-or-3-srd51-2014",
+    "name": "Ammunition, +1, +2, or +3",
+    "edition": "2014",
+    "source": {
+      "book": "SRD 5.1",
+      "page": 207
+    },
+    "category": "Weapon (any ammunition)",
+    "rarity": "uncommon (+1), rare (+2), or very rare (+3)",
+    "rarityOptions": [
+      "uncommon",
+      "rare",
+      "very rare"
+    ],
+    "attunement": {
+      "required": false,
+      "requirement": ""
+    },
+    "body": "You have a bonus to attack and damage rolls made with this piece of magic ammunition. The bonus is determined by the rarity of the ammunition. Once it hits a target, the ammunition is no longer magical.",
+    "aliases": [],
+    "reprints": [],
+    "srd51Status": "SRD/SKIP",
+    "reviewStatus": "reviewed",
+    "provenance": {
+      "provider": "Official SRD PDF",
+      "upstreamId": "Ammunition, +1, +2, or +3",
+      "url": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf",
+      "revision": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+      "license": "CC-BY-4.0",
+      "corrections": [
+        "Filled a missing Open5e family from the official SRD; compared complete entry and rarity bonuses."
+      ]
+    },
+    "sourceComparison": {
+      "url": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf",
+      "page": 207,
+      "method": "Official metadata and normalized full-entry token comparison; documented corrections applied."
+    },
+    "sourcePages": [
+      207
+    ],
+    "reviewEvidence": {
+      "source": {
+        "book": "SRD 5.1",
+        "sha256": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+        "pages": [
+          207
+        ],
+        "url": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf"
+      },
+      "contentHash": "003c5eefeb1a46a8bdce1165a9eff06501345d76e19f340a6d86840155192fe3",
+      "method": "Whole-entry source comparison with separate image review of non-linear tables and stat panels.",
+      "checks": [
+        "Category, rarity, and attunement compared to complete official metadata.",
+        "Complete ordered source wording, quantities, dice, and signs compared."
+      ]
+    }
+  },
+  "sections": [],
+  "tables": [],
+  "content": {
+    "itemType": "Weapon (any ammunition)",
+    "rarity": "uncommon (+1), rare (+2), or very rare (+3)",
+    "requiresAttunement": false,
+    "attunementRequirements": [],
+    "baseItemId": null,
+    "charges": null,
+    "recharge": null,
+    "weight": null,
+    "valueGP": null,
+    "grantedSpellIds": null,
+    "relatedCreatureIds": null,
+    "cursed": null,
+    "sentient": null,
+    "consumable": null,
+    "properties": null,
+    "description": "You have a bonus to attack and damage rolls made with this piece of magic ammunition. The bonus is determined by the rarity of the ammunition. Once it hits a target, the ammunition is no longer magical."
+  }
+}

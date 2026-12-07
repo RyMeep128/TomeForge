@@ -1,0 +1,57 @@
+{
+  "kind": "magic-item",
+  "id": "efreeti-bottle-srd51-2014",
+  "name": "Efreeti Bottle",
+  "edition": "2014",
+  "source": {
+    "book": "SRD 5.1",
+    "page": 220
+  },
+  "category": "Wondrous item",
+  "rarity": "very rare",
+  "rarityOptions": [
+    "very rare"
+  ],
+  "attunement": {
+    "required": false,
+    "requirement": ""
+  },
+  "body": "This painted brass bottle weighs 1 pound. When you use an action to remove the stopper, a cloud of thick smoke flows out of the bottle. At the end of your turn, the smoke disappears with a flash of harmless fire, and an efreeti appears in an unoccupied space within 30 feet of you.\n\nThe first time the bottle is opened, the GM rolls to determine what happens.\n\n| d100   | Effect                                                                                                                                                                                                                                                                                                                                                 |\n|--------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|\n| 01-10  | The efreeti attacks you. After fighting for 5 rounds, the efreeti disappears, and the bottle loses its magic.                                                                                                                                                                                                                                          |\n| 11-90  | The efreeti serves you for 1 hour, doing as you command. Then the efreeti returns to the bottle, and a new stopper contains it. The stopper can't be removed for 24 hours. The next two times the bottle is opened, the same effect occurs. If the bottle is opened a fourth time, the efreeti escapes and disappears, and the bottle loses its magic. |\n| 91-100 | The efreeti can cast the wish spell three times for you. It disappears when it grants the final wish or after 1 hour, and the bottle loses its magic.                                                                                                                                                                                                  |",
+  "aliases": [],
+  "reprints": [],
+  "srd51Status": "SRD/SKIP",
+  "reviewStatus": "reviewed",
+  "provenance": {
+    "provider": "Open5e",
+    "upstreamId": "efreeti-bottle",
+    "url": "https://raw.githubusercontent.com/open5e/open5e-api/7d21c969d9290259a04ab678addc6c758f4ffa03/data/v1/wotc-srd/MagicItem.json",
+    "revision": "7d21c969d9290259a04ab678addc6c758f4ffa03",
+    "license": "CC-BY-4.0",
+    "corrections": []
+  },
+  "sourceComparison": {
+    "url": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf",
+    "page": 220,
+    "method": "Official metadata and normalized full-entry token comparison; documented corrections applied."
+  },
+  "sourcePages": [
+    220
+  ],
+  "reviewEvidence": {
+    "source": {
+      "book": "SRD 5.1",
+      "sha256": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+      "pages": [
+        220
+      ],
+      "url": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf"
+    },
+    "contentHash": "0a2d4de2bfdd6acc5bafc20132664896393891e2147d4d6916190132d010436d",
+    "method": "Whole-entry source comparison with separate image review of non-linear tables and stat panels.",
+    "checks": [
+      "Category, rarity, and attunement compared to complete official metadata.",
+      "Complete ordered source wording, quantities, dice, and signs compared.",
+      "Table rows/cells, split columns, wrapping, and d100 00=100 endpoints checked against official page images."
+    ]
+  }
+}

@@ -3,7 +3,7 @@
   "name": "Mass Heal",
   "edition": "2014",
   "level": 9,
-  "school": "Conjuration",
+  "school": "Evocation",
   "classes": [
     "Cleric"
   ],
@@ -21,7 +21,8 @@
   "description": "A flood of healing energy flows from you into injured creatures around you. You restore up to 700 hit points, divided as you choose among any number of creatures that you can see within range. Creatures healed by this spell are also cured of all diseases and any effect making them blinded or deafened. This spell has no effect on undead or constructs.",
   "higherLevel": "",
   "source": {
-    "book": "SRD 5.1"
+    "book": "SRD 5.1",
+    "page": 163
   },
   "provenance": {
     "provider": "Open5e",
@@ -37,5 +38,25 @@
       "class": "Cleric",
       "kind": "base"
     }
-  ]
+  ],
+  "sourcePages": [
+    163
+  ],
+  "reviewStatus": "reviewed",
+  "reviewEvidence": {
+    "source": {
+      "book": "SRD 5.1",
+      "sha256": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+      "pages": [
+        163
+      ],
+      "url": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf"
+    },
+    "contentHash": "d7c7683568b36cbacce28ec42a560fdc0297efa05c6836b8c92886228404f3dd",
+    "method": "Full official digital-source comparison; source images inspected for discrepancies and tables.",
+    "checks": [
+      "Every casting field compared to the official entry; formatting-only punctuation/case ignored.",
+      "Full description and scaling compared in source order, not a word-presence count."
+    ]
+  }
 }

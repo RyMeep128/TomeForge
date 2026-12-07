@@ -1,0 +1,43 @@
+{
+  "kind": "rules",
+  "id": "miscellaneous-creatures-rules-srd51-2014",
+  "name": "Miscellaneous Creatures",
+  "edition": "2014",
+  "source": {
+    "book": "SRD 5.1",
+    "page": 366
+  },
+  "sourcePages": [
+    366
+  ],
+  "reviewStatus": "reviewed",
+  "body": "This appendix contains statistics for various animals, vermin, and other critters. The stat blocks are organized alphabetically by creature name.",
+  "provenance": {
+    "provider": "Official SRD PDF",
+    "upstreamId": "SRD 5.1:366:Miscellaneous Creatures",
+    "url": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf",
+    "revision": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+    "license": "CC-BY-4.0",
+    "corrections": [
+      "Normalized line wraps; reconstructed reading order. Machine extraction requires source-image review."
+    ]
+  },
+  "reviewEvidence": {
+    "source": {
+      "book": "SRD 5.1",
+      "sha256": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+      "pages": [
+        366
+      ],
+      "url": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf"
+    },
+    "contentHash": "bca3578ef9fc5eecd262e2679b7dd9321358532fccad3f0d85d5b99b48f1b9c2",
+    "method": "Independent monster-chapter coverage audit plus complete ordered wording and source-image checked template/variant tables.",
+    "checks": [
+      "Source rows outside all 317 base stat blocks audited; five omitted reusable sections identified and retained.",
+      "Half-Dragon resistance colors, breath forms, challenge thresholds, senses and complete template prose checked on p.320–321 images.",
+      "Complete Diseased Giant Rat and Insect Swarm variant boxes checked on p.378 and p.391 images.",
+      "Complete miscellaneous-creature introduction and NPC customization guidance checked on p.366 and p.395 images."
+    ]
+  }
+}

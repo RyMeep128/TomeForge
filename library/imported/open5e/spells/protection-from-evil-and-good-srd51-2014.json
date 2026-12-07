@@ -24,7 +24,8 @@
   "description": "Until the spell ends, one willing creature you touch is protected against certain types of creatures: aberrations, celestials, elementals, fey, fiends, and undead. The protection grants several benefits. Creatures of those types have disadvantage on attack rolls against the target. The target also can't be charmed, frightened, or possessed by them. If the target is already charmed, frightened, or possessed by such a creature, the target has advantage on any new saving throw against the relevant effect.",
   "higherLevel": "",
   "source": {
-    "book": "SRD 5.1"
+    "book": "SRD 5.1",
+    "page": 173
   },
   "provenance": {
     "provider": "Open5e",
@@ -57,5 +58,25 @@
       "kind": "optional",
       "grant": "Tasha's Additional Druid Spells"
     }
-  ]
+  ],
+  "sourcePages": [
+    173
+  ],
+  "reviewStatus": "reviewed",
+  "reviewEvidence": {
+    "source": {
+      "book": "SRD 5.1",
+      "sha256": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+      "pages": [
+        173
+      ],
+      "url": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf"
+    },
+    "contentHash": "69285d7efc82ee9707c00922040a58c2c43229e485373856e042b5c5fb116928",
+    "method": "Full official digital-source comparison; source images inspected for discrepancies and tables.",
+    "checks": [
+      "Every casting field compared to the official entry; formatting-only punctuation/case ignored.",
+      "Full description and scaling compared in source order, not a word-presence count."
+    ]
+  }
 }

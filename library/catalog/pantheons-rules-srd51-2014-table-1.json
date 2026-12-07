@@ -1,0 +1,168 @@
+{
+  "id": "pantheons-rules-srd51-2014-table-1",
+  "name": "Fantasy-Historical Pantheons: table 1",
+  "type": "table",
+  "subtype": null,
+  "ruleset": "2014",
+  "schemaVersion": 1,
+  "source": {
+    "book": "SRD 5.1",
+    "bookCode": "SRD51",
+    "pages": [
+      360,
+      361,
+      362
+    ],
+    "publisher": "Wizards of the Coast",
+    "publicationYear": null
+  },
+  "origin": "official",
+  "author": null,
+  "license": {
+    "type": "CC-BY-4.0",
+    "redistributable": true
+  },
+  "tags": null,
+  "aliases": [],
+  "relationships": [
+    {
+      "type": "belongs_to",
+      "targetId": "pantheons-rules-srd51-2014",
+      "external": false,
+      "conditions": []
+    }
+  ],
+  "replaces": null,
+  "replacedBy": null,
+  "status": {
+    "transcribed": true,
+    "reviewed": true,
+    "verified": false
+  },
+  "unknowns": {
+    "content.caption": "not_extracted",
+    "source.publicationYear": "not_extracted",
+    "author": "not_extracted",
+    "subtype": "not_extracted",
+    "tags": "not_extracted",
+    "replaces": "not_extracted",
+    "replacedBy": "not_extracted"
+  },
+  "enrichment": {
+    "version": 1,
+    "inputHash": "c5eb72fa6d79c9bc73b45be4051cd0abae48cceaab62c6c926d06e8e8bc01a03",
+    "verifiedFields": [],
+    "evidence": []
+  },
+  "provenance": {
+    "provider": "Official SRD PDF",
+    "upstreamId": "SRD 5.1:360:Fantasy-Historical Pantheons",
+    "url": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf",
+    "revision": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+    "license": "CC-BY-4.0",
+    "corrections": [
+      "Normalized line wraps; reconstructed reading order. Machine extraction requires source-image review."
+    ]
+  },
+  "transcription": null,
+  "sections": [],
+  "tables": [],
+  "content": {
+    "caption": null,
+    "columns": [
+      "Deity",
+      "Alignment",
+      "Suggested Domains",
+      "Symbol"
+    ],
+    "rows": [
+      [
+        "The Daghdha, god of weather and crops",
+        "CG",
+        "Nature, Trickery",
+        "Bubbling cauldron or shield"
+      ],
+      [
+        "Arawn, god of life and death",
+        "NE",
+        "Life, Death",
+        "Black star on gray background"
+      ],
+      [
+        "Belenus, god of sun, light, and warmth",
+        "NG",
+        "Light",
+        "Solar disk and standing stones"
+      ],
+      [
+        "Brigantia, goddess of rivers and livestock",
+        "NG",
+        "Life",
+        "Footbridge"
+      ],
+      [
+        "Diancecht, god of medicine and healing",
+        "LG",
+        "Life",
+        "Crossed oak and mistletoe branches"
+      ],
+      [
+        "Dunatis, god of mountains and peaks",
+        "N",
+        "Nature",
+        "Red sun-capped mountain peak"
+      ],
+      [
+        "Goibhniu, god of smiths and healing",
+        "NG",
+        "Knowledge, Life",
+        "Giant mallet over sword"
+      ],
+      [
+        "Lugh, god of arts, travel, and commerce",
+        "CN",
+        "Knowledge, Life",
+        "Pair of long hands"
+      ],
+      [
+        "Manannan mac Lir, god of oceans and sea creatures",
+        "LN",
+        "Nature, Tempest",
+        "Wave of white water on green"
+      ],
+      [
+        "Math Mathonwy, god of magic",
+        "NE",
+        "Knowledge",
+        "Staff"
+      ],
+      [
+        "Morrigan, goddess of battle",
+        "CE",
+        "War",
+        "Two crossed spears"
+      ],
+      [
+        "Nuada, god of war and warriors",
+        "N",
+        "War",
+        "Silver hand on black background"
+      ],
+      [
+        "Oghma, god of speech and writing",
+        "NG",
+        "Knowledge",
+        "Unfurled scroll"
+      ],
+      [
+        "Silvanus, god of nature and forests",
+        "N",
+        "Nature",
+        "Summer oak tree"
+      ]
+    ],
+    "markdown": "| Deity | Alignment | Suggested Domains | Symbol |\n| --- | --- | --- | --- |\n| The Daghdha, god of weather and crops | CG | Nature, Trickery | Bubbling cauldron or shield |\n| Arawn, god of life and death | NE | Life, Death | Black star on gray background |\n| Belenus, god of sun, light, and warmth | NG | Light | Solar disk and standing stones |\n| Brigantia, goddess of rivers and livestock | NG | Life | Footbridge |\n| Diancecht, god of medicine and healing | LG | Life | Crossed oak and mistletoe branches |\n| Dunatis, god of mountains and peaks | N | Nature | Red sun-capped mountain peak |\n| Goibhniu, god of smiths and healing | NG | Knowledge, Life | Giant mallet over sword |\n| Lugh, god of arts, travel, and commerce | CN | Knowledge, Life | Pair of long hands |\n| Manannan mac Lir, god of oceans and sea creatures | LN | Nature, Tempest | Wave of white water on green |\n| Math Mathonwy, god of magic | NE | Knowledge | Staff |\n| Morrigan, goddess of battle | CE | War | Two crossed spears |\n| Nuada, god of war and warriors | N | War | Silver hand on black background |\n| Oghma, god of speech and writing | NG | Knowledge | Unfurled scroll |\n| Silvanus, god of nature and forests | N | Nature | Summer oak tree |\n",
+    "parentSectionId": "pantheons-rules-srd51-2014",
+    "description": "| Deity | Alignment | Suggested Domains | Symbol |\n| --- | --- | --- | --- |\n| The Daghdha, god of weather and crops | CG | Nature, Trickery | Bubbling cauldron or shield |\n| Arawn, god of life and death | NE | Life, Death | Black star on gray background |\n| Belenus, god of sun, light, and warmth | NG | Light | Solar disk and standing stones |\n| Brigantia, goddess of rivers and livestock | NG | Life | Footbridge |\n| Diancecht, god of medicine and healing | LG | Life | Crossed oak and mistletoe branches |\n| Dunatis, god of mountains and peaks | N | Nature | Red sun-capped mountain peak |\n| Goibhniu, god of smiths and healing | NG | Knowledge, Life | Giant mallet over sword |\n| Lugh, god of arts, travel, and commerce | CN | Knowledge, Life | Pair of long hands |\n| Manannan mac Lir, god of oceans and sea creatures | LN | Nature, Tempest | Wave of white water on green |\n| Math Mathonwy, god of magic | NE | Knowledge | Staff |\n| Morrigan, goddess of battle | CE | War | Two crossed spears |\n| Nuada, god of war and warriors | N | War | Silver hand on black background |\n| Oghma, god of speech and writing | NG | Knowledge | Unfurled scroll |\n| Silvanus, god of nature and forests | N | Nature | Summer oak tree |\n"
+  }
+}

@@ -1,0 +1,170 @@
+{
+  "id": "storm-of-vengeance-srd51-2014",
+  "name": "Storm of Vengeance",
+  "type": "spell",
+  "subtype": null,
+  "ruleset": "2014",
+  "schemaVersion": 1,
+  "source": {
+    "book": "SRD 5.1",
+    "bookCode": "SRD51",
+    "pages": [
+      183
+    ],
+    "publisher": "Wizards of the Coast",
+    "publicationYear": null
+  },
+  "origin": "official",
+  "author": null,
+  "license": {
+    "type": "CC-BY-4.0",
+    "redistributable": true
+  },
+  "tags": null,
+  "aliases": null,
+  "relationships": [
+    {
+      "type": "available_to",
+      "targetId": "druid-class-srd51-2014",
+      "conditions": [],
+      "external": false
+    }
+  ],
+  "replaces": null,
+  "replacedBy": null,
+  "status": {
+    "transcribed": true,
+    "reviewed": true,
+    "verified": false
+  },
+  "unknowns": {
+    "content.components.materialCostGP": "not_extracted",
+    "content.components.materialConsumed": "not_extracted",
+    "content.subclassIds": "not_extracted",
+    "content.attackType": "not_extracted",
+    "content.conditionsApplied": "not_extracted",
+    "content.summonableCreatureIds": "not_extracted",
+    "source.publicationYear": "not_extracted",
+    "author": "not_extracted",
+    "subtype": "not_extracted",
+    "tags": "not_extracted",
+    "aliases": "not_extracted",
+    "replaces": "not_extracted",
+    "replacedBy": "not_extracted"
+  },
+  "enrichment": {
+    "version": 1,
+    "inputHash": "ee9e12a9f2bf0d5bcb8526fa5ddeab20be342a9036704ddf54fb7151416cf4c5",
+    "verifiedFields": [],
+    "evidence": []
+  },
+  "provenance": {
+    "provider": "Open5e",
+    "upstreamId": "srd_storm-of-vengeance",
+    "url": "https://github.com/open5e/open5e-api/blob/7d21c969d9290259a04ab678addc6c758f4ffa03/data/v2/wizards-of-the-coast/srd-2014/Spell.json",
+    "revision": "7d21c969d9290259a04ab678addc6c758f4ffa03",
+    "license": "CC-BY-4.0",
+    "corrections": []
+  },
+  "transcription": {
+    "id": "storm-of-vengeance-srd51-2014",
+    "name": "Storm of Vengeance",
+    "edition": "2014",
+    "level": 9,
+    "school": "Conjuration",
+    "classes": [
+      "Druid"
+    ],
+    "castingTime": "1 action",
+    "range": "Sight",
+    "components": {
+      "verbal": true,
+      "somatic": true,
+      "material": false,
+      "description": ""
+    },
+    "duration": "1 minute",
+    "concentration": true,
+    "ritual": false,
+    "description": "A churning storm cloud forms, centered on a point you can see and spreading to a radius of 360 feet. Lightning flashes in the area, thunder booms, and strong winds roar. Each creature under the cloud (no more than 5,000 feet beneath the cloud) when it appears must make a constitution saving throw. On a failed save, a creature takes 2d6 thunder damage and becomes deafened for 5 minutes. Each round you maintain concentration on this spell, the storm produces additional effects on your turn.\n\n**Round 2.** Acidic rain falls from the cloud. Each creature and object under the cloud takes 1d6 acid damage.\n\n**Round 3.** You call six bolts of lightning from the cloud to strike six creatures or objects of your choice beneath the cloud. A given creature or object can't be struck by more than one bolt. A struck creature must make a dexterity saving throw. The creature takes 10d6 lightning damage on a failed save, or half as much damage on a successful one.\n\n**Round 4.** Hailstones rain down from the cloud. Each creature under the cloud takes 2d6 bludgeoning damage.\n\n**Round 5-10.** Gusts and freezing rain assail the area under the cloud. The area becomes difficult terrain and is heavily obscured. Each creature there takes 1d6 cold damage. Ranged weapon attacks in the area are impossible. The wind and rain count as a severe distraction for the purposes of maintaining concentration on spells. Finally, gusts of strong wind (ranging from 20 to 50 miles per hour) automatically disperse fog, mists, and similar phenomena in the area, whether mundane or magical.",
+    "higherLevel": "",
+    "source": {
+      "book": "SRD 5.1",
+      "page": 183
+    },
+    "provenance": {
+      "provider": "Open5e",
+      "upstreamId": "srd_storm-of-vengeance",
+      "url": "https://github.com/open5e/open5e-api/blob/7d21c969d9290259a04ab678addc6c758f4ffa03/data/v2/wizards-of-the-coast/srd-2014/Spell.json",
+      "revision": "7d21c969d9290259a04ab678addc6c758f4ffa03",
+      "license": "CC-BY-4.0",
+      "corrections": []
+    },
+    "kind": "spell",
+    "availability": [
+      {
+        "class": "Druid",
+        "kind": "base"
+      }
+    ],
+    "sourcePages": [
+      183
+    ],
+    "reviewStatus": "reviewed",
+    "reviewEvidence": {
+      "source": {
+        "book": "SRD 5.1",
+        "sha256": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+        "pages": [
+          183
+        ],
+        "url": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf"
+      },
+      "contentHash": "4e9106b2138f052b61f500ffa1749b46a64d3c08a3e798b09d35b316bd02d77e",
+      "method": "Full official digital-source comparison; source images inspected for discrepancies and tables.",
+      "checks": [
+        "Every casting field compared to the official entry; formatting-only punctuation/case ignored.",
+        "Full description and scaling compared in source order, not a word-presence count."
+      ]
+    }
+  },
+  "sections": [],
+  "tables": [],
+  "content": {
+    "level": 9,
+    "school": "Conjuration",
+    "castingTime": "1 action",
+    "range": "Sight",
+    "duration": "1 minute",
+    "concentration": true,
+    "ritual": false,
+    "components": {
+      "verbal": true,
+      "somatic": true,
+      "material": false,
+      "materialDescription": "",
+      "materialCostGP": null,
+      "materialConsumed": null
+    },
+    "classIds": [
+      "druid-class-srd51-2014"
+    ],
+    "subclassIds": null,
+    "damageTypes": [
+      "thunder",
+      "acid",
+      "lightning",
+      "bludgeoning",
+      "cold"
+    ],
+    "savingThrows": [
+      "constitution",
+      "dexterity"
+    ],
+    "attackType": null,
+    "conditionsApplied": null,
+    "summonableCreatureIds": null,
+    "higherLevelDescription": "",
+    "description": "A churning storm cloud forms, centered on a point you can see and spreading to a radius of 360 feet. Lightning flashes in the area, thunder booms, and strong winds roar. Each creature under the cloud (no more than 5,000 feet beneath the cloud) when it appears must make a constitution saving throw. On a failed save, a creature takes 2d6 thunder damage and becomes deafened for 5 minutes. Each round you maintain concentration on this spell, the storm produces additional effects on your turn.\n\n**Round 2.** Acidic rain falls from the cloud. Each creature and object under the cloud takes 1d6 acid damage.\n\n**Round 3.** You call six bolts of lightning from the cloud to strike six creatures or objects of your choice beneath the cloud. A given creature or object can't be struck by more than one bolt. A struck creature must make a dexterity saving throw. The creature takes 10d6 lightning damage on a failed save, or half as much damage on a successful one.\n\n**Round 4.** Hailstones rain down from the cloud. Each creature under the cloud takes 2d6 bludgeoning damage.\n\n**Round 5-10.** Gusts and freezing rain assail the area under the cloud. The area becomes difficult terrain and is heavily obscured. Each creature there takes 1d6 cold damage. Ranged weapon attacks in the area are impossible. The wind and rain count as a severe distraction for the purposes of maintaining concentration on spells. Finally, gusts of strong wind (ranging from 20 to 50 miles per hour) automatically disperse fog, mists, and similar phenomena in the area, whether mundane or magical."
+  }
+}

@@ -1,0 +1,290 @@
+{
+  "id": "warlock-class-srd51-2014-table-1",
+  "name": "Warlock: table 1",
+  "type": "table",
+  "subtype": null,
+  "ruleset": "2014",
+  "schemaVersion": 1,
+  "source": {
+    "book": "SRD 5.1",
+    "bookCode": "SRD51",
+    "pages": [
+      46,
+      47,
+      48,
+      49,
+      50
+    ],
+    "publisher": "Wizards of the Coast",
+    "publicationYear": null
+  },
+  "origin": "official",
+  "author": null,
+  "license": {
+    "type": "CC-BY-4.0",
+    "redistributable": true
+  },
+  "tags": null,
+  "aliases": [],
+  "relationships": [
+    {
+      "type": "belongs_to",
+      "targetId": "warlock-class-srd51-2014",
+      "external": false,
+      "conditions": []
+    }
+  ],
+  "replaces": null,
+  "replacedBy": null,
+  "status": {
+    "transcribed": true,
+    "reviewed": true,
+    "verified": false
+  },
+  "unknowns": {
+    "content.caption": "not_extracted",
+    "source.publicationYear": "not_extracted",
+    "author": "not_extracted",
+    "subtype": "not_extracted",
+    "tags": "not_extracted",
+    "replaces": "not_extracted",
+    "replacedBy": "not_extracted"
+  },
+  "enrichment": {
+    "version": 1,
+    "inputHash": "c138ddd92a5035d2ea74a2cc357655b37ad4253a2c590329d4016f34de56ca5b",
+    "verifiedFields": [],
+    "evidence": []
+  },
+  "provenance": {
+    "provider": "Official SRD PDF",
+    "upstreamId": "SRD 5.1:46:Warlock",
+    "url": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf",
+    "revision": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+    "license": "CC-BY-4.0",
+    "corrections": [
+      "Normalized line wraps; reconstructed reading order. Machine extraction requires source-image review."
+    ]
+  },
+  "transcription": null,
+  "sections": [],
+  "tables": [],
+  "content": {
+    "caption": null,
+    "columns": [
+      "Level",
+      "Proficiency Bonus",
+      "Features",
+      "Cantrips Known",
+      "Spells Known",
+      "Spell Slots",
+      "Slot Level",
+      "Invocations Known"
+    ],
+    "rows": [
+      [
+        "1st",
+        "+2",
+        "Otherworldly Patron, Pact Magic",
+        "2",
+        "2",
+        "1",
+        "1st",
+        "—"
+      ],
+      [
+        "2nd",
+        "+2",
+        "Eldritch Invocations",
+        "2",
+        "3",
+        "2",
+        "1st",
+        "2"
+      ],
+      [
+        "3rd",
+        "+2",
+        "Pact Boon",
+        "2",
+        "4",
+        "2",
+        "2nd",
+        "2"
+      ],
+      [
+        "4th",
+        "+2",
+        "Ability Score Improvement",
+        "3",
+        "5",
+        "2",
+        "2nd",
+        "2"
+      ],
+      [
+        "5th",
+        "+3",
+        "—",
+        "3",
+        "6",
+        "2",
+        "3rd",
+        "3"
+      ],
+      [
+        "6th",
+        "+3",
+        "Otherworldly Patron feature",
+        "3",
+        "7",
+        "2",
+        "3rd",
+        "3"
+      ],
+      [
+        "7th",
+        "+3",
+        "—",
+        "3",
+        "8",
+        "2",
+        "4th",
+        "4"
+      ],
+      [
+        "8th",
+        "+3",
+        "Ability Score Improvement",
+        "3",
+        "9",
+        "2",
+        "4th",
+        "4"
+      ],
+      [
+        "9th",
+        "+4",
+        "—",
+        "3",
+        "10",
+        "2",
+        "5th",
+        "5"
+      ],
+      [
+        "10th",
+        "+4",
+        "Otherworldly Patron feature",
+        "4",
+        "10",
+        "2",
+        "5th",
+        "5"
+      ],
+      [
+        "11th",
+        "+4",
+        "Mystic Arcanum (6th level)",
+        "4",
+        "11",
+        "3",
+        "5th",
+        "5"
+      ],
+      [
+        "12th",
+        "+4",
+        "Ability Score Improvement",
+        "4",
+        "11",
+        "3",
+        "5th",
+        "6"
+      ],
+      [
+        "13th",
+        "+5",
+        "Mystic Arcanum (7th level)",
+        "4",
+        "12",
+        "3",
+        "5th",
+        "6"
+      ],
+      [
+        "14th",
+        "+5",
+        "Otherworldly Patron feature",
+        "4",
+        "12",
+        "3",
+        "5th",
+        "6"
+      ],
+      [
+        "15th",
+        "+5",
+        "Mystic Arcanum (8th level)",
+        "4",
+        "13",
+        "3",
+        "5th",
+        "7"
+      ],
+      [
+        "16th",
+        "+5",
+        "Ability Score Improvement",
+        "4",
+        "13",
+        "3",
+        "5th",
+        "7"
+      ],
+      [
+        "17th",
+        "+6",
+        "Mystic Arcanum (9th level)",
+        "4",
+        "14",
+        "4",
+        "5th",
+        "7"
+      ],
+      [
+        "18th",
+        "+6",
+        "—",
+        "4",
+        "14",
+        "4",
+        "5th",
+        "8"
+      ],
+      [
+        "19th",
+        "+6",
+        "Ability Score Improvement",
+        "4",
+        "15",
+        "4",
+        "5th",
+        "8"
+      ],
+      [
+        "20th",
+        "+6",
+        "Eldritch Master",
+        "4",
+        "15",
+        "4",
+        "5th",
+        "8"
+      ]
+    ],
+    "markdown": "| Level | Proficiency Bonus | Features | Cantrips Known | Spells Known | Spell Slots | Slot Level | Invocations Known |\n| --- | --- | --- | --- | --- | --- | --- | --- |\n| 1st | +2 | Otherworldly Patron, Pact Magic | 2 | 2 | 1 | 1st | — |\n| 2nd | +2 | Eldritch Invocations | 2 | 3 | 2 | 1st | 2 |\n| 3rd | +2 | Pact Boon | 2 | 4 | 2 | 2nd | 2 |\n| 4th | +2 | Ability Score Improvement | 3 | 5 | 2 | 2nd | 2 |\n| 5th | +3 | — | 3 | 6 | 2 | 3rd | 3 |\n| 6th | +3 | Otherworldly Patron feature | 3 | 7 | 2 | 3rd | 3 |\n| 7th | +3 | — | 3 | 8 | 2 | 4th | 4 |\n| 8th | +3 | Ability Score Improvement | 3 | 9 | 2 | 4th | 4 |\n| 9th | +4 | — | 3 | 10 | 2 | 5th | 5 |\n| 10th | +4 | Otherworldly Patron feature | 4 | 10 | 2 | 5th | 5 |\n| 11th | +4 | Mystic Arcanum (6th level) | 4 | 11 | 3 | 5th | 5 |\n| 12th | +4 | Ability Score Improvement | 4 | 11 | 3 | 5th | 6 |\n| 13th | +5 | Mystic Arcanum (7th level) | 4 | 12 | 3 | 5th | 6 |\n| 14th | +5 | Otherworldly Patron feature | 4 | 12 | 3 | 5th | 6 |\n| 15th | +5 | Mystic Arcanum (8th level) | 4 | 13 | 3 | 5th | 7 |\n| 16th | +5 | Ability Score Improvement | 4 | 13 | 3 | 5th | 7 |\n| 17th | +6 | Mystic Arcanum (9th level) | 4 | 14 | 4 | 5th | 7 |\n| 18th | +6 | — | 4 | 14 | 4 | 5th | 8 |\n| 19th | +6 | Ability Score Improvement | 4 | 15 | 4 | 5th | 8 |\n| 20th | +6 | Eldritch Master | 4 | 15 | 4 | 5th | 8 |\n",
+    "parentSectionId": "warlock-class-srd51-2014",
+    "description": "| Level | Proficiency Bonus | Features | Cantrips Known | Spells Known | Spell Slots | Slot Level | Invocations Known |\n| --- | --- | --- | --- | --- | --- | --- | --- |\n| 1st | +2 | Otherworldly Patron, Pact Magic | 2 | 2 | 1 | 1st | — |\n| 2nd | +2 | Eldritch Invocations | 2 | 3 | 2 | 1st | 2 |\n| 3rd | +2 | Pact Boon | 2 | 4 | 2 | 2nd | 2 |\n| 4th | +2 | Ability Score Improvement | 3 | 5 | 2 | 2nd | 2 |\n| 5th | +3 | — | 3 | 6 | 2 | 3rd | 3 |\n| 6th | +3 | Otherworldly Patron feature | 3 | 7 | 2 | 3rd | 3 |\n| 7th | +3 | — | 3 | 8 | 2 | 4th | 4 |\n| 8th | +3 | Ability Score Improvement | 3 | 9 | 2 | 4th | 4 |\n| 9th | +4 | — | 3 | 10 | 2 | 5th | 5 |\n| 10th | +4 | Otherworldly Patron feature | 4 | 10 | 2 | 5th | 5 |\n| 11th | +4 | Mystic Arcanum (6th level) | 4 | 11 | 3 | 5th | 5 |\n| 12th | +4 | Ability Score Improvement | 4 | 11 | 3 | 5th | 6 |\n| 13th | +5 | Mystic Arcanum (7th level) | 4 | 12 | 3 | 5th | 6 |\n| 14th | +5 | Otherworldly Patron feature | 4 | 12 | 3 | 5th | 6 |\n| 15th | +5 | Mystic Arcanum (8th level) | 4 | 13 | 3 | 5th | 7 |\n| 16th | +5 | Ability Score Improvement | 4 | 13 | 3 | 5th | 7 |\n| 17th | +6 | Mystic Arcanum (9th level) | 4 | 14 | 4 | 5th | 7 |\n| 18th | +6 | — | 4 | 14 | 4 | 5th | 8 |\n| 19th | +6 | Ability Score Improvement | 4 | 15 | 4 | 5th | 8 |\n| 20th | +6 | Eldritch Master | 4 | 15 | 4 | 5th | 8 |\n"
+  }
+}

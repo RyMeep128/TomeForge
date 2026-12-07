@@ -1,0 +1,43 @@
+{
+  "kind": "rules",
+  "id": "insect-swarm-variants-rules-srd51-2014",
+  "name": "Insect Swarm Variants",
+  "edition": "2014",
+  "source": {
+    "book": "SRD 5.1",
+    "page": 391
+  },
+  "sourcePages": [
+    391
+  ],
+  "reviewStatus": "reviewed",
+  "body": "Different kinds of insects can gather in swarms, and each swarm has the special characteristics described below.\n\n**Swarm of Beetles.** A swarm of beetles gains a burrowing speed of 5 feet.\n\n**Swarm of Centipedes.** A creature reduced to 0 hit points by a swarm of centipedes is stable but poisoned for 1 hour, even after regaining hit points, and paralyzed while poisoned in this way.\n\n**Swarm of Spiders.** A swarm of spiders has the following additional traits. Spider Climb. The swarm can climb difficult surfaces, including upside down on ceilings, without needing to make an ability check. Web Sense. While in contact with a web, the swarm knows the exact location of any other creature in contact with the same web. Web Walker. The swarm ignores movement restrictions caused by webbing.\n\n**Swarm of Wasps.** A swarm of wasps has a walking speed of 5 feet, a flying speed of 30 feet, and no climbing speed.",
+  "provenance": {
+    "provider": "Official SRD PDF",
+    "upstreamId": "SRD 5.1:391:Insect Swarm Variants",
+    "url": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf",
+    "revision": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+    "license": "CC-BY-4.0",
+    "corrections": [
+      "Normalized line wraps; reconstructed reading order. Machine extraction requires source-image review."
+    ]
+  },
+  "reviewEvidence": {
+    "source": {
+      "book": "SRD 5.1",
+      "sha256": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+      "pages": [
+        391
+      ],
+      "url": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf"
+    },
+    "contentHash": "c47e9ef3dd60595761266938844ece099ced2b21190443a4af5168f111caa12d",
+    "method": "Independent monster-chapter coverage audit plus complete ordered wording and source-image checked template/variant tables.",
+    "checks": [
+      "Source rows outside all 317 base stat blocks audited; five omitted reusable sections identified and retained.",
+      "Half-Dragon resistance colors, breath forms, challenge thresholds, senses and complete template prose checked on p.320–321 images.",
+      "Complete Diseased Giant Rat and Insect Swarm variant boxes checked on p.378 and p.391 images.",
+      "Complete miscellaneous-creature introduction and NPC customization guidance checked on p.366 and p.395 images."
+    ]
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "kind": "magic-item",
+  "id": "shield-1-2-or-3-srd51-2014",
+  "name": "Shield, +1, +2, or +3",
+  "edition": "2014",
+  "source": {
+    "book": "SRD 5.1",
+    "page": 242
+  },
+  "category": "Armor (shield)",
+  "rarity": "uncommon (+1), rare (+2), or very rare (+3)",
+  "rarityOptions": [
+    "uncommon",
+    "rare",
+    "very rare"
+  ],
+  "attunement": {
+    "required": false,
+    "requirement": ""
+  },
+  "body": "While holding this shield, you have a bonus to AC determined by the shield's rarity. This bonus is in addition to the shield's normal bonus to AC.",
+  "aliases": [],
+  "reprints": [],
+  "srd51Status": "SRD/SKIP",
+  "reviewStatus": "reviewed",
+  "provenance": {
+    "provider": "Official SRD PDF",
+    "upstreamId": "Shield, +1, +2, or +3",
+    "url": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf",
+    "revision": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+    "license": "CC-BY-4.0",
+    "corrections": [
+      "Filled a missing Open5e family from the official SRD; compared complete entry and rarity bonuses."
+    ]
+  },
+  "sourceComparison": {
+    "url": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf",
+    "page": 242,
+    "method": "Official metadata and normalized full-entry token comparison; documented corrections applied."
+  },
+  "sourcePages": [
+    242
+  ],
+  "reviewEvidence": {
+    "source": {
+      "book": "SRD 5.1",
+      "sha256": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+      "pages": [
+        242
+      ],
+      "url": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf"
+    },
+    "contentHash": "550c95b474fca46c30da49e150ea82611a0c67bdc431a147b172f3d0205382a0",
+    "method": "Whole-entry source comparison with separate image review of non-linear tables and stat panels.",
+    "checks": [
+      "Category, rarity, and attunement compared to complete official metadata.",
+      "Complete ordered source wording, quantities, dice, and signs compared."
+    ]
+  }
+}

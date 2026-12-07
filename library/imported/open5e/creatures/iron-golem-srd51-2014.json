@@ -4,7 +4,8 @@
   "name": "Iron Golem",
   "edition": "2014",
   "source": {
-    "book": "SRD 5.1"
+    "book": "SRD 5.1",
+    "page": 317
   },
   "provenance": {
     "provider": "Open5e",
@@ -15,7 +16,7 @@
     "corrections": []
   },
   "size": "Large",
-  "type": "Construct (Golems)",
+  "type": "Construct",
   "alignment": "unaligned",
   "cr": 16,
   "armorClass": 20,
@@ -40,7 +41,7 @@
   "defenses": [
     {
       "label": "Damage Immunities",
-      "text": "fire, poison, psychic; bludgeoning, piercing, and slashing from nonmagical attacks not made with adamantine weapons"
+      "text": "fire, poison, psychic; bludgeoning, piercing, and slashing from nonmagical attacks that aren’t adamantine"
     },
     {
       "label": "Condition Immunities",
@@ -48,7 +49,7 @@
     }
   ],
   "senses": "darkvision 120 ft., passive Perception 10",
-  "languages": "understands the languages of its creator but can't speak",
+  "languages": "understands the languages of its creator but can’t speak",
   "description": "",
   "legendaryDescription": "",
   "traits": [
@@ -66,26 +67,26 @@
     },
     {
       "name": "Magic Weapons",
-      "description": "The golem's weapon attacks are magical."
+      "description": "The golem’s weapon attacks are magical."
     }
   ],
   "actions": [
     {
       "name": "Multiattack",
-      "description": "The golem makes two melee attacks.",
       "section": "ACTION",
       "order": 0,
+      "description": "The golem makes two melee attacks.",
       "attacks": []
     },
     {
       "name": "Slam",
-      "description": "Melee Weapon Attack: +13 to hit, reach 5 ft., one target. Hit: 20 (3d8 + 7) bludgeoning damage.",
       "section": "ACTION",
       "order": 1,
+      "description": "Melee Weapon Attack: +13 to hit, reach 5 ft., one target. Hit: 20 (3d8 + 7) bludgeoning damage.",
       "attacks": [
         {
           "attack_type": "WEAPON",
-          "damage_bonus": null,
+          "damage_bonus": 7,
           "damage_die_count": 3,
           "damage_die_type": "D8",
           "damage_type": "bludgeoning",
@@ -106,13 +107,13 @@
     },
     {
       "name": "Sword",
-      "description": "Melee Weapon Attack: +13 to hit, reach 10 ft., one target. Hit: 23 (3d10 + 7) slashing damage.",
       "section": "ACTION",
       "order": 2,
+      "description": "Melee Weapon Attack: +13 to hit, reach 10 ft., one target. Hit: 23 (3d10 + 7) slashing damage.",
       "attacks": [
         {
           "attack_type": "WEAPON",
-          "damage_bonus": null,
+          "damage_bonus": 7,
           "damage_die_count": 3,
           "damage_die_type": "D10",
           "damage_type": "slashing",
@@ -132,11 +133,36 @@
       ]
     },
     {
-      "name": "Poison Breath",
-      "description": "The golem exhales poisonous gas in a 15-foot cone. Each creature in that area must make a DC 19 Constitution saving throw, taking 45 (10d8) poison damage on a failed save, or half as much damage on a successful one.",
+      "name": "Poison Breath (Recharge 6)",
       "section": "ACTION",
       "order": 3,
+      "description": "The golem exhales poisonous gas in a 15---foot cone. Each creature in that area must make a DC 19 Constitution saving throw, taking 45 (10d8) poison damage on a failed save, or half as much damage on a successful one.",
       "attacks": []
     }
-  ]
+  ],
+  "typeLine": "Large construct, unaligned",
+  "experiencePoints": 15000,
+  "sourcePages": [
+    317
+  ],
+  "reviewStatus": "reviewed",
+  "reviewEvidence": {
+    "source": {
+      "book": "SRD 5.1",
+      "sha256": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+      "pages": [
+        317
+      ],
+      "url": "https://media.wizards.com/2023/downloads/dnd/SRD_CC_v5.1.pdf"
+    },
+    "contentHash": "054378c4a9e369c44c6cb13ac98544d9a86bd634315e4b11f85f864a8d699eca",
+    "method": "Complete field-by-field and ordered digital source comparison; source-image review of substantive differences and variants.",
+    "checks": [
+      "Every source stat block located independently by printed heading and column order.",
+      "All ability scores and printed modifiers, AC, HP/dice, movement, saves, skills, defenses, senses, languages, CR and XP compared.",
+      "Complete feature wording and usage limits retained in source order with separate action, reaction, and legendary-action sections.",
+      "Printed discrepancies checked on source images: bear attacks, dragon movement, Solar death threshold, devil CR/immunities, swarm skills, NPC HP/skills, Kraken attacks, Purple Worm attacks, Assassin damage and Harpy/Werewolf wording.",
+      "Structured attack hit bonuses, reach, ranges, and primary damage synchronized with source text."
+    ]
+  }
 }

@@ -1,0 +1,137 @@
+{
+  "id": "grappler-feat-srd51-2014",
+  "name": "Grappler",
+  "type": "feat",
+  "subtype": null,
+  "ruleset": "2014",
+  "schemaVersion": 1,
+  "source": {
+    "book": "SRD 5.1",
+    "bookCode": "SRD51",
+    "pages": [
+      75
+    ],
+    "publisher": "Wizards of the Coast",
+    "publicationYear": null
+  },
+  "origin": "official",
+  "author": null,
+  "license": {
+    "type": "CC-BY-4.0",
+    "redistributable": true
+  },
+  "tags": null,
+  "aliases": null,
+  "relationships": [
+    {
+      "type": "grants",
+      "targetId": "grappler-feat-srd51-2014-feature-unknown-grappler",
+      "conditions": [],
+      "external": false
+    }
+  ],
+  "replaces": null,
+  "replacedBy": null,
+  "status": {
+    "transcribed": true,
+    "reviewed": true,
+    "verified": false
+  },
+  "unknowns": {
+    "content.category": "not_extracted",
+    "content.repeatable": "not_extracted",
+    "content.minimumLevel": "not_extracted",
+    "content.abilityScoreBonuses": "not_extracted",
+    "content.grantedSpellIds": "not_extracted",
+    "content.grantedProficiencies": "not_extracted",
+    "source.publicationYear": "not_extracted",
+    "author": "not_extracted",
+    "subtype": "not_extracted",
+    "tags": "not_extracted",
+    "aliases": "not_extracted",
+    "replaces": "not_extracted",
+    "replacedBy": "not_extracted",
+    "content.features.0.level": "not_extracted"
+  },
+  "enrichment": {
+    "version": 1,
+    "inputHash": "fa916aa793886efca83a0ed293330b0d28039a647a495e5fc245752f0c233948",
+    "verifiedFields": [],
+    "evidence": []
+  },
+  "provenance": {
+    "provider": "Official SRD PDF",
+    "upstreamId": "SRD 5.1:75:Grappler",
+    "url": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf",
+    "revision": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+    "license": "CC-BY-4.0",
+    "corrections": [
+      "Normalized line wraps; reconstructed reading order. Machine extraction requires source-image review."
+    ]
+  },
+  "transcription": {
+    "kind": "feat",
+    "id": "grappler-feat-srd51-2014",
+    "name": "Grappler",
+    "edition": "2014",
+    "source": {
+      "book": "SRD 5.1",
+      "page": 75
+    },
+    "sourcePages": [
+      75
+    ],
+    "reviewStatus": "reviewed",
+    "body": "Prerequisite: Strength 13 or higher You’ve developed the skills necessary to hold your own in close--quarters grappling. You gain the following benefits:\n\n- You have advantage on attack rolls against a\n\ncreature you are grappling.\n\n- You can use your action to try to pin a creature\n\ngrappled by you. To do so, make another grapple check. If you succeed, you and the creature are both restrained until the grapple ends.",
+    "provenance": {
+      "provider": "Official SRD PDF",
+      "upstreamId": "SRD 5.1:75:Grappler",
+      "url": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf",
+      "revision": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+      "license": "CC-BY-4.0",
+      "corrections": [
+        "Normalized line wraps; reconstructed reading order. Machine extraction requires source-image review."
+      ]
+    },
+    "reviewEvidence": {
+      "source": {
+        "book": "SRD 5.1",
+        "sha256": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+        "pages": [
+          75
+        ],
+        "url": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf"
+      },
+      "contentHash": "cfcaa65b305fd16da29f17819414ff2c6c6edc0cefa341e56afc3a99defbc15f",
+      "method": "Complete ordered digital source comparison for an entry without non-linear tables.",
+      "checks": [
+        "Full source heading and exact section boundaries checked.",
+        "Complete ordered wording, numbers, dice, and arithmetic signs match the official source.",
+        "No table cells are inferred or excluded from this entry."
+      ]
+    }
+  },
+  "sections": [],
+  "tables": [],
+  "content": {
+    "category": null,
+    "repeatable": null,
+    "minimumLevel": null,
+    "prerequisites": [
+      {
+        "op": "text",
+        "text": "Strength 13 or higher You’ve developed the skills necessary to hold your own in close--quarters grappling. You gain the following benefits:"
+      }
+    ],
+    "abilityScoreBonuses": null,
+    "grantedSpellIds": null,
+    "grantedProficiencies": null,
+    "features": [
+      {
+        "level": null,
+        "featureId": "grappler-feat-srd51-2014-feature-unknown-grappler"
+      }
+    ],
+    "description": "Prerequisite: Strength 13 or higher You’ve developed the skills necessary to hold your own in close--quarters grappling. You gain the following benefits:\n\n- You have advantage on attack rolls against a\n\ncreature you are grappling.\n\n- You can use your action to try to pin a creature\n\ngrappled by you. To do so, make another grapple check. If you succeed, you and the creature are both restrained until the grapple ends."
+  }
+}

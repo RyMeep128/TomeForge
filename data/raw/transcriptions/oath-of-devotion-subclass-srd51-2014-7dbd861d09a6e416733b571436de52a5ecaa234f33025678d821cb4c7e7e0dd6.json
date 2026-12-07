@@ -1,0 +1,47 @@
+{
+  "kind": "subclass",
+  "id": "oath-of-devotion-subclass-srd51-2014",
+  "name": "Oath of Devotion",
+  "edition": "2014",
+  "source": {
+    "book": "SRD 5.1",
+    "page": 32
+  },
+  "sourcePages": [
+    32,
+    33,
+    34
+  ],
+  "reviewStatus": "reviewed",
+  "body": "The Oath of Devotion binds a paladin to the loftiest ideals of justice, virtue, and order. Sometimes called cavaliers, white knights, or holy warriors, these paladins meet the ideal of the knight in shining armor, acting with honor in pursuit of justice and the greater good. They hold themselves to the highest standards of conduct, and some, for better or worse, hold the rest of the world to the same standards. Many who swear this oath are devoted to gods of law and good and use their gods’ tenets as the measure of their devotion. They hold angels—the perfect servants of good—as their ideals, and incorporate images of angelic wings into their helmets or coats of arms.\n\n#### Tenets of Devotion\n\nThough the exact words and strictures of the Oath of Devotion vary, paladins of this oath share these tenets.\n\n**Honesty.** Don’t lie or cheat. Let your word be your promise.\n\n**Courage.** Never fear to act, though caution is wise.\n\n**Compassion.** Aid others, protect the weak, and punish those who threaten them. Show mercy to your foes, but temper it with wisdom.\n\n**Honor.** Treat others with fairness, and let your honorable deeds be an example to them. Do as much good as possible while causing the least amount of harm.\n\n**Duty.** Be responsible for your actions and their consequences, protect those entrusted to your care, and obey those who have just authority over you.\n\n#### Oath Spells\n\nYou gain oath spells at the paladin levels listed.\n\n#### Oath of Devotion Spells\n\n| Paladin Level | Spells |\n| --- | --- |\n| 3rd | protection from evil and good, sanctuary |\n| 5th | lesser restoration, zone of truth |\n| 9th | beacon of hope, dispel magic |\n| 13th | freedom of movement, guardian of faith |\n| 17th | commune, flame strike |\n\n#### Channel Divinity\n\nWhen you take this oath at 3rd level, you gain the following two Channel Divinity options.\n\n**Sacred Weapon.** As an action, you can imbue one weapon that you are holding with positive energy, using your Channel Divinity. For 1 minute, you add your Charisma modifier to attack rolls made with that weapon (with a minimum bonus of +1). The weapon also emits bright light in a 20--foot radius and dim light 20 feet beyond that. If the weapon is not already magical, it becomes magical for the duration. You can end this effect on your turn as part of any other action. If you are no longer holding or carrying this weapon, or if you fall unconscious, this effect ends.\n\n**Turn the Unholy.** As an action, you present your holy symbol and speak a prayer censuring fiends and undead, using your Channel Divinity. Each fiend or undead that can see or hear you within 30 feet of you must make a Wisdom saving throw. If the creature fails its saving throw, it is turned for 1 minute or until it takes damage. A turned creature must spend its turns trying to move as far away from you as it can, and it can’t willingly move to a space within 30 feet of you. It also can’t take reactions. For its action, it can use only the Dash action or try to escape from an effect that prevents it from moving. If there’s nowhere to move, the creature can use the Dodge action.\n\n#### Aura of Devotion\n\nStarting at 7th level, you and friendly creatures within 10 feet of you can’t be charmed while you are conscious. At 18th level, the range of this aura increases to 30 feet.\n\n#### Purity of Spirit\n\nBeginning at 15th level, you are always under the effects of a protection from evil and good spell.\n\n#### Holy Nimbus\n\nAt 20th level, as an action, you can emanate an aura of sunlight. For 1 minute, bright light shines from you in a 30--foot radius, and dim light shines 30 feet beyond that. Whenever an enemy creature starts its turn in the bright light, the creature takes 10 radiant damage. In addition, for the duration, you have advantage on saving throws against spells cast by fiends or undead. Once you use this feature, you can’t use it again until you finish a long rest.",
+  "provenance": {
+    "provider": "Official SRD PDF",
+    "upstreamId": "SRD 5.1:32:Oath of Devotion",
+    "url": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf",
+    "revision": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+    "license": "CC-BY-4.0",
+    "corrections": [
+      "Normalized line wraps; reconstructed reading order. Machine extraction requires source-image review."
+    ]
+  },
+  "reviewEvidence": {
+    "source": {
+      "book": "SRD 5.1",
+      "sha256": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+      "pages": [
+        32,
+        33,
+        34
+      ],
+      "url": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf"
+    },
+    "contentHash": "b75955d36137403de88fde1729af7aaa5110e89a018ccb5a7293005f168ff8c0",
+    "method": "Complete source wording plus individually image-checked ancestry and subclass spell table cells.",
+    "checks": [
+      "All table headers, every row/cell, saving throw abilities, breath dimensions, spell names and level thresholds checked on source page images.",
+      "Joined split tables and wrapped spell names; promoted table titles to headings without discarding cells.",
+      "Circle spells retain all seven SRD environments and their four rows; no PHB-only environment is invented.",
+      "Generic druid and paladin sidebars retained with their base class records."
+    ]
+  }
+}

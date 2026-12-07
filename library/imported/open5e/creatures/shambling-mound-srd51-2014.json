@@ -4,7 +4,8 @@
   "name": "Shambling Mound",
   "edition": "2014",
   "source": {
-    "book": "SRD 5.1"
+    "book": "SRD 5.1",
+    "page": 345
   },
   "provenance": {
     "provider": "Open5e",
@@ -54,7 +55,7 @@
       "text": "blinded, deafened, exhaustion"
     }
   ],
-  "senses": "blindsight 60 ft., passive Perception 10",
+  "senses": "blindsight 60 ft. (blind beyond this radius), passive Perception 10",
   "languages": "—",
   "description": "",
   "legendaryDescription": "",
@@ -67,20 +68,20 @@
   "actions": [
     {
       "name": "Multiattack",
-      "description": "The shambling mound makes two slam attacks. If both attacks hit a Medium or smaller target, the target is grappled (escape DC 14), and the shambling mound uses its Engulf on it.",
       "section": "ACTION",
       "order": 0,
+      "description": "The shambling mound makes two slam attacks. If both attacks hit a Medium or smaller target, the target is grappled (escape DC 14), and the shambling mound uses its Engulf on it.",
       "attacks": []
     },
     {
       "name": "Slam",
-      "description": "Melee Weapon Attack: +7 to hit, reach 5 ft., one target. Hit: 13 (2d8 + 4) bludgeoning damage.",
       "section": "ACTION",
       "order": 1,
+      "description": "Melee Weapon Attack: +7 to hit, reach 5 ft., one target. Hit: 13 (2d8 + 4) bludgeoning damage.",
       "attacks": [
         {
           "attack_type": "WEAPON",
-          "damage_bonus": null,
+          "damage_bonus": 4,
           "damage_die_count": 2,
           "damage_die_type": "D8",
           "damage_type": "bludgeoning",
@@ -101,10 +102,35 @@
     },
     {
       "name": "Engulf",
-      "description": "The shambling mound engulfs a Medium or smaller creature grappled by it. The engulfed target is blinded, restrained, and unable to breathe, and it must succeed on a DC 14 Constitution saving throw at the start of each of the mound's turns or take 13 (2d8 + 4) bludgeoning damage. If the mound moves, the engulfed target moves with it. The mound can have only one creature engulfed at a time.",
       "section": "ACTION",
       "order": 2,
+      "description": "The shambling mound engulfs a Medium or smaller creature grappled by it. The engulfed target is blinded, restrained, and unable to breathe, and it must succeed on a DC 14 Constitution saving throw at the start of each of the mound’s turns or take 13 (2d8 + 4) bludgeoning damage. If the mound moves, the engulfed target moves with it. The mound can have only one creature engulfed at a time.",
       "attacks": []
     }
-  ]
+  ],
+  "typeLine": "Large plant, unaligned",
+  "experiencePoints": 1800,
+  "sourcePages": [
+    345
+  ],
+  "reviewStatus": "reviewed",
+  "reviewEvidence": {
+    "source": {
+      "book": "SRD 5.1",
+      "sha256": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+      "pages": [
+        345
+      ],
+      "url": "https://media.wizards.com/2023/downloads/dnd/SRD_CC_v5.1.pdf"
+    },
+    "contentHash": "7285eab590e7ffed7a35fe15ebdc997ee86f379917d17ccc5cbd9f06db83c161",
+    "method": "Complete field-by-field and ordered digital source comparison; source-image review of substantive differences and variants.",
+    "checks": [
+      "Every source stat block located independently by printed heading and column order.",
+      "All ability scores and printed modifiers, AC, HP/dice, movement, saves, skills, defenses, senses, languages, CR and XP compared.",
+      "Complete feature wording and usage limits retained in source order with separate action, reaction, and legendary-action sections.",
+      "Printed discrepancies checked on source images: bear attacks, dragon movement, Solar death threshold, devil CR/immunities, swarm skills, NPC HP/skills, Kraken attacks, Purple Worm attacks, Assassin damage and Harpy/Werewolf wording.",
+      "Structured attack hit bonuses, reach, ranges, and primary damage synchronized with source text."
+    ]
+  }
 }

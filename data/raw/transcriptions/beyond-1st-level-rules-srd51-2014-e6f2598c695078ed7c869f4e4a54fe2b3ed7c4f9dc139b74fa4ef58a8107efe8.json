@@ -1,0 +1,44 @@
+{
+  "kind": "rules",
+  "id": "beyond-1st-level-rules-srd51-2014",
+  "name": "Beyond 1st Level",
+  "edition": "2014",
+  "source": {
+    "book": "SRD 5.1",
+    "page": 56
+  },
+  "sourcePages": [
+    56
+  ],
+  "reviewStatus": "reviewed",
+  "body": "As your character goes on adventures and overcomes challenges, he or she gains experience, represented by experience points. A character who reaches a specified experience point total advances in capability. This advancement is called gaining a\n\nlevel. When your character gains a level, his or her class often grants additional features, as detailed in the class description. Some of these features allow you to increase your ability scores, either increasing two scores by 1 each or increasing one score by 2. You can’t increase an ability score above 20. In addition, every character’s proficiency bonus increases at certain levels. Each time you gain a level, you gain 1 additional Hit Die. Roll that Hit Die, add your Constitution modifier to the roll, and add the total to your hit point maximum. Alternatively, you can use the fixed value shown in your class entry, which is the average result of the die roll (rounded up). When your Constitution modifier increases by 1, your hit point maximum increases by 1 for each level you have attained. For example, if your 7th--level fighter has a Constitution score of 17, when he reaches 8th level, he increases his Constitution score from 17 to 18, thus increasing his Constitution modifier from +3 to +4. His hit point maximum then increases by 8. The Character Advancement table summarizes the XP you need to advance in levels from level 1 through level 20, and the proficiency bonus for a character of that level. Consult the information in your character’s class description to see what other improvements you gain at each level.\n\n#### Character Advancement\n\n| Experience Points | Level | Proficiency Bonus |\n| --- | --- | --- |\n| 0 | 1 | +2 |\n| 300 | 2 | +2 |\n| 900 | 3 | +2 |\n| 2,700 | 4 | +2 |\n| 6,500 | 5 | +3 |\n| 14,000 | 6 | +3 |\n| 23,000 | 7 | +3 |\n| 34,000 | 8 | +3 |\n| 48,000 | 9 | +4 |\n| 64,000 | 10 | +4 |\n| 85,000 | 11 | +4 |\n| 100,000 | 12 | +4 |\n| 120,000 | 13 | +5 |\n| 140,000 | 14 | +5 |\n| 165,000 | 15 | +5 |\n| 195,000 | 16 | +5 |\n| 225,000 | 17 | +6 |\n| 265,000 | 18 | +6 |\n| 305,000 | 19 | +6 |\n| 355,000 | 20 | +6 |\n\n",
+  "provenance": {
+    "provider": "Official SRD PDF",
+    "upstreamId": "SRD 5.1:56:Beyond 1st Level",
+    "url": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf",
+    "revision": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+    "license": "CC-BY-4.0",
+    "corrections": [
+      "Normalized line wraps; reconstructed reading order. Machine extraction requires source-image review."
+    ]
+  },
+  "reviewEvidence": {
+    "source": {
+      "book": "SRD 5.1",
+      "sha256": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+      "pages": [
+        56
+      ],
+      "url": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf"
+    },
+    "contentHash": "41c315ac42c6da5e32edaac597ef1523fd9425c132a2305680bd097223a0d3f6",
+    "method": "Complete digital source wording with individually source-image checked reference tables and sidebar structure.",
+    "checks": [
+      "All printed rows and columns checked, including split-column continuations and wrapped cells.",
+      "Reconstructed Travel Pace units and the Normal row’s no-effect cell; kept the −5 passive Perception penalty.",
+      "Reconstructed Exhaustion’s six levels and complete recovery/stacking paragraphs; combat sidebar restored as five numbered steps.",
+      "Checked object AC/HP dice, poison prices/types, trap DC/attack/damage ranges, coin ratios, XP/CR and proficiency bonuses.",
+      "Paragraphs outside the corrected table ranges are preserved verbatim from the source-derived entry."
+    ]
+  }
+}

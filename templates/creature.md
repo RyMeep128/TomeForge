@@ -1,7 +1,7 @@
 <div class="creature monster" data-creature-id="{{id}}">
 
 ### {{name}}
-*{{size}} {{type}}, {{alignment}}*
+*{{typeLine}}*
 
 **Armor Class** {{armorClass}}  
 **Hit Points** {{hitPoints}}  

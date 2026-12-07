@@ -2,14 +2,24 @@
 
 Define content once. Compose it anywhere. Publish it beautifully.
 
+Run `npm run gui` to open the [local visual book builder](docs/gui.md): browse the
+library, drag and arrange sections, filter spells and creatures, save projects,
+and generate a paginated preview and PDF. The GUI uses the same publishing engine
+as the CLI and never inserts original PDF pages.
+
+The [2014 metadata catalog](docs/metadata.md) adds versioned content schemas,
+ID-based relationships, source-aware class selections, and compatible homebrew
+records. Generate it with `npm run metadata:migrate -- --private`; inspect remaining
+extraction and verification work with `npm run audit:metadata -- --private`.
+
 The [Magic Item Compendium](docs/magic-items.md) renders reusable item JSON into
 an alphabetical book, with alternate rarity, item-type, and source groupings.
 Build it with `npm run build:magic-items` or
 `npm run build:magic-items -- --group rarity`. The current local transcription
-contains 335 entries; broader source coverage and editorial review remain open.
+contains 335 source-reviewed entries; broader publication coverage remains open.
 
 Tomeforge is a local TypeScript publishing engine for **D&D 5e's 2014 rules**.
-It imports reusable SRD spells, creatures, and magic items, expands component-based book
+It imports reusable SRD and private sourcebook content, expands component-based book
 compositions, paginates Homebrewery content, and assembles printable binder PDFs.
 It uses Homebrewery's actual parser/themes without running its editor or database.
 
@@ -49,8 +59,8 @@ set of supplemental publications.
 
 Outputs are in `output/pdf/`: PDF, paginated HTML, expanded Markdown, first-page
 PNG preview, and a build manifest with input hashes and final page destinations.
-The HTML labels original-PDF insertions with placeholders; the assembled PDF
-contains the actual original pages. Open HTML inside this checkout so its
+All handbook pages use TomeForge rendering; source PDF insertions are rejected.
+Open HTML inside this checkout so its
 relative font/art paths remain valid. The PDF is portable.
 
 ```powershell
@@ -74,54 +84,33 @@ for caching, trial runs, and result meanings.
 The original `npm run import:sample` and five-spell composition remain available.
 That sample now has one spell page plus one separate credits page.
 
-## Use your sourcebook PDFs
+## Import complete rules content
 
-Place books under **`sourcebooks/`**. This entire directory, plus `private/` and
-`output/`, is gitignored. Do not put proprietary text in the public library.
+Use the SRD first, then local PHB entries for gaps. Xanathar and Tasha entries
+needed by the current handbooks are transcribed into the private library.
+Original source pages cannot be included in a handbook, even with the old
+`allowOriginalPDF` setting. Source citations and provenance remain available.
 
-Copy `sourcebooks.example.json` to `sourcebooks/registry.local.json`, then check
-each filename and printed-to-PDF mapping against your own files. The local
-registry in this workspace is already configured for the supplied PHB, Xanathar,
-Tasha, and Monsters of the Multiverse files. Their filenames do not determine
-the rules edition: Multiverse is a 2022 publication using the 2014 engine.
+Place local books under **`sourcebooks/`** and configure
+`sourcebooks/registry.local.json` using the example registry. The directory,
+`private/`, and `output/` are gitignored. Keep proprietary text out of the public
+library. Printed-to-PDF mappings are used for extraction, not publication.
 
 ```powershell
-npm run build -- handbooks/druid-with-sourcebooks.brew
-npm run audit -- druid-with-sourcebooks
+npm run import:srd
+npm run import:rules
+npm run audit:content
+npm run build:handbooks
 ```
 
-This edition adds original class/subclass and selected supplemental spell pages
-from the first three books. Multiverse is registered but **not** automatically
-inserted as original pages. Eight reviewed Beast reprints from pp. 95–97 are
-available as private reusable components in this workspace and are automatically
-selected by the sourcebook handbook. Other reprints still need individual review.
+The Python rules importer requires PyMuPDF and the local official SRD PDF.
+Normal TypeScript builds use the resulting JSON and work without source PDFs.
+The source-derived core inventory has 1,765 available, reviewed expectations,
+including all 980 SRD entries and PHB gaps. `audit:content` reports missing content
+and pending review separately and exits nonzero until both clear. Reimports apply
+hash-bound corrections; changed source content requires a new review.
 
-```json
-{
-  "PHB-2014": {
-    "file": "PHB-2014.pdf",
-    "edition": "2014",
-    "pageMap": [{ "printedStart": 1, "printedEnd": 320, "pdfStart": 2 }]
-  }
-}
-```
-
-PDF paths are relative to the registry. This example maps printed p. 64 to PDF
-sheet 65. Multiple non-overlapping mapping ranges support scans with extra or
-missing front matter. Unmapped, ambiguous, out-of-range, missing, or encrypted
-sources fail clearly. Offsets are never guessed during a build.
-
-Original pages fit proportionally to the full Letter sheet, preserving every
-part of the visible CropBox, rotation, and vector text. Narrow unused strips
-use the source registry's optional `paperColor` (`#RRGGBB`, default `#EEE5CE`).
-Sampled PHB, Xanathar, and Tasha paper colors are configured in the example.
-Original printed numbers remain visible; a compact 8pt “Tomeforge N” badge sits
-near the bottom outer corner. There is no added footer band or border rule.
-The badge's `folioBottom` defaults to 24 PDF points, and `folioAlignment` defaults
-to `outer`. Xanathar uses `center` alignment with a 16pt bottom inset to clear
-both its existing footer and low-running body text. These per-source settings
-accommodate footer layouts.
-Generated pages retain their binder margins.
+See [rules import, composition, corrections, and review](docs/rules-library.md).
 
 ## Compose with components
 
@@ -149,8 +138,9 @@ section compositions, page patterns, inline references, and PDF inspection.
 
 Read <ContentRef id="brown-bear-srd51-2014" /> before transforming.
 
-# Original Class Pages
-<OfficialPDF source="PHB-2014" pages="64-69,208" />
+# Class Rules
+<Class id="druid-class-srd51-2014" />
+<Subclass id="circle-of-the-moon-subclass-phb-2014" />
 
 <Index type="spells" />
 <Index type="creatures" />
@@ -203,9 +193,9 @@ workspace files are not exposed by the rendering server. Missing/external image
 requests fail.
 
 Contents, alphabetical indexes, creature cross-references, PDF links, and
-hierarchical bookmarks use final physical handbook pages, including inserted
-source pages. Guide entries explicitly mapped to inserted pages can also appear
-in the indexes. Unresearched PDF contents are not automatically indexed.
+hierarchical bookmarks use final physical handbook pages, including divider
+backs. Typed rules, class, subclass, race, background, feat, and equipment entries
+support reusable components and inline references.
 
 Generated pages use 10pt prose, Homebrewery's standard stat-block typography,
 and 0.8-inch inner and 0.65-inch outer margins.
@@ -252,7 +242,7 @@ license remains undecided; dependencies, artwork, fonts, and rules retain theirs
 ## Maintenance and verification
 
 `npm test` covers import integrity, filters, includes, auditing, pagination,
-synthetic PDF assembly, navigation destinations, complete selected Druid text,
+rejection of source-page insertions, navigation destinations, complete selected Druid text,
 image failures, offline rebuilds, and preservation of valid outputs after errors.
 Preview pixels and geometry must match repeated builds in the same pinned
 environment. PDF timestamps/object bytes are not guaranteed identical.

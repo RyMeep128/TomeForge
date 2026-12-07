@@ -1,0 +1,449 @@
+{
+  "id": "tarrasque-srd51-2014",
+  "name": "Tarrasque",
+  "type": "creature",
+  "subtype": null,
+  "ruleset": "2014",
+  "schemaVersion": 1,
+  "source": {
+    "book": "SRD 5.1",
+    "bookCode": "SRD51",
+    "pages": [
+      350,
+      351
+    ],
+    "publisher": "Wizards of the Coast",
+    "publicationYear": null
+  },
+  "origin": "official",
+  "author": null,
+  "license": {
+    "type": "CC-BY-4.0",
+    "redistributable": true
+  },
+  "tags": null,
+  "aliases": null,
+  "relationships": [],
+  "replaces": null,
+  "replacedBy": null,
+  "status": {
+    "transcribed": true,
+    "reviewed": true,
+    "verified": false
+  },
+  "unknowns": {
+    "content.proficiencyBonus": "not_extracted",
+    "content.habitats": "not_extracted",
+    "source.publicationYear": "not_extracted",
+    "author": "not_extracted",
+    "subtype": "not_extracted",
+    "tags": "not_extracted",
+    "aliases": "not_extracted",
+    "replaces": "not_extracted",
+    "replacedBy": "not_extracted"
+  },
+  "enrichment": {
+    "version": 1,
+    "inputHash": "0fb87b9fbf47ab0a4df905cbca0e9f1d5b2d811bcd953a551afc7f91408058c5",
+    "verifiedFields": [],
+    "evidence": []
+  },
+  "provenance": {
+    "provider": "Open5e",
+    "upstreamId": "srd_tarrasque",
+    "url": "https://github.com/open5e/open5e-api/tree/7d21c969d9290259a04ab678addc6c758f4ffa03/data/v2/wizards-of-the-coast/srd-2014",
+    "revision": "7d21c969d9290259a04ab678addc6c758f4ffa03",
+    "license": "CC-BY-4.0",
+    "corrections": []
+  },
+  "transcription": {
+    "kind": "creature",
+    "id": "tarrasque-srd51-2014",
+    "name": "Tarrasque",
+    "edition": "2014",
+    "source": {
+      "book": "SRD 5.1",
+      "page": 350
+    },
+    "provenance": {
+      "provider": "Open5e",
+      "upstreamId": "srd_tarrasque",
+      "url": "https://github.com/open5e/open5e-api/tree/7d21c969d9290259a04ab678addc6c758f4ffa03/data/v2/wizards-of-the-coast/srd-2014",
+      "revision": "7d21c969d9290259a04ab678addc6c758f4ffa03",
+      "license": "CC-BY-4.0",
+      "corrections": []
+    },
+    "size": "Gargantuan",
+    "type": "Monstrosity (titan)",
+    "alignment": "unaligned",
+    "cr": 30,
+    "armorClass": 25,
+    "armorDetail": "natural armor",
+    "hitPoints": 676,
+    "hitDice": "33d20+330",
+    "speed": {
+      "walk": 40
+    },
+    "hover": false,
+    "swarm": false,
+    "abilities": {
+      "strength": 30,
+      "dexterity": 11,
+      "constitution": 30,
+      "intelligence": 3,
+      "wisdom": 11,
+      "charisma": 11
+    },
+    "saves": {
+      "Intelligence": 5,
+      "Wisdom": 9,
+      "Charisma": 9
+    },
+    "skills": {},
+    "defenses": [
+      {
+        "label": "Damage Immunities",
+        "text": "fire, poison; bludgeoning, piercing, and slashing from nonmagical attacks"
+      },
+      {
+        "label": "Condition Immunities",
+        "text": "charmed, frightened, paralyzed, poisoned"
+      }
+    ],
+    "senses": "blindsight 120 ft., passive Perception 10",
+    "languages": "—",
+    "description": "",
+    "legendaryDescription": "The tarrasque can take 3 legendary actions, choosing from the options below. Only one legendary action option can be used at a time and only at the end of another creature’s turn. The tarrasque regains spent legendary actions at the start of its turn.",
+    "traits": [
+      {
+        "name": "Legendary Resistance (3/Day)",
+        "description": "If the tarrasque fails a saving throw, it can choose to succeed instead."
+      },
+      {
+        "name": "Magic Resistance",
+        "description": "The tarrasque has advantage on saving throws against spells and other magical effects."
+      },
+      {
+        "name": "Reflective Carapace",
+        "description": "Any time the tarrasque is targeted by a magic missile spell, a line spell, or a spell that requires a ranged attack roll, roll a d6. On a 1 to 5, the tarrasque is unaffected. On a 6, the tarrasque is unaffected, and the effect is reflected back at the caster as though it originated from the tarrasque, turning the caster into the target."
+      },
+      {
+        "name": "Siege Monster",
+        "description": "The tarrasque deals double damage to objects and structures."
+      }
+    ],
+    "actions": [
+      {
+        "name": "Multiattack",
+        "section": "ACTION",
+        "order": 0,
+        "description": "The tarrasque can use its Frightful Presence. It then makes five attacks: one with its bite, two with its claws, one with its horns, and one with its tail. It can use its Swallow instead of its bite.",
+        "attacks": []
+      },
+      {
+        "name": "Bite",
+        "section": "ACTION",
+        "order": 1,
+        "description": "Melee Weapon Attack: +19 to hit, reach 10 ft., one target. Hit: 36 (4d12 + 10) piercing damage. If the target is a creature, it is grappled (escape DC 20). Until this grapple ends, the target is restrained, and the tarrasque can’t bite another target.",
+        "attacks": [
+          {
+            "attack_type": "WEAPON",
+            "damage_bonus": 10,
+            "damage_die_count": 4,
+            "damage_die_type": "D12",
+            "damage_type": "piercing",
+            "distance_unit": null,
+            "extra_damage_bonus": null,
+            "extra_damage_die_count": null,
+            "extra_damage_die_type": null,
+            "extra_damage_type": null,
+            "long_range": null,
+            "name": "Bite attack",
+            "parent": "srd_tarrasque_bite",
+            "range": null,
+            "reach": 10,
+            "target_creature_only": false,
+            "to_hit_mod": 19
+          }
+        ]
+      },
+      {
+        "name": "Claw",
+        "section": "ACTION",
+        "order": 2,
+        "description": "Melee Weapon Attack: +19 to hit, reach 15 ft., one target. Hit: 28 (4d8 + 10) slashing damage.",
+        "attacks": [
+          {
+            "attack_type": "WEAPON",
+            "damage_bonus": 10,
+            "damage_die_count": 4,
+            "damage_die_type": "D8",
+            "damage_type": "slashing",
+            "distance_unit": null,
+            "extra_damage_bonus": null,
+            "extra_damage_die_count": null,
+            "extra_damage_die_type": null,
+            "extra_damage_type": null,
+            "long_range": null,
+            "name": "Claw attack",
+            "parent": "srd_tarrasque_claw",
+            "range": null,
+            "reach": 15,
+            "target_creature_only": false,
+            "to_hit_mod": 19
+          }
+        ]
+      },
+      {
+        "name": "Horns",
+        "section": "ACTION",
+        "order": 3,
+        "description": "Melee Weapon Attack: +19 to hit, reach 10 ft., one target. Hit: 32 (4d10 + 10) piercing damage.",
+        "attacks": [
+          {
+            "attack_type": "WEAPON",
+            "damage_bonus": 10,
+            "damage_die_count": 4,
+            "damage_die_type": "D10",
+            "damage_type": "piercing",
+            "distance_unit": null,
+            "extra_damage_bonus": null,
+            "extra_damage_die_count": null,
+            "extra_damage_die_type": null,
+            "extra_damage_type": null,
+            "long_range": null,
+            "name": "Horns attack",
+            "parent": "srd_tarrasque_horns",
+            "range": null,
+            "reach": 10,
+            "target_creature_only": false,
+            "to_hit_mod": 19
+          }
+        ]
+      },
+      {
+        "name": "Tail",
+        "section": "ACTION",
+        "order": 4,
+        "description": "Melee Weapon Attack: +19 to hit, reach 20 ft., one target. Hit: 24 (4d6 + 10) bludgeoning damage. If the target is a creature, it must succeed on a DC 20 Strength saving throw or be knocked prone.",
+        "attacks": [
+          {
+            "attack_type": "WEAPON",
+            "damage_bonus": 10,
+            "damage_die_count": 4,
+            "damage_die_type": "D6",
+            "damage_type": "bludgeoning",
+            "distance_unit": null,
+            "extra_damage_bonus": null,
+            "extra_damage_die_count": null,
+            "extra_damage_die_type": null,
+            "extra_damage_type": null,
+            "long_range": null,
+            "name": "Tail attack",
+            "parent": "srd_tarrasque_tail",
+            "range": null,
+            "reach": 20,
+            "target_creature_only": false,
+            "to_hit_mod": 19
+          }
+        ]
+      },
+      {
+        "name": "Frightful Presence",
+        "section": "ACTION",
+        "order": 5,
+        "description": "Each creature of the tarrasque’s choice within 120 feet of it and aware of it must succeed on a DC 17 Wisdom saving throw or become frightened for 1 minute. A creature can repeat the saving throw at the end of each of its turns, with disadvantage if the tarrasque is within line of sight, ending the effect on itself on a success. If a creature’s saving throw is successful or the effect ends for it, the creature is immune to the tarrasque’s Frightful Presence for the next 24 hours.",
+        "attacks": []
+      },
+      {
+        "name": "Swallow",
+        "section": "ACTION",
+        "order": 6,
+        "description": "The tarrasque makes one bite attack against a Large or smaller creature it is grappling. If the attack hits, the target takes the bite’s damage, the target is swallowed, and the grapple ends. While swallowed, the creature is blinded and restrained, it has total cover against attacks and other effects outside the tarrasque, and it takes 56 (16d6) acid damage at the start of each of the tarrasque’s turns. If the tarrasque takes 60 damage or more on a single turn from a creature inside it, the tarrasque must succeed on a DC 20 Constitution saving throw at the end of that turn or regurgitate all swallowed creatures, which fall prone in a space within 10 feet of the tarrasque. If the tarrasque dies, a swallowed creature is no longer restrained by it and can escape from the corpse by using 30 feet of movement, exiting prone.",
+        "attacks": []
+      },
+      {
+        "name": "Attack",
+        "section": "LEGENDARY_ACTION",
+        "order": 0,
+        "description": "The tarrasque makes one claw attack or tail attack.",
+        "attacks": []
+      },
+      {
+        "name": "Move",
+        "section": "LEGENDARY_ACTION",
+        "order": 1,
+        "description": "The tarrasque moves up to half its speed.",
+        "attacks": []
+      },
+      {
+        "name": "Chomp",
+        "section": "LEGENDARY_ACTION",
+        "order": 2,
+        "cost": 2,
+        "description": "The tarrasque makes one bite attack or uses its Swallow.",
+        "attacks": []
+      }
+    ],
+    "typeLine": "Gargantuan monstrosity (titan), unaligned",
+    "experiencePoints": 155000,
+    "sourcePages": [
+      350,
+      351
+    ],
+    "reviewStatus": "reviewed",
+    "reviewEvidence": {
+      "source": {
+        "book": "SRD 5.1",
+        "sha256": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+        "pages": [
+          350,
+          351
+        ],
+        "url": "https://media.wizards.com/2023/downloads/dnd/SRD_CC_v5.1.pdf"
+      },
+      "contentHash": "4a495093ba7194b0a11cd4249e094beff43802f7ab6947a34cc8c881bfb32752",
+      "method": "Complete field-by-field and ordered digital source comparison; source-image review of substantive differences and variants.",
+      "checks": [
+        "Every source stat block located independently by printed heading and column order.",
+        "All ability scores and printed modifiers, AC, HP/dice, movement, saves, skills, defenses, senses, languages, CR and XP compared.",
+        "Complete feature wording and usage limits retained in source order with separate action, reaction, and legendary-action sections.",
+        "Printed discrepancies checked on source images: bear attacks, dragon movement, Solar death threshold, devil CR/immunities, swarm skills, NPC HP/skills, Kraken attacks, Purple Worm attacks, Assassin damage and Harpy/Werewolf wording.",
+        "Structured attack hit bonuses, reach, ranges, and primary damage synchronized with source text."
+      ]
+    }
+  },
+  "sections": [],
+  "tables": [],
+  "content": {
+    "size": "Gargantuan",
+    "creatureType": "Monstrosity",
+    "creatureSubtypes": [
+      "titan"
+    ],
+    "alignment": "unaligned",
+    "challengeRating": 30,
+    "experiencePoints": 155000,
+    "proficiencyBonus": null,
+    "armorClass": {
+      "value": 25,
+      "description": "natural armor"
+    },
+    "hitPoints": {
+      "average": 676,
+      "dice": "33d20+330",
+      "description": "676 (33d20+330)"
+    },
+    "speed": {
+      "walk": 40,
+      "fly": 0,
+      "swim": 0,
+      "burrow": 0,
+      "climb": 0
+    },
+    "hover": false,
+    "swarm": false,
+    "abilityScores": {
+      "strength": 30,
+      "dexterity": 11,
+      "constitution": 30,
+      "intelligence": 3,
+      "wisdom": 11,
+      "charisma": 11
+    },
+    "savingThrows": {
+      "Intelligence": 5,
+      "Wisdom": 9,
+      "Charisma": 9
+    },
+    "skills": {},
+    "damageImmunities": [
+      "fire",
+      "poison",
+      "bludgeoning",
+      "piercing",
+      "and slashing from nonmagical attacks"
+    ],
+    "damageResistances": [],
+    "damageVulnerabilities": [],
+    "conditionImmunities": [
+      "charmed",
+      "frightened",
+      "paralyzed",
+      "poisoned"
+    ],
+    "senses": {
+      "description": "blindsight 120 ft., passive Perception 10"
+    },
+    "languages": [],
+    "habitats": null,
+    "traits": [
+      {
+        "name": "Legendary Resistance (3/Day)",
+        "description": "If the tarrasque fails a saving throw, it can choose to succeed instead."
+      },
+      {
+        "name": "Magic Resistance",
+        "description": "The tarrasque has advantage on saving throws against spells and other magical effects."
+      },
+      {
+        "name": "Reflective Carapace",
+        "description": "Any time the tarrasque is targeted by a magic missile spell, a line spell, or a spell that requires a ranged attack roll, roll a d6. On a 1 to 5, the tarrasque is unaffected. On a 6, the tarrasque is unaffected, and the effect is reflected back at the caster as though it originated from the tarrasque, turning the caster into the target."
+      },
+      {
+        "name": "Siege Monster",
+        "description": "The tarrasque deals double damage to objects and structures."
+      }
+    ],
+    "actions": [
+      {
+        "name": "Multiattack",
+        "description": "The tarrasque can use its Frightful Presence. It then makes five attacks: one with its bite, two with its claws, one with its horns, and one with its tail. It can use its Swallow instead of its bite."
+      },
+      {
+        "name": "Bite",
+        "description": "Melee Weapon Attack: +19 to hit, reach 10 ft., one target. Hit: 36 (4d12 + 10) piercing damage. If the target is a creature, it is grappled (escape DC 20). Until this grapple ends, the target is restrained, and the tarrasque can’t bite another target."
+      },
+      {
+        "name": "Claw",
+        "description": "Melee Weapon Attack: +19 to hit, reach 15 ft., one target. Hit: 28 (4d8 + 10) slashing damage."
+      },
+      {
+        "name": "Horns",
+        "description": "Melee Weapon Attack: +19 to hit, reach 10 ft., one target. Hit: 32 (4d10 + 10) piercing damage."
+      },
+      {
+        "name": "Tail",
+        "description": "Melee Weapon Attack: +19 to hit, reach 20 ft., one target. Hit: 24 (4d6 + 10) bludgeoning damage. If the target is a creature, it must succeed on a DC 20 Strength saving throw or be knocked prone."
+      },
+      {
+        "name": "Frightful Presence",
+        "description": "Each creature of the tarrasque’s choice within 120 feet of it and aware of it must succeed on a DC 17 Wisdom saving throw or become frightened for 1 minute. A creature can repeat the saving throw at the end of each of its turns, with disadvantage if the tarrasque is within line of sight, ending the effect on itself on a success. If a creature’s saving throw is successful or the effect ends for it, the creature is immune to the tarrasque’s Frightful Presence for the next 24 hours."
+      },
+      {
+        "name": "Swallow",
+        "description": "The tarrasque makes one bite attack against a Large or smaller creature it is grappling. If the attack hits, the target takes the bite’s damage, the target is swallowed, and the grapple ends. While swallowed, the creature is blinded and restrained, it has total cover against attacks and other effects outside the tarrasque, and it takes 56 (16d6) acid damage at the start of each of the tarrasque’s turns. If the tarrasque takes 60 damage or more on a single turn from a creature inside it, the tarrasque must succeed on a DC 20 Constitution saving throw at the end of that turn or regurgitate all swallowed creatures, which fall prone in a space within 10 feet of the tarrasque. If the tarrasque dies, a swallowed creature is no longer restrained by it and can escape from the corpse by using 30 feet of movement, exiting prone."
+      }
+    ],
+    "bonusActions": [],
+    "reactions": [],
+    "legendaryActions": [
+      {
+        "name": "Attack",
+        "description": "The tarrasque makes one claw attack or tail attack."
+      },
+      {
+        "name": "Move",
+        "description": "The tarrasque moves up to half its speed."
+      },
+      {
+        "name": "Chomp",
+        "description": "The tarrasque makes one bite attack or uses its Swallow."
+      }
+    ],
+    "mythicActions": [],
+    "lairActions": [],
+    "spellcasting": [],
+    "description": ""
+  }
+}

@@ -1,0 +1,185 @@
+{
+  "id": "path-of-the-berserker-subclass-srd51-2014",
+  "name": "Path of the Berserker",
+  "type": "subclass",
+  "subtype": null,
+  "ruleset": "2014",
+  "schemaVersion": 1,
+  "source": {
+    "book": "SRD 5.1",
+    "bookCode": "SRD51",
+    "pages": [
+      9,
+      10
+    ],
+    "publisher": "Wizards of the Coast",
+    "publicationYear": null
+  },
+  "origin": "official",
+  "author": null,
+  "license": {
+    "type": "CC-BY-4.0",
+    "redistributable": true
+  },
+  "tags": null,
+  "aliases": [
+    "Berserker"
+  ],
+  "relationships": [
+    {
+      "type": "belongs_to",
+      "targetId": "barbarian-class-srd51-2014",
+      "conditions": [],
+      "external": false
+    },
+    {
+      "type": "grants",
+      "targetId": "path-of-the-berserker-subclass-srd51-2014-feature-3-frenzy",
+      "conditions": [],
+      "external": false
+    },
+    {
+      "type": "grants",
+      "targetId": "path-of-the-berserker-subclass-srd51-2014-feature-6-mindless-rage",
+      "conditions": [],
+      "external": false
+    },
+    {
+      "type": "grants",
+      "targetId": "path-of-the-berserker-subclass-srd51-2014-feature-10-intimidating-presence",
+      "conditions": [],
+      "external": false
+    },
+    {
+      "type": "grants",
+      "targetId": "path-of-the-berserker-subclass-srd51-2014-feature-14-retaliation",
+      "conditions": [],
+      "external": false
+    }
+  ],
+  "replaces": null,
+  "replacedBy": null,
+  "status": {
+    "transcribed": true,
+    "reviewed": true,
+    "verified": false
+  },
+  "unknowns": {
+    "content.spellGrants": "not_extracted",
+    "content.expandedSpellList": "not_extracted",
+    "source.publicationYear": "not_extracted",
+    "author": "not_extracted",
+    "subtype": "not_extracted",
+    "tags": "not_extracted",
+    "replaces": "not_extracted",
+    "replacedBy": "not_extracted"
+  },
+  "enrichment": {
+    "version": 1,
+    "inputHash": "cf94f0002ee5564e3a77367054cbc8eff3d63ec20995addda917432c4a72bf47",
+    "verifiedFields": [],
+    "evidence": []
+  },
+  "provenance": {
+    "provider": "Official SRD PDF",
+    "upstreamId": "SRD 5.1:9:Path of the Berserker",
+    "url": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf",
+    "revision": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+    "license": "CC-BY-4.0",
+    "corrections": [
+      "Normalized line wraps; reconstructed reading order. Machine extraction requires source-image review."
+    ]
+  },
+  "transcription": {
+    "kind": "subclass",
+    "id": "path-of-the-berserker-subclass-srd51-2014",
+    "name": "Path of the Berserker",
+    "edition": "2014",
+    "source": {
+      "book": "SRD 5.1",
+      "page": 9
+    },
+    "sourcePages": [
+      9,
+      10
+    ],
+    "reviewStatus": "reviewed",
+    "body": "For some barbarians, rage is a means to an end— that end being violence. The Path of the Berserker is a path of untrammeled fury, slick with blood. As you enter the berserker’s rage, you thrill in the chaos of battle, heedless of your own health or well--being.\n\n#### Frenzy\n\nStarting when you choose this path at 3rd level, you can go into a frenzy when you rage. If you do so, for the duration of your rage you can make a single melee weapon attack as a bonus action on each of your turns after this one. When your rage ends, you suffer one level of exhaustion (as described in appendix PH--A).\n\n#### Mindless Rage\n\nBeginning at 6th level, you can’t be charmed or frightened while raging. If you are charmed or frightened when you enter your rage, the effect is suspended for the duration of the rage.\n\n#### Intimidating Presence\n\nBeginning at 10th level, you can use your action to frighten someone with your menacing presence. When you do so, choose one creature that you can see within 30 feet of you. If the creature can see or hear you, it must succeed on a Wisdom saving throw (DC equal to 8 + your proficiency bonus + your Charisma modifier) or be frightened of you until the end of your next turn. On subsequent turns, you can use your action to extend the duration of this effect on the frightened creature until the end of your next turn. This effect ends if the creature ends its turn out of line of sight or more than 60 feet away from you. If the creature succeeds on its saving throw, you can’t use this feature on that creature again for 24 hours.\n\n#### Retaliation\n\nStarting at 14th level, when you take damage from a creature that is within 5 feet of you, you can use your reaction to make a melee weapon attack against that creature.",
+    "provenance": {
+      "provider": "Official SRD PDF",
+      "upstreamId": "SRD 5.1:9:Path of the Berserker",
+      "url": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf",
+      "revision": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+      "license": "CC-BY-4.0",
+      "corrections": [
+        "Normalized line wraps; reconstructed reading order. Machine extraction requires source-image review."
+      ]
+    },
+    "reviewEvidence": {
+      "source": {
+        "book": "SRD 5.1",
+        "sha256": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+        "pages": [
+          9,
+          10
+        ],
+        "url": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf"
+      },
+      "contentHash": "43756bc8db56b50885b46c0c95b60433bf9f2c254a3f008c98a38ca246966410",
+      "method": "Complete ordered digital source comparison for an entry without non-linear tables.",
+      "checks": [
+        "Full source heading and exact section boundaries checked.",
+        "Complete ordered wording, numbers, dice, and arithmetic signs match the official source.",
+        "No table cells are inferred or excluded from this entry."
+      ]
+    }
+  },
+  "sections": [
+    {
+      "heading": "Frenzy",
+      "depth": 4,
+      "markdown": "Starting when you choose this path at 3rd level, you can go into a frenzy when you rage. If you do so, for the duration of your rage you can make a single melee weapon attack as a bonus action on each of your turns after this one. When your rage ends, you suffer one level of exhaustion (as described in appendix PH--A)."
+    },
+    {
+      "heading": "Mindless Rage",
+      "depth": 4,
+      "markdown": "Beginning at 6th level, you can’t be charmed or frightened while raging. If you are charmed or frightened when you enter your rage, the effect is suspended for the duration of the rage."
+    },
+    {
+      "heading": "Intimidating Presence",
+      "depth": 4,
+      "markdown": "Beginning at 10th level, you can use your action to frighten someone with your menacing presence. When you do so, choose one creature that you can see within 30 feet of you. If the creature can see or hear you, it must succeed on a Wisdom saving throw (DC equal to 8 + your proficiency bonus + your Charisma modifier) or be frightened of you until the end of your next turn. On subsequent turns, you can use your action to extend the duration of this effect on the frightened creature until the end of your next turn. This effect ends if the creature ends its turn out of line of sight or more than 60 feet away from you. If the creature succeeds on its saving throw, you can’t use this feature on that creature again for 24 hours."
+    },
+    {
+      "heading": "Retaliation",
+      "depth": 4,
+      "markdown": "Starting at 14th level, when you take damage from a creature that is within 5 feet of you, you can use your reaction to make a melee weapon attack against that creature."
+    }
+  ],
+  "tables": [],
+  "content": {
+    "parentClassId": "barbarian-class-srd51-2014",
+    "selectionLevel": 3,
+    "features": [
+      {
+        "level": 3,
+        "featureId": "path-of-the-berserker-subclass-srd51-2014-feature-3-frenzy"
+      },
+      {
+        "level": 6,
+        "featureId": "path-of-the-berserker-subclass-srd51-2014-feature-6-mindless-rage"
+      },
+      {
+        "level": 10,
+        "featureId": "path-of-the-berserker-subclass-srd51-2014-feature-10-intimidating-presence"
+      },
+      {
+        "level": 14,
+        "featureId": "path-of-the-berserker-subclass-srd51-2014-feature-14-retaliation"
+      }
+    ],
+    "spellGrants": null,
+    "expandedSpellList": null,
+    "description": "For some barbarians, rage is a means to an end— that end being violence. The Path of the Berserker is a path of untrammeled fury, slick with blood. As you enter the berserker’s rage, you thrill in the chaos of battle, heedless of your own health or well--being.\n\n#### Frenzy\n\nStarting when you choose this path at 3rd level, you can go into a frenzy when you rage. If you do so, for the duration of your rage you can make a single melee weapon attack as a bonus action on each of your turns after this one. When your rage ends, you suffer one level of exhaustion (as described in appendix PH--A).\n\n#### Mindless Rage\n\nBeginning at 6th level, you can’t be charmed or frightened while raging. If you are charmed or frightened when you enter your rage, the effect is suspended for the duration of the rage.\n\n#### Intimidating Presence\n\nBeginning at 10th level, you can use your action to frighten someone with your menacing presence. When you do so, choose one creature that you can see within 30 feet of you. If the creature can see or hear you, it must succeed on a Wisdom saving throw (DC equal to 8 + your proficiency bonus + your Charisma modifier) or be frightened of you until the end of your next turn. On subsequent turns, you can use your action to extend the duration of this effect on the frightened creature until the end of your next turn. This effect ends if the creature ends its turn out of line of sight or more than 60 feet away from you. If the creature succeeds on its saving throw, you can’t use this feature on that creature again for 24 hours.\n\n#### Retaliation\n\nStarting at 14th level, when you take damage from a creature that is within 5 feet of you, you can use your reaction to make a melee weapon attack against that creature."
+  }
+}

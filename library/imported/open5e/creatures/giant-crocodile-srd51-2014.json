@@ -4,7 +4,8 @@
   "name": "Giant Crocodile",
   "edition": "2014",
   "source": {
-    "book": "SRD 5.1"
+    "book": "SRD 5.1",
+    "page": 374
   },
   "provenance": {
     "provider": "Open5e",
@@ -54,22 +55,22 @@
   "actions": [
     {
       "name": "Multiattack",
-      "description": "The crocodile makes two attacks: one with its bite and one with its tail.",
       "section": "ACTION",
       "order": 0,
+      "description": "The crocodile makes two attacks: one with its bite and one with its tail.",
       "attacks": []
     },
     {
       "name": "Bite",
-      "description": "Melee Weapon Attack: +8 to hit, reach 5 ft., one target. Hit: 21 (3d10 + 5) piercing damage, and the target is grappled (escape DC 16). Until this grapple ends, the target is restrained, and the crocodile can't bite another target.",
       "section": "ACTION",
       "order": 1,
+      "description": "Melee Weapon Attack: +8 to hit, reach 5 ft., one target. Hit: 21 (3d10 + 5) piercing damage, and the target is grappled (escape DC 16). Until this grapple ends, the target is restrained, and the crocodile can’t bite another target.",
       "attacks": [
         {
           "attack_type": "WEAPON",
-          "damage_bonus": null,
-          "damage_die_count": null,
-          "damage_die_type": null,
+          "damage_bonus": 5,
+          "damage_die_count": 3,
+          "damage_die_type": "D10",
           "damage_type": "piercing",
           "distance_unit": null,
           "extra_damage_bonus": null,
@@ -88,13 +89,13 @@
     },
     {
       "name": "Tail",
-      "description": "Melee Weapon Attack: +8 to hit, reach 10 ft., one target not grappled by the crocodile. Hit: 14 (2d8 + 5) bludgeoning damage. If the target is a creature, it must succeed on a DC 16 Strength saving throw or be knocked prone.",
       "section": "ACTION",
       "order": 2,
+      "description": "Melee Weapon Attack: +8 to hit, reach 10 ft., one target not grappled by the crocodile. Hit: 14 (2d8 + 5) bludgeoning damage. If the target is a creature, it must succeed on a DC 16 Strength saving throw or be knocked prone.",
       "attacks": [
         {
           "attack_type": "WEAPON",
-          "damage_bonus": null,
+          "damage_bonus": 5,
           "damage_die_count": 2,
           "damage_die_type": "D8",
           "damage_type": "bludgeoning",
@@ -113,5 +114,32 @@
         }
       ]
     }
-  ]
+  ],
+  "typeLine": "Huge beast, unaligned",
+  "experiencePoints": 1800,
+  "sourcePages": [
+    374,
+    375
+  ],
+  "reviewStatus": "reviewed",
+  "reviewEvidence": {
+    "source": {
+      "book": "SRD 5.1",
+      "sha256": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+      "pages": [
+        374,
+        375
+      ],
+      "url": "https://media.wizards.com/2023/downloads/dnd/SRD_CC_v5.1.pdf"
+    },
+    "contentHash": "eae85fd1b9e9252876cfec087c8a362229cf75f5514206db3df3eb5a71409f4b",
+    "method": "Complete field-by-field and ordered digital source comparison; source-image review of substantive differences and variants.",
+    "checks": [
+      "Every source stat block located independently by printed heading and column order.",
+      "All ability scores and printed modifiers, AC, HP/dice, movement, saves, skills, defenses, senses, languages, CR and XP compared.",
+      "Complete feature wording and usage limits retained in source order with separate action, reaction, and legendary-action sections.",
+      "Printed discrepancies checked on source images: bear attacks, dragon movement, Solar death threshold, devil CR/immunities, swarm skills, NPC HP/skills, Kraken attacks, Purple Worm attacks, Assassin damage and Harpy/Werewolf wording.",
+      "Structured attack hit bonuses, reach, ranges, and primary damage synchronized with source text."
+    ]
+  }
 }

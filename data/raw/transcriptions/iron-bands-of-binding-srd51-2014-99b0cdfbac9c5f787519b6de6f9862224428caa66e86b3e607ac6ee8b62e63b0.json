@@ -1,0 +1,63 @@
+{
+  "kind": "magic-item",
+  "id": "iron-bands-of-binding-srd51-2014",
+  "name": "Iron Bands of Binding",
+  "edition": "2014",
+  "source": {
+    "book": "SRD 5.1",
+    "page": 228
+  },
+  "category": "Wondrous item",
+  "rarity": "rare",
+  "rarityOptions": [
+    "rare"
+  ],
+  "attunement": {
+    "required": false,
+    "requirement": ""
+  },
+  "body": "This rusty iron sphere measures 3 inches in diameter and weighs 1 pound. You can use an action to speak the command word and throw the sphere at a Huge or smaller creature you can see within 60 feet of you. As the sphere moves through the air, it opens into a tangle of metal bands.\n\nMake a ranged attack roll with an attack bonus equal to your Dexterity modifier plus your proficiency bonus. On a hit, the target is restrained until you take a bonus action to speak the command word again to release it. Doing so, or missing with the attack, causes the bands to contract and become a sphere once more.\n\nA creature, including the one restrained, can use an action to make a DC 20 Strength check to break the iron bands. On a success, the item is destroyed, and the restrained creature is freed. If the check fails, any further attempts made by that creature automatically fail until 24 hours have elapsed.\n\nOnce the bands are used, they can't be used again until the next dawn.",
+  "aliases": [
+    "Iron Bands of Bilarro"
+  ],
+  "reprints": [
+    {
+      "book": "DMG-2014",
+      "note": "Named counterpart in the official DMG rarity index; printed page not established."
+    }
+  ],
+  "srd51Status": "SRD/SKIP",
+  "reviewStatus": "reviewed",
+  "provenance": {
+    "provider": "Open5e",
+    "upstreamId": "iron-bands-of-binding",
+    "url": "https://raw.githubusercontent.com/open5e/open5e-api/7d21c969d9290259a04ab678addc6c758f4ffa03/data/v1/wotc-srd/MagicItem.json",
+    "revision": "7d21c969d9290259a04ab678addc6c758f4ffa03",
+    "license": "CC-BY-4.0",
+    "corrections": []
+  },
+  "sourceComparison": {
+    "url": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf",
+    "page": 228,
+    "method": "Official metadata and normalized full-entry token comparison; documented corrections applied."
+  },
+  "sourcePages": [
+    228
+  ],
+  "reviewEvidence": {
+    "source": {
+      "book": "SRD 5.1",
+      "sha256": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+      "pages": [
+        228
+      ],
+      "url": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf"
+    },
+    "contentHash": "81ce40b4720785ab7efbde13699c9244305277e87875ae041a392f3ab1b8270f",
+    "method": "Whole-entry source comparison with separate image review of non-linear tables and stat panels.",
+    "checks": [
+      "Category, rarity, and attunement compared to complete official metadata.",
+      "Complete ordered source wording, quantities, dice, and signs compared."
+    ]
+  }
+}

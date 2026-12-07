@@ -16,7 +16,7 @@
     "verbal": true,
     "somatic": true,
     "material": true,
-    "description": ""
+    "description": "a piece of cork"
   },
   "duration": "1 hour",
   "concentration": false,
@@ -24,7 +24,8 @@
   "description": "This spell grants the ability to move across any liquid surface-such as water, acid, mud, snow, quicksand, or lava-as if it were harmless solid ground (creatures crossing molten lava can still take damage from the heat). Up to ten willing creatures you can see within range gain this ability for the duration. If you target a creature submerged in a liquid, the spell carries the target to the surface of the liquid at a rate of 60 feet per round.",
   "higherLevel": "",
   "source": {
-    "book": "SRD 5.1"
+    "book": "SRD 5.1",
+    "page": 191
   },
   "provenance": {
     "provider": "Open5e",
@@ -62,5 +63,27 @@
       "kind": "subclass",
       "grant": "Circle of the Land: Swamp"
     }
-  ]
+  ],
+  "sourcePages": [
+    191,
+    192
+  ],
+  "reviewStatus": "reviewed",
+  "reviewEvidence": {
+    "source": {
+      "book": "SRD 5.1",
+      "sha256": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+      "pages": [
+        191,
+        192
+      ],
+      "url": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf"
+    },
+    "contentHash": "a0237a15eadc5dc523e2202b2c09bdd977a85c08aba09c70a7998193b89b014e",
+    "method": "Full official digital-source comparison; source images inspected for discrepancies and tables.",
+    "checks": [
+      "Every casting field compared to the official entry; formatting-only punctuation/case ignored.",
+      "Full description and scaling compared in source order, not a word-presence count."
+    ]
+  }
 }

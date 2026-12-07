@@ -1,0 +1,187 @@
+{
+  "id": "forcecage-srd51-2014",
+  "name": "Forcecage",
+  "type": "spell",
+  "subtype": null,
+  "ruleset": "2014",
+  "schemaVersion": 1,
+  "source": {
+    "book": "SRD 5.1",
+    "bookCode": "SRD51",
+    "pages": [
+      147
+    ],
+    "publisher": "Wizards of the Coast",
+    "publicationYear": null
+  },
+  "origin": "official",
+  "author": null,
+  "license": {
+    "type": "CC-BY-4.0",
+    "redistributable": true
+  },
+  "tags": null,
+  "aliases": null,
+  "relationships": [
+    {
+      "type": "available_to",
+      "targetId": "bard-class-srd51-2014",
+      "conditions": [],
+      "external": false
+    },
+    {
+      "type": "available_to",
+      "targetId": "warlock-class-srd51-2014",
+      "conditions": [],
+      "external": false
+    },
+    {
+      "type": "available_to",
+      "targetId": "wizard-class-srd51-2014",
+      "conditions": [],
+      "external": false
+    }
+  ],
+  "replaces": null,
+  "replacedBy": null,
+  "status": {
+    "transcribed": true,
+    "reviewed": true,
+    "verified": false
+  },
+  "unknowns": {
+    "content.components.materialConsumed": "not_extracted",
+    "content.subclassIds": "not_extracted",
+    "content.damageTypes": "not_extracted",
+    "content.attackType": "not_extracted",
+    "content.conditionsApplied": "not_extracted",
+    "content.summonableCreatureIds": "not_extracted",
+    "source.publicationYear": "not_extracted",
+    "author": "not_extracted",
+    "subtype": "not_extracted",
+    "tags": "not_extracted",
+    "aliases": "not_extracted",
+    "replaces": "not_extracted",
+    "replacedBy": "not_extracted"
+  },
+  "enrichment": {
+    "version": 1,
+    "inputHash": "0216e06d1f8e27e19fdd99497ce4046913c5451aba5e2d028f9a08cbcd12a298",
+    "verifiedFields": [],
+    "evidence": []
+  },
+  "provenance": {
+    "provider": "Open5e",
+    "upstreamId": "srd_forcecage",
+    "url": "https://github.com/open5e/open5e-api/blob/7d21c969d9290259a04ab678addc6c758f4ffa03/data/v2/wizards-of-the-coast/srd-2014/Spell.json",
+    "revision": "7d21c969d9290259a04ab678addc6c758f4ffa03",
+    "license": "CC-BY-4.0",
+    "corrections": []
+  },
+  "transcription": {
+    "id": "forcecage-srd51-2014",
+    "name": "Forcecage",
+    "edition": "2014",
+    "level": 7,
+    "school": "Evocation",
+    "classes": [
+      "Bard",
+      "Warlock",
+      "Wizard"
+    ],
+    "castingTime": "1 action",
+    "range": "100 feet",
+    "components": {
+      "verbal": true,
+      "somatic": true,
+      "material": true,
+      "description": "Ruby dust worth 1,500 gp."
+    },
+    "duration": "1 hour",
+    "concentration": false,
+    "ritual": false,
+    "description": "An immobile, invisible, cube-shaped prison composed of magical force springs into existence around an area you choose within range. The prison can be a cage or a solid box, as you choose. A prison in the shape of a cage can be up to 20 feet on a side and is made from 1/2-inch diameter bars spaced 1/2 inch apart. A prison in the shape of a box can be up to 10 feet on a side, creating a solid barrier that prevents any matter from passing through it and blocking any spells cast into or out from the area. When you cast the spell, any creature that is completely inside the cage's area is trapped. Creatures only partially within the area, or those too large to fit inside the area, are pushed away from the center of the area until they are completely outside the area. A creature inside the cage can't leave it by nonmagical means. If the creature tries to use teleportation or interplanar travel to leave the cage, it must first make a charisma saving throw. On a success, the creature can use that magic to exit the cage. On a failure, the creature can't exit the cage and wastes the use of the spell or effect. The cage also extends into the Ethereal Plane, blocking ethereal travel. This spell can't be dispelled by dispel magic.",
+    "higherLevel": "",
+    "source": {
+      "book": "SRD 5.1",
+      "page": 147
+    },
+    "provenance": {
+      "provider": "Open5e",
+      "upstreamId": "srd_forcecage",
+      "url": "https://github.com/open5e/open5e-api/blob/7d21c969d9290259a04ab678addc6c758f4ffa03/data/v2/wizards-of-the-coast/srd-2014/Spell.json",
+      "revision": "7d21c969d9290259a04ab678addc6c758f4ffa03",
+      "license": "CC-BY-4.0",
+      "corrections": []
+    },
+    "kind": "spell",
+    "availability": [
+      {
+        "class": "Bard",
+        "kind": "base"
+      },
+      {
+        "class": "Warlock",
+        "kind": "base"
+      },
+      {
+        "class": "Wizard",
+        "kind": "base"
+      }
+    ],
+    "sourcePages": [
+      147
+    ],
+    "reviewStatus": "reviewed",
+    "reviewEvidence": {
+      "source": {
+        "book": "SRD 5.1",
+        "sha256": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+        "pages": [
+          147
+        ],
+        "url": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf"
+      },
+      "contentHash": "2f0da638c4980bcf47fc502ec2af9a2d337ea894d44f5753c110c11376a0781c",
+      "method": "Full official digital-source comparison; source images inspected for discrepancies and tables.",
+      "checks": [
+        "Every casting field compared to the official entry; formatting-only punctuation/case ignored.",
+        "Full description and scaling compared in source order, not a word-presence count."
+      ]
+    }
+  },
+  "sections": [],
+  "tables": [],
+  "content": {
+    "level": 7,
+    "school": "Evocation",
+    "castingTime": "1 action",
+    "range": "100 feet",
+    "duration": "1 hour",
+    "concentration": false,
+    "ritual": false,
+    "components": {
+      "verbal": true,
+      "somatic": true,
+      "material": true,
+      "materialDescription": "Ruby dust worth 1,500 gp.",
+      "materialCostGP": 1500,
+      "materialConsumed": null
+    },
+    "classIds": [
+      "bard-class-srd51-2014",
+      "warlock-class-srd51-2014",
+      "wizard-class-srd51-2014"
+    ],
+    "subclassIds": null,
+    "damageTypes": null,
+    "savingThrows": [
+      "charisma"
+    ],
+    "attackType": null,
+    "conditionsApplied": null,
+    "summonableCreatureIds": null,
+    "higherLevelDescription": "",
+    "description": "An immobile, invisible, cube-shaped prison composed of magical force springs into existence around an area you choose within range. The prison can be a cage or a solid box, as you choose. A prison in the shape of a cage can be up to 20 feet on a side and is made from 1/2-inch diameter bars spaced 1/2 inch apart. A prison in the shape of a box can be up to 10 feet on a side, creating a solid barrier that prevents any matter from passing through it and blocking any spells cast into or out from the area. When you cast the spell, any creature that is completely inside the cage's area is trapped. Creatures only partially within the area, or those too large to fit inside the area, are pushed away from the center of the area until they are completely outside the area. A creature inside the cage can't leave it by nonmagical means. If the creature tries to use teleportation or interplanar travel to leave the cage, it must first make a charisma saving throw. On a success, the creature can use that magic to exit the cage. On a failure, the creature can't exit the cage and wastes the use of the spell or effect. The cage also extends into the Ethereal Plane, blocking ethereal travel. This spell can't be dispelled by dispel magic."
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "kind": "creature",
+  "id": "violet-fungus-srd51-2014",
+  "name": "Violet Fungus",
+  "edition": "2014",
+  "source": {
+    "book": "SRD 5.1",
+    "page": 309
+  },
+  "provenance": {
+    "provider": "Open5e",
+    "upstreamId": "srd_violet-fungus",
+    "url": "https://github.com/open5e/open5e-api/tree/7d21c969d9290259a04ab678addc6c758f4ffa03/data/v2/wizards-of-the-coast/srd-2014",
+    "revision": "7d21c969d9290259a04ab678addc6c758f4ffa03",
+    "license": "CC-BY-4.0",
+    "corrections": []
+  },
+  "size": "Medium",
+  "type": "Plant",
+  "alignment": "unaligned",
+  "cr": 0.25,
+  "armorClass": 5,
+  "armorDetail": "",
+  "hitPoints": 18,
+  "hitDice": "4d8",
+  "speed": {
+    "walk": 5
+  },
+  "hover": false,
+  "swarm": false,
+  "abilities": {
+    "strength": 3,
+    "dexterity": 1,
+    "constitution": 10,
+    "intelligence": 1,
+    "wisdom": 3,
+    "charisma": 1
+  },
+  "saves": {},
+  "skills": {},
+  "defenses": [
+    {
+      "label": "Condition Immunities",
+      "text": "blinded, deafened, frightened"
+    }
+  ],
+  "senses": "blindsight 30 ft. (blind beyond this radius), passive Perception 6",
+  "languages": "—",
+  "description": "",
+  "legendaryDescription": "",
+  "traits": [
+    {
+      "name": "False Appearance",
+      "description": "While the violet fungus remains motionless, it is indistinguishable from an ordinary fungus."
+    }
+  ],
+  "actions": [
+    {
+      "name": "Multiattack",
+      "section": "ACTION",
+      "order": 0,
+      "description": "The fungus makes 1d4 Rotting Touch attacks.",
+      "attacks": []
+    },
+    {
+      "name": "Rotting Touch",
+      "section": "ACTION",
+      "order": 1,
+      "description": "Melee Weapon Attack: +2 to hit, reach 10 ft., one creature. Hit: 4 (1d8) necrotic damage.",
+      "attacks": [
+        {
+          "attack_type": "WEAPON",
+          "damage_bonus": 0,
+          "damage_die_count": 1,
+          "damage_die_type": "D8",
+          "damage_type": "necrotic",
+          "distance_unit": null,
+          "extra_damage_bonus": null,
+          "extra_damage_die_count": null,
+          "extra_damage_die_type": null,
+          "extra_damage_type": null,
+          "long_range": null,
+          "name": "Rotting Touch attack",
+          "parent": "srd_violet-fungus_rotting-touch",
+          "range": null,
+          "reach": 10,
+          "target_creature_only": true,
+          "to_hit_mod": 2
+        }
+      ]
+    }
+  ],
+  "typeLine": "Medium plant, unaligned",
+  "experiencePoints": 50,
+  "sourcePages": [
+    309
+  ],
+  "reviewStatus": "reviewed",
+  "reviewEvidence": {
+    "source": {
+      "book": "SRD 5.1",
+      "sha256": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+      "pages": [
+        309
+      ],
+      "url": "https://media.wizards.com/2023/downloads/dnd/SRD_CC_v5.1.pdf"
+    },
+    "contentHash": "85311f7c291de1f625a7790ed8f2717dfc5d761804c245a24fb9efd54679a912",
+    "method": "Complete field-by-field and ordered digital source comparison; source-image review of substantive differences and variants.",
+    "checks": [
+      "Every source stat block located independently by printed heading and column order.",
+      "All ability scores and printed modifiers, AC, HP/dice, movement, saves, skills, defenses, senses, languages, CR and XP compared.",
+      "Complete feature wording and usage limits retained in source order with separate action, reaction, and legendary-action sections.",
+      "Printed discrepancies checked on source images: bear attacks, dragon movement, Solar death threshold, devil CR/immunities, swarm skills, NPC HP/skills, Kraken attacks, Purple Worm attacks, Assassin damage and Harpy/Werewolf wording.",
+      "Structured attack hit bonuses, reach, ranges, and primary damage synchronized with source text."
+    ]
+  }
+}

@@ -1,0 +1,206 @@
+{
+  "id": "half-orc-race-srd51-2014",
+  "name": "Half-Orc",
+  "type": "race",
+  "subtype": null,
+  "ruleset": "2014",
+  "schemaVersion": 1,
+  "source": {
+    "book": "SRD 5.1",
+    "bookCode": "SRD51",
+    "pages": [
+      7
+    ],
+    "publisher": "Wizards of the Coast",
+    "publicationYear": null
+  },
+  "origin": "official",
+  "author": null,
+  "license": {
+    "type": "CC-BY-4.0",
+    "redistributable": true
+  },
+  "tags": null,
+  "aliases": null,
+  "relationships": [
+    {
+      "type": "grants",
+      "targetId": "half-orc-race-srd51-2014-feature-unknown-darkvision",
+      "conditions": [],
+      "external": false
+    },
+    {
+      "type": "grants",
+      "targetId": "half-orc-race-srd51-2014-feature-unknown-menacing",
+      "conditions": [],
+      "external": false
+    },
+    {
+      "type": "grants",
+      "targetId": "half-orc-race-srd51-2014-feature-unknown-relentless-endurance",
+      "conditions": [],
+      "external": false
+    },
+    {
+      "type": "grants",
+      "targetId": "half-orc-race-srd51-2014-feature-unknown-savage-attacks",
+      "conditions": [],
+      "external": false
+    }
+  ],
+  "replaces": null,
+  "replacedBy": null,
+  "status": {
+    "transcribed": true,
+    "reviewed": true,
+    "verified": false
+  },
+  "unknowns": {
+    "content.parentRaceId": "not_extracted",
+    "content.subraceIds": "not_extracted",
+    "content.creatureType": "not_extracted",
+    "content.speed.fly": "not_extracted",
+    "content.speed.swim": "not_extracted",
+    "content.speed.climb": "not_extracted",
+    "content.speed.burrow": "not_extracted",
+    "content.abilityScoreBonuses.0.choose": "not_extracted",
+    "content.abilityScoreBonuses.1.choose": "not_extracted",
+    "content.grantedSpellIds": "not_extracted",
+    "content.proficiencies": "not_extracted",
+    "source.publicationYear": "not_extracted",
+    "author": "not_extracted",
+    "subtype": "not_extracted",
+    "tags": "not_extracted",
+    "aliases": "not_extracted",
+    "replaces": "not_extracted",
+    "replacedBy": "not_extracted",
+    "content.traits.0.level": "not_extracted",
+    "content.traits.1.level": "not_extracted",
+    "content.traits.2.level": "not_extracted",
+    "content.traits.3.level": "not_extracted"
+  },
+  "enrichment": {
+    "version": 1,
+    "inputHash": "1fa264592fe4e95c959730b4c811b5cd9bc29fffb5683943ce324669aa703a45",
+    "verifiedFields": [],
+    "evidence": []
+  },
+  "provenance": {
+    "provider": "Official SRD PDF",
+    "upstreamId": "SRD 5.1:7:Half-Orc",
+    "url": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf",
+    "revision": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+    "license": "CC-BY-4.0",
+    "corrections": [
+      "Normalized line wraps; reconstructed reading order. Machine extraction requires source-image review."
+    ]
+  },
+  "transcription": {
+    "kind": "race",
+    "id": "half-orc-race-srd51-2014",
+    "name": "Half-Orc",
+    "edition": "2014",
+    "source": {
+      "book": "SRD 5.1",
+      "page": 7
+    },
+    "sourcePages": [
+      7
+    ],
+    "reviewStatus": "reviewed",
+    "body": "#### Half-Orc Traits\n\nYour half--orc character has certain traits deriving from your orc ancestry.\n\n**Ability Score Increase.** Your Strength score increases by 2, and your Constitution score increases by 1.\n\n**Age.** Half--orcs mature a little faster than humans, reaching adulthood around age 14. They age noticeably faster and rarely live longer than 75 years.\n\n**Alignment.** Half--orcs inherit a tendency toward chaos from their orc parents and are not strongly inclined toward good. Half--orcs raised among orcs and willing to live out their lives among them are usually evil.\n\n**Size.** Half--orcs are somewhat larger and bulkier than humans, and they range from 5 to well over 6 feet tall. Your size is Medium.\n\n**Speed.** Your base walking speed is 30 feet.\n\n**Darkvision.** Thanks to your orc blood, you have superior vision in dark and dim conditions. You can see in dim light within 60 feet of you as if it were bright light, and in darkness as if it were dim light. You can’t discern color in darkness, only shades of gray.\n\n**Menacing.** You gain proficiency in the Intimidation skill.\n\n**Relentless Endurance.** When you are reduced to 0 hit points but not killed outright, you can drop to 1 hit point instead. You can’t use this feature again until you finish a long rest.\n\n**Savage Attacks.** When you score a critical hit with a melee weapon attack, you can roll one of the weapon’s damage dice one additional time and add it to the extra damage of the critical hit.\n\n**Languages.** You can speak, read, and write Common and Orc. Orc is a harsh, grating language with hard consonants. It has no script of its own but is written in the Dwarvish script.",
+    "provenance": {
+      "provider": "Official SRD PDF",
+      "upstreamId": "SRD 5.1:7:Half-Orc",
+      "url": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf",
+      "revision": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+      "license": "CC-BY-4.0",
+      "corrections": [
+        "Normalized line wraps; reconstructed reading order. Machine extraction requires source-image review."
+      ]
+    },
+    "reviewEvidence": {
+      "source": {
+        "book": "SRD 5.1",
+        "sha256": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+        "pages": [
+          7
+        ],
+        "url": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf"
+      },
+      "contentHash": "185132c6bd852ac6ea44a71141ac174b25b86545a9dba3163c0c53108afcaa36",
+      "method": "Complete ordered digital source comparison for an entry without non-linear tables.",
+      "checks": [
+        "Full source heading and exact section boundaries checked.",
+        "Complete ordered wording, numbers, dice, and arithmetic signs match the official source.",
+        "No table cells are inferred or excluded from this entry."
+      ]
+    }
+  },
+  "sections": [
+    {
+      "heading": "Half-Orc Traits",
+      "depth": 4,
+      "markdown": "Your half--orc character has certain traits deriving from your orc ancestry.\n\n**Ability Score Increase.** Your Strength score increases by 2, and your Constitution score increases by 1.\n\n**Age.** Half--orcs mature a little faster than humans, reaching adulthood around age 14. They age noticeably faster and rarely live longer than 75 years.\n\n**Alignment.** Half--orcs inherit a tendency toward chaos from their orc parents and are not strongly inclined toward good. Half--orcs raised among orcs and willing to live out their lives among them are usually evil.\n\n**Size.** Half--orcs are somewhat larger and bulkier than humans, and they range from 5 to well over 6 feet tall. Your size is Medium.\n\n**Speed.** Your base walking speed is 30 feet.\n\n**Darkvision.** Thanks to your orc blood, you have superior vision in dark and dim conditions. You can see in dim light within 60 feet of you as if it were bright light, and in darkness as if it were dim light. You can’t discern color in darkness, only shades of gray.\n\n**Menacing.** You gain proficiency in the Intimidation skill.\n\n**Relentless Endurance.** When you are reduced to 0 hit points but not killed outright, you can drop to 1 hit point instead. You can’t use this feature again until you finish a long rest.\n\n**Savage Attacks.** When you score a critical hit with a melee weapon attack, you can roll one of the weapon’s damage dice one additional time and add it to the extra damage of the critical hit.\n\n**Languages.** You can speak, read, and write Common and Orc. Orc is a harsh, grating language with hard consonants. It has no script of its own but is written in the Dwarvish script."
+    }
+  ],
+  "tables": [],
+  "content": {
+    "parentRaceId": null,
+    "subraceIds": null,
+    "creatureType": null,
+    "sizes": [
+      "Medium"
+    ],
+    "speed": {
+      "walk": 30,
+      "fly": null,
+      "swim": null,
+      "climb": null,
+      "burrow": null
+    },
+    "abilityScoreBonuses": [
+      {
+        "abilities": [
+          "strength"
+        ],
+        "amount": 2,
+        "choose": null,
+        "description": "Your Strength score increases by 2"
+      },
+      {
+        "abilities": [
+          "constitution"
+        ],
+        "amount": 1,
+        "choose": null,
+        "description": "your Constitution score increases by 1"
+      }
+    ],
+    "languages": [
+      "Common",
+      "Orc"
+    ],
+    "traits": [
+      {
+        "level": null,
+        "featureId": "half-orc-race-srd51-2014-feature-unknown-darkvision"
+      },
+      {
+        "level": null,
+        "featureId": "half-orc-race-srd51-2014-feature-unknown-menacing"
+      },
+      {
+        "level": null,
+        "featureId": "half-orc-race-srd51-2014-feature-unknown-relentless-endurance"
+      },
+      {
+        "level": null,
+        "featureId": "half-orc-race-srd51-2014-feature-unknown-savage-attacks"
+      }
+    ],
+    "grantedSpellIds": null,
+    "proficiencies": null,
+    "description": "#### Half-Orc Traits\n\nYour half--orc character has certain traits deriving from your orc ancestry.\n\n**Ability Score Increase.** Your Strength score increases by 2, and your Constitution score increases by 1.\n\n**Age.** Half--orcs mature a little faster than humans, reaching adulthood around age 14. They age noticeably faster and rarely live longer than 75 years.\n\n**Alignment.** Half--orcs inherit a tendency toward chaos from their orc parents and are not strongly inclined toward good. Half--orcs raised among orcs and willing to live out their lives among them are usually evil.\n\n**Size.** Half--orcs are somewhat larger and bulkier than humans, and they range from 5 to well over 6 feet tall. Your size is Medium.\n\n**Speed.** Your base walking speed is 30 feet.\n\n**Darkvision.** Thanks to your orc blood, you have superior vision in dark and dim conditions. You can see in dim light within 60 feet of you as if it were bright light, and in darkness as if it were dim light. You can’t discern color in darkness, only shades of gray.\n\n**Menacing.** You gain proficiency in the Intimidation skill.\n\n**Relentless Endurance.** When you are reduced to 0 hit points but not killed outright, you can drop to 1 hit point instead. You can’t use this feature again until you finish a long rest.\n\n**Savage Attacks.** When you score a critical hit with a melee weapon attack, you can roll one of the weapon’s damage dice one additional time and add it to the extra damage of the critical hit.\n\n**Languages.** You can speak, read, and write Common and Orc. Orc is a harsh, grating language with hard consonants. It has no script of its own but is written in the Dwarvish script."
+  }
+}

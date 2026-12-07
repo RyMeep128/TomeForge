@@ -1,0 +1,238 @@
+{
+  "id": "confusion-srd51-2014",
+  "name": "Confusion",
+  "type": "spell",
+  "subtype": null,
+  "ruleset": "2014",
+  "schemaVersion": 1,
+  "source": {
+    "book": "SRD 5.1",
+    "bookCode": "SRD51",
+    "pages": [
+      127
+    ],
+    "publisher": "Wizards of the Coast",
+    "publicationYear": null
+  },
+  "origin": "official",
+  "author": null,
+  "license": {
+    "type": "CC-BY-4.0",
+    "redistributable": true
+  },
+  "tags": null,
+  "aliases": null,
+  "relationships": [
+    {
+      "type": "available_to",
+      "targetId": "bard-class-srd51-2014",
+      "conditions": [],
+      "external": false
+    },
+    {
+      "type": "available_to",
+      "targetId": "druid-class-srd51-2014",
+      "conditions": [],
+      "external": false
+    },
+    {
+      "type": "available_to",
+      "targetId": "sorcerer-class-srd51-2014",
+      "conditions": [],
+      "external": false
+    },
+    {
+      "type": "available_to",
+      "targetId": "wizard-class-srd51-2014",
+      "conditions": [],
+      "external": false
+    },
+    {
+      "type": "references",
+      "targetId": "confusion-srd51-2014-table-1",
+      "conditions": [],
+      "external": false
+    }
+  ],
+  "replaces": null,
+  "replacedBy": null,
+  "status": {
+    "transcribed": true,
+    "reviewed": true,
+    "verified": false
+  },
+  "unknowns": {
+    "content.components.materialCostGP": "not_extracted",
+    "content.components.materialConsumed": "not_extracted",
+    "content.subclassIds": "not_extracted",
+    "content.damageTypes": "not_extracted",
+    "content.attackType": "not_extracted",
+    "content.conditionsApplied": "not_extracted",
+    "content.summonableCreatureIds": "not_extracted",
+    "source.publicationYear": "not_extracted",
+    "author": "not_extracted",
+    "subtype": "not_extracted",
+    "tags": "not_extracted",
+    "aliases": "not_extracted",
+    "replaces": "not_extracted",
+    "replacedBy": "not_extracted"
+  },
+  "enrichment": {
+    "version": 1,
+    "inputHash": "7668250092a84b77baaae7ac9af58234e4100d8586d1daa2839e435880b37773",
+    "verifiedFields": [],
+    "evidence": []
+  },
+  "provenance": {
+    "provider": "Open5e",
+    "upstreamId": "srd_confusion",
+    "url": "https://github.com/open5e/open5e-api/blob/7d21c969d9290259a04ab678addc6c758f4ffa03/data/v2/wizards-of-the-coast/srd-2014/Spell.json",
+    "revision": "7d21c969d9290259a04ab678addc6c758f4ffa03",
+    "license": "CC-BY-4.0",
+    "corrections": []
+  },
+  "transcription": {
+    "id": "confusion-srd51-2014",
+    "name": "Confusion",
+    "edition": "2014",
+    "level": 4,
+    "school": "Enchantment",
+    "classes": [
+      "Bard",
+      "Druid",
+      "Sorcerer",
+      "Wizard"
+    ],
+    "castingTime": "1 action",
+    "range": "90 feet",
+    "components": {
+      "verbal": true,
+      "somatic": true,
+      "material": true,
+      "description": "three nut shells"
+    },
+    "duration": "1 minute",
+    "concentration": true,
+    "ritual": false,
+    "description": "This spell assaults and twists creatures' minds, spawning delusions and provoking uncontrolled action. Each creature in a 10 foot radius sphere centered on a point you choose within range must succeed on a Wisdom saving throw when you cast this spell or be affected by it.\n\nAn affected target can't take reactions and must roll a d10 at the start of each of its turns to determine its behavior for that turn.\n\n| d10 | Behavior |\n|---|---|\n| 1 | The creature uses all its movement to move in a random direction. To determine the direction, roll a d8 and assign a direction to each die face. The creature doesn’t take an action this turn. |\n| 2-6 | The creature doesn’t move or take actions this turn. |\n| 7-8 | The creature uses its action to make a melee attack against a randomly determined creature within its reach. If there is no creature within its reach, the creature does nothing this turn. |\n| 9-10 | The creature can act and move normally. |\n\nAt the end of each of its turns, an affected target can make a Wisdom saving throw. If it succeeds, this effect ends for that target.",
+    "higherLevel": "When you cast this spell using a spell slot of 5th level or higher, the radius of the sphere increases by 5 feet for each slot level above 4th.",
+    "source": {
+      "book": "SRD 5.1",
+      "page": 127
+    },
+    "provenance": {
+      "provider": "Open5e",
+      "upstreamId": "srd_confusion",
+      "url": "https://github.com/open5e/open5e-api/blob/7d21c969d9290259a04ab678addc6c758f4ffa03/data/v2/wizards-of-the-coast/srd-2014/Spell.json",
+      "revision": "7d21c969d9290259a04ab678addc6c758f4ffa03",
+      "license": "CC-BY-4.0",
+      "corrections": []
+    },
+    "kind": "spell",
+    "availability": [
+      {
+        "class": "Bard",
+        "kind": "base"
+      },
+      {
+        "class": "Druid",
+        "kind": "base"
+      },
+      {
+        "class": "Sorcerer",
+        "kind": "base"
+      },
+      {
+        "class": "Wizard",
+        "kind": "base"
+      },
+      {
+        "class": "Druid",
+        "kind": "subclass",
+        "grant": "Circle of Spores"
+      }
+    ],
+    "sourcePages": [
+      127
+    ],
+    "reviewStatus": "reviewed",
+    "reviewEvidence": {
+      "source": {
+        "book": "SRD 5.1",
+        "sha256": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+        "pages": [
+          127
+        ],
+        "url": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf"
+      },
+      "contentHash": "81e7323f6b25404af6f3a7ec7be196d2395a8192c523413b5f93048435a4861d",
+      "method": "Full official digital-source comparison; source images inspected for discrepancies and tables.",
+      "checks": [
+        "Every casting field compared to the official entry; formatting-only punctuation/case ignored.",
+        "Full description and scaling compared in source order, not a word-presence count."
+      ]
+    }
+  },
+  "sections": [],
+  "tables": [
+    {
+      "caption": null,
+      "columns": [
+        "d10",
+        "Behavior"
+      ],
+      "rows": [
+        [
+          "1",
+          "The creature uses all its movement to move in a random direction. To determine the direction, roll a d8 and assign a direction to each die face. The creature doesn’t take an action this turn."
+        ],
+        [
+          "2-6",
+          "The creature doesn’t move or take actions this turn."
+        ],
+        [
+          "7-8",
+          "The creature uses its action to make a melee attack against a randomly determined creature within its reach. If there is no creature within its reach, the creature does nothing this turn."
+        ],
+        [
+          "9-10",
+          "The creature can act and move normally."
+        ]
+      ],
+      "markdown": "| d10 | Behavior |\n|---|---|\n| 1 | The creature uses all its movement to move in a random direction. To determine the direction, roll a d8 and assign a direction to each die face. The creature doesn’t take an action this turn. |\n| 2-6 | The creature doesn’t move or take actions this turn. |\n| 7-8 | The creature uses its action to make a melee attack against a randomly determined creature within its reach. If there is no creature within its reach, the creature does nothing this turn. |\n| 9-10 | The creature can act and move normally. |\n"
+    }
+  ],
+  "content": {
+    "level": 4,
+    "school": "Enchantment",
+    "castingTime": "1 action",
+    "range": "90 feet",
+    "duration": "1 minute",
+    "concentration": true,
+    "ritual": false,
+    "components": {
+      "verbal": true,
+      "somatic": true,
+      "material": true,
+      "materialDescription": "three nut shells",
+      "materialCostGP": null,
+      "materialConsumed": null
+    },
+    "classIds": [
+      "bard-class-srd51-2014",
+      "druid-class-srd51-2014",
+      "sorcerer-class-srd51-2014",
+      "wizard-class-srd51-2014"
+    ],
+    "subclassIds": null,
+    "damageTypes": null,
+    "savingThrows": [
+      "wisdom"
+    ],
+    "attackType": null,
+    "conditionsApplied": null,
+    "summonableCreatureIds": null,
+    "higherLevelDescription": "When you cast this spell using a spell slot of 5th level or higher, the radius of the sphere increases by 5 feet for each slot level above 4th.",
+    "description": "This spell assaults and twists creatures' minds, spawning delusions and provoking uncontrolled action. Each creature in a 10 foot radius sphere centered on a point you choose within range must succeed on a Wisdom saving throw when you cast this spell or be affected by it.\n\nAn affected target can't take reactions and must roll a d10 at the start of each of its turns to determine its behavior for that turn.\n\n| d10 | Behavior |\n|---|---|\n| 1 | The creature uses all its movement to move in a random direction. To determine the direction, roll a d8 and assign a direction to each die face. The creature doesn’t take an action this turn. |\n| 2-6 | The creature doesn’t move or take actions this turn. |\n| 7-8 | The creature uses its action to make a melee attack against a randomly determined creature within its reach. If there is no creature within its reach, the creature does nothing this turn. |\n| 9-10 | The creature can act and move normally. |\n\nAt the end of each of its turns, an affected target can make a Wisdom saving throw. If it succeeds, this effect ends for that target."
+  }
+}

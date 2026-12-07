@@ -1,0 +1,285 @@
+[
+  {
+    "file": "handbooks/druid-with-sourcebooks.brew",
+    "directive": "<OfficialPDF source=\"PHB-2014\" pages=\"64-69,208\" />",
+    "book": "PHB-2014",
+    "pages": [
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      208
+    ]
+  },
+  {
+    "file": "handbooks/druid-with-sourcebooks.brew",
+    "directive": "<OfficialPDF source=\"XGtE\" pages=\"21-26\" />",
+    "book": "XGtE",
+    "pages": [
+      21,
+      22,
+      23,
+      24,
+      25,
+      26
+    ]
+  },
+  {
+    "file": "handbooks/druid-with-sourcebooks.brew",
+    "directive": "<OfficialPDF source=\"TCoE\" pages=\"35-40\" />",
+    "book": "TCoE",
+    "pages": [
+      35,
+      36,
+      37,
+      38,
+      39,
+      40
+    ]
+  },
+  {
+    "file": "handbooks/druid-with-sourcebooks.brew",
+    "directive": "<OfficialPDF source=\"PHB-2014\" pages=\"216-217,237,240,246,282,284\" />",
+    "book": "PHB-2014",
+    "pages": [
+      216,
+      217,
+      237,
+      240,
+      246,
+      282,
+      284
+    ]
+  },
+  {
+    "file": "handbooks/druid-with-sourcebooks.brew",
+    "directive": "<OfficialPDF source=\"XGtE\" pages=\"150-152,154-160,162-165,168-171\" />",
+    "book": "XGtE",
+    "pages": [
+      150,
+      151,
+      152,
+      154,
+      155,
+      156,
+      157,
+      158,
+      159,
+      160,
+      162,
+      163,
+      164,
+      165,
+      168,
+      169,
+      170,
+      171
+    ]
+  },
+  {
+    "file": "handbooks/druid-with-sourcebooks.brew",
+    "directive": "<OfficialPDF source=\"TCoE\" pages=\"109-112\" />",
+    "book": "TCoE",
+    "pages": [
+      109,
+      110,
+      111,
+      112
+    ]
+  },
+  {
+    "file": "handbooks/rogue-arcane-trickster.brew",
+    "directive": "<OfficialPDF source=\"PHB-2014\" pages=\"201-205,210-211\" />",
+    "book": "PHB-2014",
+    "pages": [
+      201,
+      202,
+      203,
+      204,
+      205,
+      210,
+      211
+    ]
+  },
+  {
+    "file": "handbooks/rogue.brew",
+    "directive": "<OfficialPDF source=\"PHB-2014\" pages=\"94-98\" />",
+    "book": "PHB-2014",
+    "pages": [
+      94,
+      95,
+      96,
+      97,
+      98
+    ]
+  },
+  {
+    "file": "handbooks/rogue.brew",
+    "directive": "<OfficialPDF source=\"XGtE\" pages=\"44-48\" />",
+    "book": "XGtE",
+    "pages": [
+      44,
+      45,
+      46,
+      47,
+      48
+    ]
+  },
+  {
+    "file": "handbooks/rogue.brew",
+    "directive": "<OfficialPDF source=\"TCoE\" pages=\"62-64\" />",
+    "book": "TCoE",
+    "pages": [
+      62,
+      63,
+      64,
+      65
+    ]
+  },
+  {
+    "file": "handbooks/sections/rogue-arcane-trickster-support.brew",
+    "directive": "<OfficialPDF source=\"TCoE\" pages=\"75\" />",
+    "book": "TCoE",
+    "pages": [
+      75
+    ]
+  },
+  {
+    "file": "handbooks/sections/rogue-source-spells.brew",
+    "directive": "<OfficialPDF source=\"PHB-2014\" pages=\"218,219,221,222,229,240,244,264,271,289\" />",
+    "book": "PHB-2014",
+    "pages": [
+      218,
+      219,
+      221,
+      222,
+      229,
+      240,
+      244,
+      264,
+      271,
+      289
+    ]
+  },
+  {
+    "file": "handbooks/sections/rogue-source-spells.brew",
+    "directive": "<OfficialPDF source=\"XGtE\" pages=\"150,151,152,153,154,155,156,157,158,159,160,161,162,163,164,165,166,167,168,169,170,171\" />",
+    "book": "XGtE",
+    "pages": [
+      150,
+      151,
+      152,
+      153,
+      154,
+      155,
+      156,
+      157,
+      158,
+      159,
+      160,
+      161,
+      162,
+      163,
+      164,
+      165,
+      166,
+      167,
+      168,
+      169,
+      170,
+      171
+    ]
+  },
+  {
+    "file": "handbooks/sections/rogue-source-spells.brew",
+    "directive": "<OfficialPDF source=\"TCoE\" pages=\"106,107,108,109,111,112,113,114,115\" />",
+    "book": "TCoE",
+    "pages": [
+      106,
+      107,
+      108,
+      109,
+      111,
+      112,
+      113,
+      114,
+      115
+    ]
+  },
+  {
+    "file": "handbooks/sections/rogue-support.brew",
+    "directive": "<OfficialPDF source=\"PHB-2014\" pages=\"143-157,163-179,189-198\" />",
+    "book": "PHB-2014",
+    "pages": [
+      143,
+      144,
+      145,
+      146,
+      147,
+      148,
+      149,
+      150,
+      151,
+      152,
+      153,
+      154,
+      155,
+      156,
+      157,
+      163,
+      164,
+      165,
+      166,
+      167,
+      168,
+      169,
+      170,
+      171,
+      172,
+      173,
+      174,
+      175,
+      176,
+      177,
+      178,
+      179,
+      189,
+      190,
+      191,
+      192,
+      193,
+      194,
+      195,
+      196,
+      197,
+      198
+    ]
+  },
+  {
+    "file": "handbooks/sections/rogue-support.brew",
+    "directive": "<OfficialPDF source=\"XGtE\" pages=\"78-85\" />",
+    "book": "XGtE",
+    "pages": [
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85
+    ]
+  },
+  {
+    "file": "handbooks/sections/rogue-support.brew",
+    "directive": "<OfficialPDF source=\"TCoE\" pages=\"79-81\" />",
+    "book": "TCoE",
+    "pages": [
+      79,
+      80,
+      81
+    ]
+  }
+]

@@ -4,7 +4,8 @@
   "name": "Young Bronze Dragon",
   "edition": "2014",
   "source": {
-    "book": "SRD 5.1"
+    "book": "SRD 5.1",
+    "page": 295
   },
   "provenance": {
     "provider": "Open5e",
@@ -15,7 +16,7 @@
     "corrections": []
   },
   "size": "Large",
-  "type": "Dragon (Dragons, Metallic)",
+  "type": "Dragon",
   "alignment": "lawful good",
   "cr": 8,
   "armorClass": 18,
@@ -67,20 +68,20 @@
   "actions": [
     {
       "name": "Multiattack",
-      "description": "The dragon makes three attacks: one with its bite and two with its claws.",
       "section": "ACTION",
       "order": 0,
+      "description": "The dragon makes three attacks: one with its bite and two with its claws.",
       "attacks": []
     },
     {
       "name": "Bite",
-      "description": "Melee Weapon Attack: +8 to hit, reach 10 ft., one target. Hit: 16 (2d10 + 5) piercing damage.",
       "section": "ACTION",
       "order": 1,
+      "description": "Melee Weapon Attack: +8 to hit, reach 10 ft., one target. Hit: 16 (2d10 + 5) piercing damage.",
       "attacks": [
         {
           "attack_type": "WEAPON",
-          "damage_bonus": null,
+          "damage_bonus": 5,
           "damage_die_count": 2,
           "damage_die_type": "D10",
           "damage_type": "piercing",
@@ -101,13 +102,13 @@
     },
     {
       "name": "Claw",
-      "description": "Melee Weapon Attack: +8 to hit, reach 5 ft., one target. Hit: 12 (2d6 + 5) slashing damage.",
       "section": "ACTION",
       "order": 2,
+      "description": "Melee Weapon Attack: +8 to hit, reach 5 ft., one target. Hit: 12 (2d6 + 5) slashing damage.",
       "attacks": [
         {
           "attack_type": "WEAPON",
-          "damage_bonus": null,
+          "damage_bonus": 5,
           "damage_die_count": 2,
           "damage_die_type": "D6",
           "damage_type": "slashing",
@@ -127,11 +128,36 @@
       ]
     },
     {
-      "name": "Breath Weapons",
-      "description": "The dragon uses one of the following breath weapons.\n**Lightning Breath.** The dragon exhales lightning in a 60-foot line that is 5 feet wide. Each creature in that line must make a DC 15 Dexterity saving throw, taking 55 (10d10) lightning damage on a failed save, or half as much damage on a successful one.\n**Repulsion Breath.** The dragon exhales repulsion energy in a 30-foot cone. Each creature in that area must succeed on a DC 15 Strength saving throw. On a failed save, the creature is pushed 40 feet away from the dragon.",
+      "name": "Breath Weapons (Recharge 5–6)",
       "section": "ACTION",
       "order": 3,
+      "description": "The dragon uses one of the following breath weapons. Lightning Breath. The dragon exhales lightning in a 60--- foot line that is 5 feet wide. Each creature in that line must make a DC 15 Dexterity saving throw, taking 55 (10d10) lightning damage on a failed save, or half as much damage on a successful one. Repulsion Breath. The dragon exhales repulsion energy in a 30---foot cone. Each creature in that area must succeed on a DC 15 Strength saving throw. On a failed save, the creature is pushed 40 feet away from the dragon.",
       "attacks": []
     }
-  ]
+  ],
+  "typeLine": "Large dragon, lawful good",
+  "experiencePoints": 3900,
+  "sourcePages": [
+    295
+  ],
+  "reviewStatus": "reviewed",
+  "reviewEvidence": {
+    "source": {
+      "book": "SRD 5.1",
+      "sha256": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+      "pages": [
+        295
+      ],
+      "url": "https://media.wizards.com/2023/downloads/dnd/SRD_CC_v5.1.pdf"
+    },
+    "contentHash": "c5276976d0ab8fca1caedbaff5afbe6aa68e10c8591ef5cd68cd72d9c62fe34e",
+    "method": "Complete field-by-field and ordered digital source comparison; source-image review of substantive differences and variants.",
+    "checks": [
+      "Every source stat block located independently by printed heading and column order.",
+      "All ability scores and printed modifiers, AC, HP/dice, movement, saves, skills, defenses, senses, languages, CR and XP compared.",
+      "Complete feature wording and usage limits retained in source order with separate action, reaction, and legendary-action sections.",
+      "Printed discrepancies checked on source images: bear attacks, dragon movement, Solar death threshold, devil CR/immunities, swarm skills, NPC HP/skills, Kraken attacks, Purple Worm attacks, Assassin damage and Harpy/Werewolf wording.",
+      "Structured attack hit bonuses, reach, ranges, and primary damage synchronized with source text."
+    ]
+  }
 }

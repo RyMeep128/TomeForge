@@ -14,6 +14,12 @@ ROOT = Path(__file__).resolve().parents[1]
 def write(file, value):
     path = ROOT / file
     path.parent.mkdir(parents=True, exist_ok=True)
+    if isinstance(value, dict) and 'entries' in value and path.exists():
+        previous = json.loads(path.read_text(encoding='utf8'))
+        mappings = {e['name']: e['recordIds'] for e in previous.get('entries', []) if e.get('recordIds')}
+        for entry in value['entries']:
+            if entry['name'] in mappings:
+                entry['recordIds'] = mappings[entry['name']]
     path.write_text(value if isinstance(value, str) else json.dumps(value, indent=2, ensure_ascii=False) + '\n', encoding='utf-8')
 
 
@@ -123,18 +129,34 @@ def main():
         shared += [f'## {"Cantrips" if level == 0 else "Level " + str(level)}', '']
         shared += [f'<Spell id="{s["id"]}" />' for s in sorted(spells, key=lambda s: s['name'].lower()) if s['level'] == level and s.get('id')]
     write('handbooks/sections/rogue-spells.brew', '\n'.join(shared) + '\n')
-    # Blade Ward starts at the bottom of p. 218 and continues on p. 219.
-    # The full XGtE chapter packet preserves all cross-page entries; Tasha's
-    # p. 112 carries the conclusion of Summon Construct and starts Summon Fey.
-    continuations = {'PHB-2014': {219}, 'XGtE': set(range(150, 172)), 'TCoE': {112}}
+    supplemental = [json.loads(p.read_text(encoding='utf8')) for p in (ROOT/'private/content/rules-import').glob('*.json')]
+    by_source = {(r['source']['book'], key(r['name'])): r for r in supplemental if r['kind'] == 'spell'}
+    spirits = {'Summon Aberration': 'Aberrant Spirit', 'Summon Construct': 'Construct Spirit',
+               'Summon Elemental': 'Elemental Spirit', 'Summon Fey': 'Fey Spirit',
+               'Summon Shadowspawn': 'Shadow Spirit', 'Summon Undead': 'Undead Spirit'}
     packets = []
     for book in ['PHB-2014', 'XGtE', 'TCoE']:
-        pages = sorted({s['source']['page'] for s in spells if s['source']['book'] == book and not s.get('id')} | continuations[book])
-        # The packets are sorted unique physical source pages, not one insertion per spell.
-        packets += ['<SectionBreak />', f'# {book} Supplemental Spell Pages', '', 'Whole original pages preserve the spell text and adjacent material. Use the selector to determine Wizard eligibility and school restrictions. Higher-level or non-Wizard neighbors are not extra choices.', '', f'<OfficialPDF source="{book}" pages="{",".join(map(str, pages))}" />', '']
+        packets += ['<SectionBreak />', f'# {book} Supplemental Spell Entries', '',
+                    'These reusable spell entries supplement the SRD entries above. Use the selector to determine Wizard eligibility and school restrictions.', '']
+        for spell in spells:
+            if spell['source']['book'] != book or spell.get('id'):
+                continue
+            record = by_source.get((book, key(spell['name'])))
+            if record is None:
+                raise ValueError(f"Missing reusable spell {book}: {spell['name']}; run npm run import:rules first")
+            packets.append(f'<Spell id="{record["id"]}" />')
+            if book == 'XGtE' and key(record['name']) == key('Tiny Servant'):
+                packets.append('<Rules id="tiny-servant-rules-xgte-2014" />')
+        if book == 'TCoE':
+            for name in spirits.values():
+                record = next((r for r in supplemental if r['kind'] == 'rules' and r['name'] == name), None)
+                if record is None:
+                    raise ValueError(f'Missing reusable template {name}; run npm run import:rules first')
+                packets.append(f'<Rules id="{record["id"]}" />')
+        packets.append('')
     write('handbooks/sections/rogue-source-spells.brew', '\n'.join(packets))
     entries = [dict(kind='spell', name=s.get('libraryName', s['name']), level=s['level'], school=s['school'], access=s['access'], source=s['source'], status='source-reviewed', category='optional-spells' if s.get('optional') else 'spells') for s in spells]
-    for name, book, pages in [('Thief','PHB-2014','97'),('Assassin','PHB-2014','97'),('Arcane Trickster','PHB-2014','97-98'),('Inquisitive','XGtE','45-46'),('Mastermind','XGtE','46-47'),('Scout','XGtE','47'),('Swashbuckler','XGtE','47-48'),('Phantom','TCoE','62-63'),('Soulknife','TCoE','63-64')]:
+    for name, book, pages in [('Thief','PHB-2014','97'),('Assassin','PHB-2014','97'),('Arcane Trickster','PHB-2014','97-98'),('Inquisitive','XGtE','45-46'),('Mastermind','XGtE','46-47'),('Scout','XGtE','47'),('Swashbuckler','XGtE','47-48'),('Phantom','TCoE','62-63'),('Soulknife','TCoE','63-65')]:
         entries.append(dict(kind='subclass',name=name,source=dict(book=book,pages=pages),status='source-reviewed',category='subclasses'))
     creature_sections = [
         ('Find Familiar', 'Ordinary familiar forms only. Familiars cannot attack. Variant familiars need specific permission; a Pact of the Chain list is not an Arcane Trickster list.', [('Bat',318),('Cat',320),('Crab',320),('Frog',322),('Hawk',330),('Lizard',332),('Octopus',333),('Owl',333),('Poisonous Snake',334),('Quipper',335),('Rat',335),('Raven',335),('Sea Horse',337),('Spider',337),('Weasel',340)]),
@@ -178,10 +200,10 @@ def main():
         ('Spellcasting rules', 'PHB-2014', '201-205'), ('Wizard spell list', 'PHB-2014', '210-211'),
         ('Optional expanded Wizard choices', 'TCoE', '75')]]
     write('manifests/rogue.json', dict(title='Rogue Handbook — 2014 Coverage Inventory', edition='2014', evidence=evidence,
-        research=dict(subclasses='All nine archetypes, including Arcane Trickster, remain as original class/subclass pages.',
+        research=dict(subclasses='All nine archetypes, including Arcane Trickster, use reusable records; text review remains separate from metadata review.',
                       rules='Shared beginner instruction, class rules, equipment, tools, combat, and optional character-building rules.',
                       companion='Casting lessons, spell libraries, creatures, and their indexes are in Rogue: Arcane Trickster; they are not missing core-handbook expectations.',
-                      supplements='Optional Thief magic-item and poison support remains unavailable in local PDFs.'), entries=core_entries))
+                      supplements='SRD magic item operation, Spell Scroll, and poison rules provide optional Thief support.'), entries=core_entries))
     write('manifests/rogue-arcane-trickster.json', dict(title='Rogue: Arcane Trickster — 2014 Coverage Inventory', edition='2014', evidence=evidence,
         research=dict(spells='PHB/XGtE/TCoE Wizard metadata through level 4 reviewed locally, including separately marked optional expanded-list choices.',
                       creatures='Ordinary familiars, Skeleton/Zombie, and the available Polymorph shortlist; explicit SRD/MotM alternatives retain original-source expectations.',

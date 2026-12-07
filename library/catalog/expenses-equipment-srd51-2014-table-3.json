@@ -1,0 +1,118 @@
+{
+  "id": "expenses-equipment-srd51-2014-table-3",
+  "name": "Expenses: table 3",
+  "type": "table",
+  "subtype": null,
+  "ruleset": "2014",
+  "schemaVersion": 1,
+  "source": {
+    "book": "SRD 5.1",
+    "bookCode": "SRD51",
+    "pages": [
+      72,
+      73,
+      74
+    ],
+    "publisher": "Wizards of the Coast",
+    "publicationYear": null
+  },
+  "origin": "official",
+  "author": null,
+  "license": {
+    "type": "CC-BY-4.0",
+    "redistributable": true
+  },
+  "tags": null,
+  "aliases": [],
+  "relationships": [
+    {
+      "type": "belongs_to",
+      "targetId": "expenses-equipment-srd51-2014",
+      "external": false,
+      "conditions": []
+    }
+  ],
+  "replaces": null,
+  "replacedBy": null,
+  "status": {
+    "transcribed": true,
+    "reviewed": true,
+    "verified": false
+  },
+  "unknowns": {
+    "content.caption": "not_extracted",
+    "source.publicationYear": "not_extracted",
+    "author": "not_extracted",
+    "subtype": "not_extracted",
+    "tags": "not_extracted",
+    "replaces": "not_extracted",
+    "replacedBy": "not_extracted"
+  },
+  "enrichment": {
+    "version": 1,
+    "inputHash": "7cabfe05e03619e151ca0153da9c47214de6a51a0cd859a406c3e1dab56664fa",
+    "verifiedFields": [],
+    "evidence": []
+  },
+  "provenance": {
+    "provider": "Official SRD PDF",
+    "upstreamId": "SRD 5.1:72:Expenses",
+    "url": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf",
+    "revision": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+    "license": "CC-BY-4.0",
+    "corrections": [
+      "Normalized line wraps; reconstructed reading order. Machine extraction requires source-image review."
+    ]
+  },
+  "transcription": null,
+  "sections": [],
+  "tables": [],
+  "content": {
+    "caption": null,
+    "columns": [
+      "Service",
+      "Pay"
+    ],
+    "rows": [
+      [
+        "Coach cab",
+        ""
+      ],
+      [
+        "Between towns",
+        "3 cp per mile"
+      ],
+      [
+        "Within a city",
+        "1 cp"
+      ],
+      [
+        "Hireling",
+        ""
+      ],
+      [
+        "Skilled",
+        "2 gp per day"
+      ],
+      [
+        "Untrained",
+        "2 sp per day"
+      ],
+      [
+        "Messenger",
+        "2 cp per mile"
+      ],
+      [
+        "Road or gate toll",
+        "1 cp"
+      ],
+      [
+        "Ship’s passage",
+        "1 sp per mile"
+      ]
+    ],
+    "markdown": "| Service | Pay |\n| --- | --- |\n| Coach cab |  |\n| Between towns | 3 cp per mile |\n| Within a city | 1 cp |\n| Hireling |  |\n| Skilled | 2 gp per day |\n| Untrained | 2 sp per day |\n| Messenger | 2 cp per mile |\n| Road or gate toll | 1 cp |\n| Ship’s passage | 1 sp per mile |\n",
+    "parentSectionId": "expenses-equipment-srd51-2014",
+    "description": "| Service | Pay |\n| --- | --- |\n| Coach cab |  |\n| Between towns | 3 cp per mile |\n| Within a city | 1 cp |\n| Hireling |  |\n| Skilled | 2 gp per day |\n| Untrained | 2 sp per day |\n| Messenger | 2 cp per mile |\n| Road or gate toll | 1 cp |\n| Ship’s passage | 1 sp per mile |\n"
+  }
+}

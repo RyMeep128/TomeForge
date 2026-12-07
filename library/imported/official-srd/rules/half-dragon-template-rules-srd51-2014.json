@@ -1,0 +1,45 @@
+{
+  "kind": "rules",
+  "id": "half-dragon-template-rules-srd51-2014",
+  "name": "Half-Dragon Template",
+  "edition": "2014",
+  "source": {
+    "book": "SRD 5.1",
+    "page": 320
+  },
+  "sourcePages": [
+    320,
+    321
+  ],
+  "reviewStatus": "reviewed",
+  "body": "A beast, humanoid, giant, or monstrosity can become a half-dragon. It keeps its statistics, except as follows.\n\n**Challenge.** To avoid recalculating the creature’s challenge rating, apply the template only to a creature that meets the optional prerequisite in the Breath Weapon table below. Otherwise, recalculate the rating after you apply the template.\n\n**Senses.** The half-dragon gains blindsight with a radius of 10 feet and darkvision with a radius of 60 feet.\n\n**Resistances.** The half-dragon gains resistance to a type of damage based on its color.\n\n| Color | Damage Resistance |\n| --- | --- |\n| Black or copper | Acid |\n| Blue or bronze | Lightning |\n| Brass, gold, or red | Fire |\n| Green | Poison |\n| Silver or white | Cold |\n\n\n\n**Languages.** The half-dragon speaks Draconic in addition to any other languages it knows.\n\n**New Action: Breath Weapon.** The half-dragon has the breath weapon of its dragon half. The half-dragon’s size determines how this action functions.\n\n| Size | Breath Weapon | Optional Prerequisite |\n| --- | --- | --- |\n| Large or smaller | As a wyrmling | Challenge 2 or higher |\n| Huge | As a young dragon | Challenge 7 or higher |\n| Gargantuan | As an adult dragon | Challenge 8 or higher |",
+  "provenance": {
+    "provider": "Official SRD PDF",
+    "upstreamId": "SRD 5.1:320:Half-Dragon Template",
+    "url": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf",
+    "revision": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+    "license": "CC-BY-4.0",
+    "corrections": [
+      "Normalized line wraps; reconstructed reading order. Machine extraction requires source-image review."
+    ]
+  },
+  "reviewEvidence": {
+    "source": {
+      "book": "SRD 5.1",
+      "sha256": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+      "pages": [
+        320,
+        321
+      ],
+      "url": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf"
+    },
+    "contentHash": "40bbd68fdafa8159570aaef2ae2d0f08b718dd68e466b13bc7767b9b470a2249",
+    "method": "Independent monster-chapter coverage audit plus complete ordered wording and source-image checked template/variant tables.",
+    "checks": [
+      "Source rows outside all 317 base stat blocks audited; five omitted reusable sections identified and retained.",
+      "Half-Dragon resistance colors, breath forms, challenge thresholds, senses and complete template prose checked on p.320–321 images.",
+      "Complete Diseased Giant Rat and Insect Swarm variant boxes checked on p.378 and p.391 images.",
+      "Complete miscellaneous-creature introduction and NPC customization guidance checked on p.366 and p.395 images."
+    ]
+  }
+}

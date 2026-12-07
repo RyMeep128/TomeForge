@@ -1,0 +1,718 @@
+{
+  "id": "fighter-class-srd51-2014",
+  "name": "Fighter",
+  "type": "class",
+  "subtype": null,
+  "ruleset": "2014",
+  "schemaVersion": 1,
+  "source": {
+    "book": "SRD 5.1",
+    "bookCode": "SRD51",
+    "pages": [
+      24,
+      25
+    ],
+    "publisher": "Wizards of the Coast",
+    "publicationYear": null
+  },
+  "origin": "official",
+  "author": null,
+  "license": {
+    "type": "CC-BY-4.0",
+    "redistributable": true
+  },
+  "tags": null,
+  "aliases": null,
+  "relationships": [
+    {
+      "type": "references",
+      "targetId": "multiclassing-rules-srd51-2014",
+      "conditions": [],
+      "external": false
+    },
+    {
+      "type": "grants",
+      "targetId": "fighter-class-srd51-2014-feature-1-fighting-style",
+      "conditions": [],
+      "external": false
+    },
+    {
+      "type": "grants",
+      "targetId": "fighter-class-srd51-2014-feature-1-second-wind",
+      "conditions": [],
+      "external": false
+    },
+    {
+      "type": "grants",
+      "targetId": "fighter-class-srd51-2014-feature-2-action-surge",
+      "conditions": [],
+      "external": false
+    },
+    {
+      "type": "grants",
+      "targetId": "fighter-class-srd51-2014-feature-17-action-surge",
+      "conditions": [],
+      "external": false
+    },
+    {
+      "type": "grants",
+      "targetId": "fighter-class-srd51-2014-feature-3-martial-archetype",
+      "conditions": [],
+      "external": false
+    },
+    {
+      "type": "grants",
+      "targetId": "fighter-class-srd51-2014-feature-4-ability-score-improvement",
+      "conditions": [],
+      "external": false
+    },
+    {
+      "type": "grants",
+      "targetId": "fighter-class-srd51-2014-feature-6-ability-score-improvement",
+      "conditions": [],
+      "external": false
+    },
+    {
+      "type": "grants",
+      "targetId": "fighter-class-srd51-2014-feature-8-ability-score-improvement",
+      "conditions": [],
+      "external": false
+    },
+    {
+      "type": "grants",
+      "targetId": "fighter-class-srd51-2014-feature-12-ability-score-improvement",
+      "conditions": [],
+      "external": false
+    },
+    {
+      "type": "grants",
+      "targetId": "fighter-class-srd51-2014-feature-14-ability-score-improvement",
+      "conditions": [],
+      "external": false
+    },
+    {
+      "type": "grants",
+      "targetId": "fighter-class-srd51-2014-feature-16-ability-score-improvement",
+      "conditions": [],
+      "external": false
+    },
+    {
+      "type": "grants",
+      "targetId": "fighter-class-srd51-2014-feature-19-ability-score-improvement",
+      "conditions": [],
+      "external": false
+    },
+    {
+      "type": "grants",
+      "targetId": "fighter-class-srd51-2014-feature-5-extra-attack",
+      "conditions": [],
+      "external": false
+    },
+    {
+      "type": "grants",
+      "targetId": "fighter-class-srd51-2014-feature-11-extra-attack",
+      "conditions": [],
+      "external": false
+    },
+    {
+      "type": "grants",
+      "targetId": "fighter-class-srd51-2014-feature-20-extra-attack",
+      "conditions": [],
+      "external": false
+    },
+    {
+      "type": "grants",
+      "targetId": "fighter-class-srd51-2014-feature-9-indomitable",
+      "conditions": [],
+      "external": false
+    },
+    {
+      "type": "grants",
+      "targetId": "fighter-class-srd51-2014-feature-13-indomitable",
+      "conditions": [],
+      "external": false
+    },
+    {
+      "type": "grants",
+      "targetId": "fighter-class-srd51-2014-feature-17-indomitable",
+      "conditions": [],
+      "external": false
+    },
+    {
+      "type": "references",
+      "targetId": "fighter-class-srd51-2014-table-1",
+      "conditions": [],
+      "external": false
+    }
+  ],
+  "replaces": null,
+  "replacedBy": null,
+  "status": {
+    "transcribed": true,
+    "reviewed": true,
+    "verified": false
+  },
+  "unknowns": {
+    "content.primaryAbilities": "not_extracted",
+    "content.skillProficiencies": "not_extracted",
+    "content.spellcastingAbility": "not_extracted",
+    "content.spellcastingType": "not_extracted",
+    "source.publicationYear": "not_extracted",
+    "author": "not_extracted",
+    "subtype": "not_extracted",
+    "tags": "not_extracted",
+    "aliases": "not_extracted",
+    "replaces": "not_extracted",
+    "replacedBy": "not_extracted"
+  },
+  "enrichment": {
+    "version": 1,
+    "inputHash": "46fc5caaa8acaf6591003d45a8fe44a9123781576a79ff13d3f683d66780295a",
+    "verifiedFields": [],
+    "evidence": []
+  },
+  "provenance": {
+    "provider": "Official SRD PDF",
+    "upstreamId": "SRD 5.1:24:Fighter",
+    "url": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf",
+    "revision": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+    "license": "CC-BY-4.0",
+    "corrections": [
+      "Normalized line wraps; reconstructed reading order. Machine extraction requires source-image review."
+    ]
+  },
+  "transcription": {
+    "kind": "class",
+    "id": "fighter-class-srd51-2014",
+    "name": "Fighter",
+    "edition": "2014",
+    "source": {
+      "book": "SRD 5.1",
+      "page": 24
+    },
+    "sourcePages": [
+      24,
+      25
+    ],
+    "reviewStatus": "reviewed",
+    "body": "#### Class Features\n\nAs a fighter, you gain the following class features.\n\n#### Hit Points\n\n**Hit Dice:** 1d10 per fighter level\n\n**Hit Points at 1st Level:** 10 + your Constitution modifier\n\n**Hit Points at Higher Levels:** 1d10 (or 6) + your Constitution modifier per fighter level after 1st\n\n#### Proficiencies\n\n**Armor:** All armor, shields\n\n**Weapons:** Simple weapons, martial weapons\n\n**Tools:** None\n\n**Saving Throws:** Strength, Constitution\n\n**Skills:** Choose two skills from Acrobatics, Animal Handling, Athletics, History, Insight, Intimidation, Perception, and Survival\n\n#### Equipment\n\nYou start with the following equipment, in addition to the equipment granted by your background:\n\n- (a) chain mail or (b) leather armor, longbow, and 20 arrows\n- (a) a martial weapon and a shield or (b) two martial weapons\n- (a) a light crossbow and 20 bolts or (b) two handaxes\n- (a) a dungeoneer’s pack or (b) an explorer’s pack\n\n| Level | Proficiency Bonus | Features |\n| --- | --- | --- |\n| 1st | +2 | Fighting Style, Second Wind |\n| 2nd | +2 | Action Surge (one use) |\n| 3rd | +2 | Martial Archetype |\n| 4th | +2 | Ability Score Improvement |\n| 5th | +3 | Extra Attack |\n| 6th | +3 | Ability Score Improvement |\n| 7th | +3 | Martial Archetype feature |\n| 8th | +3 | Ability Score Improvement |\n| 9th | +4 | Indomitable (one use) |\n| 10th | +4 | Martial Archetype feature |\n| 11th | +4 | Extra Attack (2) |\n| 12th | +4 | Ability Score Improvement |\n| 13th | +5 | Indomitable (two uses) |\n| 14th | +5 | Ability Score Improvement |\n| 15th | +5 | Martial Archetype feature |\n| 16th | +5 | Ability Score Improvement |\n| 17th | +6 | Action Surge (two uses), Indomitable (three uses) |\n| 18th | +6 | Martial Archetype feature |\n| 19th | +6 | Ability Score Improvement |\n| 20th | +6 | Extra Attack (3) |\n\n#### Fighting Style\n\nYou adopt a particular style of fighting as your specialty. Choose one of the following options. You can’t take a Fighting Style option more than once, even if you later get to choose again.\n\n#### Archery\n\nYou gain a +2 bonus to attack rolls you make with ranged weapons.\n\n#### Defense\n\nWhile you are wearing armor, you gain a +1 bonus to AC.\n\n#### Dueling\n\nWhen you are wielding a melee weapon in one hand and no other weapons, you gain a +2 bonus to damage rolls with that weapon.\n\n#### Great Weapon Fighting\n\nWhen you roll a 1 or 2 on a damage die for an attack you make with a melee weapon that you are wielding with two hands, you can reroll the die and must use the new roll, even if the new roll is a 1 or a 2. The weapon must have the two--handed or versatile property for you to gain this benefit.\n\n#### Protection\n\nWhen a creature you can see attacks a target other than you that is within 5 feet of you, you can use your reaction to impose disadvantage on the attack roll. You must be wielding a shield.\n\n#### Two-Weapon Fighting\n\nWhen you engage in two--weapon fighting, you can add your ability modifier to the damage of the second attack.\n\n#### Second Wind\n\nYou have a limited well of stamina that you can draw on to protect yourself from harm. On your turn, you can use a bonus action to regain hit points equal to 1d10 + your fighter level. Once you use this feature, you must finish a short or long rest before you can use it again.\n\n#### Action Surge\n\nStarting at 2nd level, you can push yourself beyond your normal limits for a moment. On your turn, you can take one additional action on top of your regular action and a possible bonus action. Once you use this feature, you must finish a short or long rest before you can use it again. Starting at 17th level, you can use it twice before a rest, but only once on the same turn.\n\n#### Martial Archetype\n\nAt 3rd level, you choose an archetype that you strive to emulate in your combat styles and techniques, such as Champion. The archetype you choose grants you features at 3rd level and again at 7th, 10th, 15th, and 18th level.\n\n#### Ability Score Improvement\n\nWhen you reach 4th level, and again at 6th, 8th, 12th, 14th, 16th, and 19th level, you can increase one ability score of your choice by 2, or you can increase two ability scores of your choice by 1. As normal, you can’t increase an ability score above 20 using this feature.\n\n#### Extra Attack\n\nBeginning at 5th level, you can attack twice, instead of once, whenever you take the Attack action on your turn. The number of attacks increases to three when you reach 11th level in this class and to four when you reach 20th level in this class.\n\n#### Indomitable\n\nBeginning at 9th level, you can reroll a saving throw that you fail. If you do so, you must use the new roll, and you can’t use this feature again until you finish a You can use this feature twice between long rests long rest.\n\nstarting at 13th level and three times between long rests starting at 17th level.\n\n#### Martial Archetypes\n\nDifferent fighters choose different approaches to perfecting their fighting prowess. The martial archetype you choose to emulate reflects your approach.",
+    "provenance": {
+      "provider": "Official SRD PDF",
+      "upstreamId": "SRD 5.1:24:Fighter",
+      "url": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf",
+      "revision": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+      "license": "CC-BY-4.0",
+      "corrections": [
+        "Normalized line wraps; reconstructed reading order. Machine extraction requires source-image review."
+      ]
+    },
+    "reviewEvidence": {
+      "source": {
+        "book": "SRD 5.1",
+        "sha256": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+        "pages": [
+          24,
+          25
+        ],
+        "url": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf"
+      },
+      "contentHash": "45f3765fcbdf6f72c3560d655252b092f34389ca636d6dd833efe00246b31b92",
+      "method": "Full ordered source wording comparison and source-image checked class table cells. Class starting-feature reading order reconstructed across wide tables.",
+      "checks": [
+        "Complete ordered non-table wording compared separately against the official PDF.",
+        "All twenty level rows, feature cells, proficiency bonuses, caster slots, known spells/cantrips, class resources and usage limits checked on source page images.",
+        "Full-width Monk and Warlock columns reconstructed; no column contents may accumulate in level twenty.",
+        "Destroy Undead, Beast Shapes and Creating Spell Slots headers and wrapped cells checked separately on source images.",
+        "Generic Your Spellbook and Sacred Plants/Druids and the Gods sidebars retained with their base classes.",
+        "Reassembled complete hit point, proficiency, and equipment sections before later features; every moved source phrase matched exactly once and character-content conservation was checked."
+      ]
+    }
+  },
+  "sections": [
+    {
+      "heading": "Class Features",
+      "depth": 4,
+      "markdown": "As a fighter, you gain the following class features."
+    },
+    {
+      "heading": "Hit Points",
+      "depth": 4,
+      "markdown": "**Hit Dice:** 1d10 per fighter level\n\n**Hit Points at 1st Level:** 10 + your Constitution modifier\n\n**Hit Points at Higher Levels:** 1d10 (or 6) + your Constitution modifier per fighter level after 1st"
+    },
+    {
+      "heading": "Proficiencies",
+      "depth": 4,
+      "markdown": "**Armor:** All armor, shields\n\n**Weapons:** Simple weapons, martial weapons\n\n**Tools:** None\n\n**Saving Throws:** Strength, Constitution\n\n**Skills:** Choose two skills from Acrobatics, Animal Handling, Athletics, History, Insight, Intimidation, Perception, and Survival"
+    },
+    {
+      "heading": "Equipment",
+      "depth": 4,
+      "markdown": "You start with the following equipment, in addition to the equipment granted by your background:\n\n- (a) chain mail or (b) leather armor, longbow, and 20 arrows\n- (a) a martial weapon and a shield or (b) two martial weapons\n- (a) a light crossbow and 20 bolts or (b) two handaxes\n- (a) a dungeoneer’s pack or (b) an explorer’s pack\n\n| Level | Proficiency Bonus | Features |\n| --- | --- | --- |\n| 1st | +2 | Fighting Style, Second Wind |\n| 2nd | +2 | Action Surge (one use) |\n| 3rd | +2 | Martial Archetype |\n| 4th | +2 | Ability Score Improvement |\n| 5th | +3 | Extra Attack |\n| 6th | +3 | Ability Score Improvement |\n| 7th | +3 | Martial Archetype feature |\n| 8th | +3 | Ability Score Improvement |\n| 9th | +4 | Indomitable (one use) |\n| 10th | +4 | Martial Archetype feature |\n| 11th | +4 | Extra Attack (2) |\n| 12th | +4 | Ability Score Improvement |\n| 13th | +5 | Indomitable (two uses) |\n| 14th | +5 | Ability Score Improvement |\n| 15th | +5 | Martial Archetype feature |\n| 16th | +5 | Ability Score Improvement |\n| 17th | +6 | Action Surge (two uses), Indomitable (three uses) |\n| 18th | +6 | Martial Archetype feature |\n| 19th | +6 | Ability Score Improvement |\n| 20th | +6 | Extra Attack (3) |"
+    },
+    {
+      "heading": "Fighting Style",
+      "depth": 4,
+      "markdown": "You adopt a particular style of fighting as your specialty. Choose one of the following options. You can’t take a Fighting Style option more than once, even if you later get to choose again."
+    },
+    {
+      "heading": "Archery",
+      "depth": 4,
+      "markdown": "You gain a +2 bonus to attack rolls you make with ranged weapons."
+    },
+    {
+      "heading": "Defense",
+      "depth": 4,
+      "markdown": "While you are wearing armor, you gain a +1 bonus to AC."
+    },
+    {
+      "heading": "Dueling",
+      "depth": 4,
+      "markdown": "When you are wielding a melee weapon in one hand and no other weapons, you gain a +2 bonus to damage rolls with that weapon."
+    },
+    {
+      "heading": "Great Weapon Fighting",
+      "depth": 4,
+      "markdown": "When you roll a 1 or 2 on a damage die for an attack you make with a melee weapon that you are wielding with two hands, you can reroll the die and must use the new roll, even if the new roll is a 1 or a 2. The weapon must have the two--handed or versatile property for you to gain this benefit."
+    },
+    {
+      "heading": "Protection",
+      "depth": 4,
+      "markdown": "When a creature you can see attacks a target other than you that is within 5 feet of you, you can use your reaction to impose disadvantage on the attack roll. You must be wielding a shield."
+    },
+    {
+      "heading": "Two-Weapon Fighting",
+      "depth": 4,
+      "markdown": "When you engage in two--weapon fighting, you can add your ability modifier to the damage of the second attack."
+    },
+    {
+      "heading": "Second Wind",
+      "depth": 4,
+      "markdown": "You have a limited well of stamina that you can draw on to protect yourself from harm. On your turn, you can use a bonus action to regain hit points equal to 1d10 + your fighter level. Once you use this feature, you must finish a short or long rest before you can use it again."
+    },
+    {
+      "heading": "Action Surge",
+      "depth": 4,
+      "markdown": "Starting at 2nd level, you can push yourself beyond your normal limits for a moment. On your turn, you can take one additional action on top of your regular action and a possible bonus action. Once you use this feature, you must finish a short or long rest before you can use it again. Starting at 17th level, you can use it twice before a rest, but only once on the same turn."
+    },
+    {
+      "heading": "Martial Archetype",
+      "depth": 4,
+      "markdown": "At 3rd level, you choose an archetype that you strive to emulate in your combat styles and techniques, such as Champion. The archetype you choose grants you features at 3rd level and again at 7th, 10th, 15th, and 18th level."
+    },
+    {
+      "heading": "Ability Score Improvement",
+      "depth": 4,
+      "markdown": "When you reach 4th level, and again at 6th, 8th, 12th, 14th, 16th, and 19th level, you can increase one ability score of your choice by 2, or you can increase two ability scores of your choice by 1. As normal, you can’t increase an ability score above 20 using this feature."
+    },
+    {
+      "heading": "Extra Attack",
+      "depth": 4,
+      "markdown": "Beginning at 5th level, you can attack twice, instead of once, whenever you take the Attack action on your turn. The number of attacks increases to three when you reach 11th level in this class and to four when you reach 20th level in this class."
+    },
+    {
+      "heading": "Indomitable",
+      "depth": 4,
+      "markdown": "Beginning at 9th level, you can reroll a saving throw that you fail. If you do so, you must use the new roll, and you can’t use this feature again until you finish a You can use this feature twice between long rests long rest.\n\nstarting at 13th level and three times between long rests starting at 17th level."
+    },
+    {
+      "heading": "Martial Archetypes",
+      "depth": 4,
+      "markdown": "Different fighters choose different approaches to perfecting their fighting prowess. The martial archetype you choose to emulate reflects your approach."
+    }
+  ],
+  "tables": [
+    {
+      "caption": null,
+      "columns": [
+        "Level",
+        "Proficiency Bonus",
+        "Features"
+      ],
+      "rows": [
+        [
+          "1st",
+          "+2",
+          "Fighting Style, Second Wind"
+        ],
+        [
+          "2nd",
+          "+2",
+          "Action Surge (one use)"
+        ],
+        [
+          "3rd",
+          "+2",
+          "Martial Archetype"
+        ],
+        [
+          "4th",
+          "+2",
+          "Ability Score Improvement"
+        ],
+        [
+          "5th",
+          "+3",
+          "Extra Attack"
+        ],
+        [
+          "6th",
+          "+3",
+          "Ability Score Improvement"
+        ],
+        [
+          "7th",
+          "+3",
+          "Martial Archetype feature"
+        ],
+        [
+          "8th",
+          "+3",
+          "Ability Score Improvement"
+        ],
+        [
+          "9th",
+          "+4",
+          "Indomitable (one use)"
+        ],
+        [
+          "10th",
+          "+4",
+          "Martial Archetype feature"
+        ],
+        [
+          "11th",
+          "+4",
+          "Extra Attack (2)"
+        ],
+        [
+          "12th",
+          "+4",
+          "Ability Score Improvement"
+        ],
+        [
+          "13th",
+          "+5",
+          "Indomitable (two uses)"
+        ],
+        [
+          "14th",
+          "+5",
+          "Ability Score Improvement"
+        ],
+        [
+          "15th",
+          "+5",
+          "Martial Archetype feature"
+        ],
+        [
+          "16th",
+          "+5",
+          "Ability Score Improvement"
+        ],
+        [
+          "17th",
+          "+6",
+          "Action Surge (two uses), Indomitable (three uses)"
+        ],
+        [
+          "18th",
+          "+6",
+          "Martial Archetype feature"
+        ],
+        [
+          "19th",
+          "+6",
+          "Ability Score Improvement"
+        ],
+        [
+          "20th",
+          "+6",
+          "Extra Attack (3)"
+        ]
+      ],
+      "markdown": "| Level | Proficiency Bonus | Features |\n| --- | --- | --- |\n| 1st | +2 | Fighting Style, Second Wind |\n| 2nd | +2 | Action Surge (one use) |\n| 3rd | +2 | Martial Archetype |\n| 4th | +2 | Ability Score Improvement |\n| 5th | +3 | Extra Attack |\n| 6th | +3 | Ability Score Improvement |\n| 7th | +3 | Martial Archetype feature |\n| 8th | +3 | Ability Score Improvement |\n| 9th | +4 | Indomitable (one use) |\n| 10th | +4 | Martial Archetype feature |\n| 11th | +4 | Extra Attack (2) |\n| 12th | +4 | Ability Score Improvement |\n| 13th | +5 | Indomitable (two uses) |\n| 14th | +5 | Ability Score Improvement |\n| 15th | +5 | Martial Archetype feature |\n| 16th | +5 | Ability Score Improvement |\n| 17th | +6 | Action Surge (two uses), Indomitable (three uses) |\n| 18th | +6 | Martial Archetype feature |\n| 19th | +6 | Ability Score Improvement |\n| 20th | +6 | Extra Attack (3) |\n"
+    }
+  ],
+  "content": {
+    "hitDie": 10,
+    "primaryAbilities": null,
+    "savingThrowProficiencies": [
+      "Strength",
+      "Constitution"
+    ],
+    "armorProficiencies": [
+      "All armor",
+      "shields"
+    ],
+    "weaponProficiencies": [
+      "Simple weapons",
+      "martial weapons"
+    ],
+    "toolProficiencies": [],
+    "skillProficiencies": null,
+    "spellcastingAbility": null,
+    "spellcastingType": null,
+    "subclassSelectionLevel": 3,
+    "subclassIds": [
+      "champion-subclass-srd51-2014"
+    ],
+    "features": [
+      {
+        "level": 1,
+        "featureId": "fighter-class-srd51-2014-feature-1-fighting-style"
+      },
+      {
+        "level": 1,
+        "featureId": "fighter-class-srd51-2014-feature-1-second-wind"
+      },
+      {
+        "level": 2,
+        "featureId": "fighter-class-srd51-2014-feature-2-action-surge"
+      },
+      {
+        "level": 17,
+        "featureId": "fighter-class-srd51-2014-feature-17-action-surge"
+      },
+      {
+        "level": 3,
+        "featureId": "fighter-class-srd51-2014-feature-3-martial-archetype"
+      },
+      {
+        "level": 4,
+        "featureId": "fighter-class-srd51-2014-feature-4-ability-score-improvement"
+      },
+      {
+        "level": 6,
+        "featureId": "fighter-class-srd51-2014-feature-6-ability-score-improvement"
+      },
+      {
+        "level": 8,
+        "featureId": "fighter-class-srd51-2014-feature-8-ability-score-improvement"
+      },
+      {
+        "level": 12,
+        "featureId": "fighter-class-srd51-2014-feature-12-ability-score-improvement"
+      },
+      {
+        "level": 14,
+        "featureId": "fighter-class-srd51-2014-feature-14-ability-score-improvement"
+      },
+      {
+        "level": 16,
+        "featureId": "fighter-class-srd51-2014-feature-16-ability-score-improvement"
+      },
+      {
+        "level": 19,
+        "featureId": "fighter-class-srd51-2014-feature-19-ability-score-improvement"
+      },
+      {
+        "level": 5,
+        "featureId": "fighter-class-srd51-2014-feature-5-extra-attack"
+      },
+      {
+        "level": 11,
+        "featureId": "fighter-class-srd51-2014-feature-11-extra-attack"
+      },
+      {
+        "level": 20,
+        "featureId": "fighter-class-srd51-2014-feature-20-extra-attack"
+      },
+      {
+        "level": 9,
+        "featureId": "fighter-class-srd51-2014-feature-9-indomitable"
+      },
+      {
+        "level": 13,
+        "featureId": "fighter-class-srd51-2014-feature-13-indomitable"
+      },
+      {
+        "level": 17,
+        "featureId": "fighter-class-srd51-2014-feature-17-indomitable"
+      }
+    ],
+    "startingEquipment": [
+      "You start with the following equipment, in addition to the equipment granted by your background:",
+      "- (a) chain mail or (b) leather armor, longbow, and 20 arrows\n- (a) a martial weapon and a shield or (b) two martial weapons\n- (a) a light crossbow and 20 bolts or (b) two handaxes\n- (a) a dungeoneer’s pack or (b) an explorer’s pack"
+    ],
+    "multiclassRequirements": [
+      {
+        "op": "any",
+        "conditions": [
+          {
+            "op": "ability",
+            "ability": "strength",
+            "minimum": 13
+          },
+          {
+            "op": "ability",
+            "ability": "dexterity",
+            "minimum": 13
+          }
+        ]
+      }
+    ],
+    "progressionTable": [
+      {
+        "level": 1,
+        "cells": {
+          "Level": "1st",
+          "Proficiency Bonus": "+2",
+          "Features": "Fighting Style, Second Wind"
+        }
+      },
+      {
+        "level": 2,
+        "cells": {
+          "Level": "2nd",
+          "Proficiency Bonus": "+2",
+          "Features": "Action Surge (one use)"
+        }
+      },
+      {
+        "level": 3,
+        "cells": {
+          "Level": "3rd",
+          "Proficiency Bonus": "+2",
+          "Features": "Martial Archetype"
+        }
+      },
+      {
+        "level": 4,
+        "cells": {
+          "Level": "4th",
+          "Proficiency Bonus": "+2",
+          "Features": "Ability Score Improvement"
+        }
+      },
+      {
+        "level": 5,
+        "cells": {
+          "Level": "5th",
+          "Proficiency Bonus": "+3",
+          "Features": "Extra Attack"
+        }
+      },
+      {
+        "level": 6,
+        "cells": {
+          "Level": "6th",
+          "Proficiency Bonus": "+3",
+          "Features": "Ability Score Improvement"
+        }
+      },
+      {
+        "level": 7,
+        "cells": {
+          "Level": "7th",
+          "Proficiency Bonus": "+3",
+          "Features": "Martial Archetype feature"
+        }
+      },
+      {
+        "level": 8,
+        "cells": {
+          "Level": "8th",
+          "Proficiency Bonus": "+3",
+          "Features": "Ability Score Improvement"
+        }
+      },
+      {
+        "level": 9,
+        "cells": {
+          "Level": "9th",
+          "Proficiency Bonus": "+4",
+          "Features": "Indomitable (one use)"
+        }
+      },
+      {
+        "level": 10,
+        "cells": {
+          "Level": "10th",
+          "Proficiency Bonus": "+4",
+          "Features": "Martial Archetype feature"
+        }
+      },
+      {
+        "level": 11,
+        "cells": {
+          "Level": "11th",
+          "Proficiency Bonus": "+4",
+          "Features": "Extra Attack (2)"
+        }
+      },
+      {
+        "level": 12,
+        "cells": {
+          "Level": "12th",
+          "Proficiency Bonus": "+4",
+          "Features": "Ability Score Improvement"
+        }
+      },
+      {
+        "level": 13,
+        "cells": {
+          "Level": "13th",
+          "Proficiency Bonus": "+5",
+          "Features": "Indomitable (two uses)"
+        }
+      },
+      {
+        "level": 14,
+        "cells": {
+          "Level": "14th",
+          "Proficiency Bonus": "+5",
+          "Features": "Ability Score Improvement"
+        }
+      },
+      {
+        "level": 15,
+        "cells": {
+          "Level": "15th",
+          "Proficiency Bonus": "+5",
+          "Features": "Martial Archetype feature"
+        }
+      },
+      {
+        "level": 16,
+        "cells": {
+          "Level": "16th",
+          "Proficiency Bonus": "+5",
+          "Features": "Ability Score Improvement"
+        }
+      },
+      {
+        "level": 17,
+        "cells": {
+          "Level": "17th",
+          "Proficiency Bonus": "+6",
+          "Features": "Action Surge (two uses), Indomitable (three uses)"
+        }
+      },
+      {
+        "level": 18,
+        "cells": {
+          "Level": "18th",
+          "Proficiency Bonus": "+6",
+          "Features": "Martial Archetype feature"
+        }
+      },
+      {
+        "level": 19,
+        "cells": {
+          "Level": "19th",
+          "Proficiency Bonus": "+6",
+          "Features": "Ability Score Improvement"
+        }
+      },
+      {
+        "level": 20,
+        "cells": {
+          "Level": "20th",
+          "Proficiency Bonus": "+6",
+          "Features": "Extra Attack (3)"
+        }
+      }
+    ],
+    "description": "#### Class Features\n\nAs a fighter, you gain the following class features.\n\n#### Hit Points\n\n**Hit Dice:** 1d10 per fighter level\n\n**Hit Points at 1st Level:** 10 + your Constitution modifier\n\n**Hit Points at Higher Levels:** 1d10 (or 6) + your Constitution modifier per fighter level after 1st\n\n#### Proficiencies\n\n**Armor:** All armor, shields\n\n**Weapons:** Simple weapons, martial weapons\n\n**Tools:** None\n\n**Saving Throws:** Strength, Constitution\n\n**Skills:** Choose two skills from Acrobatics, Animal Handling, Athletics, History, Insight, Intimidation, Perception, and Survival\n\n#### Equipment\n\nYou start with the following equipment, in addition to the equipment granted by your background:\n\n- (a) chain mail or (b) leather armor, longbow, and 20 arrows\n- (a) a martial weapon and a shield or (b) two martial weapons\n- (a) a light crossbow and 20 bolts or (b) two handaxes\n- (a) a dungeoneer’s pack or (b) an explorer’s pack\n\n| Level | Proficiency Bonus | Features |\n| --- | --- | --- |\n| 1st | +2 | Fighting Style, Second Wind |\n| 2nd | +2 | Action Surge (one use) |\n| 3rd | +2 | Martial Archetype |\n| 4th | +2 | Ability Score Improvement |\n| 5th | +3 | Extra Attack |\n| 6th | +3 | Ability Score Improvement |\n| 7th | +3 | Martial Archetype feature |\n| 8th | +3 | Ability Score Improvement |\n| 9th | +4 | Indomitable (one use) |\n| 10th | +4 | Martial Archetype feature |\n| 11th | +4 | Extra Attack (2) |\n| 12th | +4 | Ability Score Improvement |\n| 13th | +5 | Indomitable (two uses) |\n| 14th | +5 | Ability Score Improvement |\n| 15th | +5 | Martial Archetype feature |\n| 16th | +5 | Ability Score Improvement |\n| 17th | +6 | Action Surge (two uses), Indomitable (three uses) |\n| 18th | +6 | Martial Archetype feature |\n| 19th | +6 | Ability Score Improvement |\n| 20th | +6 | Extra Attack (3) |\n\n#### Fighting Style\n\nYou adopt a particular style of fighting as your specialty. Choose one of the following options. You can’t take a Fighting Style option more than once, even if you later get to choose again.\n\n#### Archery\n\nYou gain a +2 bonus to attack rolls you make with ranged weapons.\n\n#### Defense\n\nWhile you are wearing armor, you gain a +1 bonus to AC.\n\n#### Dueling\n\nWhen you are wielding a melee weapon in one hand and no other weapons, you gain a +2 bonus to damage rolls with that weapon.\n\n#### Great Weapon Fighting\n\nWhen you roll a 1 or 2 on a damage die for an attack you make with a melee weapon that you are wielding with two hands, you can reroll the die and must use the new roll, even if the new roll is a 1 or a 2. The weapon must have the two--handed or versatile property for you to gain this benefit.\n\n#### Protection\n\nWhen a creature you can see attacks a target other than you that is within 5 feet of you, you can use your reaction to impose disadvantage on the attack roll. You must be wielding a shield.\n\n#### Two-Weapon Fighting\n\nWhen you engage in two--weapon fighting, you can add your ability modifier to the damage of the second attack.\n\n#### Second Wind\n\nYou have a limited well of stamina that you can draw on to protect yourself from harm. On your turn, you can use a bonus action to regain hit points equal to 1d10 + your fighter level. Once you use this feature, you must finish a short or long rest before you can use it again.\n\n#### Action Surge\n\nStarting at 2nd level, you can push yourself beyond your normal limits for a moment. On your turn, you can take one additional action on top of your regular action and a possible bonus action. Once you use this feature, you must finish a short or long rest before you can use it again. Starting at 17th level, you can use it twice before a rest, but only once on the same turn.\n\n#### Martial Archetype\n\nAt 3rd level, you choose an archetype that you strive to emulate in your combat styles and techniques, such as Champion. The archetype you choose grants you features at 3rd level and again at 7th, 10th, 15th, and 18th level.\n\n#### Ability Score Improvement\n\nWhen you reach 4th level, and again at 6th, 8th, 12th, 14th, 16th, and 19th level, you can increase one ability score of your choice by 2, or you can increase two ability scores of your choice by 1. As normal, you can’t increase an ability score above 20 using this feature.\n\n#### Extra Attack\n\nBeginning at 5th level, you can attack twice, instead of once, whenever you take the Attack action on your turn. The number of attacks increases to three when you reach 11th level in this class and to four when you reach 20th level in this class.\n\n#### Indomitable\n\nBeginning at 9th level, you can reroll a saving throw that you fail. If you do so, you must use the new roll, and you can’t use this feature again until you finish a You can use this feature twice between long rests long rest.\n\nstarting at 13th level and three times between long rests starting at 17th level.\n\n#### Martial Archetypes\n\nDifferent fighters choose different approaches to perfecting their fighting prowess. The martial archetype you choose to emulate reflects your approach."
+  }
+}

@@ -1,0 +1,269 @@
+{
+  "id": "bronze-dragon-wyrmling-srd51-2014",
+  "name": "Bronze Dragon Wyrmling",
+  "type": "creature",
+  "subtype": null,
+  "ruleset": "2014",
+  "schemaVersion": 1,
+  "source": {
+    "book": "SRD 5.1",
+    "bookCode": "SRD51",
+    "pages": [
+      295
+    ],
+    "publisher": "Wizards of the Coast",
+    "publicationYear": null
+  },
+  "origin": "official",
+  "author": null,
+  "license": {
+    "type": "CC-BY-4.0",
+    "redistributable": true
+  },
+  "tags": null,
+  "aliases": null,
+  "relationships": [],
+  "replaces": null,
+  "replacedBy": null,
+  "status": {
+    "transcribed": true,
+    "reviewed": true,
+    "verified": false
+  },
+  "unknowns": {
+    "content.proficiencyBonus": "not_extracted",
+    "content.habitats": "not_extracted",
+    "source.publicationYear": "not_extracted",
+    "author": "not_extracted",
+    "subtype": "not_extracted",
+    "tags": "not_extracted",
+    "aliases": "not_extracted",
+    "replaces": "not_extracted",
+    "replacedBy": "not_extracted"
+  },
+  "enrichment": {
+    "version": 1,
+    "inputHash": "295a9497849cc06d938f2d6b50a4eaf2035abf484cdca96cd514b61ad9b72fff",
+    "verifiedFields": [],
+    "evidence": []
+  },
+  "provenance": {
+    "provider": "Open5e",
+    "upstreamId": "srd_bronze-dragon-wyrmling",
+    "url": "https://github.com/open5e/open5e-api/tree/7d21c969d9290259a04ab678addc6c758f4ffa03/data/v2/wizards-of-the-coast/srd-2014",
+    "revision": "7d21c969d9290259a04ab678addc6c758f4ffa03",
+    "license": "CC-BY-4.0",
+    "corrections": []
+  },
+  "transcription": {
+    "kind": "creature",
+    "id": "bronze-dragon-wyrmling-srd51-2014",
+    "name": "Bronze Dragon Wyrmling",
+    "edition": "2014",
+    "source": {
+      "book": "SRD 5.1",
+      "page": 295
+    },
+    "provenance": {
+      "provider": "Open5e",
+      "upstreamId": "srd_bronze-dragon-wyrmling",
+      "url": "https://github.com/open5e/open5e-api/tree/7d21c969d9290259a04ab678addc6c758f4ffa03/data/v2/wizards-of-the-coast/srd-2014",
+      "revision": "7d21c969d9290259a04ab678addc6c758f4ffa03",
+      "license": "CC-BY-4.0",
+      "corrections": []
+    },
+    "size": "Medium",
+    "type": "Dragon",
+    "alignment": "lawful good",
+    "cr": 2,
+    "armorClass": 17,
+    "armorDetail": "natural armor",
+    "hitPoints": 32,
+    "hitDice": "5d8+10",
+    "speed": {
+      "walk": 30,
+      "fly": 60,
+      "swim": 30
+    },
+    "hover": false,
+    "swarm": false,
+    "abilities": {
+      "strength": 17,
+      "dexterity": 10,
+      "constitution": 15,
+      "intelligence": 12,
+      "wisdom": 11,
+      "charisma": 15
+    },
+    "saves": {
+      "Dexterity": 2,
+      "Constitution": 4,
+      "Wisdom": 2,
+      "Charisma": 4
+    },
+    "skills": {
+      "Perception": 4,
+      "Stealth": 2
+    },
+    "defenses": [
+      {
+        "label": "Damage Immunities",
+        "text": "lightning"
+      }
+    ],
+    "senses": "blindsight 10 ft., darkvision 60 ft., passive Perception 14",
+    "languages": "Draconic",
+    "description": "",
+    "legendaryDescription": "",
+    "traits": [
+      {
+        "name": "Amphibious",
+        "description": "The dragon can breathe air and water."
+      }
+    ],
+    "actions": [
+      {
+        "name": "Bite",
+        "section": "ACTION",
+        "order": 0,
+        "description": "Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 8 (1d10 + 3) piercing damage.",
+        "attacks": [
+          {
+            "attack_type": "WEAPON",
+            "damage_bonus": 3,
+            "damage_die_count": 1,
+            "damage_die_type": "D10",
+            "damage_type": "piercing",
+            "distance_unit": null,
+            "extra_damage_bonus": null,
+            "extra_damage_die_count": null,
+            "extra_damage_die_type": null,
+            "extra_damage_type": null,
+            "long_range": null,
+            "name": "Bite attack",
+            "parent": "srd_bronze-dragon-wyrmling_bite",
+            "range": null,
+            "reach": 5,
+            "target_creature_only": false,
+            "to_hit_mod": 5
+          }
+        ]
+      },
+      {
+        "name": "Breath Weapons (Recharge 5–6)",
+        "section": "ACTION",
+        "order": 1,
+        "description": "The dragon uses one of the following breath weapons. Lightning Breath. The dragon exhales lightning in a 40--- foot line that is 5 feet wide. Each creature in that line must make a DC 12 Dexterity saving throw, taking 16 (3d10) lightning damage on a failed save, or half as much damage on a successful one. Repulsion Breath. The dragon exhales repulsion energy in a 30---foot cone. Each creature in that area must succeed on a DC 12 Strength saving throw. On a failed save, the creature is pushed 30 feet away from the dragon. Copper Dragon",
+        "attacks": []
+      }
+    ],
+    "typeLine": "Medium dragon, lawful good",
+    "experiencePoints": 450,
+    "sourcePages": [
+      295
+    ],
+    "reviewStatus": "reviewed",
+    "reviewEvidence": {
+      "source": {
+        "book": "SRD 5.1",
+        "sha256": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+        "pages": [
+          295
+        ],
+        "url": "https://media.wizards.com/2023/downloads/dnd/SRD_CC_v5.1.pdf"
+      },
+      "contentHash": "482e4a9bd98b27416bdf46e13dd050b7e82194aacef3c02a0f78a30bd5f59f27",
+      "method": "Complete field-by-field and ordered digital source comparison; source-image review of substantive differences and variants.",
+      "checks": [
+        "Every source stat block located independently by printed heading and column order.",
+        "All ability scores and printed modifiers, AC, HP/dice, movement, saves, skills, defenses, senses, languages, CR and XP compared.",
+        "Complete feature wording and usage limits retained in source order with separate action, reaction, and legendary-action sections.",
+        "Printed discrepancies checked on source images: bear attacks, dragon movement, Solar death threshold, devil CR/immunities, swarm skills, NPC HP/skills, Kraken attacks, Purple Worm attacks, Assassin damage and Harpy/Werewolf wording.",
+        "Structured attack hit bonuses, reach, ranges, and primary damage synchronized with source text."
+      ]
+    }
+  },
+  "sections": [],
+  "tables": [],
+  "content": {
+    "size": "Medium",
+    "creatureType": "Dragon",
+    "creatureSubtypes": [],
+    "alignment": "lawful good",
+    "challengeRating": 2,
+    "experiencePoints": 450,
+    "proficiencyBonus": null,
+    "armorClass": {
+      "value": 17,
+      "description": "natural armor"
+    },
+    "hitPoints": {
+      "average": 32,
+      "dice": "5d8+10",
+      "description": "32 (5d8+10)"
+    },
+    "speed": {
+      "walk": 30,
+      "fly": 60,
+      "swim": 30,
+      "burrow": 0,
+      "climb": 0
+    },
+    "hover": false,
+    "swarm": false,
+    "abilityScores": {
+      "strength": 17,
+      "dexterity": 10,
+      "constitution": 15,
+      "intelligence": 12,
+      "wisdom": 11,
+      "charisma": 15
+    },
+    "savingThrows": {
+      "Dexterity": 2,
+      "Constitution": 4,
+      "Wisdom": 2,
+      "Charisma": 4
+    },
+    "skills": {
+      "Perception": 4,
+      "Stealth": 2
+    },
+    "damageImmunities": [
+      "lightning"
+    ],
+    "damageResistances": [],
+    "damageVulnerabilities": [],
+    "conditionImmunities": [],
+    "senses": {
+      "description": "blindsight 10 ft., darkvision 60 ft., passive Perception 14"
+    },
+    "languages": [
+      "Draconic"
+    ],
+    "habitats": null,
+    "traits": [
+      {
+        "name": "Amphibious",
+        "description": "The dragon can breathe air and water."
+      }
+    ],
+    "actions": [
+      {
+        "name": "Bite",
+        "description": "Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 8 (1d10 + 3) piercing damage."
+      },
+      {
+        "name": "Breath Weapons (Recharge 5–6)",
+        "description": "The dragon uses one of the following breath weapons. Lightning Breath. The dragon exhales lightning in a 40--- foot line that is 5 feet wide. Each creature in that line must make a DC 12 Dexterity saving throw, taking 16 (3d10) lightning damage on a failed save, or half as much damage on a successful one. Repulsion Breath. The dragon exhales repulsion energy in a 30---foot cone. Each creature in that area must succeed on a DC 12 Strength saving throw. On a failed save, the creature is pushed 30 feet away from the dragon. Copper Dragon"
+      }
+    ],
+    "bonusActions": [],
+    "reactions": [],
+    "legendaryActions": [],
+    "mythicActions": [],
+    "lairActions": [],
+    "spellcasting": [],
+    "description": ""
+  }
+}

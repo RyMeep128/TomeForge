@@ -1,0 +1,122 @@
+{
+  "kind": "creature",
+  "id": "darkmantle-srd51-2014",
+  "name": "Darkmantle",
+  "edition": "2014",
+  "source": {
+    "book": "SRD 5.1",
+    "page": 269
+  },
+  "provenance": {
+    "provider": "Open5e",
+    "upstreamId": "srd_darkmantle",
+    "url": "https://github.com/open5e/open5e-api/tree/7d21c969d9290259a04ab678addc6c758f4ffa03/data/v2/wizards-of-the-coast/srd-2014",
+    "revision": "7d21c969d9290259a04ab678addc6c758f4ffa03",
+    "license": "CC-BY-4.0",
+    "corrections": []
+  },
+  "size": "Small",
+  "type": "Monstrosity",
+  "alignment": "unaligned",
+  "cr": 0.5,
+  "armorClass": 11,
+  "armorDetail": "",
+  "hitPoints": 22,
+  "hitDice": "5d6+5",
+  "speed": {
+    "walk": 10,
+    "fly": 30
+  },
+  "hover": false,
+  "swarm": false,
+  "abilities": {
+    "strength": 16,
+    "dexterity": 12,
+    "constitution": 13,
+    "intelligence": 2,
+    "wisdom": 10,
+    "charisma": 5
+  },
+  "saves": {},
+  "skills": {
+    "Stealth": 3
+  },
+  "defenses": [],
+  "senses": "blindsight 60 ft., passive Perception 10",
+  "languages": "—",
+  "description": "",
+  "legendaryDescription": "",
+  "traits": [
+    {
+      "name": "Echolocation",
+      "description": "The darkmantle can’t use its blindsight while deafened."
+    },
+    {
+      "name": "False Appearance",
+      "description": "While the darkmantle remains motionless, it is indistinguishable from a cave formation such as a stalactite or stalagmite."
+    }
+  ],
+  "actions": [
+    {
+      "name": "Crush",
+      "section": "ACTION",
+      "order": 0,
+      "description": "Melee Weapon Attack: +5 to hit, reach 5 ft., one creature. Hit: 6 (1d6 + 3) bludgeoning damage, and the darkmantle attaches to the target. If the target is Medium or smaller and the darkmantle has advantage on the attack roll, it attaches by engulfing the target’s head, and the target is also blinded and unable to breathe while the darkmantle is attached in this way. While attached to the target, the darkmantle can attack no other creature except the target but has advantage on its attack rolls. The darkmantle’s speed also becomes 0, it can’t benefit from any bonus to its speed, and it moves with the target. A creature can detach the darkmantle by making a successful DC 13 Strength check as an action. On its turn, the darkmantle can detach itself from the target by using 5 feet of movement.",
+      "attacks": [
+        {
+          "attack_type": "WEAPON",
+          "damage_bonus": 3,
+          "damage_die_count": 1,
+          "damage_die_type": "D6",
+          "damage_type": "bludgeoning",
+          "distance_unit": null,
+          "extra_damage_bonus": null,
+          "extra_damage_die_count": null,
+          "extra_damage_die_type": null,
+          "extra_damage_type": null,
+          "long_range": null,
+          "name": "Crush attack",
+          "parent": "srd_darkmantle_crush",
+          "range": null,
+          "reach": 5,
+          "target_creature_only": true,
+          "to_hit_mod": 5
+        }
+      ]
+    },
+    {
+      "name": "Darkness Aura (1/Day)",
+      "section": "ACTION",
+      "order": 1,
+      "description": "A 15---foot radius of magical darkness extends out from the darkmantle, moves with it, and spreads around corners. The darkness lasts as long as the darkmantle maintains concentration, up to 10 minutes (as if concentrating on a spell). Darkvision can’t penetrate this darkness, and no natural light can illuminate it. If any of the darkness overlaps with an area of light created by a spell of 2nd level or lower, the spell creating the light is dispelled.",
+      "attacks": []
+    }
+  ],
+  "typeLine": "Small monstrosity, unaligned",
+  "experiencePoints": 100,
+  "sourcePages": [
+    269,
+    270
+  ],
+  "reviewStatus": "reviewed",
+  "reviewEvidence": {
+    "source": {
+      "book": "SRD 5.1",
+      "sha256": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+      "pages": [
+        269,
+        270
+      ],
+      "url": "https://media.wizards.com/2023/downloads/dnd/SRD_CC_v5.1.pdf"
+    },
+    "contentHash": "cd706b18965c19cd4edee10aedaccb27e29dd4835e3cb857f1eceab09a175de8",
+    "method": "Complete field-by-field and ordered digital source comparison; source-image review of substantive differences and variants.",
+    "checks": [
+      "Every source stat block located independently by printed heading and column order.",
+      "All ability scores and printed modifiers, AC, HP/dice, movement, saves, skills, defenses, senses, languages, CR and XP compared.",
+      "Complete feature wording and usage limits retained in source order with separate action, reaction, and legendary-action sections.",
+      "Printed discrepancies checked on source images: bear attacks, dragon movement, Solar death threshold, devil CR/immunities, swarm skills, NPC HP/skills, Kraken attacks, Purple Worm attacks, Assassin damage and Harpy/Werewolf wording.",
+      "Structured attack hit bonuses, reach, ranges, and primary damage synchronized with source text."
+    ]
+  }
+}

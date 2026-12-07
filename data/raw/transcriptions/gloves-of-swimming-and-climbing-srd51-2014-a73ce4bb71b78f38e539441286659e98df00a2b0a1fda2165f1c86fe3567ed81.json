@@ -1,0 +1,56 @@
+{
+  "kind": "magic-item",
+  "id": "gloves-of-swimming-and-climbing-srd51-2014",
+  "name": "Gloves of Swimming and Climbing",
+  "edition": "2014",
+  "source": {
+    "book": "SRD 5.1",
+    "page": 224
+  },
+  "category": "Wondrous item",
+  "rarity": "uncommon",
+  "rarityOptions": [
+    "uncommon"
+  ],
+  "attunement": {
+    "required": true,
+    "requirement": ""
+  },
+  "body": "While wearing these gloves, climbing and swimming don't cost you extra movement, and you gain a +5 bonus to Strength (Athletics) checks made to climb or swim.",
+  "aliases": [],
+  "reprints": [],
+  "srd51Status": "SRD/SKIP",
+  "reviewStatus": "reviewed",
+  "provenance": {
+    "provider": "Open5e",
+    "upstreamId": "gloves-of-swimming-and-climbing",
+    "url": "https://raw.githubusercontent.com/open5e/open5e-api/7d21c969d9290259a04ab678addc6c758f4ffa03/data/v1/wotc-srd/MagicItem.json",
+    "revision": "7d21c969d9290259a04ab678addc6c758f4ffa03",
+    "license": "CC-BY-4.0",
+    "corrections": []
+  },
+  "sourceComparison": {
+    "url": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf",
+    "page": 224,
+    "method": "Official metadata and normalized full-entry token comparison; documented corrections applied."
+  },
+  "sourcePages": [
+    224
+  ],
+  "reviewEvidence": {
+    "source": {
+      "book": "SRD 5.1",
+      "sha256": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+      "pages": [
+        224
+      ],
+      "url": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf"
+    },
+    "contentHash": "3d4984ad51d28622731a178a28dfa8306a713b8ed6e3fb99e66000bcebd8a830",
+    "method": "Whole-entry source comparison with separate image review of non-linear tables and stat panels.",
+    "checks": [
+      "Category, rarity, and attunement compared to complete official metadata.",
+      "Complete ordered source wording, quantities, dice, and signs compared."
+    ]
+  }
+}

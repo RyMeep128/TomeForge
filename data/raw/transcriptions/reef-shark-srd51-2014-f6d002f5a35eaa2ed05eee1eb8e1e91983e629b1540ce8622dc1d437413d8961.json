@@ -1,0 +1,115 @@
+{
+  "kind": "creature",
+  "id": "reef-shark-srd51-2014",
+  "name": "Reef Shark",
+  "edition": "2014",
+  "source": {
+    "book": "SRD 5.1",
+    "page": 387
+  },
+  "provenance": {
+    "provider": "Open5e",
+    "upstreamId": "srd_reef-shark",
+    "url": "https://github.com/open5e/open5e-api/tree/7d21c969d9290259a04ab678addc6c758f4ffa03/data/v2/wizards-of-the-coast/srd-2014",
+    "revision": "7d21c969d9290259a04ab678addc6c758f4ffa03",
+    "license": "CC-BY-4.0",
+    "corrections": []
+  },
+  "size": "Medium",
+  "type": "Beast",
+  "alignment": "unaligned",
+  "cr": 0.5,
+  "armorClass": 12,
+  "armorDetail": "natural armor",
+  "hitPoints": 22,
+  "hitDice": "4d8+4",
+  "speed": {
+    "walk": 0,
+    "swim": 40
+  },
+  "hover": false,
+  "swarm": false,
+  "abilities": {
+    "strength": 14,
+    "dexterity": 13,
+    "constitution": 13,
+    "intelligence": 1,
+    "wisdom": 10,
+    "charisma": 4
+  },
+  "saves": {},
+  "skills": {
+    "Perception": 2
+  },
+  "defenses": [],
+  "senses": "blindsight 30 ft., passive Perception 12",
+  "languages": "—",
+  "description": "Smaller than giant sharks and hunter sharks, reef sharks inhabit shallow waters and coral reefs, gathering in small packs to hunt. A full--grown specimen measures 6 to 10 feet long.",
+  "legendaryDescription": "",
+  "traits": [
+    {
+      "name": "Pack Tactics",
+      "description": "The shark has advantage on an attack roll against a creature if at least one of the shark’s allies is within 5 feet of the creature and the ally isn’t incapacitated."
+    },
+    {
+      "name": "Water Breathing",
+      "description": "The shark can breathe only underwater."
+    }
+  ],
+  "actions": [
+    {
+      "name": "Bite",
+      "section": "ACTION",
+      "order": 0,
+      "description": "Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 6 (1d8 + 2) piercing damage.",
+      "attacks": [
+        {
+          "attack_type": "WEAPON",
+          "damage_bonus": 2,
+          "damage_die_count": 1,
+          "damage_die_type": "D8",
+          "damage_type": "piercing",
+          "distance_unit": null,
+          "extra_damage_bonus": null,
+          "extra_damage_die_count": null,
+          "extra_damage_die_type": null,
+          "extra_damage_type": null,
+          "long_range": null,
+          "name": "Bite attack",
+          "parent": "srd_reef-shark_bite",
+          "range": null,
+          "reach": 5,
+          "target_creature_only": false,
+          "to_hit_mod": 4
+        }
+      ]
+    }
+  ],
+  "typeLine": "Medium beast, unaligned",
+  "experiencePoints": 100,
+  "sourcePages": [
+    387,
+    388
+  ],
+  "reviewStatus": "reviewed",
+  "reviewEvidence": {
+    "source": {
+      "book": "SRD 5.1",
+      "sha256": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+      "pages": [
+        387,
+        388
+      ],
+      "url": "https://media.wizards.com/2023/downloads/dnd/SRD_CC_v5.1.pdf"
+    },
+    "contentHash": "1b8f75b82fa556e4d0fc19ad00c5e3b645f21d6ca3feafef5a068facc14ded1c",
+    "method": "Complete field-by-field and ordered digital source comparison; source-image review of substantive differences and variants.",
+    "checks": [
+      "Every source stat block located independently by printed heading and column order.",
+      "All ability scores and printed modifiers, AC, HP/dice, movement, saves, skills, defenses, senses, languages, CR and XP compared.",
+      "Complete feature wording and usage limits retained in source order with separate action, reaction, and legendary-action sections.",
+      "Printed discrepancies checked on source images: bear attacks, dragon movement, Solar death threshold, devil CR/immunities, swarm skills, NPC HP/skills, Kraken attacks, Purple Worm attacks, Assassin damage and Harpy/Werewolf wording.",
+      "Structured attack hit bonuses, reach, ranges, and primary damage synchronized with source text."
+    ]
+  }
+}

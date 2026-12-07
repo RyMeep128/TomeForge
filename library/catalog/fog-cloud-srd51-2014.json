@@ -1,0 +1,199 @@
+{
+  "id": "fog-cloud-srd51-2014",
+  "name": "Fog Cloud",
+  "type": "spell",
+  "subtype": null,
+  "ruleset": "2014",
+  "schemaVersion": 1,
+  "source": {
+    "book": "SRD 5.1",
+    "bookCode": "SRD51",
+    "pages": [
+      146
+    ],
+    "publisher": "Wizards of the Coast",
+    "publicationYear": null
+  },
+  "origin": "official",
+  "author": null,
+  "license": {
+    "type": "CC-BY-4.0",
+    "redistributable": true
+  },
+  "tags": null,
+  "aliases": null,
+  "relationships": [
+    {
+      "type": "available_to",
+      "targetId": "druid-class-srd51-2014",
+      "conditions": [],
+      "external": false
+    },
+    {
+      "type": "available_to",
+      "targetId": "ranger-class-srd51-2014",
+      "conditions": [],
+      "external": false
+    },
+    {
+      "type": "available_to",
+      "targetId": "sorcerer-class-srd51-2014",
+      "conditions": [],
+      "external": false
+    },
+    {
+      "type": "available_to",
+      "targetId": "wizard-class-srd51-2014",
+      "conditions": [],
+      "external": false
+    }
+  ],
+  "replaces": null,
+  "replacedBy": null,
+  "status": {
+    "transcribed": true,
+    "reviewed": true,
+    "verified": false
+  },
+  "unknowns": {
+    "content.components.materialCostGP": "not_extracted",
+    "content.components.materialConsumed": "not_extracted",
+    "content.subclassIds": "not_extracted",
+    "content.damageTypes": "not_extracted",
+    "content.savingThrows": "not_extracted",
+    "content.attackType": "not_extracted",
+    "content.conditionsApplied": "not_extracted",
+    "content.summonableCreatureIds": "not_extracted",
+    "source.publicationYear": "not_extracted",
+    "author": "not_extracted",
+    "subtype": "not_extracted",
+    "tags": "not_extracted",
+    "aliases": "not_extracted",
+    "replaces": "not_extracted",
+    "replacedBy": "not_extracted"
+  },
+  "enrichment": {
+    "version": 1,
+    "inputHash": "a5236ebad9e44c00e694bee7b44ee979dfecf9f191b39d98ec55ef9fc0aa973f",
+    "verifiedFields": [],
+    "evidence": []
+  },
+  "provenance": {
+    "provider": "Open5e",
+    "upstreamId": "srd_fog-cloud",
+    "url": "https://github.com/open5e/open5e-api/blob/7d21c969d9290259a04ab678addc6c758f4ffa03/data/v2/wizards-of-the-coast/srd-2014/Spell.json",
+    "revision": "7d21c969d9290259a04ab678addc6c758f4ffa03",
+    "license": "CC-BY-4.0",
+    "corrections": []
+  },
+  "transcription": {
+    "id": "fog-cloud-srd51-2014",
+    "name": "Fog Cloud",
+    "edition": "2014",
+    "level": 1,
+    "school": "Conjuration",
+    "classes": [
+      "Druid",
+      "Ranger",
+      "Sorcerer",
+      "Wizard"
+    ],
+    "castingTime": "1 action",
+    "range": "120 feet",
+    "components": {
+      "verbal": true,
+      "somatic": true,
+      "material": false,
+      "description": ""
+    },
+    "duration": "1 hour",
+    "concentration": true,
+    "ritual": false,
+    "description": "You create a 20-foot-radius sphere of fog centered on a point within range. The sphere spreads around corners, and its area is heavily obscured. It lasts for the duration or until a wind of moderate or greater speed (at least 10 miles per hour) disperses it.",
+    "higherLevel": "When you cast this spell using a spell slot of 2nd level or higher, the radius of the fog increases by 20 feet for each slot level above 1st.",
+    "source": {
+      "book": "SRD 5.1",
+      "page": 146
+    },
+    "provenance": {
+      "provider": "Open5e",
+      "upstreamId": "srd_fog-cloud",
+      "url": "https://github.com/open5e/open5e-api/blob/7d21c969d9290259a04ab678addc6c758f4ffa03/data/v2/wizards-of-the-coast/srd-2014/Spell.json",
+      "revision": "7d21c969d9290259a04ab678addc6c758f4ffa03",
+      "license": "CC-BY-4.0",
+      "corrections": []
+    },
+    "kind": "spell",
+    "availability": [
+      {
+        "class": "Druid",
+        "kind": "base"
+      },
+      {
+        "class": "Ranger",
+        "kind": "base"
+      },
+      {
+        "class": "Sorcerer",
+        "kind": "base"
+      },
+      {
+        "class": "Wizard",
+        "kind": "base"
+      }
+    ],
+    "sourcePages": [
+      146
+    ],
+    "reviewStatus": "reviewed",
+    "reviewEvidence": {
+      "source": {
+        "book": "SRD 5.1",
+        "sha256": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+        "pages": [
+          146
+        ],
+        "url": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf"
+      },
+      "contentHash": "54b6702fe4bbc1e24dc599e64509fde9ed35dda57964aa2277f51f292f65f320",
+      "method": "Full official digital-source comparison; source images inspected for discrepancies and tables.",
+      "checks": [
+        "Every casting field compared to the official entry; formatting-only punctuation/case ignored.",
+        "Full description and scaling compared in source order, not a word-presence count."
+      ]
+    }
+  },
+  "sections": [],
+  "tables": [],
+  "content": {
+    "level": 1,
+    "school": "Conjuration",
+    "castingTime": "1 action",
+    "range": "120 feet",
+    "duration": "1 hour",
+    "concentration": true,
+    "ritual": false,
+    "components": {
+      "verbal": true,
+      "somatic": true,
+      "material": false,
+      "materialDescription": "",
+      "materialCostGP": null,
+      "materialConsumed": null
+    },
+    "classIds": [
+      "druid-class-srd51-2014",
+      "ranger-class-srd51-2014",
+      "sorcerer-class-srd51-2014",
+      "wizard-class-srd51-2014"
+    ],
+    "subclassIds": null,
+    "damageTypes": null,
+    "savingThrows": null,
+    "attackType": null,
+    "conditionsApplied": null,
+    "summonableCreatureIds": null,
+    "higherLevelDescription": "When you cast this spell using a spell slot of 2nd level or higher, the radius of the fog increases by 20 feet for each slot level above 1st.",
+    "description": "You create a 20-foot-radius sphere of fog centered on a point within range. The sphere spreads around corners, and its area is heavily obscured. It lasts for the duration or until a wind of moderate or greater speed (at least 10 miles per hour) disperses it."
+  }
+}

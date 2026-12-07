@@ -1,0 +1,325 @@
+{
+  "id": "glabrezu-srd51-2014",
+  "name": "Glabrezu",
+  "type": "creature",
+  "subtype": null,
+  "ruleset": "2014",
+  "schemaVersion": 1,
+  "source": {
+    "book": "SRD 5.1",
+    "bookCode": "SRD51",
+    "pages": [
+      271
+    ],
+    "publisher": "Wizards of the Coast",
+    "publicationYear": null
+  },
+  "origin": "official",
+  "author": null,
+  "license": {
+    "type": "CC-BY-4.0",
+    "redistributable": true
+  },
+  "tags": null,
+  "aliases": null,
+  "relationships": [],
+  "replaces": null,
+  "replacedBy": null,
+  "status": {
+    "transcribed": true,
+    "reviewed": true,
+    "verified": false
+  },
+  "unknowns": {
+    "content.proficiencyBonus": "not_extracted",
+    "content.habitats": "not_extracted",
+    "source.publicationYear": "not_extracted",
+    "author": "not_extracted",
+    "subtype": "not_extracted",
+    "tags": "not_extracted",
+    "aliases": "not_extracted",
+    "replaces": "not_extracted",
+    "replacedBy": "not_extracted"
+  },
+  "enrichment": {
+    "version": 1,
+    "inputHash": "ba867d5c86f4e18acdecb58bfa6883a89aa9bc59092e0e83567d9360ef821a4e",
+    "verifiedFields": [],
+    "evidence": []
+  },
+  "provenance": {
+    "provider": "Open5e",
+    "upstreamId": "srd_glabrezu",
+    "url": "https://github.com/open5e/open5e-api/tree/7d21c969d9290259a04ab678addc6c758f4ffa03/data/v2/wizards-of-the-coast/srd-2014",
+    "revision": "7d21c969d9290259a04ab678addc6c758f4ffa03",
+    "license": "CC-BY-4.0",
+    "corrections": []
+  },
+  "transcription": {
+    "kind": "creature",
+    "id": "glabrezu-srd51-2014",
+    "name": "Glabrezu",
+    "edition": "2014",
+    "source": {
+      "book": "SRD 5.1",
+      "page": 271
+    },
+    "provenance": {
+      "provider": "Open5e",
+      "upstreamId": "srd_glabrezu",
+      "url": "https://github.com/open5e/open5e-api/tree/7d21c969d9290259a04ab678addc6c758f4ffa03/data/v2/wizards-of-the-coast/srd-2014",
+      "revision": "7d21c969d9290259a04ab678addc6c758f4ffa03",
+      "license": "CC-BY-4.0",
+      "corrections": []
+    },
+    "size": "Large",
+    "type": "Fiend (demon)",
+    "alignment": "chaotic evil",
+    "cr": 9,
+    "armorClass": 17,
+    "armorDetail": "natural armor",
+    "hitPoints": 157,
+    "hitDice": "15d10+75",
+    "speed": {
+      "walk": 40
+    },
+    "hover": false,
+    "swarm": false,
+    "abilities": {
+      "strength": 20,
+      "dexterity": 15,
+      "constitution": 21,
+      "intelligence": 19,
+      "wisdom": 17,
+      "charisma": 16
+    },
+    "saves": {
+      "Strength": 9,
+      "Constitution": 9,
+      "Wisdom": 7,
+      "Charisma": 7
+    },
+    "skills": {},
+    "defenses": [
+      {
+        "label": "Damage Resistances",
+        "text": "cold, fire, lightning; bludgeoning, piercing, and slashing from nonmagical attacks"
+      },
+      {
+        "label": "Damage Immunities",
+        "text": "poison"
+      },
+      {
+        "label": "Condition Immunities",
+        "text": "poisoned"
+      }
+    ],
+    "senses": "truesight 120 ft., passive Perception 13",
+    "languages": "Abyssal, telepathy 120 ft.",
+    "description": "",
+    "legendaryDescription": "",
+    "traits": [
+      {
+        "name": "Innate Spellcasting",
+        "description": "The glabrezu’s spellcasting ability is Intelligence (spell save DC 16). The glabrezu can innately cast the following spells, requiring no material components: At will: darkness, detect magic, dispel magic 1/day each: confusion, fly, power word stun"
+      },
+      {
+        "name": "Magic Resistance",
+        "description": "The glabrezu has advantage on saving throws against spells and other magical effects."
+      }
+    ],
+    "actions": [
+      {
+        "name": "Multiattack",
+        "section": "ACTION",
+        "order": 0,
+        "description": "The glabrezu makes four attacks: two with its pincers and two with its fists. Alternatively, it makes two attacks with its pincers and casts one spell.",
+        "attacks": []
+      },
+      {
+        "name": "Pincer",
+        "section": "ACTION",
+        "order": 1,
+        "description": "Melee Weapon Attack: +9 to hit, reach 10 ft., one target. Hit: 16 (2d10 + 5) bludgeoning damage. If the target is a Medium or smaller creature, it is grappled (escape DC 15). The glabrezu has two pincers, each of which can grapple only one target.",
+        "attacks": [
+          {
+            "attack_type": "WEAPON",
+            "damage_bonus": 5,
+            "damage_die_count": 2,
+            "damage_die_type": "D10",
+            "damage_type": "bludgeoning",
+            "distance_unit": null,
+            "extra_damage_bonus": null,
+            "extra_damage_die_count": null,
+            "extra_damage_die_type": null,
+            "extra_damage_type": null,
+            "long_range": null,
+            "name": "Pincer attack",
+            "parent": "srd_glabrezu_pincer",
+            "range": null,
+            "reach": 10,
+            "target_creature_only": false,
+            "to_hit_mod": 9
+          }
+        ]
+      },
+      {
+        "name": "Fist",
+        "section": "ACTION",
+        "order": 2,
+        "description": "Melee Weapon Attack: +9 to hit, reach 5 ft., one target. Hit: 7 (2d4 + 2) bludgeoning damage.",
+        "attacks": [
+          {
+            "attack_type": "WEAPON",
+            "damage_bonus": 2,
+            "damage_die_count": 2,
+            "damage_die_type": "D4",
+            "damage_type": "bludgeoning",
+            "distance_unit": null,
+            "extra_damage_bonus": null,
+            "extra_damage_die_count": null,
+            "extra_damage_die_type": null,
+            "extra_damage_type": null,
+            "long_range": null,
+            "name": "Fist attack",
+            "parent": "srd_glabrezu_fist",
+            "range": null,
+            "reach": 5,
+            "target_creature_only": false,
+            "to_hit_mod": 9
+          }
+        ]
+      }
+    ],
+    "typeLine": "Large fiend (demon), chaotic evil",
+    "experiencePoints": 5000,
+    "sourcePages": [
+      271
+    ],
+    "reviewStatus": "reviewed",
+    "reviewEvidence": {
+      "source": {
+        "book": "SRD 5.1",
+        "sha256": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+        "pages": [
+          271
+        ],
+        "url": "https://media.wizards.com/2023/downloads/dnd/SRD_CC_v5.1.pdf"
+      },
+      "contentHash": "1a94c1d3e9e62a401b8eeb4cf3718335ef5bfe3b3c651322b7d26a3fc3a75cc2",
+      "method": "Complete field-by-field and ordered digital source comparison; source-image review of substantive differences and variants.",
+      "checks": [
+        "Every source stat block located independently by printed heading and column order.",
+        "All ability scores and printed modifiers, AC, HP/dice, movement, saves, skills, defenses, senses, languages, CR and XP compared.",
+        "Complete feature wording and usage limits retained in source order with separate action, reaction, and legendary-action sections.",
+        "Printed discrepancies checked on source images: bear attacks, dragon movement, Solar death threshold, devil CR/immunities, swarm skills, NPC HP/skills, Kraken attacks, Purple Worm attacks, Assassin damage and Harpy/Werewolf wording.",
+        "Structured attack hit bonuses, reach, ranges, and primary damage synchronized with source text."
+      ]
+    }
+  },
+  "sections": [],
+  "tables": [],
+  "content": {
+    "size": "Large",
+    "creatureType": "Fiend",
+    "creatureSubtypes": [
+      "demon"
+    ],
+    "alignment": "chaotic evil",
+    "challengeRating": 9,
+    "experiencePoints": 5000,
+    "proficiencyBonus": null,
+    "armorClass": {
+      "value": 17,
+      "description": "natural armor"
+    },
+    "hitPoints": {
+      "average": 157,
+      "dice": "15d10+75",
+      "description": "157 (15d10+75)"
+    },
+    "speed": {
+      "walk": 40,
+      "fly": 0,
+      "swim": 0,
+      "burrow": 0,
+      "climb": 0
+    },
+    "hover": false,
+    "swarm": false,
+    "abilityScores": {
+      "strength": 20,
+      "dexterity": 15,
+      "constitution": 21,
+      "intelligence": 19,
+      "wisdom": 17,
+      "charisma": 16
+    },
+    "savingThrows": {
+      "Strength": 9,
+      "Constitution": 9,
+      "Wisdom": 7,
+      "Charisma": 7
+    },
+    "skills": {},
+    "damageImmunities": [
+      "poison"
+    ],
+    "damageResistances": [
+      "cold",
+      "fire",
+      "lightning",
+      "bludgeoning",
+      "piercing",
+      "and slashing from nonmagical attacks"
+    ],
+    "damageVulnerabilities": [],
+    "conditionImmunities": [
+      "poisoned"
+    ],
+    "senses": {
+      "description": "truesight 120 ft., passive Perception 13"
+    },
+    "languages": [
+      "Abyssal",
+      "telepathy 120 ft."
+    ],
+    "habitats": null,
+    "traits": [
+      {
+        "name": "Innate Spellcasting",
+        "description": "The glabrezu’s spellcasting ability is Intelligence (spell save DC 16). The glabrezu can innately cast the following spells, requiring no material components: At will: darkness, detect magic, dispel magic 1/day each: confusion, fly, power word stun"
+      },
+      {
+        "name": "Magic Resistance",
+        "description": "The glabrezu has advantage on saving throws against spells and other magical effects."
+      }
+    ],
+    "actions": [
+      {
+        "name": "Multiattack",
+        "description": "The glabrezu makes four attacks: two with its pincers and two with its fists. Alternatively, it makes two attacks with its pincers and casts one spell."
+      },
+      {
+        "name": "Pincer",
+        "description": "Melee Weapon Attack: +9 to hit, reach 10 ft., one target. Hit: 16 (2d10 + 5) bludgeoning damage. If the target is a Medium or smaller creature, it is grappled (escape DC 15). The glabrezu has two pincers, each of which can grapple only one target."
+      },
+      {
+        "name": "Fist",
+        "description": "Melee Weapon Attack: +9 to hit, reach 5 ft., one target. Hit: 7 (2d4 + 2) bludgeoning damage."
+      }
+    ],
+    "bonusActions": [],
+    "reactions": [],
+    "legendaryActions": [],
+    "mythicActions": [],
+    "lairActions": [],
+    "spellcasting": [
+      {
+        "name": "Innate Spellcasting",
+        "description": "The glabrezu’s spellcasting ability is Intelligence (spell save DC 16). The glabrezu can innately cast the following spells, requiring no material components: At will: darkness, detect magic, dispel magic 1/day each: confusion, fly, power word stun"
+      }
+    ],
+    "description": ""
+  }
+}

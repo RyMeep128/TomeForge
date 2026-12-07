@@ -1,0 +1,72 @@
+{
+  "id": "nondetection-srd51-2014",
+  "name": "Nondetection",
+  "edition": "2014",
+  "level": 3,
+  "school": "Abjuration",
+  "classes": [
+    "Bard",
+    "Ranger",
+    "Wizard"
+  ],
+  "castingTime": "1 action",
+  "range": "Touch",
+  "components": {
+    "verbal": true,
+    "somatic": true,
+    "material": true,
+    "description": "A pinch of diamond dust worth 25 gp sprinkled over the target, which the spell consumes."
+  },
+  "duration": "8 hours",
+  "concentration": false,
+  "ritual": false,
+  "description": "For the duration, you hide a target that you touch from divination magic. The target can be a willing creature or a place or an object no larger than 10 feet in any dimension. The target can't be targeted by any divination magic or perceived through magical scrying sensors.",
+  "higherLevel": "",
+  "source": {
+    "book": "SRD 5.1",
+    "page": 167
+  },
+  "provenance": {
+    "provider": "Open5e",
+    "upstreamId": "srd_nondetection",
+    "url": "https://github.com/open5e/open5e-api/blob/7d21c969d9290259a04ab678addc6c758f4ffa03/data/v2/wizards-of-the-coast/srd-2014/Spell.json",
+    "revision": "7d21c969d9290259a04ab678addc6c758f4ffa03",
+    "license": "CC-BY-4.0",
+    "corrections": []
+  },
+  "kind": "spell",
+  "availability": [
+    {
+      "class": "Bard",
+      "kind": "base"
+    },
+    {
+      "class": "Ranger",
+      "kind": "base"
+    },
+    {
+      "class": "Wizard",
+      "kind": "base"
+    }
+  ],
+  "sourcePages": [
+    167
+  ],
+  "reviewStatus": "reviewed",
+  "reviewEvidence": {
+    "source": {
+      "book": "SRD 5.1",
+      "sha256": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+      "pages": [
+        167
+      ],
+      "url": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf"
+    },
+    "contentHash": "06df898cce0f37f5f4c6959bd5e251989ad2e10679fb6444d19ed1c1d75129fe",
+    "method": "Full official digital-source comparison; source images inspected for discrepancies and tables.",
+    "checks": [
+      "Every casting field compared to the official entry; formatting-only punctuation/case ignored.",
+      "Full description and scaling compared in source order, not a word-presence count."
+    ]
+  }
+}

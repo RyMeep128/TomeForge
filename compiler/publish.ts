@@ -55,7 +55,7 @@ export async function validateLayout(page: Page): Promise<LayoutReport> {
       for (const el of sheet.querySelectorAll<HTMLElement>('[data-content-id]')) {
         const item = { id: el.dataset.contentId!, page: index + 1,
           rects: Array.from(el.getClientRects()).map(r => [r.x - sheet.getBoundingClientRect().x, r.y - sheet.getBoundingClientRect().y, r.width, r.height].map(n => Math.round(n * 1000) / 1000)) };
-        (el.dataset.kind === 'creature' ? creatures : el.dataset.kind === 'magic-item' ? magicItems : el.dataset.kind === 'rules' ? rules : spells).push(item);
+        (el.dataset.kind === 'creature' ? creatures : el.dataset.kind === 'magic-item' ? magicItems : el.dataset.kind === 'spell' ? spells : rules).push(item);
       }
     }
     for (const img of document.images) if (!img.complete || !img.naturalWidth) problems.push(`missing image: ${img.src}`);
@@ -88,14 +88,15 @@ export function insertedIndexEntries(pageMap: PageMap | undefined, requests: Off
   }
   return result;
 }
-export async function build(input: string, options: { outDir?: string; root?: string } = {}) {
+export async function build(input: string, options: { outDir?: string; root?: string; contentRecords?: import('./model.js').Content[] } = {}) {
   const root = options.root ?? ROOT, outDir = options.outDir ?? path.join(root, 'output/pdf');
   const name = path.basename(input, path.extname(input));
   const sourceHashes = await verifySources(root);
   const config = await loadBookConfig(input, root);
-  const compilation = await compileFile(input, root, config);
+  const compilation = await compileFile(input, root, config, options.contentRecords);
   const { requests, documents } = await resolveOfficial(compilation, path.resolve(root, config.sourceRegistry ?? 'sourcebooks/registry.local.json'), root);
   const library = await loadContent(root, (config.privateLibraryRoots ?? []).map(p => path.resolve(root, p)));
+  for (const record of compilation.contentRecords ?? []) library.set(record.id, record);
   const html = await renderHtml(compilation, outDir, root, requests, config.title);
   let inventory: ExpectedEntry[] = [];
   if (config.inventory) inventory = (await readJson<{ entries: ExpectedEntry[] }>(path.resolve(root, config.inventory))).entries;
@@ -185,14 +186,24 @@ export async function build(input: string, options: { outDir?: string; root?: st
       try { inputs.push(...await jsonFiles(path.resolve(root, dir))); }
       catch (e) { if ((e as NodeJS.ErrnoException).code !== 'ENOENT') throw e; }
     }
+    if (config.privateLibraryRoots?.length) {
+      const privateReviews = path.join(root, 'private/reference/source-reviews.json');
+      try { await readFile(privateReviews); inputs.push(privateReviews); }
+      catch (e) { if ((e as NodeJS.ErrnoException).code !== 'ENOENT') throw e; }
+    }
     const hashes: Record<string, string> = { ...sourceHashes };
     for (const file of [...inputs, ...imageFiles]) hashes[path.relative(root, file).split(path.sep).join('/')] = sha256(await readFile(file));
     for (const r of requests) hashes[path.relative(root, r.file).split(path.sep).join('/')] = r.hash;
     const manifest = {
+      ...(options.contentRecords ? { selectionSnapshotHash: sha256(JSON.stringify(options.contentRecords)) } : {}),
       node: process.version, chromium: browser.version(), edition: '2014', externalNetwork: 'blocked',
       inputHashes: Object.fromEntries(Object.entries(hashes).sort(([a], [b]) => a.localeCompare(b))),
       expandedMarkdownHash: sha256(compilation.markdown), htmlHash: sha256(await page.content()),
       references: compilation.references, warnings: compilation.warnings, layout, pageMap, paginationPasses: passes + 1,
+      contentReview: [...new Set(compilation.references.map(r => r.id))].map(id => {
+        const record = library.get(id)!;
+        return { id, source: record.source, sourcePages: record.sourcePages, status: record.reviewStatus ?? 'unverified', evidence: record.reviewEvidence, provenance: record.provenance };
+      }),
       official: requests.map(r => ({ source: r.source, printedPages: r.printedPages, pdfPages: r.pdfPages, hash: r.hash, paperColor: r.paperColor, folioBottom: r.folioBottom, folioAlignment: r.folioAlignment })),
     };
     await writeFile(path.join(tempDir, `${name}.manifest.json`), JSON.stringify(manifest, null, 2) + '\n');

@@ -1,0 +1,262 @@
+{
+  "id": "brass-dragon-wyrmling-srd51-2014",
+  "name": "Brass Dragon Wyrmling",
+  "type": "creature",
+  "subtype": null,
+  "ruleset": "2014",
+  "schemaVersion": 1,
+  "source": {
+    "book": "SRD 5.1",
+    "bookCode": "SRD51",
+    "pages": [
+      292,
+      293
+    ],
+    "publisher": "Wizards of the Coast",
+    "publicationYear": null
+  },
+  "origin": "official",
+  "author": null,
+  "license": {
+    "type": "CC-BY-4.0",
+    "redistributable": true
+  },
+  "tags": null,
+  "aliases": null,
+  "relationships": [],
+  "replaces": null,
+  "replacedBy": null,
+  "status": {
+    "transcribed": true,
+    "reviewed": true,
+    "verified": false
+  },
+  "unknowns": {
+    "content.proficiencyBonus": "not_extracted",
+    "content.habitats": "not_extracted",
+    "source.publicationYear": "not_extracted",
+    "author": "not_extracted",
+    "subtype": "not_extracted",
+    "tags": "not_extracted",
+    "aliases": "not_extracted",
+    "replaces": "not_extracted",
+    "replacedBy": "not_extracted"
+  },
+  "enrichment": {
+    "version": 1,
+    "inputHash": "602ab478a2485c088ecd61e25ab6afb1d999b86357338adb3e3be2ce082b691e",
+    "verifiedFields": [],
+    "evidence": []
+  },
+  "provenance": {
+    "provider": "Open5e",
+    "upstreamId": "srd_brass-dragon-wyrmling",
+    "url": "https://github.com/open5e/open5e-api/tree/7d21c969d9290259a04ab678addc6c758f4ffa03/data/v2/wizards-of-the-coast/srd-2014",
+    "revision": "7d21c969d9290259a04ab678addc6c758f4ffa03",
+    "license": "CC-BY-4.0",
+    "corrections": []
+  },
+  "transcription": {
+    "kind": "creature",
+    "id": "brass-dragon-wyrmling-srd51-2014",
+    "name": "Brass Dragon Wyrmling",
+    "edition": "2014",
+    "source": {
+      "book": "SRD 5.1",
+      "page": 292
+    },
+    "provenance": {
+      "provider": "Open5e",
+      "upstreamId": "srd_brass-dragon-wyrmling",
+      "url": "https://github.com/open5e/open5e-api/tree/7d21c969d9290259a04ab678addc6c758f4ffa03/data/v2/wizards-of-the-coast/srd-2014",
+      "revision": "7d21c969d9290259a04ab678addc6c758f4ffa03",
+      "license": "CC-BY-4.0",
+      "corrections": []
+    },
+    "size": "Medium",
+    "type": "Dragon",
+    "alignment": "chaotic good",
+    "cr": 1,
+    "armorClass": 16,
+    "armorDetail": "natural armor",
+    "hitPoints": 16,
+    "hitDice": "3d8+3",
+    "speed": {
+      "walk": 30,
+      "burrow": 15,
+      "fly": 60
+    },
+    "hover": false,
+    "swarm": false,
+    "abilities": {
+      "strength": 15,
+      "dexterity": 10,
+      "constitution": 13,
+      "intelligence": 10,
+      "wisdom": 11,
+      "charisma": 13
+    },
+    "saves": {
+      "Dexterity": 2,
+      "Constitution": 3,
+      "Wisdom": 2,
+      "Charisma": 3
+    },
+    "skills": {
+      "Perception": 4,
+      "Stealth": 2
+    },
+    "defenses": [
+      {
+        "label": "Damage Immunities",
+        "text": "fire"
+      }
+    ],
+    "senses": "blindsight 10 ft., darkvision 60 ft., passive Perception 14",
+    "languages": "Draconic",
+    "description": "",
+    "legendaryDescription": "",
+    "traits": [],
+    "actions": [
+      {
+        "name": "Bite",
+        "section": "ACTION",
+        "order": 0,
+        "description": "Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 7 (1d10 + 2) piercing damage.",
+        "attacks": [
+          {
+            "attack_type": "WEAPON",
+            "damage_bonus": 2,
+            "damage_die_count": 1,
+            "damage_die_type": "D10",
+            "damage_type": "piercing",
+            "distance_unit": null,
+            "extra_damage_bonus": null,
+            "extra_damage_die_count": null,
+            "extra_damage_die_type": null,
+            "extra_damage_type": null,
+            "long_range": null,
+            "name": "Bite attack",
+            "parent": "srd_brass-dragon-wyrmling_bite",
+            "range": null,
+            "reach": 5,
+            "target_creature_only": false,
+            "to_hit_mod": 4
+          }
+        ]
+      },
+      {
+        "name": "Breath Weapons (Recharge 5–6)",
+        "section": "ACTION",
+        "order": 1,
+        "description": "The dragon uses one of the following breath weapons. Fire Breath. The dragon exhales fire in an 20---foot line that is 5 feet wide. Each creature in that line must make a DC 11 Dexterity saving throw, taking 14 (4d6) fire damage on a failed save, or half as much damage on a successful one. Sleep Breath. The dragon exhales sleep gas in a 15---foot cone. Each creature in that area must succeed on a DC 11 Constitution saving throw or fall unconscious for 1 minute. This effect ends for a creature if the creature takes damage or someone uses an action to wake it. Bronze Dragon",
+        "attacks": []
+      }
+    ],
+    "typeLine": "Medium dragon, chaotic good",
+    "experiencePoints": 200,
+    "sourcePages": [
+      292,
+      293
+    ],
+    "reviewStatus": "reviewed",
+    "reviewEvidence": {
+      "source": {
+        "book": "SRD 5.1",
+        "sha256": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+        "pages": [
+          292,
+          293
+        ],
+        "url": "https://media.wizards.com/2023/downloads/dnd/SRD_CC_v5.1.pdf"
+      },
+      "contentHash": "adef41d1e18b10c917cc05055d33405d5dbbb61b86fa88151bdf0a1b9d590e6b",
+      "method": "Complete field-by-field and ordered digital source comparison; source-image review of substantive differences and variants.",
+      "checks": [
+        "Every source stat block located independently by printed heading and column order.",
+        "All ability scores and printed modifiers, AC, HP/dice, movement, saves, skills, defenses, senses, languages, CR and XP compared.",
+        "Complete feature wording and usage limits retained in source order with separate action, reaction, and legendary-action sections.",
+        "Printed discrepancies checked on source images: bear attacks, dragon movement, Solar death threshold, devil CR/immunities, swarm skills, NPC HP/skills, Kraken attacks, Purple Worm attacks, Assassin damage and Harpy/Werewolf wording.",
+        "Structured attack hit bonuses, reach, ranges, and primary damage synchronized with source text."
+      ]
+    }
+  },
+  "sections": [],
+  "tables": [],
+  "content": {
+    "size": "Medium",
+    "creatureType": "Dragon",
+    "creatureSubtypes": [],
+    "alignment": "chaotic good",
+    "challengeRating": 1,
+    "experiencePoints": 200,
+    "proficiencyBonus": null,
+    "armorClass": {
+      "value": 16,
+      "description": "natural armor"
+    },
+    "hitPoints": {
+      "average": 16,
+      "dice": "3d8+3",
+      "description": "16 (3d8+3)"
+    },
+    "speed": {
+      "walk": 30,
+      "fly": 60,
+      "swim": 0,
+      "burrow": 15,
+      "climb": 0
+    },
+    "hover": false,
+    "swarm": false,
+    "abilityScores": {
+      "strength": 15,
+      "dexterity": 10,
+      "constitution": 13,
+      "intelligence": 10,
+      "wisdom": 11,
+      "charisma": 13
+    },
+    "savingThrows": {
+      "Dexterity": 2,
+      "Constitution": 3,
+      "Wisdom": 2,
+      "Charisma": 3
+    },
+    "skills": {
+      "Perception": 4,
+      "Stealth": 2
+    },
+    "damageImmunities": [
+      "fire"
+    ],
+    "damageResistances": [],
+    "damageVulnerabilities": [],
+    "conditionImmunities": [],
+    "senses": {
+      "description": "blindsight 10 ft., darkvision 60 ft., passive Perception 14"
+    },
+    "languages": [
+      "Draconic"
+    ],
+    "habitats": null,
+    "traits": [],
+    "actions": [
+      {
+        "name": "Bite",
+        "description": "Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 7 (1d10 + 2) piercing damage."
+      },
+      {
+        "name": "Breath Weapons (Recharge 5–6)",
+        "description": "The dragon uses one of the following breath weapons. Fire Breath. The dragon exhales fire in an 20---foot line that is 5 feet wide. Each creature in that line must make a DC 11 Dexterity saving throw, taking 14 (4d6) fire damage on a failed save, or half as much damage on a successful one. Sleep Breath. The dragon exhales sleep gas in a 15---foot cone. Each creature in that area must succeed on a DC 11 Constitution saving throw or fall unconscious for 1 minute. This effect ends for a creature if the creature takes damage or someone uses an action to wake it. Bronze Dragon"
+      }
+    ],
+    "bonusActions": [],
+    "reactions": [],
+    "legendaryActions": [],
+    "mythicActions": [],
+    "lairActions": [],
+    "spellcasting": [],
+    "description": ""
+  }
+}

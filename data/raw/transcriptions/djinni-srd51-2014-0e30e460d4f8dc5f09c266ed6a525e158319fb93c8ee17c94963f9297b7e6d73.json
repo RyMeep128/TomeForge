@@ -1,0 +1,134 @@
+{
+  "kind": "creature",
+  "id": "djinni-srd51-2014",
+  "name": "Djinni",
+  "edition": "2014",
+  "source": {
+    "book": "SRD 5.1",
+    "page": 310
+  },
+  "provenance": {
+    "provider": "Open5e",
+    "upstreamId": "srd_djinni",
+    "url": "https://github.com/open5e/open5e-api/tree/7d21c969d9290259a04ab678addc6c758f4ffa03/data/v2/wizards-of-the-coast/srd-2014",
+    "revision": "7d21c969d9290259a04ab678addc6c758f4ffa03",
+    "license": "CC-BY-4.0",
+    "corrections": []
+  },
+  "size": "Large",
+  "type": "Elemental",
+  "alignment": "chaotic good",
+  "cr": 11,
+  "armorClass": 17,
+  "armorDetail": "natural armor",
+  "hitPoints": 161,
+  "hitDice": "14d10+84",
+  "speed": {
+    "walk": 30,
+    "fly": 90
+  },
+  "hover": false,
+  "swarm": false,
+  "abilities": {
+    "strength": 21,
+    "dexterity": 15,
+    "constitution": 22,
+    "intelligence": 15,
+    "wisdom": 16,
+    "charisma": 20
+  },
+  "saves": {
+    "Dexterity": 6,
+    "Wisdom": 7,
+    "Charisma": 9
+  },
+  "skills": {},
+  "defenses": [
+    {
+      "label": "Damage Immunities",
+      "text": "lightning, thunder"
+    }
+  ],
+  "senses": "darkvision 120 ft., passive Perception 13",
+  "languages": "Auran",
+  "description": "",
+  "legendaryDescription": "",
+  "traits": [
+    {
+      "name": "Elemental Demise",
+      "description": "If the djinni dies, its body disintegrates into a warm breeze, leaving behind only equipment the djinni was wearing or carrying."
+    },
+    {
+      "name": "Innate Spellcasting",
+      "description": "The djinni’s innate spellcasting ability is Charisma (spell save DC 17, +9 to hit with spell attacks). It can innately cast the following spells, requiring no material components: At will: detect evil and good, detect magic, thunderwave 3/day each: create food and water (can create wine instead of water), tongues, wind walk 1/day each: conjure elemental (air elemental only), creation, gaseous form, invisibility, major image, plane shift"
+    }
+  ],
+  "actions": [
+    {
+      "name": "Multiattack",
+      "section": "ACTION",
+      "order": 0,
+      "description": "The djinni makes three scimitar attacks.",
+      "attacks": []
+    },
+    {
+      "name": "Scimitar",
+      "section": "ACTION",
+      "order": 1,
+      "description": "Melee Weapon Attack: +9 to hit, reach 5 ft., one target. Hit: 12 (2d6 + 5) slashing damage plus 3 (1d6) lightning or thunder damage (djinni’s choice).",
+      "attacks": [
+        {
+          "attack_type": "WEAPON",
+          "damage_bonus": 5,
+          "damage_die_count": 2,
+          "damage_die_type": "D6",
+          "damage_type": "slashing",
+          "distance_unit": null,
+          "extra_damage_bonus": null,
+          "extra_damage_die_count": null,
+          "extra_damage_die_type": null,
+          "extra_damage_type": null,
+          "long_range": null,
+          "name": "Scimitar attack",
+          "parent": "srd_djinni_scimitar",
+          "range": null,
+          "reach": 5,
+          "target_creature_only": false,
+          "to_hit_mod": 9
+        }
+      ]
+    },
+    {
+      "name": "Create Whirlwind",
+      "section": "ACTION",
+      "order": 2,
+      "description": "A 5---foot---radius, 30---foot---tall cylinder of swirling air magically forms on a point the djinni can see within 120 feet of it. The whirlwind lasts as long as the djinni maintains concentration (as if concentrating on a spell). Any creature but the djinni that enters the whirlwind must succeed on a DC 18 Strength saving throw or be restrained by it. The djinni can move the whirlwind up to 60 feet as an action, and creatures restrained by the whirlwind move with it. The whirlwind ends if the djinni loses sight of it. A creature can use its action to free a creature restrained by the whirlwind, including itself, by succeeding on a DC 18 Strength check. If the check succeeds, the creature is no longer restrained and moves to the nearest space outside the whirlwind.",
+      "attacks": []
+    }
+  ],
+  "typeLine": "Large elemental, chaotic good",
+  "experiencePoints": 7200,
+  "sourcePages": [
+    310
+  ],
+  "reviewStatus": "reviewed",
+  "reviewEvidence": {
+    "source": {
+      "book": "SRD 5.1",
+      "sha256": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+      "pages": [
+        310
+      ],
+      "url": "https://media.wizards.com/2023/downloads/dnd/SRD_CC_v5.1.pdf"
+    },
+    "contentHash": "fca66424115b35987865a07d4cd30d4ef9cd280b7cd52cca94972d1243df24f3",
+    "method": "Complete field-by-field and ordered digital source comparison; source-image review of substantive differences and variants.",
+    "checks": [
+      "Every source stat block located independently by printed heading and column order.",
+      "All ability scores and printed modifiers, AC, HP/dice, movement, saves, skills, defenses, senses, languages, CR and XP compared.",
+      "Complete feature wording and usage limits retained in source order with separate action, reaction, and legendary-action sections.",
+      "Printed discrepancies checked on source images: bear attacks, dragon movement, Solar death threshold, devil CR/immunities, swarm skills, NPC HP/skills, Kraken attacks, Purple Worm attacks, Assassin damage and Harpy/Werewolf wording.",
+      "Structured attack hit bonuses, reach, ranges, and primary damage synchronized with source text."
+    ]
+  }
+}

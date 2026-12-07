@@ -1,0 +1,271 @@
+{
+  "id": "dragonborn-race-srd51-2014",
+  "name": "Dragonborn",
+  "type": "race",
+  "subtype": null,
+  "ruleset": "2014",
+  "schemaVersion": 1,
+  "source": {
+    "book": "SRD 5.1",
+    "bookCode": "SRD51",
+    "pages": [
+      5,
+      6
+    ],
+    "publisher": "Wizards of the Coast",
+    "publicationYear": null
+  },
+  "origin": "official",
+  "author": null,
+  "license": {
+    "type": "CC-BY-4.0",
+    "redistributable": true
+  },
+  "tags": null,
+  "aliases": null,
+  "relationships": [
+    {
+      "type": "grants",
+      "targetId": "dragonborn-race-srd51-2014-feature-unknown-draconic-ancestry",
+      "conditions": [],
+      "external": false
+    },
+    {
+      "type": "grants",
+      "targetId": "dragonborn-race-srd51-2014-feature-6-breath-weapon",
+      "conditions": [],
+      "external": false
+    },
+    {
+      "type": "grants",
+      "targetId": "dragonborn-race-srd51-2014-feature-unknown-damage-resistance",
+      "conditions": [],
+      "external": false
+    },
+    {
+      "type": "references",
+      "targetId": "dragonborn-race-srd51-2014-table-1",
+      "conditions": [],
+      "external": false
+    }
+  ],
+  "replaces": null,
+  "replacedBy": null,
+  "status": {
+    "transcribed": true,
+    "reviewed": true,
+    "verified": false
+  },
+  "unknowns": {
+    "content.parentRaceId": "not_extracted",
+    "content.subraceIds": "not_extracted",
+    "content.creatureType": "not_extracted",
+    "content.speed.fly": "not_extracted",
+    "content.speed.swim": "not_extracted",
+    "content.speed.climb": "not_extracted",
+    "content.speed.burrow": "not_extracted",
+    "content.abilityScoreBonuses.0.choose": "not_extracted",
+    "content.abilityScoreBonuses.1.choose": "not_extracted",
+    "content.grantedSpellIds": "not_extracted",
+    "content.proficiencies": "not_extracted",
+    "source.publicationYear": "not_extracted",
+    "author": "not_extracted",
+    "subtype": "not_extracted",
+    "tags": "not_extracted",
+    "aliases": "not_extracted",
+    "replaces": "not_extracted",
+    "replacedBy": "not_extracted",
+    "content.traits.0.level": "not_extracted",
+    "content.traits.2.level": "not_extracted"
+  },
+  "enrichment": {
+    "version": 1,
+    "inputHash": "3c1598df90a949f0d4669b2fd13ba907cbcefaff9393a91244a0eaf04755c0fd",
+    "verifiedFields": [],
+    "evidence": []
+  },
+  "provenance": {
+    "provider": "Official SRD PDF",
+    "upstreamId": "SRD 5.1:5:Dragonborn",
+    "url": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf",
+    "revision": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+    "license": "CC-BY-4.0",
+    "corrections": [
+      "Normalized line wraps; reconstructed reading order. Machine extraction requires source-image review."
+    ]
+  },
+  "transcription": {
+    "kind": "race",
+    "id": "dragonborn-race-srd51-2014",
+    "name": "Dragonborn",
+    "edition": "2014",
+    "source": {
+      "book": "SRD 5.1",
+      "page": 5
+    },
+    "sourcePages": [
+      5,
+      6
+    ],
+    "reviewStatus": "reviewed",
+    "body": "#### Dragonborn Traits\n\nYour draconic heritage manifests in a variety of traits you share with other dragonborn.\n\n**Ability Score Increase.** Your Strength score increases by 2, and your Charisma score increases by 1.\n\n**Age.** Young dragonborn grow quickly. They walk hours after hatching, attain the size and development of a 10--year--old human child by the age of 3, and reach adulthood by 15. They live to be around 80.\n\n**Alignment.** Dragonborn tend to extremes, making a conscious choice for one side or the other in the cosmic war between good and evil. Most dragonborn are good, but those who side with evil can be terrible villains.\n\n**Size.** Dragonborn are taller and heavier than humans, standing well over 6 feet tall and averaging almost 250 pounds. Your size is Medium.\n\n**Speed.** Your base walking speed is 30 feet.\n\n#### Draconic Ancestry\n\n| Dragon | Damage Type | Breath Weapon |\n| --- | --- | --- |\n| Black | Acid | 5 by 30 ft. line (Dex. save) |\n| Blue | Lightning | 5 by 30 ft. line (Dex. save) |\n| Brass | Fire | 5 by 30 ft. line (Dex. save) |\n| Bronze | Lightning | 5 by 30 ft. line (Dex. save) |\n| Copper | Acid | 5 by 30 ft. line (Dex. save) |\n| Gold | Fire | 15 ft. cone (Dex. save) |\n| Green | Poison | 15 ft. cone (Con. save) |\n| Red | Fire | 15 ft. cone (Dex. save) |\n| Silver | Cold | 15 ft. cone (Con. save) |\n| White | Cold | 15 ft. cone (Con. save) |\n\n**Draconic Ancestry.** You have draconic ancestry. Choose one type of dragon from the Draconic Ancestry table. Your breath weapon and damage resistance are determined by the dragon type, as shown in the table.\n\n**Breath Weapon.** You can use your action to exhale destructive energy. Your draconic ancestry determines the size, shape, and damage type of the exhalation. When you use your breath weapon, each creature in the area of the exhalation must make a saving throw, the type of which is determined by your draconic ancestry. The DC for this saving throw equals 8 + your Constitution modifier + your proficiency bonus. A creature takes 2d6 damage on a failed save, and half as much damage on a successful one. The damage increases to 3d6 at 6th level, 4d6 at 11th level, and 5d6 at 16th level. After you use your breath weapon, you can’t use it again until you complete a short or long rest.\n\n**Damage Resistance.** You have resistance to the damage type associated with your draconic ancestry.\n\n**Languages.** You can speak, read, and write Common and Draconic. Draconic is thought to be one of the oldest languages and is often used in the study of magic. The language sounds harsh to most other creatures and includes numerous hard consonants and sibilants.",
+    "provenance": {
+      "provider": "Official SRD PDF",
+      "upstreamId": "SRD 5.1:5:Dragonborn",
+      "url": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf",
+      "revision": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+      "license": "CC-BY-4.0",
+      "corrections": [
+        "Normalized line wraps; reconstructed reading order. Machine extraction requires source-image review."
+      ]
+    },
+    "reviewEvidence": {
+      "source": {
+        "book": "SRD 5.1",
+        "sha256": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+        "pages": [
+          5,
+          6
+        ],
+        "url": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf"
+      },
+      "contentHash": "3915ffd2e6cdf37b1a43b05f2a51a2f25d5320a35f938e88ec699e686f118969",
+      "method": "Complete source wording plus individually image-checked ancestry and subclass spell table cells.",
+      "checks": [
+        "All table headers, every row/cell, saving throw abilities, breath dimensions, spell names and level thresholds checked on source page images.",
+        "Joined split tables and wrapped spell names; promoted table titles to headings without discarding cells.",
+        "Circle spells retain all seven SRD environments and their four rows; no PHB-only environment is invented.",
+        "Generic druid and paladin sidebars retained with their base class records."
+      ]
+    }
+  },
+  "sections": [
+    {
+      "heading": "Dragonborn Traits",
+      "depth": 4,
+      "markdown": "Your draconic heritage manifests in a variety of traits you share with other dragonborn.\n\n**Ability Score Increase.** Your Strength score increases by 2, and your Charisma score increases by 1.\n\n**Age.** Young dragonborn grow quickly. They walk hours after hatching, attain the size and development of a 10--year--old human child by the age of 3, and reach adulthood by 15. They live to be around 80.\n\n**Alignment.** Dragonborn tend to extremes, making a conscious choice for one side or the other in the cosmic war between good and evil. Most dragonborn are good, but those who side with evil can be terrible villains.\n\n**Size.** Dragonborn are taller and heavier than humans, standing well over 6 feet tall and averaging almost 250 pounds. Your size is Medium.\n\n**Speed.** Your base walking speed is 30 feet."
+    },
+    {
+      "heading": "Draconic Ancestry",
+      "depth": 4,
+      "markdown": "| Dragon | Damage Type | Breath Weapon |\n| --- | --- | --- |\n| Black | Acid | 5 by 30 ft. line (Dex. save) |\n| Blue | Lightning | 5 by 30 ft. line (Dex. save) |\n| Brass | Fire | 5 by 30 ft. line (Dex. save) |\n| Bronze | Lightning | 5 by 30 ft. line (Dex. save) |\n| Copper | Acid | 5 by 30 ft. line (Dex. save) |\n| Gold | Fire | 15 ft. cone (Dex. save) |\n| Green | Poison | 15 ft. cone (Con. save) |\n| Red | Fire | 15 ft. cone (Dex. save) |\n| Silver | Cold | 15 ft. cone (Con. save) |\n| White | Cold | 15 ft. cone (Con. save) |\n\n**Draconic Ancestry.** You have draconic ancestry. Choose one type of dragon from the Draconic Ancestry table. Your breath weapon and damage resistance are determined by the dragon type, as shown in the table.\n\n**Breath Weapon.** You can use your action to exhale destructive energy. Your draconic ancestry determines the size, shape, and damage type of the exhalation. When you use your breath weapon, each creature in the area of the exhalation must make a saving throw, the type of which is determined by your draconic ancestry. The DC for this saving throw equals 8 + your Constitution modifier + your proficiency bonus. A creature takes 2d6 damage on a failed save, and half as much damage on a successful one. The damage increases to 3d6 at 6th level, 4d6 at 11th level, and 5d6 at 16th level. After you use your breath weapon, you can’t use it again until you complete a short or long rest.\n\n**Damage Resistance.** You have resistance to the damage type associated with your draconic ancestry.\n\n**Languages.** You can speak, read, and write Common and Draconic. Draconic is thought to be one of the oldest languages and is often used in the study of magic. The language sounds harsh to most other creatures and includes numerous hard consonants and sibilants."
+    }
+  ],
+  "tables": [
+    {
+      "caption": null,
+      "columns": [
+        "Dragon",
+        "Damage Type",
+        "Breath Weapon"
+      ],
+      "rows": [
+        [
+          "Black",
+          "Acid",
+          "5 by 30 ft. line (Dex. save)"
+        ],
+        [
+          "Blue",
+          "Lightning",
+          "5 by 30 ft. line (Dex. save)"
+        ],
+        [
+          "Brass",
+          "Fire",
+          "5 by 30 ft. line (Dex. save)"
+        ],
+        [
+          "Bronze",
+          "Lightning",
+          "5 by 30 ft. line (Dex. save)"
+        ],
+        [
+          "Copper",
+          "Acid",
+          "5 by 30 ft. line (Dex. save)"
+        ],
+        [
+          "Gold",
+          "Fire",
+          "15 ft. cone (Dex. save)"
+        ],
+        [
+          "Green",
+          "Poison",
+          "15 ft. cone (Con. save)"
+        ],
+        [
+          "Red",
+          "Fire",
+          "15 ft. cone (Dex. save)"
+        ],
+        [
+          "Silver",
+          "Cold",
+          "15 ft. cone (Con. save)"
+        ],
+        [
+          "White",
+          "Cold",
+          "15 ft. cone (Con. save)"
+        ]
+      ],
+      "markdown": "| Dragon | Damage Type | Breath Weapon |\n| --- | --- | --- |\n| Black | Acid | 5 by 30 ft. line (Dex. save) |\n| Blue | Lightning | 5 by 30 ft. line (Dex. save) |\n| Brass | Fire | 5 by 30 ft. line (Dex. save) |\n| Bronze | Lightning | 5 by 30 ft. line (Dex. save) |\n| Copper | Acid | 5 by 30 ft. line (Dex. save) |\n| Gold | Fire | 15 ft. cone (Dex. save) |\n| Green | Poison | 15 ft. cone (Con. save) |\n| Red | Fire | 15 ft. cone (Dex. save) |\n| Silver | Cold | 15 ft. cone (Con. save) |\n| White | Cold | 15 ft. cone (Con. save) |\n"
+    }
+  ],
+  "content": {
+    "parentRaceId": null,
+    "subraceIds": null,
+    "creatureType": null,
+    "sizes": [
+      "Medium"
+    ],
+    "speed": {
+      "walk": 30,
+      "fly": null,
+      "swim": null,
+      "climb": null,
+      "burrow": null
+    },
+    "abilityScoreBonuses": [
+      {
+        "abilities": [
+          "strength"
+        ],
+        "amount": 2,
+        "choose": null,
+        "description": "Your Strength score increases by 2"
+      },
+      {
+        "abilities": [
+          "charisma"
+        ],
+        "amount": 1,
+        "choose": null,
+        "description": "your Charisma score increases by 1"
+      }
+    ],
+    "languages": [
+      "Common",
+      "Draconic"
+    ],
+    "traits": [
+      {
+        "level": null,
+        "featureId": "dragonborn-race-srd51-2014-feature-unknown-draconic-ancestry"
+      },
+      {
+        "level": 6,
+        "featureId": "dragonborn-race-srd51-2014-feature-6-breath-weapon"
+      },
+      {
+        "level": null,
+        "featureId": "dragonborn-race-srd51-2014-feature-unknown-damage-resistance"
+      }
+    ],
+    "grantedSpellIds": null,
+    "proficiencies": null,
+    "description": "#### Dragonborn Traits\n\nYour draconic heritage manifests in a variety of traits you share with other dragonborn.\n\n**Ability Score Increase.** Your Strength score increases by 2, and your Charisma score increases by 1.\n\n**Age.** Young dragonborn grow quickly. They walk hours after hatching, attain the size and development of a 10--year--old human child by the age of 3, and reach adulthood by 15. They live to be around 80.\n\n**Alignment.** Dragonborn tend to extremes, making a conscious choice for one side or the other in the cosmic war between good and evil. Most dragonborn are good, but those who side with evil can be terrible villains.\n\n**Size.** Dragonborn are taller and heavier than humans, standing well over 6 feet tall and averaging almost 250 pounds. Your size is Medium.\n\n**Speed.** Your base walking speed is 30 feet.\n\n#### Draconic Ancestry\n\n| Dragon | Damage Type | Breath Weapon |\n| --- | --- | --- |\n| Black | Acid | 5 by 30 ft. line (Dex. save) |\n| Blue | Lightning | 5 by 30 ft. line (Dex. save) |\n| Brass | Fire | 5 by 30 ft. line (Dex. save) |\n| Bronze | Lightning | 5 by 30 ft. line (Dex. save) |\n| Copper | Acid | 5 by 30 ft. line (Dex. save) |\n| Gold | Fire | 15 ft. cone (Dex. save) |\n| Green | Poison | 15 ft. cone (Con. save) |\n| Red | Fire | 15 ft. cone (Dex. save) |\n| Silver | Cold | 15 ft. cone (Con. save) |\n| White | Cold | 15 ft. cone (Con. save) |\n\n**Draconic Ancestry.** You have draconic ancestry. Choose one type of dragon from the Draconic Ancestry table. Your breath weapon and damage resistance are determined by the dragon type, as shown in the table.\n\n**Breath Weapon.** You can use your action to exhale destructive energy. Your draconic ancestry determines the size, shape, and damage type of the exhalation. When you use your breath weapon, each creature in the area of the exhalation must make a saving throw, the type of which is determined by your draconic ancestry. The DC for this saving throw equals 8 + your Constitution modifier + your proficiency bonus. A creature takes 2d6 damage on a failed save, and half as much damage on a successful one. The damage increases to 3d6 at 6th level, 4d6 at 11th level, and 5d6 at 16th level. After you use your breath weapon, you can’t use it again until you complete a short or long rest.\n\n**Damage Resistance.** You have resistance to the damage type associated with your draconic ancestry.\n\n**Languages.** You can speak, read, and write Common and Draconic. Draconic is thought to be one of the oldest languages and is often used in the study of magic. The language sounds harsh to most other creatures and includes numerous hard consonants and sibilants."
+  }
+}

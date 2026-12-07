@@ -186,7 +186,9 @@
       },
       "unmatchedSourceTokens": 0,
       "unmatchedWords": "",
-      "corrections": []
+      "corrections": [
+        "Restored official creature disappearance rule omitted by the provider."
+      ]
     },
     {
       "id": "bead-of-force-srd51-2014",
@@ -571,7 +573,9 @@
       },
       "unmatchedSourceTokens": 0,
       "unmatchedWords": "",
-      "corrections": []
+      "corrections": [
+        "Restored complete Avatar of Death statistics and actions omitted by the provider."
+      ]
     },
     {
       "id": "defender-srd51-2014",
@@ -791,7 +795,9 @@
       },
       "unmatchedSourceTokens": 0,
       "unmatchedWords": "",
-      "corrections": []
+      "corrections": [
+        "Restored Giant Fly size/type/alignment omitted by the provider."
+      ]
     },
     {
       "id": "flame-tongue-srd51-2014",

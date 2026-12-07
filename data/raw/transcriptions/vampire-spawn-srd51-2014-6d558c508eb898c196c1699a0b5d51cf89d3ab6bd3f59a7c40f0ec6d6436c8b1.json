@@ -1,0 +1,159 @@
+{
+  "kind": "creature",
+  "id": "vampire-spawn-srd51-2014",
+  "name": "Vampire Spawn",
+  "edition": "2014",
+  "source": {
+    "book": "SRD 5.1",
+    "page": 354
+  },
+  "provenance": {
+    "provider": "Open5e",
+    "upstreamId": "srd_vampire-spawn",
+    "url": "https://github.com/open5e/open5e-api/tree/7d21c969d9290259a04ab678addc6c758f4ffa03/data/v2/wizards-of-the-coast/srd-2014",
+    "revision": "7d21c969d9290259a04ab678addc6c758f4ffa03",
+    "license": "CC-BY-4.0",
+    "corrections": []
+  },
+  "size": "Medium",
+  "type": "Undead",
+  "alignment": "neutral evil",
+  "cr": 5,
+  "armorClass": 15,
+  "armorDetail": "natural armor",
+  "hitPoints": 82,
+  "hitDice": "11d8+33",
+  "speed": {
+    "walk": 30
+  },
+  "hover": false,
+  "swarm": false,
+  "abilities": {
+    "strength": 16,
+    "dexterity": 16,
+    "constitution": 16,
+    "intelligence": 11,
+    "wisdom": 10,
+    "charisma": 12
+  },
+  "saves": {
+    "Dexterity": 6,
+    "Wisdom": 3
+  },
+  "skills": {
+    "Perception": 3,
+    "Stealth": 6
+  },
+  "defenses": [
+    {
+      "label": "Damage Resistances",
+      "text": "necrotic; bludgeoning, piercing, and slashing from nonmagical attacks"
+    }
+  ],
+  "senses": "darkvision 60 ft., passive Perception 13",
+  "languages": "the languages it knew in life",
+  "description": "",
+  "legendaryDescription": "",
+  "traits": [
+    {
+      "name": "Regeneration",
+      "description": "The vampire regains 10 hit points at the start of its turn if it has at least 1 hit point and isn’t in sunlight or running water. If the vampire takes radiant damage or damage from holy water, this trait doesn’t function at the start of the vampire’s next turn."
+    },
+    {
+      "name": "Spider Climb",
+      "description": "The vampire can climb difficult surfaces, including upside down on ceilings, without needing to make an ability check."
+    },
+    {
+      "name": "Vampire Weaknesses",
+      "description": "The vampire has the following flaws: Forbiddance. The vampire can’t enter a residence without an invitation from one of the occupants. Harmed by Running Water. The vampire takes 20 acid damage when it ends its turn in running water. Stake to the Heart. The vampire is destroyed if a piercing weapon made of wood is driven into its heart while it is incapacitated in its resting place. Sunlight Hypersensitivity. The vampire takes 20 radiant damage when it starts its turn in sunlight. While in sunlight, it has disadvantage on attack rolls and ability checks."
+    }
+  ],
+  "actions": [
+    {
+      "name": "Multiattack",
+      "section": "ACTION",
+      "order": 0,
+      "description": "The vampire makes two attacks, only one of which can be a bite attack.",
+      "attacks": []
+    },
+    {
+      "name": "Claws",
+      "section": "ACTION",
+      "order": 1,
+      "description": "Melee Weapon Attack: +6 to hit, reach 5 ft., one creature. Hit: 8 (2d4 + 3) slashing damage. Instead of dealing damage, the vampire can grapple the target (escape DC 13).",
+      "attacks": [
+        {
+          "attack_type": "WEAPON",
+          "damage_bonus": 3,
+          "damage_die_count": 2,
+          "damage_die_type": "D4",
+          "damage_type": "slashing",
+          "distance_unit": null,
+          "extra_damage_bonus": null,
+          "extra_damage_die_count": null,
+          "extra_damage_die_type": null,
+          "extra_damage_type": null,
+          "long_range": null,
+          "name": "Claws attack",
+          "parent": "srd_vampire-spawn_claws",
+          "range": null,
+          "reach": 5,
+          "target_creature_only": true,
+          "to_hit_mod": 6
+        }
+      ]
+    },
+    {
+      "name": "Bite",
+      "section": "ACTION",
+      "order": 2,
+      "description": "Melee Weapon Attack: +6 to hit, reach 5 ft., one willing creature, or a creature that is grappled by the vampire, incapacitated, or restrained. Hit: 6 (1d6 + 3) piercing damage plus 7 (2d6) necrotic damage. The target’s hit point maximum is reduced by an amount equal to the necrotic damage taken, and the vampire regains hit points equal to that amount. The reduction lasts until the target finishes a long rest. The target dies if this effect reduces its hit point maximum to 0.",
+      "attacks": [
+        {
+          "attack_type": "WEAPON",
+          "damage_bonus": 3,
+          "damage_die_count": 1,
+          "damage_die_type": "D6",
+          "damage_type": "piercing",
+          "distance_unit": null,
+          "extra_damage_bonus": null,
+          "extra_damage_die_count": null,
+          "extra_damage_die_type": null,
+          "extra_damage_type": "necrotic",
+          "long_range": null,
+          "name": "Bite attack",
+          "parent": "srd_vampire-spawn_bite",
+          "range": null,
+          "reach": 5,
+          "target_creature_only": true,
+          "to_hit_mod": 6
+        }
+      ]
+    }
+  ],
+  "typeLine": "Medium undead, neutral evil",
+  "experiencePoints": 1800,
+  "sourcePages": [
+    354
+  ],
+  "reviewStatus": "reviewed",
+  "reviewEvidence": {
+    "source": {
+      "book": "SRD 5.1",
+      "sha256": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+      "pages": [
+        354
+      ],
+      "url": "https://media.wizards.com/2023/downloads/dnd/SRD_CC_v5.1.pdf"
+    },
+    "contentHash": "235d0cb6ed8b4ac6ec2db95f4fdd230396b4a40b96352cadf9e97327da8d9ab4",
+    "method": "Complete field-by-field and ordered digital source comparison; source-image review of substantive differences and variants.",
+    "checks": [
+      "Every source stat block located independently by printed heading and column order.",
+      "All ability scores and printed modifiers, AC, HP/dice, movement, saves, skills, defenses, senses, languages, CR and XP compared.",
+      "Complete feature wording and usage limits retained in source order with separate action, reaction, and legendary-action sections.",
+      "Printed discrepancies checked on source images: bear attacks, dragon movement, Solar death threshold, devil CR/immunities, swarm skills, NPC HP/skills, Kraken attacks, Purple Worm attacks, Assassin damage and Harpy/Werewolf wording.",
+      "Structured attack hit bonuses, reach, ranges, and primary damage synchronized with source text."
+    ]
+  }
+}

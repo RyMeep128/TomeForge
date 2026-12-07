@@ -4,7 +4,8 @@
   "name": "Frog",
   "edition": "2014",
   "source": {
-    "book": "SRD 5.1"
+    "book": "SRD 5.1",
+    "page": 372
   },
   "provenance": {
     "provider": "Open5e",
@@ -21,7 +22,7 @@
   "armorClass": 11,
   "armorDetail": "",
   "hitPoints": 1,
-  "hitDice": "1d4-1",
+  "hitDice": "1d4−1",
   "speed": {
     "walk": 20,
     "swim": 20
@@ -44,17 +45,42 @@
   "defenses": [],
   "senses": "darkvision 30 ft., passive Perception 11",
   "languages": "—",
-  "description": "A **frog** has no effective attacks. It feeds on small insects and typically dwells near water, in trees, or underground. The frog’s statistics can also be used to represent a **toad**.",
+  "description": "A frog has no effective attacks. It feeds on small insects and typically dwells near water, in trees, or underground. The frog’s statistics can also be used to represent a toad.",
   "legendaryDescription": "",
   "traits": [
     {
       "name": "Amphibious",
-      "description": "The frog can breathe air and water"
+      "description": "The frog can breathe air and water."
     },
     {
       "name": "Standing Leap",
-      "description": "The frog's long jump is up to 10 ft. and its high jump is up to 5 ft., with or without a running start."
+      "description": "The frog’s long jump is up to 10 feet and its high jump is up to 5 feet, with or without a running start."
     }
   ],
-  "actions": []
+  "actions": [],
+  "typeLine": "Tiny beast, unaligned",
+  "experiencePoints": 0,
+  "sourcePages": [
+    372
+  ],
+  "reviewStatus": "reviewed",
+  "reviewEvidence": {
+    "source": {
+      "book": "SRD 5.1",
+      "sha256": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+      "pages": [
+        372
+      ],
+      "url": "https://media.wizards.com/2023/downloads/dnd/SRD_CC_v5.1.pdf"
+    },
+    "contentHash": "7dfe1cad4a27666f9373d6512ca2c2fb132d102f55952e61ae18eebc3129fff7",
+    "method": "Complete field-by-field and ordered digital source comparison; source-image review of substantive differences and variants.",
+    "checks": [
+      "Every source stat block located independently by printed heading and column order.",
+      "All ability scores and printed modifiers, AC, HP/dice, movement, saves, skills, defenses, senses, languages, CR and XP compared.",
+      "Complete feature wording and usage limits retained in source order with separate action, reaction, and legendary-action sections.",
+      "Printed discrepancies checked on source images: bear attacks, dragon movement, Solar death threshold, devil CR/immunities, swarm skills, NPC HP/skills, Kraken attacks, Purple Worm attacks, Assassin damage and Harpy/Werewolf wording.",
+      "Structured attack hit bonuses, reach, ranges, and primary damage synchronized with source text."
+    ]
+  }
 }

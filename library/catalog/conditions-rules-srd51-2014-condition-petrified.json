@@ -1,0 +1,79 @@
+{
+  "id": "conditions-rules-srd51-2014-condition-petrified",
+  "name": "Petrified",
+  "type": "condition",
+  "subtype": null,
+  "ruleset": "2014",
+  "schemaVersion": 1,
+  "source": {
+    "book": "SRD 5.1",
+    "bookCode": "SRD51",
+    "pages": [
+      358,
+      359
+    ],
+    "publisher": "Wizards of the Coast",
+    "publicationYear": null
+  },
+  "origin": "official",
+  "author": null,
+  "license": {
+    "type": "CC-BY-4.0",
+    "redistributable": true
+  },
+  "tags": null,
+  "aliases": [],
+  "relationships": [
+    {
+      "type": "belongs_to",
+      "targetId": "conditions-rules-srd51-2014",
+      "conditions": [],
+      "external": false
+    }
+  ],
+  "replaces": null,
+  "replacedBy": null,
+  "status": {
+    "transcribed": true,
+    "reviewed": true,
+    "verified": false
+  },
+  "unknowns": {
+    "content.relatedClassIds": "not_extracted",
+    "content.relatedRecordIds": "not_extracted",
+    "source.publicationYear": "not_extracted",
+    "author": "not_extracted",
+    "subtype": "not_extracted",
+    "tags": "not_extracted",
+    "replaces": "not_extracted",
+    "replacedBy": "not_extracted"
+  },
+  "enrichment": {
+    "version": 1,
+    "inputHash": "8fabed54fa8d9380ae129bf584ec8ef61cf6eb30f063c7c5eb2e27a6efc36429",
+    "verifiedFields": [],
+    "evidence": []
+  },
+  "provenance": {
+    "provider": "Official SRD PDF",
+    "upstreamId": "SRD 5.1:358:Conditions",
+    "url": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf",
+    "revision": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+    "license": "CC-BY-4.0",
+    "corrections": [
+      "Normalized line wraps; reconstructed reading order. Machine extraction requires source-image review."
+    ]
+  },
+  "transcription": null,
+  "sections": [],
+  "tables": [],
+  "content": {
+    "category": "condition",
+    "parentSectionId": "conditions-rules-srd51-2014",
+    "relatedClassIds": null,
+    "relatedRecordIds": null,
+    "sections": [],
+    "tables": [],
+    "description": "- A petrified creature is transformed, along with any nonmagical object it is wearing or carrying, into a solid inanimate substance (usually stone). Its weight increases by a factor of ten, and it ceases aging.\n\n- The creature is incapacitated (see the condition), can’t move or speak, and is unaware of its surroundings.\n\n- Attack rolls against the creature have advantage.\n\n- The creature automatically fails Strength and Dexterity saving throws.\n\n- The creature has resistance to all damage.\n\n- The creature is immune to poison and disease, although a poison or disease already in its system is suspended, not neutralized."
+  }
+}

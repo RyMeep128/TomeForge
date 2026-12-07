@@ -7,32 +7,46 @@
 
 <SectionBreak />
 # The Druid Class
-<OfficialPDF source="PHB-2014" pages="64-69,208" />
+<Class id="druid-class-srd51-2014" />
+<Subclass id="circle-of-the-land-subclass-phb-2014" />
+<Subclass id="circle-of-the-moon-subclass-phb-2014" />
 
 <SectionBreak />
 # Dreams, Shepherd, and Learning Beast Shapes
-<OfficialPDF source="XGtE" pages="21-26" />
+<Rules id="druid-rules-xgte-2014" />
+<Rules id="treasured-item-rules-xgte-2014" />
+<Rules id="guiding-aspect-rules-xgte-2014" />
+<Rules id="mentor-rules-xgte-2014" />
+<Rules id="druid-circles-rules-xgte-2014" />
+<Subclass id="circle-of-dreams-subclass-xgte-2014" />
+<Subclass id="circle-o-f-the-shepherd-subclass-xgte-2014" />
+<Rules id="learning-beast-shapes-rules-xgte-2014" />
 
 <SectionBreak />
 # Optional Features, Spores, Stars, and Wildfire
-<OfficialPDF source="TCoE" pages="35-40" />
+<Rules id="druid-rules-tcoe-2014" />
+<Rules id="optional-class-features-rules-tcoe-2014" />
+<Rules id="druid-circles-rules-tcoe-2014" />
+<Subclass id="circle-of-spores-subclass-tcoe-2014" />
+<Subclass id="circle-of-stars-subclass-tcoe-2014" />
+<Subclass id="circle-of-wildfire-subclass-tcoe-2014" />
 
 <SectionBreak />
 # Druid Spells
 <Include file="sections/druid-spells.brew" />
 
 <SectionBreak />
-# Supplemental Spell Pages
-The original pages below supply the guide's additional PHB and Xanathar spells.
-Whole source pages may also contain neighboring entries. Check spell access
-against your class, subclass, and optional features.
+# Supplemental Spell Entries
+The spell section includes reusable PHB and Xanathar entries. Check spell access against your class, subclass, and optional features.
 
-<OfficialPDF source="PHB-2014" pages="216-217,237,240,246,282,284" />
-<OfficialPDF source="XGtE" pages="150-152,154-160,162-165,168-171" />
+<!-- Supplemental spells are selected from reusable records above. -->
+<!-- Supplemental spells are selected from reusable records above. -->
 
 <SectionBreak />
 # Summoned Spirits
-<OfficialPDF source="TCoE" pages="109-112" />
+<Rules id="bestial-spirit-rules-tcoe-2014" />
+<Rules id="elemental-spirit-rules-tcoe-2014" />
+<Rules id="fey-spirit-rules-tcoe-2014" />
 
 <Include file="sections/druid-creatures.brew" />
 

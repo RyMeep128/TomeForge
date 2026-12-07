@@ -1,0 +1,37 @@
+{
+  "kind": "magic-item",
+  "id": "oil-of-slipperiness-srd51-2014",
+  "name": "Oil of Slipperiness",
+  "edition": "2014",
+  "source": {
+    "book": "SRD 5.1",
+    "page": 232
+  },
+  "category": "Potion",
+  "rarity": "uncommon",
+  "rarityOptions": [
+    "uncommon"
+  ],
+  "attunement": {
+    "required": false,
+    "requirement": ""
+  },
+  "body": "This sticky black unguent is thick and heavy in the container, but it flows quickly when poured. The oil can cover a Medium or smaller creature, along with the equipment it's wearing and carrying (one additional vial is required for each size category above Medium). Applying the oil takes 10 minutes. The affected creature then gains the effect of a _freedom of movement_ spell for 8 hours.\n\nAlternatively, the oil can be poured on the ground as an action, where it covers a 10-foot square, duplicating the effect of the _grease_ spell in that area for 8 hours.",
+  "aliases": [],
+  "reprints": [],
+  "srd51Status": "SRD/SKIP",
+  "reviewStatus": "transcribed",
+  "provenance": {
+    "provider": "Open5e",
+    "upstreamId": "oil-of-slipperiness",
+    "url": "https://raw.githubusercontent.com/open5e/open5e-api/7d21c969d9290259a04ab678addc6c758f4ffa03/data/v1/wotc-srd/MagicItem.json",
+    "revision": "7d21c969d9290259a04ab678addc6c758f4ffa03",
+    "license": "CC-BY-4.0",
+    "corrections": []
+  },
+  "sourceComparison": {
+    "url": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf",
+    "page": 232,
+    "method": "Official metadata and normalized full-entry token comparison; documented corrections applied."
+  }
+}

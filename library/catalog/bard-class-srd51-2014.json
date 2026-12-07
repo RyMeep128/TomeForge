@@ -1,0 +1,1240 @@
+{
+  "id": "bard-class-srd51-2014",
+  "name": "Bard",
+  "type": "class",
+  "subtype": null,
+  "ruleset": "2014",
+  "schemaVersion": 1,
+  "source": {
+    "book": "SRD 5.1",
+    "bookCode": "SRD51",
+    "pages": [
+      11,
+      12,
+      13
+    ],
+    "publisher": "Wizards of the Coast",
+    "publicationYear": null
+  },
+  "origin": "official",
+  "author": null,
+  "license": {
+    "type": "CC-BY-4.0",
+    "redistributable": true
+  },
+  "tags": null,
+  "aliases": null,
+  "relationships": [
+    {
+      "type": "references",
+      "targetId": "multiclassing-rules-srd51-2014",
+      "conditions": [],
+      "external": false
+    },
+    {
+      "type": "grants",
+      "targetId": "bard-class-srd51-2014-feature-1-spellcasting",
+      "conditions": [],
+      "external": false
+    },
+    {
+      "type": "grants",
+      "targetId": "bard-class-srd51-2014-feature-1-bardic-inspiration",
+      "conditions": [],
+      "external": false
+    },
+    {
+      "type": "grants",
+      "targetId": "bard-class-srd51-2014-feature-5-bardic-inspiration",
+      "conditions": [],
+      "external": false
+    },
+    {
+      "type": "grants",
+      "targetId": "bard-class-srd51-2014-feature-10-bardic-inspiration",
+      "conditions": [],
+      "external": false
+    },
+    {
+      "type": "grants",
+      "targetId": "bard-class-srd51-2014-feature-15-bardic-inspiration",
+      "conditions": [],
+      "external": false
+    },
+    {
+      "type": "grants",
+      "targetId": "bard-class-srd51-2014-feature-2-jack-of-all-trades",
+      "conditions": [],
+      "external": false
+    },
+    {
+      "type": "grants",
+      "targetId": "bard-class-srd51-2014-feature-2-song-of-rest",
+      "conditions": [],
+      "external": false
+    },
+    {
+      "type": "grants",
+      "targetId": "bard-class-srd51-2014-feature-9-song-of-rest",
+      "conditions": [],
+      "external": false
+    },
+    {
+      "type": "grants",
+      "targetId": "bard-class-srd51-2014-feature-13-song-of-rest",
+      "conditions": [],
+      "external": false
+    },
+    {
+      "type": "grants",
+      "targetId": "bard-class-srd51-2014-feature-17-song-of-rest",
+      "conditions": [],
+      "external": false
+    },
+    {
+      "type": "grants",
+      "targetId": "bard-class-srd51-2014-feature-3-bard-college",
+      "conditions": [],
+      "external": false
+    },
+    {
+      "type": "grants",
+      "targetId": "bard-class-srd51-2014-feature-3-expertise",
+      "conditions": [],
+      "external": false
+    },
+    {
+      "type": "grants",
+      "targetId": "bard-class-srd51-2014-feature-10-expertise",
+      "conditions": [],
+      "external": false
+    },
+    {
+      "type": "grants",
+      "targetId": "bard-class-srd51-2014-feature-4-ability-score-improvement",
+      "conditions": [],
+      "external": false
+    },
+    {
+      "type": "grants",
+      "targetId": "bard-class-srd51-2014-feature-8-ability-score-improvement",
+      "conditions": [],
+      "external": false
+    },
+    {
+      "type": "grants",
+      "targetId": "bard-class-srd51-2014-feature-12-ability-score-improvement",
+      "conditions": [],
+      "external": false
+    },
+    {
+      "type": "grants",
+      "targetId": "bard-class-srd51-2014-feature-16-ability-score-improvement",
+      "conditions": [],
+      "external": false
+    },
+    {
+      "type": "grants",
+      "targetId": "bard-class-srd51-2014-feature-19-ability-score-improvement",
+      "conditions": [],
+      "external": false
+    },
+    {
+      "type": "grants",
+      "targetId": "bard-class-srd51-2014-feature-5-font-of-inspiration",
+      "conditions": [],
+      "external": false
+    },
+    {
+      "type": "grants",
+      "targetId": "bard-class-srd51-2014-feature-6-countercharm",
+      "conditions": [],
+      "external": false
+    },
+    {
+      "type": "grants",
+      "targetId": "bard-class-srd51-2014-feature-10-magical-secrets",
+      "conditions": [],
+      "external": false
+    },
+    {
+      "type": "grants",
+      "targetId": "bard-class-srd51-2014-feature-14-magical-secrets",
+      "conditions": [],
+      "external": false
+    },
+    {
+      "type": "grants",
+      "targetId": "bard-class-srd51-2014-feature-18-magical-secrets",
+      "conditions": [],
+      "external": false
+    },
+    {
+      "type": "grants",
+      "targetId": "bard-class-srd51-2014-feature-20-superior-inspiration",
+      "conditions": [],
+      "external": false
+    },
+    {
+      "type": "references",
+      "targetId": "bard-class-srd51-2014-table-1",
+      "conditions": [],
+      "external": false
+    }
+  ],
+  "replaces": null,
+  "replacedBy": null,
+  "status": {
+    "transcribed": true,
+    "reviewed": true,
+    "verified": false
+  },
+  "unknowns": {
+    "content.primaryAbilities": "not_extracted",
+    "content.skillProficiencies": "not_extracted",
+    "content.spellcastingType": "not_extracted",
+    "source.publicationYear": "not_extracted",
+    "author": "not_extracted",
+    "subtype": "not_extracted",
+    "tags": "not_extracted",
+    "aliases": "not_extracted",
+    "replaces": "not_extracted",
+    "replacedBy": "not_extracted"
+  },
+  "enrichment": {
+    "version": 1,
+    "inputHash": "cfdfe07c8fe7c8a70158dc865e5405c4c05e2c6b00c6ad5bb87d0c89eaa34a31",
+    "verifiedFields": [],
+    "evidence": []
+  },
+  "provenance": {
+    "provider": "Official SRD PDF",
+    "upstreamId": "SRD 5.1:11:Bard",
+    "url": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf",
+    "revision": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+    "license": "CC-BY-4.0",
+    "corrections": [
+      "Normalized line wraps; reconstructed reading order. Machine extraction requires source-image review."
+    ]
+  },
+  "transcription": {
+    "kind": "class",
+    "id": "bard-class-srd51-2014",
+    "name": "Bard",
+    "edition": "2014",
+    "source": {
+      "book": "SRD 5.1",
+      "page": 11
+    },
+    "sourcePages": [
+      11,
+      12,
+      13
+    ],
+    "reviewStatus": "reviewed",
+    "body": "#### Class Features\n\nAs a bard, you gain the following class features.\n\n#### Hit Points\n\n**Hit Dice:** 1d8 per bard level\n\n**Hit Points at 1st Level:** 8 + your Constitution modifier\n\n**Hit Points at Higher Levels:** 1d8 (or 5) + your Constitution modifier per bard level after 1st\n\n#### Proficiencies\n\n**Armor:** Light armor\n\n**Weapons:** Simple weapons, hand crossbows, longswords, rapiers, shortswords\n\n**Tools:** Three musical instruments of your choice\n\n**Saving Throws:** Dexterity, Charisma\n\n**Skills:** Choose any three\n\n#### Equipment\n\nYou start with the following equipment, in addition to the equipment granted by your background:\n\n- (a) a rapier, (b) a longsword, or (c) any simple weapon\n- (a) a diplomat’s pack or (b) an entertainer’s pack\n- (a) a lute or (b) any other musical instrument\n- Leather armor and a dagger\n\n| Level | Proficiency Bonus | Features | Cantrips Known | Spells Known | 1st | 2nd | 3rd | 4th | 5th | 6th | 7th | 8th | 9th |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |\n| 1st | +2 | Spellcasting, Bardic Inspiration (d6) | 2 | 4 | 2 | — | — | — | — | — | — | — | — |\n| 2nd | +2 | Jack of All Trades, Song of Rest (d6) | 2 | 5 | 3 | — | — | — | — | — | — | — | — |\n| 3rd | +2 | Bard College, Expertise | 2 | 6 | 4 | 2 | — | — | — | — | — | — | — |\n| 4th | +2 | Ability Score Improvement | 3 | 7 | 4 | 3 | — | — | — | — | — | — | — |\n| 5th | +3 | Bardic Inspiration (d8), Font of Inspiration | 3 | 8 | 4 | 3 | 2 | — | — | — | — | — | — |\n| 6th | +3 | Countercharm, Bard College feature | 3 | 9 | 4 | 3 | 3 | — | — | — | — | — | — |\n| 7th | +3 | — | 3 | 10 | 4 | 3 | 3 | 1 | — | — | — | — | — |\n| 8th | +3 | Ability Score Improvement | 3 | 11 | 4 | 3 | 3 | 2 | — | — | — | — | — |\n| 9th | +4 | Song of Rest (d8) | 3 | 12 | 4 | 3 | 3 | 3 | 1 | — | — | — | — |\n| 10th | +4 | Bardic Inspiration (d10), Expertise, Magical Secrets | 4 | 14 | 4 | 3 | 3 | 3 | 2 | — | — | — | — |\n| 11th | +4 | — | 4 | 15 | 4 | 3 | 3 | 3 | 2 | 1 | — | — | — |\n| 12th | +4 | Ability Score Improvement | 4 | 15 | 4 | 3 | 3 | 3 | 2 | 1 | — | — | — |\n| 13th | +5 | Song of Rest (d10) | 4 | 16 | 4 | 3 | 3 | 3 | 2 | 1 | 1 | — | — |\n| 14th | +5 | Magical Secrets, Bard College feature | 4 | 18 | 4 | 3 | 3 | 3 | 2 | 1 | 1 | — | — |\n| 15th | +5 | Bardic Inspiration (d12) | 4 | 19 | 4 | 3 | 3 | 3 | 2 | 1 | 1 | 1 | — |\n| 16th | +5 | Ability Score Improvement | 4 | 19 | 4 | 3 | 3 | 3 | 2 | 1 | 1 | 1 | — |\n| 17th | +6 | Song of Rest (d12) | 4 | 20 | 4 | 3 | 3 | 3 | 2 | 1 | 1 | 1 | 1 |\n| 18th | +6 | Magical Secrets | 4 | 22 | 4 | 3 | 3 | 3 | 3 | 1 | 1 | 1 | 1 |\n| 19th | +6 | Ability Score Improvement | 4 | 22 | 4 | 3 | 3 | 3 | 3 | 2 | 1 | 1 | 1 |\n| 20th | +6 | Superior Inspiration | 4 | 22 | 4 | 3 | 3 | 3 | 3 | 2 | 2 | 1 | 1 |\n\n#### Spellcasting\n\nYou have learned to untangle and reshape the fabric of reality in harmony with your wishes and music.\n\nYour spells are part of your vast repertoire, magic that you can tune to different situations.\n\n#### Cantrips\n\nYou know two cantrips of your choice from the bard spell list. You learn additional bard cantrips of your choice at higher levels, as shown in the Cantrips Known column of the Bard table.\n\n#### Spell Slots\n\nThe Bard table shows how many spell slots you have to cast your spells of 1st level and higher. To cast one of these spells, you must expend a slot of the spell’s level or higher. You regain all expended spell slots when you finish a long rest. For example, if you know the 1st--level spell cure wounds and have a 1st--level and a 2nd--level spell slot available, you can cast cure wounds using either slot.\n\n#### Spells Known of 1st Level and Higher\n\nYou know four 1st--level spells of your choice from the bard spell list. The Spells Known column of the Bard table shows when you learn more bard spells of your choice. Each of these spells must be of a level for which you have spell slots, as shown on the table. For instance, when you reach 3rd level in this class, you can learn one new spell of 1st or 2nd level. Additionally, when you gain a level in this class, you can choose one of the bard spells you know and replace it with another spell from the bard spell list, which also must be of a level for which you have spell slots.\n\n#### Spellcasting Ability\n\nCharisma is your spellcasting ability for your bard spells. Your magic comes from the heart and soul you pour into the performance of your music or oration. You use your Charisma whenever a spell refers to your spellcasting ability. In addition, you use your Charisma modifier when setting the saving throw DC for a bard spell you cast and when making an attack roll with one.\n\nSpell save DC = 8 + your proficiency bonus + your Charisma modifier\n\nSpell attack modifier = your proficiency bonus + your Charisma modifier\n\n#### Ritual Casting\n\nYou can cast any bard spell you know as a ritual if that spell has the ritual tag.\n\n#### Spellcasting Focus\n\nYou can use a musical instrument (see “Equipment”) as a spellcasting focus for your bard spells.\n\n#### Bardic Inspiration\n\nYou can inspire others through stirring words or music. To do so, you use a bonus action on your turn to choose one creature other than yourself within 60 feet of you who can hear you. That creature gains one Bardic Inspiration die, a d6. Once within the next 10 minutes, the creature can roll the die and add the number rolled to one ability check, attack roll, or saving throw it makes. The creature can wait until after it rolls the d20 before deciding to use the Bardic Inspiration die, but must decide before the GM says whether the roll succeeds or fails. Once the Bardic Inspiration die is rolled, it is lost. A creature can have only one Bardic Inspiration die at a time. You can use this feature a number of times equal to your Charisma modifier (a minimum of once). You regain any expended uses when you finish a long rest. Your Bardic Inspiration die changes when you reach certain levels in this class. The die becomes a d8 at 5th level, a d10 at 10th level, and a d12 at 15th level.\n\n#### Jack of All Trades\n\nStarting at 2nd level, you can add half your proficiency bonus, rounded down, to any ability check you make that doesn’t already include your proficiency bonus.\n\n#### Song of Rest\n\nBeginning at 2nd level, you can use soothing music or oration to help revitalize your wounded allies during a short rest. If you or any friendly creatures who can hear your performance regain hit points at the end of the short rest by spending one or more Hit Dice, each of those creatures regains an extra 1d6 hit points. The extra hit points increase when you reach certain levels in this class: to 1d8 at 9th level, to 1d10 at 13th level, and to 1d12 at 17th level.\n\n#### Bard College\n\nAt 3rd level, you delve into the advanced techniques of a bard college of your choice, such as the College of Lore. Your choice grants you features at 3rd level and again at 6th and 14th level.\n\n#### Expertise\n\nAt 3rd level, choose two of your skill proficiencies. Your proficiency bonus is doubled for any ability check you make that uses either of the chosen proficiencies. At 10th level, you can choose another two skill proficiencies to gain this benefit.\n\n#### Ability Score Improvement\n\nWhen you reach 4th level, and again at 8th, 12th, 16th, and 19th level, you can increase one ability score of your choice by 2, or you can increase two ability scores of your choice by 1. As normal, you can’t increase an ability score above 20 using this feature.\n\n#### Font of Inspiration\n\nBeginning when you reach 5th level, you regain all of your expended uses of Bardic Inspiration when you finish a short or long rest.\n\n#### Countercharm\n\nAt 6th level, you gain the ability to use musical notes or words of power to disrupt mind--influencing effects. As an action, you can start a performance that lasts until the end of your next turn. During that time, you and any friendly creatures within 30 feet of you have advantage on saving throws against being frightened or charmed. A creature must be able to hear you to gain this benefit. The performance ends early if you are incapacitated or silenced or if you voluntarily end it (no action required).\n\n#### Magical Secrets\n\nBy 10th level, you have plundered magical knowledge from a wide spectrum of disciplines. Choose two spells from any class, including this one. A spell you choose must be of a level you can cast, as shown on the Bard table, or a cantrip. The chosen spells count as bard spells for you and are included in the number in the Spells Known column of the Bard table. You learn two additional spells from any class at 14th level and again at 18th level.\n\n#### Superior Inspiration\n\nAt 20th level, when you roll initiative and have no uses of Bardic Inspiration left, you regain one use.",
+    "provenance": {
+      "provider": "Official SRD PDF",
+      "upstreamId": "SRD 5.1:11:Bard",
+      "url": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf",
+      "revision": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+      "license": "CC-BY-4.0",
+      "corrections": [
+        "Normalized line wraps; reconstructed reading order. Machine extraction requires source-image review."
+      ]
+    },
+    "reviewEvidence": {
+      "source": {
+        "book": "SRD 5.1",
+        "sha256": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+        "pages": [
+          11,
+          12,
+          13
+        ],
+        "url": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf"
+      },
+      "contentHash": "b7f61a2d7d6b8a1b26938fed6e1d39f24220b88ecc3c9582f9ef9be12bc7ee80",
+      "method": "Full ordered source wording comparison and source-image checked class table cells. Class starting-feature reading order reconstructed across wide tables.",
+      "checks": [
+        "Complete ordered non-table wording compared separately against the official PDF.",
+        "All twenty level rows, feature cells, proficiency bonuses, caster slots, known spells/cantrips, class resources and usage limits checked on source page images.",
+        "Full-width Monk and Warlock columns reconstructed; no column contents may accumulate in level twenty.",
+        "Destroy Undead, Beast Shapes and Creating Spell Slots headers and wrapped cells checked separately on source images.",
+        "Generic Your Spellbook and Sacred Plants/Druids and the Gods sidebars retained with their base classes.",
+        "Reassembled complete hit point, proficiency, and equipment sections before later features; every moved source phrase matched exactly once and character-content conservation was checked."
+      ]
+    }
+  },
+  "sections": [
+    {
+      "heading": "Class Features",
+      "depth": 4,
+      "markdown": "As a bard, you gain the following class features."
+    },
+    {
+      "heading": "Hit Points",
+      "depth": 4,
+      "markdown": "**Hit Dice:** 1d8 per bard level\n\n**Hit Points at 1st Level:** 8 + your Constitution modifier\n\n**Hit Points at Higher Levels:** 1d8 (or 5) + your Constitution modifier per bard level after 1st"
+    },
+    {
+      "heading": "Proficiencies",
+      "depth": 4,
+      "markdown": "**Armor:** Light armor\n\n**Weapons:** Simple weapons, hand crossbows, longswords, rapiers, shortswords\n\n**Tools:** Three musical instruments of your choice\n\n**Saving Throws:** Dexterity, Charisma\n\n**Skills:** Choose any three"
+    },
+    {
+      "heading": "Equipment",
+      "depth": 4,
+      "markdown": "You start with the following equipment, in addition to the equipment granted by your background:\n\n- (a) a rapier, (b) a longsword, or (c) any simple weapon\n- (a) a diplomat’s pack or (b) an entertainer’s pack\n- (a) a lute or (b) any other musical instrument\n- Leather armor and a dagger\n\n| Level | Proficiency Bonus | Features | Cantrips Known | Spells Known | 1st | 2nd | 3rd | 4th | 5th | 6th | 7th | 8th | 9th |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |\n| 1st | +2 | Spellcasting, Bardic Inspiration (d6) | 2 | 4 | 2 | — | — | — | — | — | — | — | — |\n| 2nd | +2 | Jack of All Trades, Song of Rest (d6) | 2 | 5 | 3 | — | — | — | — | — | — | — | — |\n| 3rd | +2 | Bard College, Expertise | 2 | 6 | 4 | 2 | — | — | — | — | — | — | — |\n| 4th | +2 | Ability Score Improvement | 3 | 7 | 4 | 3 | — | — | — | — | — | — | — |\n| 5th | +3 | Bardic Inspiration (d8), Font of Inspiration | 3 | 8 | 4 | 3 | 2 | — | — | — | — | — | — |\n| 6th | +3 | Countercharm, Bard College feature | 3 | 9 | 4 | 3 | 3 | — | — | — | — | — | — |\n| 7th | +3 | — | 3 | 10 | 4 | 3 | 3 | 1 | — | — | — | — | — |\n| 8th | +3 | Ability Score Improvement | 3 | 11 | 4 | 3 | 3 | 2 | — | — | — | — | — |\n| 9th | +4 | Song of Rest (d8) | 3 | 12 | 4 | 3 | 3 | 3 | 1 | — | — | — | — |\n| 10th | +4 | Bardic Inspiration (d10), Expertise, Magical Secrets | 4 | 14 | 4 | 3 | 3 | 3 | 2 | — | — | — | — |\n| 11th | +4 | — | 4 | 15 | 4 | 3 | 3 | 3 | 2 | 1 | — | — | — |\n| 12th | +4 | Ability Score Improvement | 4 | 15 | 4 | 3 | 3 | 3 | 2 | 1 | — | — | — |\n| 13th | +5 | Song of Rest (d10) | 4 | 16 | 4 | 3 | 3 | 3 | 2 | 1 | 1 | — | — |\n| 14th | +5 | Magical Secrets, Bard College feature | 4 | 18 | 4 | 3 | 3 | 3 | 2 | 1 | 1 | — | — |\n| 15th | +5 | Bardic Inspiration (d12) | 4 | 19 | 4 | 3 | 3 | 3 | 2 | 1 | 1 | 1 | — |\n| 16th | +5 | Ability Score Improvement | 4 | 19 | 4 | 3 | 3 | 3 | 2 | 1 | 1 | 1 | — |\n| 17th | +6 | Song of Rest (d12) | 4 | 20 | 4 | 3 | 3 | 3 | 2 | 1 | 1 | 1 | 1 |\n| 18th | +6 | Magical Secrets | 4 | 22 | 4 | 3 | 3 | 3 | 3 | 1 | 1 | 1 | 1 |\n| 19th | +6 | Ability Score Improvement | 4 | 22 | 4 | 3 | 3 | 3 | 3 | 2 | 1 | 1 | 1 |\n| 20th | +6 | Superior Inspiration | 4 | 22 | 4 | 3 | 3 | 3 | 3 | 2 | 2 | 1 | 1 |"
+    },
+    {
+      "heading": "Spellcasting",
+      "depth": 4,
+      "markdown": "You have learned to untangle and reshape the fabric of reality in harmony with your wishes and music.\n\nYour spells are part of your vast repertoire, magic that you can tune to different situations."
+    },
+    {
+      "heading": "Cantrips",
+      "depth": 4,
+      "markdown": "You know two cantrips of your choice from the bard spell list. You learn additional bard cantrips of your choice at higher levels, as shown in the Cantrips Known column of the Bard table."
+    },
+    {
+      "heading": "Spell Slots",
+      "depth": 4,
+      "markdown": "The Bard table shows how many spell slots you have to cast your spells of 1st level and higher. To cast one of these spells, you must expend a slot of the spell’s level or higher. You regain all expended spell slots when you finish a long rest. For example, if you know the 1st--level spell cure wounds and have a 1st--level and a 2nd--level spell slot available, you can cast cure wounds using either slot."
+    },
+    {
+      "heading": "Spells Known of 1st Level and Higher",
+      "depth": 4,
+      "markdown": "You know four 1st--level spells of your choice from the bard spell list. The Spells Known column of the Bard table shows when you learn more bard spells of your choice. Each of these spells must be of a level for which you have spell slots, as shown on the table. For instance, when you reach 3rd level in this class, you can learn one new spell of 1st or 2nd level. Additionally, when you gain a level in this class, you can choose one of the bard spells you know and replace it with another spell from the bard spell list, which also must be of a level for which you have spell slots."
+    },
+    {
+      "heading": "Spellcasting Ability",
+      "depth": 4,
+      "markdown": "Charisma is your spellcasting ability for your bard spells. Your magic comes from the heart and soul you pour into the performance of your music or oration. You use your Charisma whenever a spell refers to your spellcasting ability. In addition, you use your Charisma modifier when setting the saving throw DC for a bard spell you cast and when making an attack roll with one.\n\nSpell save DC = 8 + your proficiency bonus + your Charisma modifier\n\nSpell attack modifier = your proficiency bonus + your Charisma modifier"
+    },
+    {
+      "heading": "Ritual Casting",
+      "depth": 4,
+      "markdown": "You can cast any bard spell you know as a ritual if that spell has the ritual tag."
+    },
+    {
+      "heading": "Spellcasting Focus",
+      "depth": 4,
+      "markdown": "You can use a musical instrument (see “Equipment”) as a spellcasting focus for your bard spells."
+    },
+    {
+      "heading": "Bardic Inspiration",
+      "depth": 4,
+      "markdown": "You can inspire others through stirring words or music. To do so, you use a bonus action on your turn to choose one creature other than yourself within 60 feet of you who can hear you. That creature gains one Bardic Inspiration die, a d6. Once within the next 10 minutes, the creature can roll the die and add the number rolled to one ability check, attack roll, or saving throw it makes. The creature can wait until after it rolls the d20 before deciding to use the Bardic Inspiration die, but must decide before the GM says whether the roll succeeds or fails. Once the Bardic Inspiration die is rolled, it is lost. A creature can have only one Bardic Inspiration die at a time. You can use this feature a number of times equal to your Charisma modifier (a minimum of once). You regain any expended uses when you finish a long rest. Your Bardic Inspiration die changes when you reach certain levels in this class. The die becomes a d8 at 5th level, a d10 at 10th level, and a d12 at 15th level."
+    },
+    {
+      "heading": "Jack of All Trades",
+      "depth": 4,
+      "markdown": "Starting at 2nd level, you can add half your proficiency bonus, rounded down, to any ability check you make that doesn’t already include your proficiency bonus."
+    },
+    {
+      "heading": "Song of Rest",
+      "depth": 4,
+      "markdown": "Beginning at 2nd level, you can use soothing music or oration to help revitalize your wounded allies during a short rest. If you or any friendly creatures who can hear your performance regain hit points at the end of the short rest by spending one or more Hit Dice, each of those creatures regains an extra 1d6 hit points. The extra hit points increase when you reach certain levels in this class: to 1d8 at 9th level, to 1d10 at 13th level, and to 1d12 at 17th level."
+    },
+    {
+      "heading": "Bard College",
+      "depth": 4,
+      "markdown": "At 3rd level, you delve into the advanced techniques of a bard college of your choice, such as the College of Lore. Your choice grants you features at 3rd level and again at 6th and 14th level."
+    },
+    {
+      "heading": "Expertise",
+      "depth": 4,
+      "markdown": "At 3rd level, choose two of your skill proficiencies. Your proficiency bonus is doubled for any ability check you make that uses either of the chosen proficiencies. At 10th level, you can choose another two skill proficiencies to gain this benefit."
+    },
+    {
+      "heading": "Ability Score Improvement",
+      "depth": 4,
+      "markdown": "When you reach 4th level, and again at 8th, 12th, 16th, and 19th level, you can increase one ability score of your choice by 2, or you can increase two ability scores of your choice by 1. As normal, you can’t increase an ability score above 20 using this feature."
+    },
+    {
+      "heading": "Font of Inspiration",
+      "depth": 4,
+      "markdown": "Beginning when you reach 5th level, you regain all of your expended uses of Bardic Inspiration when you finish a short or long rest."
+    },
+    {
+      "heading": "Countercharm",
+      "depth": 4,
+      "markdown": "At 6th level, you gain the ability to use musical notes or words of power to disrupt mind--influencing effects. As an action, you can start a performance that lasts until the end of your next turn. During that time, you and any friendly creatures within 30 feet of you have advantage on saving throws against being frightened or charmed. A creature must be able to hear you to gain this benefit. The performance ends early if you are incapacitated or silenced or if you voluntarily end it (no action required)."
+    },
+    {
+      "heading": "Magical Secrets",
+      "depth": 4,
+      "markdown": "By 10th level, you have plundered magical knowledge from a wide spectrum of disciplines. Choose two spells from any class, including this one. A spell you choose must be of a level you can cast, as shown on the Bard table, or a cantrip. The chosen spells count as bard spells for you and are included in the number in the Spells Known column of the Bard table. You learn two additional spells from any class at 14th level and again at 18th level."
+    },
+    {
+      "heading": "Superior Inspiration",
+      "depth": 4,
+      "markdown": "At 20th level, when you roll initiative and have no uses of Bardic Inspiration left, you regain one use."
+    }
+  ],
+  "tables": [
+    {
+      "caption": null,
+      "columns": [
+        "Level",
+        "Proficiency Bonus",
+        "Features",
+        "Cantrips Known",
+        "Spells Known",
+        "1st",
+        "2nd",
+        "3rd",
+        "4th",
+        "5th",
+        "6th",
+        "7th",
+        "8th",
+        "9th"
+      ],
+      "rows": [
+        [
+          "1st",
+          "+2",
+          "Spellcasting, Bardic Inspiration (d6)",
+          "2",
+          "4",
+          "2",
+          "—",
+          "—",
+          "—",
+          "—",
+          "—",
+          "—",
+          "—",
+          "—"
+        ],
+        [
+          "2nd",
+          "+2",
+          "Jack of All Trades, Song of Rest (d6)",
+          "2",
+          "5",
+          "3",
+          "—",
+          "—",
+          "—",
+          "—",
+          "—",
+          "—",
+          "—",
+          "—"
+        ],
+        [
+          "3rd",
+          "+2",
+          "Bard College, Expertise",
+          "2",
+          "6",
+          "4",
+          "2",
+          "—",
+          "—",
+          "—",
+          "—",
+          "—",
+          "—",
+          "—"
+        ],
+        [
+          "4th",
+          "+2",
+          "Ability Score Improvement",
+          "3",
+          "7",
+          "4",
+          "3",
+          "—",
+          "—",
+          "—",
+          "—",
+          "—",
+          "—",
+          "—"
+        ],
+        [
+          "5th",
+          "+3",
+          "Bardic Inspiration (d8), Font of Inspiration",
+          "3",
+          "8",
+          "4",
+          "3",
+          "2",
+          "—",
+          "—",
+          "—",
+          "—",
+          "—",
+          "—"
+        ],
+        [
+          "6th",
+          "+3",
+          "Countercharm, Bard College feature",
+          "3",
+          "9",
+          "4",
+          "3",
+          "3",
+          "—",
+          "—",
+          "—",
+          "—",
+          "—",
+          "—"
+        ],
+        [
+          "7th",
+          "+3",
+          "—",
+          "3",
+          "10",
+          "4",
+          "3",
+          "3",
+          "1",
+          "—",
+          "—",
+          "—",
+          "—",
+          "—"
+        ],
+        [
+          "8th",
+          "+3",
+          "Ability Score Improvement",
+          "3",
+          "11",
+          "4",
+          "3",
+          "3",
+          "2",
+          "—",
+          "—",
+          "—",
+          "—",
+          "—"
+        ],
+        [
+          "9th",
+          "+4",
+          "Song of Rest (d8)",
+          "3",
+          "12",
+          "4",
+          "3",
+          "3",
+          "3",
+          "1",
+          "—",
+          "—",
+          "—",
+          "—"
+        ],
+        [
+          "10th",
+          "+4",
+          "Bardic Inspiration (d10), Expertise, Magical Secrets",
+          "4",
+          "14",
+          "4",
+          "3",
+          "3",
+          "3",
+          "2",
+          "—",
+          "—",
+          "—",
+          "—"
+        ],
+        [
+          "11th",
+          "+4",
+          "—",
+          "4",
+          "15",
+          "4",
+          "3",
+          "3",
+          "3",
+          "2",
+          "1",
+          "—",
+          "—",
+          "—"
+        ],
+        [
+          "12th",
+          "+4",
+          "Ability Score Improvement",
+          "4",
+          "15",
+          "4",
+          "3",
+          "3",
+          "3",
+          "2",
+          "1",
+          "—",
+          "—",
+          "—"
+        ],
+        [
+          "13th",
+          "+5",
+          "Song of Rest (d10)",
+          "4",
+          "16",
+          "4",
+          "3",
+          "3",
+          "3",
+          "2",
+          "1",
+          "1",
+          "—",
+          "—"
+        ],
+        [
+          "14th",
+          "+5",
+          "Magical Secrets, Bard College feature",
+          "4",
+          "18",
+          "4",
+          "3",
+          "3",
+          "3",
+          "2",
+          "1",
+          "1",
+          "—",
+          "—"
+        ],
+        [
+          "15th",
+          "+5",
+          "Bardic Inspiration (d12)",
+          "4",
+          "19",
+          "4",
+          "3",
+          "3",
+          "3",
+          "2",
+          "1",
+          "1",
+          "1",
+          "—"
+        ],
+        [
+          "16th",
+          "+5",
+          "Ability Score Improvement",
+          "4",
+          "19",
+          "4",
+          "3",
+          "3",
+          "3",
+          "2",
+          "1",
+          "1",
+          "1",
+          "—"
+        ],
+        [
+          "17th",
+          "+6",
+          "Song of Rest (d12)",
+          "4",
+          "20",
+          "4",
+          "3",
+          "3",
+          "3",
+          "2",
+          "1",
+          "1",
+          "1",
+          "1"
+        ],
+        [
+          "18th",
+          "+6",
+          "Magical Secrets",
+          "4",
+          "22",
+          "4",
+          "3",
+          "3",
+          "3",
+          "3",
+          "1",
+          "1",
+          "1",
+          "1"
+        ],
+        [
+          "19th",
+          "+6",
+          "Ability Score Improvement",
+          "4",
+          "22",
+          "4",
+          "3",
+          "3",
+          "3",
+          "3",
+          "2",
+          "1",
+          "1",
+          "1"
+        ],
+        [
+          "20th",
+          "+6",
+          "Superior Inspiration",
+          "4",
+          "22",
+          "4",
+          "3",
+          "3",
+          "3",
+          "3",
+          "2",
+          "2",
+          "1",
+          "1"
+        ]
+      ],
+      "markdown": "| Level | Proficiency Bonus | Features | Cantrips Known | Spells Known | 1st | 2nd | 3rd | 4th | 5th | 6th | 7th | 8th | 9th |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |\n| 1st | +2 | Spellcasting, Bardic Inspiration (d6) | 2 | 4 | 2 | — | — | — | — | — | — | — | — |\n| 2nd | +2 | Jack of All Trades, Song of Rest (d6) | 2 | 5 | 3 | — | — | — | — | — | — | — | — |\n| 3rd | +2 | Bard College, Expertise | 2 | 6 | 4 | 2 | — | — | — | — | — | — | — |\n| 4th | +2 | Ability Score Improvement | 3 | 7 | 4 | 3 | — | — | — | — | — | — | — |\n| 5th | +3 | Bardic Inspiration (d8), Font of Inspiration | 3 | 8 | 4 | 3 | 2 | — | — | — | — | — | — |\n| 6th | +3 | Countercharm, Bard College feature | 3 | 9 | 4 | 3 | 3 | — | — | — | — | — | — |\n| 7th | +3 | — | 3 | 10 | 4 | 3 | 3 | 1 | — | — | — | — | — |\n| 8th | +3 | Ability Score Improvement | 3 | 11 | 4 | 3 | 3 | 2 | — | — | — | — | — |\n| 9th | +4 | Song of Rest (d8) | 3 | 12 | 4 | 3 | 3 | 3 | 1 | — | — | — | — |\n| 10th | +4 | Bardic Inspiration (d10), Expertise, Magical Secrets | 4 | 14 | 4 | 3 | 3 | 3 | 2 | — | — | — | — |\n| 11th | +4 | — | 4 | 15 | 4 | 3 | 3 | 3 | 2 | 1 | — | — | — |\n| 12th | +4 | Ability Score Improvement | 4 | 15 | 4 | 3 | 3 | 3 | 2 | 1 | — | — | — |\n| 13th | +5 | Song of Rest (d10) | 4 | 16 | 4 | 3 | 3 | 3 | 2 | 1 | 1 | — | — |\n| 14th | +5 | Magical Secrets, Bard College feature | 4 | 18 | 4 | 3 | 3 | 3 | 2 | 1 | 1 | — | — |\n| 15th | +5 | Bardic Inspiration (d12) | 4 | 19 | 4 | 3 | 3 | 3 | 2 | 1 | 1 | 1 | — |\n| 16th | +5 | Ability Score Improvement | 4 | 19 | 4 | 3 | 3 | 3 | 2 | 1 | 1 | 1 | — |\n| 17th | +6 | Song of Rest (d12) | 4 | 20 | 4 | 3 | 3 | 3 | 2 | 1 | 1 | 1 | 1 |\n| 18th | +6 | Magical Secrets | 4 | 22 | 4 | 3 | 3 | 3 | 3 | 1 | 1 | 1 | 1 |\n| 19th | +6 | Ability Score Improvement | 4 | 22 | 4 | 3 | 3 | 3 | 3 | 2 | 1 | 1 | 1 |\n| 20th | +6 | Superior Inspiration | 4 | 22 | 4 | 3 | 3 | 3 | 3 | 2 | 2 | 1 | 1 |\n"
+    }
+  ],
+  "content": {
+    "hitDie": 8,
+    "primaryAbilities": null,
+    "savingThrowProficiencies": [
+      "Dexterity",
+      "Charisma"
+    ],
+    "armorProficiencies": [
+      "Light armor"
+    ],
+    "weaponProficiencies": [
+      "Simple weapons",
+      "hand crossbows",
+      "longswords",
+      "rapiers",
+      "shortswords"
+    ],
+    "toolProficiencies": [
+      "Three musical instruments of your choice"
+    ],
+    "skillProficiencies": null,
+    "spellcastingAbility": "charisma",
+    "spellcastingType": null,
+    "subclassSelectionLevel": 3,
+    "subclassIds": [
+      "college-of-lore-subclass-srd51-2014"
+    ],
+    "features": [
+      {
+        "level": 1,
+        "featureId": "bard-class-srd51-2014-feature-1-spellcasting"
+      },
+      {
+        "level": 1,
+        "featureId": "bard-class-srd51-2014-feature-1-bardic-inspiration"
+      },
+      {
+        "level": 5,
+        "featureId": "bard-class-srd51-2014-feature-5-bardic-inspiration"
+      },
+      {
+        "level": 10,
+        "featureId": "bard-class-srd51-2014-feature-10-bardic-inspiration"
+      },
+      {
+        "level": 15,
+        "featureId": "bard-class-srd51-2014-feature-15-bardic-inspiration"
+      },
+      {
+        "level": 2,
+        "featureId": "bard-class-srd51-2014-feature-2-jack-of-all-trades"
+      },
+      {
+        "level": 2,
+        "featureId": "bard-class-srd51-2014-feature-2-song-of-rest"
+      },
+      {
+        "level": 9,
+        "featureId": "bard-class-srd51-2014-feature-9-song-of-rest"
+      },
+      {
+        "level": 13,
+        "featureId": "bard-class-srd51-2014-feature-13-song-of-rest"
+      },
+      {
+        "level": 17,
+        "featureId": "bard-class-srd51-2014-feature-17-song-of-rest"
+      },
+      {
+        "level": 3,
+        "featureId": "bard-class-srd51-2014-feature-3-bard-college"
+      },
+      {
+        "level": 3,
+        "featureId": "bard-class-srd51-2014-feature-3-expertise"
+      },
+      {
+        "level": 10,
+        "featureId": "bard-class-srd51-2014-feature-10-expertise"
+      },
+      {
+        "level": 4,
+        "featureId": "bard-class-srd51-2014-feature-4-ability-score-improvement"
+      },
+      {
+        "level": 8,
+        "featureId": "bard-class-srd51-2014-feature-8-ability-score-improvement"
+      },
+      {
+        "level": 12,
+        "featureId": "bard-class-srd51-2014-feature-12-ability-score-improvement"
+      },
+      {
+        "level": 16,
+        "featureId": "bard-class-srd51-2014-feature-16-ability-score-improvement"
+      },
+      {
+        "level": 19,
+        "featureId": "bard-class-srd51-2014-feature-19-ability-score-improvement"
+      },
+      {
+        "level": 5,
+        "featureId": "bard-class-srd51-2014-feature-5-font-of-inspiration"
+      },
+      {
+        "level": 6,
+        "featureId": "bard-class-srd51-2014-feature-6-countercharm"
+      },
+      {
+        "level": 10,
+        "featureId": "bard-class-srd51-2014-feature-10-magical-secrets"
+      },
+      {
+        "level": 14,
+        "featureId": "bard-class-srd51-2014-feature-14-magical-secrets"
+      },
+      {
+        "level": 18,
+        "featureId": "bard-class-srd51-2014-feature-18-magical-secrets"
+      },
+      {
+        "level": 20,
+        "featureId": "bard-class-srd51-2014-feature-20-superior-inspiration"
+      }
+    ],
+    "startingEquipment": [
+      "You start with the following equipment, in addition to the equipment granted by your background:",
+      "- (a) a rapier, (b) a longsword, or (c) any simple weapon\n- (a) a diplomat’s pack or (b) an entertainer’s pack\n- (a) a lute or (b) any other musical instrument\n- Leather armor and a dagger"
+    ],
+    "multiclassRequirements": [
+      {
+        "op": "ability",
+        "ability": "charisma",
+        "minimum": 13
+      }
+    ],
+    "progressionTable": [
+      {
+        "level": 1,
+        "cells": {
+          "Level": "1st",
+          "Proficiency Bonus": "+2",
+          "Features": "Spellcasting, Bardic Inspiration (d6)",
+          "Cantrips Known": "2",
+          "Spells Known": "4",
+          "1st": "2",
+          "2nd": "—",
+          "3rd": "—",
+          "4th": "—",
+          "5th": "—",
+          "6th": "—",
+          "7th": "—",
+          "8th": "—",
+          "9th": "—"
+        }
+      },
+      {
+        "level": 2,
+        "cells": {
+          "Level": "2nd",
+          "Proficiency Bonus": "+2",
+          "Features": "Jack of All Trades, Song of Rest (d6)",
+          "Cantrips Known": "2",
+          "Spells Known": "5",
+          "1st": "3",
+          "2nd": "—",
+          "3rd": "—",
+          "4th": "—",
+          "5th": "—",
+          "6th": "—",
+          "7th": "—",
+          "8th": "—",
+          "9th": "—"
+        }
+      },
+      {
+        "level": 3,
+        "cells": {
+          "Level": "3rd",
+          "Proficiency Bonus": "+2",
+          "Features": "Bard College, Expertise",
+          "Cantrips Known": "2",
+          "Spells Known": "6",
+          "1st": "4",
+          "2nd": "2",
+          "3rd": "—",
+          "4th": "—",
+          "5th": "—",
+          "6th": "—",
+          "7th": "—",
+          "8th": "—",
+          "9th": "—"
+        }
+      },
+      {
+        "level": 4,
+        "cells": {
+          "Level": "4th",
+          "Proficiency Bonus": "+2",
+          "Features": "Ability Score Improvement",
+          "Cantrips Known": "3",
+          "Spells Known": "7",
+          "1st": "4",
+          "2nd": "3",
+          "3rd": "—",
+          "4th": "—",
+          "5th": "—",
+          "6th": "—",
+          "7th": "—",
+          "8th": "—",
+          "9th": "—"
+        }
+      },
+      {
+        "level": 5,
+        "cells": {
+          "Level": "5th",
+          "Proficiency Bonus": "+3",
+          "Features": "Bardic Inspiration (d8), Font of Inspiration",
+          "Cantrips Known": "3",
+          "Spells Known": "8",
+          "1st": "4",
+          "2nd": "3",
+          "3rd": "2",
+          "4th": "—",
+          "5th": "—",
+          "6th": "—",
+          "7th": "—",
+          "8th": "—",
+          "9th": "—"
+        }
+      },
+      {
+        "level": 6,
+        "cells": {
+          "Level": "6th",
+          "Proficiency Bonus": "+3",
+          "Features": "Countercharm, Bard College feature",
+          "Cantrips Known": "3",
+          "Spells Known": "9",
+          "1st": "4",
+          "2nd": "3",
+          "3rd": "3",
+          "4th": "—",
+          "5th": "—",
+          "6th": "—",
+          "7th": "—",
+          "8th": "—",
+          "9th": "—"
+        }
+      },
+      {
+        "level": 7,
+        "cells": {
+          "Level": "7th",
+          "Proficiency Bonus": "+3",
+          "Features": "—",
+          "Cantrips Known": "3",
+          "Spells Known": "10",
+          "1st": "4",
+          "2nd": "3",
+          "3rd": "3",
+          "4th": "1",
+          "5th": "—",
+          "6th": "—",
+          "7th": "—",
+          "8th": "—",
+          "9th": "—"
+        }
+      },
+      {
+        "level": 8,
+        "cells": {
+          "Level": "8th",
+          "Proficiency Bonus": "+3",
+          "Features": "Ability Score Improvement",
+          "Cantrips Known": "3",
+          "Spells Known": "11",
+          "1st": "4",
+          "2nd": "3",
+          "3rd": "3",
+          "4th": "2",
+          "5th": "—",
+          "6th": "—",
+          "7th": "—",
+          "8th": "—",
+          "9th": "—"
+        }
+      },
+      {
+        "level": 9,
+        "cells": {
+          "Level": "9th",
+          "Proficiency Bonus": "+4",
+          "Features": "Song of Rest (d8)",
+          "Cantrips Known": "3",
+          "Spells Known": "12",
+          "1st": "4",
+          "2nd": "3",
+          "3rd": "3",
+          "4th": "3",
+          "5th": "1",
+          "6th": "—",
+          "7th": "—",
+          "8th": "—",
+          "9th": "—"
+        }
+      },
+      {
+        "level": 10,
+        "cells": {
+          "Level": "10th",
+          "Proficiency Bonus": "+4",
+          "Features": "Bardic Inspiration (d10), Expertise, Magical Secrets",
+          "Cantrips Known": "4",
+          "Spells Known": "14",
+          "1st": "4",
+          "2nd": "3",
+          "3rd": "3",
+          "4th": "3",
+          "5th": "2",
+          "6th": "—",
+          "7th": "—",
+          "8th": "—",
+          "9th": "—"
+        }
+      },
+      {
+        "level": 11,
+        "cells": {
+          "Level": "11th",
+          "Proficiency Bonus": "+4",
+          "Features": "—",
+          "Cantrips Known": "4",
+          "Spells Known": "15",
+          "1st": "4",
+          "2nd": "3",
+          "3rd": "3",
+          "4th": "3",
+          "5th": "2",
+          "6th": "1",
+          "7th": "—",
+          "8th": "—",
+          "9th": "—"
+        }
+      },
+      {
+        "level": 12,
+        "cells": {
+          "Level": "12th",
+          "Proficiency Bonus": "+4",
+          "Features": "Ability Score Improvement",
+          "Cantrips Known": "4",
+          "Spells Known": "15",
+          "1st": "4",
+          "2nd": "3",
+          "3rd": "3",
+          "4th": "3",
+          "5th": "2",
+          "6th": "1",
+          "7th": "—",
+          "8th": "—",
+          "9th": "—"
+        }
+      },
+      {
+        "level": 13,
+        "cells": {
+          "Level": "13th",
+          "Proficiency Bonus": "+5",
+          "Features": "Song of Rest (d10)",
+          "Cantrips Known": "4",
+          "Spells Known": "16",
+          "1st": "4",
+          "2nd": "3",
+          "3rd": "3",
+          "4th": "3",
+          "5th": "2",
+          "6th": "1",
+          "7th": "1",
+          "8th": "—",
+          "9th": "—"
+        }
+      },
+      {
+        "level": 14,
+        "cells": {
+          "Level": "14th",
+          "Proficiency Bonus": "+5",
+          "Features": "Magical Secrets, Bard College feature",
+          "Cantrips Known": "4",
+          "Spells Known": "18",
+          "1st": "4",
+          "2nd": "3",
+          "3rd": "3",
+          "4th": "3",
+          "5th": "2",
+          "6th": "1",
+          "7th": "1",
+          "8th": "—",
+          "9th": "—"
+        }
+      },
+      {
+        "level": 15,
+        "cells": {
+          "Level": "15th",
+          "Proficiency Bonus": "+5",
+          "Features": "Bardic Inspiration (d12)",
+          "Cantrips Known": "4",
+          "Spells Known": "19",
+          "1st": "4",
+          "2nd": "3",
+          "3rd": "3",
+          "4th": "3",
+          "5th": "2",
+          "6th": "1",
+          "7th": "1",
+          "8th": "1",
+          "9th": "—"
+        }
+      },
+      {
+        "level": 16,
+        "cells": {
+          "Level": "16th",
+          "Proficiency Bonus": "+5",
+          "Features": "Ability Score Improvement",
+          "Cantrips Known": "4",
+          "Spells Known": "19",
+          "1st": "4",
+          "2nd": "3",
+          "3rd": "3",
+          "4th": "3",
+          "5th": "2",
+          "6th": "1",
+          "7th": "1",
+          "8th": "1",
+          "9th": "—"
+        }
+      },
+      {
+        "level": 17,
+        "cells": {
+          "Level": "17th",
+          "Proficiency Bonus": "+6",
+          "Features": "Song of Rest (d12)",
+          "Cantrips Known": "4",
+          "Spells Known": "20",
+          "1st": "4",
+          "2nd": "3",
+          "3rd": "3",
+          "4th": "3",
+          "5th": "2",
+          "6th": "1",
+          "7th": "1",
+          "8th": "1",
+          "9th": "1"
+        }
+      },
+      {
+        "level": 18,
+        "cells": {
+          "Level": "18th",
+          "Proficiency Bonus": "+6",
+          "Features": "Magical Secrets",
+          "Cantrips Known": "4",
+          "Spells Known": "22",
+          "1st": "4",
+          "2nd": "3",
+          "3rd": "3",
+          "4th": "3",
+          "5th": "3",
+          "6th": "1",
+          "7th": "1",
+          "8th": "1",
+          "9th": "1"
+        }
+      },
+      {
+        "level": 19,
+        "cells": {
+          "Level": "19th",
+          "Proficiency Bonus": "+6",
+          "Features": "Ability Score Improvement",
+          "Cantrips Known": "4",
+          "Spells Known": "22",
+          "1st": "4",
+          "2nd": "3",
+          "3rd": "3",
+          "4th": "3",
+          "5th": "3",
+          "6th": "2",
+          "7th": "1",
+          "8th": "1",
+          "9th": "1"
+        }
+      },
+      {
+        "level": 20,
+        "cells": {
+          "Level": "20th",
+          "Proficiency Bonus": "+6",
+          "Features": "Superior Inspiration",
+          "Cantrips Known": "4",
+          "Spells Known": "22",
+          "1st": "4",
+          "2nd": "3",
+          "3rd": "3",
+          "4th": "3",
+          "5th": "3",
+          "6th": "2",
+          "7th": "2",
+          "8th": "1",
+          "9th": "1"
+        }
+      }
+    ],
+    "description": "#### Class Features\n\nAs a bard, you gain the following class features.\n\n#### Hit Points\n\n**Hit Dice:** 1d8 per bard level\n\n**Hit Points at 1st Level:** 8 + your Constitution modifier\n\n**Hit Points at Higher Levels:** 1d8 (or 5) + your Constitution modifier per bard level after 1st\n\n#### Proficiencies\n\n**Armor:** Light armor\n\n**Weapons:** Simple weapons, hand crossbows, longswords, rapiers, shortswords\n\n**Tools:** Three musical instruments of your choice\n\n**Saving Throws:** Dexterity, Charisma\n\n**Skills:** Choose any three\n\n#### Equipment\n\nYou start with the following equipment, in addition to the equipment granted by your background:\n\n- (a) a rapier, (b) a longsword, or (c) any simple weapon\n- (a) a diplomat’s pack or (b) an entertainer’s pack\n- (a) a lute or (b) any other musical instrument\n- Leather armor and a dagger\n\n| Level | Proficiency Bonus | Features | Cantrips Known | Spells Known | 1st | 2nd | 3rd | 4th | 5th | 6th | 7th | 8th | 9th |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |\n| 1st | +2 | Spellcasting, Bardic Inspiration (d6) | 2 | 4 | 2 | — | — | — | — | — | — | — | — |\n| 2nd | +2 | Jack of All Trades, Song of Rest (d6) | 2 | 5 | 3 | — | — | — | — | — | — | — | — |\n| 3rd | +2 | Bard College, Expertise | 2 | 6 | 4 | 2 | — | — | — | — | — | — | — |\n| 4th | +2 | Ability Score Improvement | 3 | 7 | 4 | 3 | — | — | — | — | — | — | — |\n| 5th | +3 | Bardic Inspiration (d8), Font of Inspiration | 3 | 8 | 4 | 3 | 2 | — | — | — | — | — | — |\n| 6th | +3 | Countercharm, Bard College feature | 3 | 9 | 4 | 3 | 3 | — | — | — | — | — | — |\n| 7th | +3 | — | 3 | 10 | 4 | 3 | 3 | 1 | — | — | — | — | — |\n| 8th | +3 | Ability Score Improvement | 3 | 11 | 4 | 3 | 3 | 2 | — | — | — | — | — |\n| 9th | +4 | Song of Rest (d8) | 3 | 12 | 4 | 3 | 3 | 3 | 1 | — | — | — | — |\n| 10th | +4 | Bardic Inspiration (d10), Expertise, Magical Secrets | 4 | 14 | 4 | 3 | 3 | 3 | 2 | — | — | — | — |\n| 11th | +4 | — | 4 | 15 | 4 | 3 | 3 | 3 | 2 | 1 | — | — | — |\n| 12th | +4 | Ability Score Improvement | 4 | 15 | 4 | 3 | 3 | 3 | 2 | 1 | — | — | — |\n| 13th | +5 | Song of Rest (d10) | 4 | 16 | 4 | 3 | 3 | 3 | 2 | 1 | 1 | — | — |\n| 14th | +5 | Magical Secrets, Bard College feature | 4 | 18 | 4 | 3 | 3 | 3 | 2 | 1 | 1 | — | — |\n| 15th | +5 | Bardic Inspiration (d12) | 4 | 19 | 4 | 3 | 3 | 3 | 2 | 1 | 1 | 1 | — |\n| 16th | +5 | Ability Score Improvement | 4 | 19 | 4 | 3 | 3 | 3 | 2 | 1 | 1 | 1 | — |\n| 17th | +6 | Song of Rest (d12) | 4 | 20 | 4 | 3 | 3 | 3 | 2 | 1 | 1 | 1 | 1 |\n| 18th | +6 | Magical Secrets | 4 | 22 | 4 | 3 | 3 | 3 | 3 | 1 | 1 | 1 | 1 |\n| 19th | +6 | Ability Score Improvement | 4 | 22 | 4 | 3 | 3 | 3 | 3 | 2 | 1 | 1 | 1 |\n| 20th | +6 | Superior Inspiration | 4 | 22 | 4 | 3 | 3 | 3 | 3 | 2 | 2 | 1 | 1 |\n\n#### Spellcasting\n\nYou have learned to untangle and reshape the fabric of reality in harmony with your wishes and music.\n\nYour spells are part of your vast repertoire, magic that you can tune to different situations.\n\n#### Cantrips\n\nYou know two cantrips of your choice from the bard spell list. You learn additional bard cantrips of your choice at higher levels, as shown in the Cantrips Known column of the Bard table.\n\n#### Spell Slots\n\nThe Bard table shows how many spell slots you have to cast your spells of 1st level and higher. To cast one of these spells, you must expend a slot of the spell’s level or higher. You regain all expended spell slots when you finish a long rest. For example, if you know the 1st--level spell cure wounds and have a 1st--level and a 2nd--level spell slot available, you can cast cure wounds using either slot.\n\n#### Spells Known of 1st Level and Higher\n\nYou know four 1st--level spells of your choice from the bard spell list. The Spells Known column of the Bard table shows when you learn more bard spells of your choice. Each of these spells must be of a level for which you have spell slots, as shown on the table. For instance, when you reach 3rd level in this class, you can learn one new spell of 1st or 2nd level. Additionally, when you gain a level in this class, you can choose one of the bard spells you know and replace it with another spell from the bard spell list, which also must be of a level for which you have spell slots.\n\n#### Spellcasting Ability\n\nCharisma is your spellcasting ability for your bard spells. Your magic comes from the heart and soul you pour into the performance of your music or oration. You use your Charisma whenever a spell refers to your spellcasting ability. In addition, you use your Charisma modifier when setting the saving throw DC for a bard spell you cast and when making an attack roll with one.\n\nSpell save DC = 8 + your proficiency bonus + your Charisma modifier\n\nSpell attack modifier = your proficiency bonus + your Charisma modifier\n\n#### Ritual Casting\n\nYou can cast any bard spell you know as a ritual if that spell has the ritual tag.\n\n#### Spellcasting Focus\n\nYou can use a musical instrument (see “Equipment”) as a spellcasting focus for your bard spells.\n\n#### Bardic Inspiration\n\nYou can inspire others through stirring words or music. To do so, you use a bonus action on your turn to choose one creature other than yourself within 60 feet of you who can hear you. That creature gains one Bardic Inspiration die, a d6. Once within the next 10 minutes, the creature can roll the die and add the number rolled to one ability check, attack roll, or saving throw it makes. The creature can wait until after it rolls the d20 before deciding to use the Bardic Inspiration die, but must decide before the GM says whether the roll succeeds or fails. Once the Bardic Inspiration die is rolled, it is lost. A creature can have only one Bardic Inspiration die at a time. You can use this feature a number of times equal to your Charisma modifier (a minimum of once). You regain any expended uses when you finish a long rest. Your Bardic Inspiration die changes when you reach certain levels in this class. The die becomes a d8 at 5th level, a d10 at 10th level, and a d12 at 15th level.\n\n#### Jack of All Trades\n\nStarting at 2nd level, you can add half your proficiency bonus, rounded down, to any ability check you make that doesn’t already include your proficiency bonus.\n\n#### Song of Rest\n\nBeginning at 2nd level, you can use soothing music or oration to help revitalize your wounded allies during a short rest. If you or any friendly creatures who can hear your performance regain hit points at the end of the short rest by spending one or more Hit Dice, each of those creatures regains an extra 1d6 hit points. The extra hit points increase when you reach certain levels in this class: to 1d8 at 9th level, to 1d10 at 13th level, and to 1d12 at 17th level.\n\n#### Bard College\n\nAt 3rd level, you delve into the advanced techniques of a bard college of your choice, such as the College of Lore. Your choice grants you features at 3rd level and again at 6th and 14th level.\n\n#### Expertise\n\nAt 3rd level, choose two of your skill proficiencies. Your proficiency bonus is doubled for any ability check you make that uses either of the chosen proficiencies. At 10th level, you can choose another two skill proficiencies to gain this benefit.\n\n#### Ability Score Improvement\n\nWhen you reach 4th level, and again at 8th, 12th, 16th, and 19th level, you can increase one ability score of your choice by 2, or you can increase two ability scores of your choice by 1. As normal, you can’t increase an ability score above 20 using this feature.\n\n#### Font of Inspiration\n\nBeginning when you reach 5th level, you regain all of your expended uses of Bardic Inspiration when you finish a short or long rest.\n\n#### Countercharm\n\nAt 6th level, you gain the ability to use musical notes or words of power to disrupt mind--influencing effects. As an action, you can start a performance that lasts until the end of your next turn. During that time, you and any friendly creatures within 30 feet of you have advantage on saving throws against being frightened or charmed. A creature must be able to hear you to gain this benefit. The performance ends early if you are incapacitated or silenced or if you voluntarily end it (no action required).\n\n#### Magical Secrets\n\nBy 10th level, you have plundered magical knowledge from a wide spectrum of disciplines. Choose two spells from any class, including this one. A spell you choose must be of a level you can cast, as shown on the Bard table, or a cantrip. The chosen spells count as bard spells for you and are included in the number in the Spells Known column of the Bard table. You learn two additional spells from any class at 14th level and again at 18th level.\n\n#### Superior Inspiration\n\nAt 20th level, when you roll initiative and have no uses of Bardic Inspiration left, you regain one use."
+  }
+}

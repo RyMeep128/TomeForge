@@ -2,7 +2,8 @@
 
 The Rogue books are two independent compositions with their own covers,
 contents, physical numbering, configuration, coverage inventories, and PDFs.
-Both need the configured local PHB-2014, XGtE, and TCoE sourcebooks.
+Initial extraction needs the configured local PHB-2014, XGtE, and TCoE PDFs.
+Subsequent builds use the generated public/private JSON library.
 Proprietary PDFs and private records remain outside version control.
 
 ## What belongs in each book
@@ -10,17 +11,17 @@ Proprietary PDFs and private records remain outside version control.
 **The Rogue Handbook** (`handbooks/rogue.brew`) keeps the shared general and
 combat introduction, nine Rogue lessons, the complete Rogue class and all nine
 subclasses, equipment, tools, shared rules, and optional feats. Arcane Trickster
-remains fully present in the PHB pp. 97–98 class packet. Its subclass comparison,
+remains fully present as a reusable private subclass entry. Its subclass comparison,
 introduction, and appendix point readers to **Rogue: Arcane Trickster** for spells
 and creatures. The core book composes no full spells or creatures and has no
 spell/creature indexes.
 
 **Rogue: Arcane Trickster** (`handbooks/rogue-arcane-trickster.brew`) contains the
 shared magic lessons, two Arcane Trickster lessons, spellcasting rules and errata,
-the spell selector, reusable spell entries, supplemental source pages, creature
+the spell selector, reusable spell entries, supplemental reusable entries, creature
 references, optional expanded Wizard choices, and spell/creature indexes. It is
 a companion to the main class handbook, not another copy of its beginner,
-combat, equipment, or subclass chapters. Only this composition loads the private
+combat, equipment, or subclass chapters. This composition also loads the private
 creature library for reviewed Brontosaurus and Stegosaurus reprints.
 
 The shared magic topics are composed in `guides/2014/magic/topics.brew`.
@@ -36,10 +37,11 @@ and 28 complete creatures. Ankylosaurus remains an explicit reference gap.
 A printed reference does not grant access or another known-spell choice.
 
 Available SRD entries reuse existing components, including generic SRD names.
-Original source packets preserve complete continuations and spirit templates,
-including PHB Blade Ward pp. 218–219 and Xanathar spell chapter pp. 150–171.
-Neighboring source-page entries can be outside Wizard access or above the
-Arcane Trickster's spell levels. Private dinosaur reprints retain their actual
+Supplemental spells and spirit templates render in TomeForge layout. Source pages
+and unrelated neighboring entries are not inserted. Soulknife includes its p.65
+continuation, and the Arcane Trickster progression table is reconstructed from
+the supplied scan. Extraction remains pending source-image review.
+Private dinosaur reprints retain their actual
 2022 source labels instead of being represented as Volo transcriptions.
 
 `data/research/rogue-spells.json` stores reviewed metadata and evidence.
@@ -87,9 +89,13 @@ do not generate surplus backs.
 Divider backs share the same parchment texture and color as normal generated
 pages; they have no headings, folios, or other text. This is a global theme rule,
 so both Rogue books, Druid editions, and other compositions use the same paper.
-Original inserted PDF pages retain their source paper appearance.
+All handbook content uses the TomeForge page theme.
 
 Backs count in page maps, links, contents, bookmarks, source badges, and mirrored
 margins. Print the complete PDF at Letter, 100%, long-edge duplex and preserve
 its divider backs. Each book starts at physical page 1; selected-range printing
 needs a fresh sheet at the beginning of every section.
+
+See [rules-library.md](rules-library.md) for generated-only publication, complete
+core inventories, and the review gate. The Rogue seed script regenerates typed spell entries and spirit templates while
+preserving aggregate coverage mappings.

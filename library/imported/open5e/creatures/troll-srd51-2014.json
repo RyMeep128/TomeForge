@@ -4,7 +4,8 @@
   "name": "Troll",
   "edition": "2014",
   "source": {
-    "book": "SRD 5.1"
+    "book": "SRD 5.1",
+    "page": 351
   },
   "provenance": {
     "provider": "Open5e",
@@ -51,26 +52,26 @@
     },
     {
       "name": "Regeneration",
-      "description": "The troll regains 10 hit points at the start of its turn. If the troll takes acid or fire damage, this trait doesn't function at the start of the troll's next turn. The troll dies only if it starts its turn with 0 hit points and doesn't regenerate."
+      "description": "The troll regains 10 hit points at the start of its turn. If the troll takes acid or fire damage, this trait doesn’t function at the start of the troll’s next turn. The troll dies only if it starts its turn with 0 hit points and doesn’t regenerate."
     }
   ],
   "actions": [
     {
       "name": "Multiattack",
-      "description": "The troll makes three attacks: one with its bite and two with its claws.",
       "section": "ACTION",
       "order": 0,
+      "description": "The troll makes three attacks: one with its bite and two with its claws.",
       "attacks": []
     },
     {
       "name": "Bite",
-      "description": "Melee Weapon Attack: +7 to hit, reach 5 ft., one target. Hit: 7 (1d6 + 4) piercing damage.",
       "section": "ACTION",
       "order": 1,
+      "description": "Melee Weapon Attack: +7 to hit, reach 5 ft., one target. Hit: 7 (1d6 + 4) piercing damage.",
       "attacks": [
         {
           "attack_type": "WEAPON",
-          "damage_bonus": null,
+          "damage_bonus": 4,
           "damage_die_count": 1,
           "damage_die_type": "D6",
           "damage_type": "piercing",
@@ -91,13 +92,13 @@
     },
     {
       "name": "Claw",
-      "description": "Melee Weapon Attack: +7 to hit, reach 5 ft., one target. Hit: 11 (2d6 + 4) slashing damage.",
       "section": "ACTION",
       "order": 2,
+      "description": "Melee Weapon Attack: +7 to hit, reach 5 ft., one target. Hit: 11 (2d6 + 4) slashing damage.",
       "attacks": [
         {
           "attack_type": "WEAPON",
-          "damage_bonus": null,
+          "damage_bonus": 4,
           "damage_die_count": 2,
           "damage_die_type": "D6",
           "damage_type": "slashing",
@@ -116,5 +117,30 @@
         }
       ]
     }
-  ]
+  ],
+  "typeLine": "Large giant, chaotic evil",
+  "experiencePoints": 1800,
+  "sourcePages": [
+    351
+  ],
+  "reviewStatus": "reviewed",
+  "reviewEvidence": {
+    "source": {
+      "book": "SRD 5.1",
+      "sha256": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+      "pages": [
+        351
+      ],
+      "url": "https://media.wizards.com/2023/downloads/dnd/SRD_CC_v5.1.pdf"
+    },
+    "contentHash": "4e16b77095fe2da8a2b213f335b065bb400d8be4cc013b178acad21cf366eb50",
+    "method": "Complete field-by-field and ordered digital source comparison; source-image review of substantive differences and variants.",
+    "checks": [
+      "Every source stat block located independently by printed heading and column order.",
+      "All ability scores and printed modifiers, AC, HP/dice, movement, saves, skills, defenses, senses, languages, CR and XP compared.",
+      "Complete feature wording and usage limits retained in source order with separate action, reaction, and legendary-action sections.",
+      "Printed discrepancies checked on source images: bear attacks, dragon movement, Solar death threshold, devil CR/immunities, swarm skills, NPC HP/skills, Kraken attacks, Purple Worm attacks, Assassin damage and Harpy/Werewolf wording.",
+      "Structured attack hit bonuses, reach, ranges, and primary damage synchronized with source text."
+    ]
+  }
 }

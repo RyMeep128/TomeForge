@@ -4,7 +4,8 @@
   "name": "Adult Red Dragon",
   "edition": "2014",
   "source": {
-    "book": "SRD 5.1"
+    "book": "SRD 5.1",
+    "page": 287
   },
   "provenance": {
     "provider": "Open5e",
@@ -15,7 +16,7 @@
     "corrections": []
   },
   "size": "Huge",
-  "type": "Dragon (Dragons, Chromatic)",
+  "type": "Dragon",
   "alignment": "chaotic evil",
   "cr": 17,
   "armorClass": 19,
@@ -56,7 +57,7 @@
   "senses": "blindsight 60 ft., darkvision 120 ft., passive Perception 23",
   "languages": "Common, Draconic",
   "description": "",
-  "legendaryDescription": "The dragon can take 3 legendary actions, choosing from the options below. Only one legendary action option can be used at a time and only at the end of another creature's turn. The dragon regains spent legendary actions at the start of its turn.",
+  "legendaryDescription": "The dragon can take 3 legendary actions, choosing from the options below. Only one legendary action option can be used at a time and only at the end of another creature’s turn. The dragon regains spent legendary actions at the start of its turn.",
   "traits": [
     {
       "name": "Legendary Resistance (3/Day)",
@@ -65,29 +66,21 @@
   ],
   "actions": [
     {
-      "name": "Detect",
-      "description": "The dragon makes a Wisdom (Perception) check.",
-      "section": "LEGENDARY_ACTION",
-      "order": 0,
-      "cost": 1,
-      "attacks": []
-    },
-    {
       "name": "Multiattack",
-      "description": "The dragon can use its Frightful Presence. It then makes three attacks: one with its bite and two with its claws.",
       "section": "ACTION",
       "order": 0,
+      "description": "The dragon can use its Frightful Presence. It then makes three attacks: one with its bite and two with its claws.",
       "attacks": []
     },
     {
       "name": "Bite",
-      "description": "Melee Weapon Attack: +14 to hit, reach 10 ft., one target. Hit: 19 (2d10 + 8) piercing damage plus 7 (2d6) fire damage.",
       "section": "ACTION",
       "order": 1,
+      "description": "Melee Weapon Attack: +14 to hit, reach 10 ft., one target. Hit: 19 (2d10 + 8) piercing damage plus 7 (2d6) fire damage.",
       "attacks": [
         {
           "attack_type": "WEAPON",
-          "damage_bonus": null,
+          "damage_bonus": 8,
           "damage_die_count": 2,
           "damage_die_type": "D10",
           "damage_type": "piercing",
@@ -107,22 +100,14 @@
       ]
     },
     {
-      "name": "Tail Attack",
-      "description": "The dragon makes a tail attack.",
-      "section": "LEGENDARY_ACTION",
-      "order": 1,
-      "cost": 1,
-      "attacks": []
-    },
-    {
       "name": "Claw",
-      "description": "Melee Weapon Attack: +14 to hit, reach 5 ft., one target. Hit: 15 (2d6 + 8) slashing damage.",
       "section": "ACTION",
       "order": 2,
+      "description": "Melee Weapon Attack: +14 to hit, reach 5 ft., one target. Hit: 15 (2d6 + 8) slashing damage.",
       "attacks": [
         {
           "attack_type": "WEAPON",
-          "damage_bonus": null,
+          "damage_bonus": 8,
           "damage_die_count": 2,
           "damage_die_type": "D6",
           "damage_type": "slashing",
@@ -142,22 +127,14 @@
       ]
     },
     {
-      "name": "Wing Attack",
-      "description": "The dragon beats its wings. Each creature within 10 ft. of the dragon must succeed on a DC 22 Dexterity saving throw or take 15 (2d6 + 8) bludgeoning damage and be knocked prone. The dragon can then fly up to half its flying speed.",
-      "section": "LEGENDARY_ACTION",
-      "order": 2,
-      "cost": 2,
-      "attacks": []
-    },
-    {
       "name": "Tail",
-      "description": "Melee Weapon Attack: +14 to hit, reach 15 ft., one target. Hit: 17 (2d8 + 8) bludgeoning damage.",
       "section": "ACTION",
       "order": 3,
+      "description": "Melee Weapon Attack: +14 to hit, reach 15 ft., one target. Hit: 17 (2d8 + 8) bludgeoning damage.",
       "attacks": [
         {
           "attack_type": "WEAPON",
-          "damage_bonus": null,
+          "damage_bonus": 8,
           "damage_die_count": 2,
           "damage_die_type": "D8",
           "damage_type": "bludgeoning",
@@ -178,17 +155,64 @@
     },
     {
       "name": "Frightful Presence",
-      "description": "Each creature of the dragon's choice that is within 120 ft. of the dragon and aware of it must succeed on a DC 19 Wisdom saving throw or become frightened for 1 minute. A creature can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success. If a creature's saving throw is successful or the effect ends for it, the creature is immune to the dragon's Frightful Presence for the next 24 hours.",
       "section": "ACTION",
       "order": 4,
+      "description": "Each creature of the dragon’s choice that is within 120 feet of the dragon and aware of it must succeed on a DC 19 Wisdom saving throw or become frightened for 1 minute. A creature can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success. If a creature’s saving throw is successful or the effect ends for it, the creature is immune to the dragon’s Frightful Presence for the next 24 hours.",
       "attacks": []
     },
     {
-      "name": "Fire Breath",
-      "description": "The dragon exhales fire in a 60-foot cone. Each creature in that area must make a DC 21 Dexterity saving throw, taking 63 (18d6) fire damage on a failed save, or half as much damage on a successful one.",
+      "name": "Fire Breath (Recharge 5–6)",
       "section": "ACTION",
       "order": 5,
+      "description": "The dragon exhales fire in a 60---foot cone. Each creature in that area must make a DC 21 Dexterity saving throw, taking 63 (18d6) fire damage on a failed save, or half as much damage on a successful one.",
+      "attacks": []
+    },
+    {
+      "name": "Detect",
+      "section": "LEGENDARY_ACTION",
+      "order": 0,
+      "description": "The dragon makes a Wisdom (Perception) check.",
+      "attacks": []
+    },
+    {
+      "name": "Tail Attack",
+      "section": "LEGENDARY_ACTION",
+      "order": 1,
+      "description": "The dragon makes a tail attack.",
+      "attacks": []
+    },
+    {
+      "name": "Wing Attack",
+      "section": "LEGENDARY_ACTION",
+      "order": 2,
+      "cost": 2,
+      "description": "The dragon beats its wings. Each creature within 10 feet of the dragon must succeed on a DC 22 Dexterity saving throw or take 15 (2d6 + 8) bludgeoning damage and be knocked prone. The dragon can then fly up to half its flying speed.",
       "attacks": []
     }
-  ]
+  ],
+  "typeLine": "Huge dragon, chaotic evil",
+  "experiencePoints": 18000,
+  "sourcePages": [
+    287
+  ],
+  "reviewStatus": "reviewed",
+  "reviewEvidence": {
+    "source": {
+      "book": "SRD 5.1",
+      "sha256": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+      "pages": [
+        287
+      ],
+      "url": "https://media.wizards.com/2023/downloads/dnd/SRD_CC_v5.1.pdf"
+    },
+    "contentHash": "f57629955076850afd62bbb118c83ac52514d5a6fab43443b466b1478d211b89",
+    "method": "Complete field-by-field and ordered digital source comparison; source-image review of substantive differences and variants.",
+    "checks": [
+      "Every source stat block located independently by printed heading and column order.",
+      "All ability scores and printed modifiers, AC, HP/dice, movement, saves, skills, defenses, senses, languages, CR and XP compared.",
+      "Complete feature wording and usage limits retained in source order with separate action, reaction, and legendary-action sections.",
+      "Printed discrepancies checked on source images: bear attacks, dragon movement, Solar death threshold, devil CR/immunities, swarm skills, NPC HP/skills, Kraken attacks, Purple Worm attacks, Assassin damage and Harpy/Werewolf wording.",
+      "Structured attack hit bonuses, reach, ranges, and primary damage synchronized with source text."
+    ]
+  }
 }

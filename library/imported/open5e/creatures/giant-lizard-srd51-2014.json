@@ -4,7 +4,8 @@
   "name": "Giant Lizard",
   "edition": "2014",
   "source": {
-    "book": "SRD 5.1"
+    "book": "SRD 5.1",
+    "page": 377
   },
   "provenance": {
     "provider": "Open5e",
@@ -41,28 +42,19 @@
   "defenses": [],
   "senses": "darkvision 30 ft., passive Perception 10",
   "languages": "—",
-  "description": "A **giant lizard** can be ridden or used as a draft animal. Lizardfolk also keep them as pets, and subterranean giant lizards are used as mounts and pack animals by drow, duergar, and others.",
+  "description": "A giant lizard can be ridden or used as a draft animal. Lizardfolk also keep them as pets, and subterranean giant lizards are used as mounts and pack animals by drow, duergar, and others.",
   "legendaryDescription": "",
-  "traits": [
-    {
-      "name": "Variant: Hold Breath",
-      "description": "The lizard can hold its breath for 15 minutes. (A lizard that has this trait also has a swimming speed of 30 feet.)"
-    },
-    {
-      "name": "Variant: Spider Climb",
-      "description": "The lizard can climb difficult surfaces, including upside down on ceilings, without needing to make an ability check."
-    }
-  ],
+  "traits": [],
   "actions": [
     {
       "name": "Bite",
-      "description": "Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 6 (1d8 + 2) piercing damage.",
       "section": "ACTION",
       "order": 0,
+      "description": "Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 6 (1d8 + 2) piercing damage.",
       "attacks": [
         {
           "attack_type": "WEAPON",
-          "damage_bonus": null,
+          "damage_bonus": 2,
           "damage_die_count": 1,
           "damage_die_type": "D8",
           "damage_type": "piercing",
@@ -81,5 +73,30 @@
         }
       ]
     }
-  ]
+  ],
+  "typeLine": "Large beast, unaligned",
+  "experiencePoints": 50,
+  "sourcePages": [
+    377
+  ],
+  "reviewStatus": "reviewed",
+  "reviewEvidence": {
+    "source": {
+      "book": "SRD 5.1",
+      "sha256": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+      "pages": [
+        377
+      ],
+      "url": "https://media.wizards.com/2023/downloads/dnd/SRD_CC_v5.1.pdf"
+    },
+    "contentHash": "4238287ae1a8e273186e0e8379db76be8b8edcebcc4ad5588dfc8d57c3fb8cf2",
+    "method": "Complete field-by-field and ordered digital source comparison; source-image review of substantive differences and variants.",
+    "checks": [
+      "Every source stat block located independently by printed heading and column order.",
+      "All ability scores and printed modifiers, AC, HP/dice, movement, saves, skills, defenses, senses, languages, CR and XP compared.",
+      "Complete feature wording and usage limits retained in source order with separate action, reaction, and legendary-action sections.",
+      "Printed discrepancies checked on source images: bear attacks, dragon movement, Solar death threshold, devil CR/immunities, swarm skills, NPC HP/skills, Kraken attacks, Purple Worm attacks, Assassin damage and Harpy/Werewolf wording.",
+      "Structured attack hit bonuses, reach, ranges, and primary damage synchronized with source text."
+    ]
+  }
 }

@@ -37,7 +37,7 @@ test('upstream dense zero placeholders do not print invented Elephant bonuses; l
   assert.equal(Object.keys(uncorroborated.saves).length, 6, 'do not silently guess without the corroborating source');
 });
 
-test('recto boundaries preserve parchment-only backs, official packets, references, and ordinary page breaks', { timeout: 60000 }, async () => {
+test('recto boundaries preserve parchment-only backs, generated sections, references, and ordinary page breaks', { timeout: 60000 }, async () => {
   await mkdir(path.join(ROOT, 'tmp/pdfs'), { recursive: true });
   const dir = await mkdtemp(path.join(ROOT, 'tmp/pdfs/sections-'));
   try {
@@ -48,7 +48,7 @@ test('recto boundaries preserve parchment-only backs, official packets, referenc
     await writeFile(path.join(dir, 'registry.json'), JSON.stringify({ TEST: { file: 'source.pdf', edition: '2014', pageMap: [{ printedStart: 1, printedEnd: 2, pdfStart: 1 }] } }));
     const input = path.join(dir, 'sections.brew');
     await writeFile(input.replace('.brew', '.book.json'), JSON.stringify({ sourceRegistry: path.relative(ROOT, path.join(dir, 'registry.json')) }));
-    await writeFile(input, '<SectionBreak />\n<SectionBreak />\n# First\n\nSee <ContentRef id="guidance-srd51-2014" />.\n<SectionBreak />\n<SectionBreak />\n# Second\n\nText.\n\\page\n# Ordinary\n\nText.\n<SectionBreak />\n# Original packet\n<OfficialPDF source="TEST" pages="1-2" />\n<SectionBreak />\n# After packet\n<Spell id="guidance-srd51-2014" />\n<SectionBreak />\n<SectionBreak />');
+    await writeFile(input, '<SectionBreak />\n<SectionBreak />\n# First\n\nSee <ContentRef id="guidance-srd51-2014" />.\n<SectionBreak />\n<SectionBreak />\n# Second\n\nText.\n\\page\n# Ordinary\n\nText.\n<SectionBreak />\n# Original packet\nGenerated reference one.\n\\page\nGenerated reference two.\n<SectionBreak />\n# After packet\n<Spell id="guidance-srd51-2014" />\n<SectionBreak />\n<SectionBreak />');
     const result = await build(input, { outDir: dir });
     const map = result.manifest.pageMap;
     for (const [title, expected] of [['First', 1], ['Second', 3], ['Ordinary', 4], ['Original packet', 5], ['After packet', 7]] as const) {
@@ -65,7 +65,7 @@ test('recto boundaries preserve parchment-only backs, official packets, referenc
       const blankPaint = await (await doc.getPage(2)).getOperatorList();
       assert(blankPaint.fnArray.includes(OPS.paintImageXObject) || blankPaint.fnArray.includes(OPS.paintInlineImageXObject), 'divider back retains the paper texture instead of a white background');
       const text = await (await doc.getPage(5)).getTextContent();
-      assert(text.items.some(i => 'str' in i && i.str.includes('Original one')));
+      assert(text.items.some(i => 'str' in i && i.str.includes('Generated reference one')));
     } finally { await pdf.destroy(); }
     const html = await readText(path.join(dir, 'sections.html'));
     assert.match(html, /data-page-ref="entry-guidance-srd51-2014-1">page 7/);
@@ -94,12 +94,12 @@ test('Rogue keeps nine archetypes while the named companion owns all casting les
   assert(!book.includes.some(p => /2014[\\/]magic[\\/]/.test(p)));
   assert(!book.includes.some(p => p.endsWith('spellcasting.md') || p.endsWith('spell-selection.md')));
   assert.equal(book.includes.filter(p => /classes[\\/]rogue[\\/].*\.md$/.test(p)).length, 9);
-  assert.equal(book.references.length, 0, 'the core handbook must not compose full spells or creatures');
+  assert(!book.references.some(r => r.type === 'spell' || r.type === 'creature'), 'the core handbook must not compose full spells or creatures');
   assert(!book.nodes.some(n => n.kind === 'index'));
   assert.match(book.markdown, /Rogue: Arcane Trickster/);
   const companion = await compileFile(path.join(ROOT, 'handbooks/rogue-arcane-trickster.brew'));
   assert.equal(companion.references.filter(r => r.type === 'creature' && !r.repeated).length, 28);
-  assert.equal(companion.references.filter(r => r.type === 'spell').length, 127);
+  assert(companion.references.filter(r => r.type === 'spell').length >= 190);
   assert(companion.includes.some(p => p.endsWith(path.join('magic', 'topics.brew'))));
   assert(companion.includes.some(p => p.endsWith('spellcasting.md')));
   assert(companion.includes.some(p => p.endsWith('spell-selection.md')));
@@ -120,13 +120,13 @@ test('Rogue keeps nine archetypes while the named companion owns all casting les
   const ape = companionInventory.entries.find((e: { name: string }) => e.name === 'Giant Ape');
   assert.equal(ape.source.page, 323, 'retain the supplied MM print locator');
   assert.equal(ape.acceptedReprints[0].page, 373, 'use the independently checked SRD locator for the reusable alternative');
-  assert(book.nodes.some(n => n.kind === 'official' && n.source === 'PHB-2014' && n.pages === '94-98'));
-  assert(!book.nodes.some(n => n.kind === 'official' && ['SCAG', 'DMG-2014', 'MM-2014'].includes(n.source)));
-  const packet = (source: string) => companion.nodes.filter(n => n.kind === 'official' && n.source === source).flatMap(n => n.kind === 'official' ? parsePages(n.pages) : []);
-  assert(packet('PHB-2014').includes(219), 'Blade Ward continuation must be present');
-  for (const page of [109, 111, 112, 113, 114]) assert(packet('TCoE').includes(page), `complete spell/spirit presentation on Tasha p. ${page}`);
-  for (const page of [153, 167, 169, 171]) assert(packet('XGtE').includes(page), `Xanathar continuation on p. ${page}`);
-  const coreTasha = book.nodes.filter(n => n.kind === 'official' && n.source === 'TCoE').flatMap(n => n.kind === 'official' ? parsePages(n.pages) : []);
-  assert(!coreTasha.includes(75), 'optional expanded Wizard list belongs only in the companion');
-  assert(packet('TCoE').includes(75));
+  assert(!book.nodes.some(n => n.kind === 'official'));
+  assert(!companion.nodes.some(n => n.kind === 'official'));
+  assert(book.references.some(r => r.id === 'rogue-class-srd51-2014'));
+  assert(book.references.some(r => r.id === 'soulknife-subclass-tcoe-2014'));
+  assert(!book.markdown.includes('Elemental Gift'), 'Warlock neighbors must not enter the Rogue handbook');
+  assert(companion.references.some(r => r.id === 'blade-ward-spell-phb-2014'));
+  assert(companion.references.some(r => r.id === 'summon-undead-spell-tcoe-2014'));
+  assert(companion.markdown.includes('Undead Spirit'));
+
 });

@@ -91,7 +91,8 @@ def main():
         lines=[]
         for number,predicate in slices:lines+=page_lines(doc,number,'XGtE',X_TABLES.get(number,[]),predicate)
         write_rule(name,'XGtE',page,rules_text(lines,'XGtE'),file)
-    print('Transcribed 2 SRD rules records and 4 private Xanathar appendix records; editorial review pending.')
+    m.apply_saved_reviews(['library/custom/magic-item-rules','private/content/magic-item-rules'])
+    print('Imported 2 SRD rules records and 4 private Xanathar appendix records; matching source reviews reapplied.')
 
 
 if __name__=='__main__':main()

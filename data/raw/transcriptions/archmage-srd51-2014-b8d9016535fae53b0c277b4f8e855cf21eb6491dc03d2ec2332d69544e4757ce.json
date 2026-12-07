@@ -1,0 +1,142 @@
+{
+  "kind": "creature",
+  "id": "archmage-srd51-2014",
+  "name": "Archmage",
+  "edition": "2014",
+  "source": {
+    "book": "SRD 5.1",
+    "page": 395
+  },
+  "provenance": {
+    "provider": "Open5e",
+    "upstreamId": "srd_archmage",
+    "url": "https://github.com/open5e/open5e-api/tree/7d21c969d9290259a04ab678addc6c758f4ffa03/data/v2/wizards-of-the-coast/srd-2014",
+    "revision": "7d21c969d9290259a04ab678addc6c758f4ffa03",
+    "license": "CC-BY-4.0",
+    "corrections": []
+  },
+  "size": "Medium",
+  "type": "Humanoid (any race)",
+  "alignment": "any alignment",
+  "cr": 12,
+  "armorClass": 12,
+  "armorDetail": "15 with mage armor",
+  "hitPoints": 99,
+  "hitDice": "18d8+18",
+  "speed": {
+    "walk": 30
+  },
+  "hover": false,
+  "swarm": false,
+  "abilities": {
+    "strength": 10,
+    "dexterity": 14,
+    "constitution": 12,
+    "intelligence": 20,
+    "wisdom": 15,
+    "charisma": 16
+  },
+  "saves": {
+    "Intelligence": 9,
+    "Wisdom": 6
+  },
+  "skills": {
+    "Arcana": 13,
+    "History": 13
+  },
+  "defenses": [
+    {
+      "label": "Damage Resistances",
+      "text": "damage from spells; nonmagical bludgeoning, piercing, and slashing (from stoneskin)"
+    }
+  ],
+  "senses": "passive Perception 12",
+  "languages": "any six languages",
+  "description": "Archmages are powerful (and usually quite old) spellcasters dedicated to the study of the arcane arts. Benevolent ones counsel kings and queens, while evil ones rule as tyrants and pursue lichdom. Those who are neither good nor evil sequester themselves in remote towers to practice their magic without interruption. An archmage typically has one or more apprentice mages, and an archmage’s abode has numerous magical wards and guardians to discourage interlopers.",
+  "legendaryDescription": "",
+  "traits": [
+    {
+      "name": "Magic Resistance",
+      "description": "The archmage has advantage on saving throws against spells and other magical effects."
+    },
+    {
+      "name": "Spellcasting",
+      "description": "The archmage is an 18th---level spellcaster. Its spellcasting ability is Intelligence (spell save DC 17, +9 to hit with spell attacks). The archmage can cast disguise self and invisibility at will and has the following wizard spells prepared: Cantrips (at will): fire bolt, light, mage hand, prestidigitation, shocking grasp 1st level (4 slots): detect magic, identify, mage armor,* magic missile 2nd level (3 slots): detect thoughts, mirror image, misty step 3rd level (3 slots): counterspell, fly, lightning bolt 4th level (3 slots): banishment, fire shield, stoneskin* 5th level (3 slots): cone of cold, scrying, wall of force 6th level (1 slot): globe of invulnerability 7th level (1 slot): teleport 8th level (1 slot): mind blank* 9th level (1 slot): time stop *The archmage casts these spells on itself before combat."
+    }
+  ],
+  "actions": [
+    {
+      "name": "Dagger",
+      "section": "ACTION",
+      "order": 0,
+      "description": "Melee or Ranged Weapon Attack: +6 to hit, reach 5 ft. or range 20/60 ft., one target. Hit: 4 (1d4 + 2) piercing damage.",
+      "attacks": [
+        {
+          "attack_type": "WEAPON",
+          "damage_bonus": 2,
+          "damage_die_count": 1,
+          "damage_die_type": "D4",
+          "damage_type": "piercing",
+          "distance_unit": null,
+          "extra_damage_bonus": null,
+          "extra_damage_die_count": null,
+          "extra_damage_die_type": null,
+          "extra_damage_type": null,
+          "long_range": 60,
+          "name": "Dagger Melee attack",
+          "parent": "srd_archmage_dagger",
+          "range": 20,
+          "reach": 5,
+          "target_creature_only": false,
+          "to_hit_mod": 6
+        },
+        {
+          "attack_type": "WEAPON",
+          "damage_bonus": 2,
+          "damage_die_count": 1,
+          "damage_die_type": "D4",
+          "damage_type": "piercing",
+          "distance_unit": null,
+          "extra_damage_bonus": null,
+          "extra_damage_die_count": null,
+          "extra_damage_die_type": null,
+          "extra_damage_type": null,
+          "long_range": 60,
+          "name": "Dagger Ranged attack",
+          "parent": "srd_archmage_dagger",
+          "range": 20,
+          "reach": 5,
+          "target_creature_only": false,
+          "to_hit_mod": 6
+        }
+      ]
+    }
+  ],
+  "typeLine": "Medium humanoid (any race), any alignment",
+  "experiencePoints": 8400,
+  "sourcePages": [
+    395,
+    396
+  ],
+  "reviewStatus": "reviewed",
+  "reviewEvidence": {
+    "source": {
+      "book": "SRD 5.1",
+      "sha256": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+      "pages": [
+        395,
+        396
+      ],
+      "url": "https://media.wizards.com/2023/downloads/dnd/SRD_CC_v5.1.pdf"
+    },
+    "contentHash": "237331e2b58982392c8bc8b09fcc7ce119c8d439057ba3e2fe9d03f3288ee40b",
+    "method": "Complete field-by-field and ordered digital source comparison; source-image review of substantive differences and variants.",
+    "checks": [
+      "Every source stat block located independently by printed heading and column order.",
+      "All ability scores and printed modifiers, AC, HP/dice, movement, saves, skills, defenses, senses, languages, CR and XP compared.",
+      "Complete feature wording and usage limits retained in source order with separate action, reaction, and legendary-action sections.",
+      "Printed discrepancies checked on source images: bear attacks, dragon movement, Solar death threshold, devil CR/immunities, swarm skills, NPC HP/skills, Kraken attacks, Purple Worm attacks, Assassin damage and Harpy/Werewolf wording.",
+      "Structured attack hit bonuses, reach, ranges, and primary damage synchronized with source text."
+    ]
+  }
+}

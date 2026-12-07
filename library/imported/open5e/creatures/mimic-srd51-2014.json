@@ -4,7 +4,8 @@
   "name": "Mimic",
   "edition": "2014",
   "source": {
-    "book": "SRD 5.1"
+    "book": "SRD 5.1",
+    "page": 332
   },
   "provenance": {
     "provider": "Open5e",
@@ -15,7 +16,7 @@
     "corrections": []
   },
   "size": "Medium",
-  "type": "Monstrosity",
+  "type": "Monstrosity (shapechanger)",
   "alignment": "neutral",
   "cr": 2,
   "armorClass": 12,
@@ -55,6 +56,10 @@
   "legendaryDescription": "",
   "traits": [
     {
+      "name": "Shapechanger",
+      "description": "The mimic can use its action to polymorph into an object or back into its true, amorphous form. Its statistics are the same in each form. Any equipment it is wearing or carrying isn’t transformed. It reverts to its true form if it dies."
+    },
+    {
       "name": "Adhesive (Object Form Only)",
       "description": "The mimic adheres to anything that touches it. A Huge or smaller creature adhered to the mimic is also grappled by it (escape DC 13). Ability checks made to escape this grapple have disadvantage."
     },
@@ -65,22 +70,18 @@
     {
       "name": "Grappler",
       "description": "The mimic has advantage on attack rolls against any creature grappled by it."
-    },
-    {
-      "name": "Shapechanger",
-      "description": "The mimic can use its action to polymorph into an object or back into its true, amorphous form. Its statistics are the same in each form. Any equipment it is wearing or carrying isn't transformed. It reverts to its true form if it dies."
     }
   ],
   "actions": [
     {
       "name": "Pseudopod",
-      "description": "Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 7 (1d8 + 3) bludgeoning damage. If the mimic is in object form, the target is subjected to its Adhesive trait.",
       "section": "ACTION",
       "order": 0,
+      "description": "Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 7 (1d8 + 3) bludgeoning damage. If the mimic is in object form, the target is subjected to its Adhesive trait.",
       "attacks": [
         {
           "attack_type": "WEAPON",
-          "damage_bonus": null,
+          "damage_bonus": 3,
           "damage_die_count": 1,
           "damage_die_type": "D8",
           "damage_type": "bludgeoning",
@@ -101,13 +102,13 @@
     },
     {
       "name": "Bite",
-      "description": "Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 7 (1d8 + 3) piercing damage plus 4 (1d8) acid damage.",
       "section": "ACTION",
       "order": 1,
+      "description": "Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 7 (1d8 + 3) piercing damage plus 4 (1d8) acid damage.",
       "attacks": [
         {
           "attack_type": "WEAPON",
-          "damage_bonus": null,
+          "damage_bonus": 3,
           "damage_die_count": 1,
           "damage_die_type": "D8",
           "damage_type": "piercing",
@@ -126,5 +127,32 @@
         }
       ]
     }
-  ]
+  ],
+  "typeLine": "Medium monstrosity (shapechanger), neutral",
+  "experiencePoints": 450,
+  "sourcePages": [
+    332,
+    333
+  ],
+  "reviewStatus": "reviewed",
+  "reviewEvidence": {
+    "source": {
+      "book": "SRD 5.1",
+      "sha256": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+      "pages": [
+        332,
+        333
+      ],
+      "url": "https://media.wizards.com/2023/downloads/dnd/SRD_CC_v5.1.pdf"
+    },
+    "contentHash": "2ecf37ae44bfa6af7788efd3f3f4ed7547561f2ae4331272081a66b442f7b91a",
+    "method": "Complete field-by-field and ordered digital source comparison; source-image review of substantive differences and variants.",
+    "checks": [
+      "Every source stat block located independently by printed heading and column order.",
+      "All ability scores and printed modifiers, AC, HP/dice, movement, saves, skills, defenses, senses, languages, CR and XP compared.",
+      "Complete feature wording and usage limits retained in source order with separate action, reaction, and legendary-action sections.",
+      "Printed discrepancies checked on source images: bear attacks, dragon movement, Solar death threshold, devil CR/immunities, swarm skills, NPC HP/skills, Kraken attacks, Purple Worm attacks, Assassin damage and Harpy/Werewolf wording.",
+      "Structured attack hit bonuses, reach, ranges, and primary damage synchronized with source text."
+    ]
+  }
 }

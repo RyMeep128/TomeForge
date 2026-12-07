@@ -1,0 +1,241 @@
+{
+  "id": "iron-flask-srd51-2014",
+  "name": "Iron Flask",
+  "type": "magic_item",
+  "subtype": null,
+  "ruleset": "2014",
+  "schemaVersion": 1,
+  "source": {
+    "book": "SRD 5.1",
+    "bookCode": "SRD51",
+    "pages": [
+      228
+    ],
+    "publisher": "Wizards of the Coast",
+    "publicationYear": null
+  },
+  "origin": "official",
+  "author": null,
+  "license": {
+    "type": "CC-BY-4.0",
+    "redistributable": true
+  },
+  "tags": null,
+  "aliases": [],
+  "relationships": [
+    {
+      "type": "references",
+      "targetId": "iron-flask-srd51-2014-table-1",
+      "conditions": [],
+      "external": false
+    }
+  ],
+  "replaces": null,
+  "replacedBy": null,
+  "status": {
+    "transcribed": true,
+    "reviewed": true,
+    "verified": false
+  },
+  "unknowns": {
+    "content.baseItemId": "not_extracted",
+    "content.charges": "not_extracted",
+    "content.recharge": "not_extracted",
+    "content.weight": "not_extracted",
+    "content.valueGP": "not_extracted",
+    "content.grantedSpellIds": "not_extracted",
+    "content.relatedCreatureIds": "not_extracted",
+    "content.cursed": "not_extracted",
+    "content.sentient": "not_extracted",
+    "content.consumable": "not_extracted",
+    "content.properties": "not_extracted",
+    "source.publicationYear": "not_extracted",
+    "author": "not_extracted",
+    "subtype": "not_extracted",
+    "tags": "not_extracted",
+    "replaces": "not_extracted",
+    "replacedBy": "not_extracted"
+  },
+  "enrichment": {
+    "version": 1,
+    "inputHash": "92bb72eb6ab50249cc9f2d0147edf3d8ee874b4ed0cae1b87f97ba4913f617a0",
+    "verifiedFields": [],
+    "evidence": []
+  },
+  "provenance": {
+    "provider": "Open5e",
+    "upstreamId": "iron-flask",
+    "url": "https://raw.githubusercontent.com/open5e/open5e-api/7d21c969d9290259a04ab678addc6c758f4ffa03/data/v1/wotc-srd/MagicItem.json",
+    "revision": "7d21c969d9290259a04ab678addc6c758f4ffa03",
+    "license": "CC-BY-4.0",
+    "corrections": []
+  },
+  "transcription": {
+    "kind": "magic-item",
+    "id": "iron-flask-srd51-2014",
+    "name": "Iron Flask",
+    "edition": "2014",
+    "source": {
+      "book": "SRD 5.1",
+      "page": 228
+    },
+    "category": "Wondrous item",
+    "rarity": "legendary",
+    "rarityOptions": [
+      "legendary"
+    ],
+    "attunement": {
+      "required": false,
+      "requirement": ""
+    },
+    "body": "This iron bottle has a brass stopper. You can use an action to speak the flask's command word, targeting a creature that you can see within 60 feet of you. If the target is native to a plane of existence other than the one you're on, the target must succeed on a DC 17 Wisdom saving throw or be trapped in the flask. If the target has been trapped by the flask before, it has advantage on the saving throw. Once trapped, a creature remains in the flask until released. The flask can hold only one creature at a time. A creature trapped in the flask doesn't need to breathe, eat, or drink and doesn't age.\n\nYou can use an action to remove the flask's stopper and release the creature the flask contains. The creature is friendly to you and your companions for 1 hour and obeys your commands for that duration. If you give no commands or give it a command that is likely to result in its death, it defends itself but otherwise takes no actions. At the end of the duration, the creature acts in accordance with its normal disposition and alignment.\n\nAn _identify_ spell reveals that a creature is inside the flask, but the only way to determine the type of creature is to open the flask. A newly discovered bottle might already contain a creature chosen by the GM or determined randomly.\n\n| d100  | Contents          |\n|-------|-------------------|\n| 1-50  | Empty             |\n| 51-54 | Demon (type 1)    |\n| 55-58 | Demon (type 2)    |\n| 59-62 | Demon (type 3)    |\n| 63-64 | Demon (type 4)    |\n| 65    | Demon (type 5)    |\n| 66    | Demon (type 6)    |\n| 67    | Deva              |\n| 68-69 | Devil (greater)   |\n| 70-73 | Devil (lesser)    |\n| 74-75 | Djinni            |\n| 76-77 | Efreeti           |\n| 78-83 | Elemental (any)   |\n| 84-86 | Invisible stalker |\n| 87-90 | Night hag         |\n| 91    | Planetar          |\n| 92-95 | Salamander        |\n| 96    | Solar             |\n| 97-99 | Succubus/incubus  |\n| 100   | Xorn              |",
+    "aliases": [],
+    "reprints": [],
+    "srd51Status": "SRD/SKIP",
+    "reviewStatus": "reviewed",
+    "provenance": {
+      "provider": "Open5e",
+      "upstreamId": "iron-flask",
+      "url": "https://raw.githubusercontent.com/open5e/open5e-api/7d21c969d9290259a04ab678addc6c758f4ffa03/data/v1/wotc-srd/MagicItem.json",
+      "revision": "7d21c969d9290259a04ab678addc6c758f4ffa03",
+      "license": "CC-BY-4.0",
+      "corrections": []
+    },
+    "sourceComparison": {
+      "url": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf",
+      "page": 228,
+      "method": "Official metadata and normalized full-entry token comparison; documented corrections applied."
+    },
+    "sourcePages": [
+      228
+    ],
+    "reviewEvidence": {
+      "source": {
+        "book": "SRD 5.1",
+        "sha256": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+        "pages": [
+          228
+        ],
+        "url": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf"
+      },
+      "contentHash": "4f987ec73b50d5ed64dcf7da0de5e6aad4ce96a1f46f20876875eafee942c341",
+      "method": "Whole-entry source comparison with separate image review of non-linear tables and stat panels.",
+      "checks": [
+        "Category, rarity, and attunement compared to complete official metadata.",
+        "Complete ordered source wording, quantities, dice, and signs compared.",
+        "Table rows/cells, split columns, wrapping, and d100 00=100 endpoints checked against official page images."
+      ]
+    }
+  },
+  "sections": [],
+  "tables": [
+    {
+      "caption": null,
+      "columns": [
+        "d100",
+        "Contents"
+      ],
+      "rows": [
+        [
+          "1-50",
+          "Empty"
+        ],
+        [
+          "51-54",
+          "Demon (type 1)"
+        ],
+        [
+          "55-58",
+          "Demon (type 2)"
+        ],
+        [
+          "59-62",
+          "Demon (type 3)"
+        ],
+        [
+          "63-64",
+          "Demon (type 4)"
+        ],
+        [
+          "65",
+          "Demon (type 5)"
+        ],
+        [
+          "66",
+          "Demon (type 6)"
+        ],
+        [
+          "67",
+          "Deva"
+        ],
+        [
+          "68-69",
+          "Devil (greater)"
+        ],
+        [
+          "70-73",
+          "Devil (lesser)"
+        ],
+        [
+          "74-75",
+          "Djinni"
+        ],
+        [
+          "76-77",
+          "Efreeti"
+        ],
+        [
+          "78-83",
+          "Elemental (any)"
+        ],
+        [
+          "84-86",
+          "Invisible stalker"
+        ],
+        [
+          "87-90",
+          "Night hag"
+        ],
+        [
+          "91",
+          "Planetar"
+        ],
+        [
+          "92-95",
+          "Salamander"
+        ],
+        [
+          "96",
+          "Solar"
+        ],
+        [
+          "97-99",
+          "Succubus/incubus"
+        ],
+        [
+          "100",
+          "Xorn"
+        ]
+      ],
+      "markdown": "| d100  | Contents          |\n|-------|-------------------|\n| 1-50  | Empty             |\n| 51-54 | Demon (type 1)    |\n| 55-58 | Demon (type 2)    |\n| 59-62 | Demon (type 3)    |\n| 63-64 | Demon (type 4)    |\n| 65    | Demon (type 5)    |\n| 66    | Demon (type 6)    |\n| 67    | Deva              |\n| 68-69 | Devil (greater)   |\n| 70-73 | Devil (lesser)    |\n| 74-75 | Djinni            |\n| 76-77 | Efreeti           |\n| 78-83 | Elemental (any)   |\n| 84-86 | Invisible stalker |\n| 87-90 | Night hag         |\n| 91    | Planetar          |\n| 92-95 | Salamander        |\n| 96    | Solar             |\n| 97-99 | Succubus/incubus  |\n| 100   | Xorn              |"
+    }
+  ],
+  "content": {
+    "itemType": "Wondrous item",
+    "rarity": "legendary",
+    "requiresAttunement": false,
+    "attunementRequirements": [],
+    "baseItemId": null,
+    "charges": null,
+    "recharge": null,
+    "weight": null,
+    "valueGP": null,
+    "grantedSpellIds": null,
+    "relatedCreatureIds": null,
+    "cursed": null,
+    "sentient": null,
+    "consumable": null,
+    "properties": null,
+    "description": "This iron bottle has a brass stopper. You can use an action to speak the flask's command word, targeting a creature that you can see within 60 feet of you. If the target is native to a plane of existence other than the one you're on, the target must succeed on a DC 17 Wisdom saving throw or be trapped in the flask. If the target has been trapped by the flask before, it has advantage on the saving throw. Once trapped, a creature remains in the flask until released. The flask can hold only one creature at a time. A creature trapped in the flask doesn't need to breathe, eat, or drink and doesn't age.\n\nYou can use an action to remove the flask's stopper and release the creature the flask contains. The creature is friendly to you and your companions for 1 hour and obeys your commands for that duration. If you give no commands or give it a command that is likely to result in its death, it defends itself but otherwise takes no actions. At the end of the duration, the creature acts in accordance with its normal disposition and alignment.\n\nAn _identify_ spell reveals that a creature is inside the flask, but the only way to determine the type of creature is to open the flask. A newly discovered bottle might already contain a creature chosen by the GM or determined randomly.\n\n| d100  | Contents          |\n|-------|-------------------|\n| 1-50  | Empty             |\n| 51-54 | Demon (type 1)    |\n| 55-58 | Demon (type 2)    |\n| 59-62 | Demon (type 3)    |\n| 63-64 | Demon (type 4)    |\n| 65    | Demon (type 5)    |\n| 66    | Demon (type 6)    |\n| 67    | Deva              |\n| 68-69 | Devil (greater)   |\n| 70-73 | Devil (lesser)    |\n| 74-75 | Djinni            |\n| 76-77 | Efreeti           |\n| 78-83 | Elemental (any)   |\n| 84-86 | Invisible stalker |\n| 87-90 | Night hag         |\n| 91    | Planetar          |\n| 92-95 | Salamander        |\n| 96    | Solar             |\n| 97-99 | Succubus/incubus  |\n| 100   | Xorn              |"
+  }
+}

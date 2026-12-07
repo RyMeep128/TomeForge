@@ -4,7 +4,8 @@
   "name": "Tribal Warrior",
   "edition": "2014",
   "source": {
-    "book": "SRD 5.1"
+    "book": "SRD 5.1",
+    "page": 402
   },
   "provenance": {
     "provider": "Open5e",
@@ -15,7 +16,7 @@
     "corrections": []
   },
   "size": "Medium",
-  "type": "Humanoid",
+  "type": "Humanoid (any race)",
   "alignment": "any alignment",
   "cr": 0.125,
   "armorClass": 12,
@@ -40,26 +41,26 @@
   "defenses": [],
   "senses": "passive Perception 10",
   "languages": "any one language",
-  "description": "**Tribal warriors** live beyond civilization, most often subsisting on fishing and hunting. Each tribe acts in accordance with the wishes of its chief, who is the greatest or oldest warrior of the tribe or a tribe member blessed by the gods.",
+  "description": "Tribal warriors live beyond civilization, most often subsisting on fishing and hunting. Each tribe acts in accordance with the wishes of its chief, who is the greatest or oldest warrior of the tribe or a tribe member blessed by the gods.",
   "legendaryDescription": "",
   "traits": [
     {
       "name": "Pack Tactics",
-      "description": "The warrior has advantage on an attack roll against a creature if at least one of the warrior's allies is within 5 ft. of the creature and the ally isn't incapacitated."
+      "description": "The warrior has advantage on an attack roll against a creature if at least one of the warrior’s allies is within 5 feet of the creature and the ally isn’t incapacitated."
     }
   ],
   "actions": [
     {
       "name": "Spear",
-      "description": "Melee or Ranged Weapon Attack: +3 to hit, reach 5 ft. or range 20/60 ft., one target. Hit: 4 (1d6 + 1) piercing damage, or 5 (1d8 + 1) piercing damage if used with two hands to make a melee attack.",
       "section": "ACTION",
       "order": 0,
+      "description": "Melee or Ranged Weapon Attack: +3 to hit, reach 5 ft. or range 20/60 ft., one target. Hit: 4 (1d6 + 1) piercing damage, or 5 (1d8 + 1) piercing damage if used with two hands to make a melee attack.",
       "attacks": [
         {
           "attack_type": "WEAPON",
-          "damage_bonus": null,
+          "damage_bonus": 1,
           "damage_die_count": 1,
-          "damage_die_type": "D8",
+          "damage_die_type": "D6",
           "damage_type": "piercing",
           "distance_unit": null,
           "extra_damage_bonus": null,
@@ -76,7 +77,7 @@
         },
         {
           "attack_type": "WEAPON",
-          "damage_bonus": null,
+          "damage_bonus": 1,
           "damage_die_count": 1,
           "damage_die_type": "D6",
           "damage_type": "piercing",
@@ -89,11 +90,38 @@
           "name": "Spear Ranged attack",
           "parent": "srd_tribal-warrior_spear",
           "range": 20,
-          "reach": null,
+          "reach": 5,
           "target_creature_only": false,
           "to_hit_mod": 3
         }
       ]
     }
-  ]
+  ],
+  "typeLine": "Medium humanoid (any race), any alignment",
+  "experiencePoints": 25,
+  "sourcePages": [
+    402,
+    403
+  ],
+  "reviewStatus": "reviewed",
+  "reviewEvidence": {
+    "source": {
+      "book": "SRD 5.1",
+      "sha256": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+      "pages": [
+        402,
+        403
+      ],
+      "url": "https://media.wizards.com/2023/downloads/dnd/SRD_CC_v5.1.pdf"
+    },
+    "contentHash": "3c5993b06fef1ba89982f25d26a6e92f8d092ba28b41ec5b4c83decc64111789",
+    "method": "Complete field-by-field and ordered digital source comparison; source-image review of substantive differences and variants.",
+    "checks": [
+      "Every source stat block located independently by printed heading and column order.",
+      "All ability scores and printed modifiers, AC, HP/dice, movement, saves, skills, defenses, senses, languages, CR and XP compared.",
+      "Complete feature wording and usage limits retained in source order with separate action, reaction, and legendary-action sections.",
+      "Printed discrepancies checked on source images: bear attacks, dragon movement, Solar death threshold, devil CR/immunities, swarm skills, NPC HP/skills, Kraken attacks, Purple Worm attacks, Assassin damage and Harpy/Werewolf wording.",
+      "Structured attack hit bonuses, reach, ranges, and primary damage synchronized with source text."
+    ]
+  }
 }

@@ -1,0 +1,37 @@
+{
+  "kind": "magic-item",
+  "id": "wand-of-polymorph-srd51-2014",
+  "name": "Wand of Polymorph",
+  "edition": "2014",
+  "source": {
+    "book": "SRD 5.1",
+    "page": 249
+  },
+  "category": "Wand",
+  "rarity": "very rare",
+  "rarityOptions": [
+    "very rare"
+  ],
+  "attunement": {
+    "required": true,
+    "requirement": "by a spellcaster"
+  },
+  "body": "This wand has 7 charges. While holding it, you can use an action to expend 1 of its charges to cast the _polymorph_ spell (save DC 15) from it.\n\nThe wand regains 1d6 + 1 expended charges daily at dawn. If you expend the wand's last charge, roll a d20. On a 1, the wand crumbles into ashes and is destroyed.",
+  "aliases": [],
+  "reprints": [],
+  "srd51Status": "SRD/SKIP",
+  "reviewStatus": "transcribed",
+  "provenance": {
+    "provider": "Open5e",
+    "upstreamId": "wand-of-polymorph",
+    "url": "https://raw.githubusercontent.com/open5e/open5e-api/7d21c969d9290259a04ab678addc6c758f4ffa03/data/v1/wotc-srd/MagicItem.json",
+    "revision": "7d21c969d9290259a04ab678addc6c758f4ffa03",
+    "license": "CC-BY-4.0",
+    "corrections": []
+  },
+  "sourceComparison": {
+    "url": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf",
+    "page": 249,
+    "method": "Official metadata and normalized full-entry token comparison; documented corrections applied."
+  }
+}

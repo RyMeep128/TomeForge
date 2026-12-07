@@ -1,0 +1,194 @@
+{
+  "id": "tiefling-race-srd51-2014",
+  "name": "Tiefling",
+  "type": "race",
+  "subtype": null,
+  "ruleset": "2014",
+  "schemaVersion": 1,
+  "source": {
+    "book": "SRD 5.1",
+    "bookCode": "SRD51",
+    "pages": [
+      7
+    ],
+    "publisher": "Wizards of the Coast",
+    "publicationYear": null
+  },
+  "origin": "official",
+  "author": null,
+  "license": {
+    "type": "CC-BY-4.0",
+    "redistributable": true
+  },
+  "tags": null,
+  "aliases": null,
+  "relationships": [
+    {
+      "type": "grants",
+      "targetId": "tiefling-race-srd51-2014-feature-unknown-darkvision",
+      "conditions": [],
+      "external": false
+    },
+    {
+      "type": "grants",
+      "targetId": "tiefling-race-srd51-2014-feature-unknown-hellish-resistance",
+      "conditions": [],
+      "external": false
+    },
+    {
+      "type": "grants",
+      "targetId": "tiefling-race-srd51-2014-feature-3-infernal-legacy",
+      "conditions": [],
+      "external": false
+    }
+  ],
+  "replaces": null,
+  "replacedBy": null,
+  "status": {
+    "transcribed": true,
+    "reviewed": true,
+    "verified": false
+  },
+  "unknowns": {
+    "content.parentRaceId": "not_extracted",
+    "content.subraceIds": "not_extracted",
+    "content.creatureType": "not_extracted",
+    "content.speed.fly": "not_extracted",
+    "content.speed.swim": "not_extracted",
+    "content.speed.climb": "not_extracted",
+    "content.speed.burrow": "not_extracted",
+    "content.abilityScoreBonuses.0.choose": "not_extracted",
+    "content.abilityScoreBonuses.1.choose": "not_extracted",
+    "content.grantedSpellIds": "not_extracted",
+    "content.proficiencies": "not_extracted",
+    "source.publicationYear": "not_extracted",
+    "author": "not_extracted",
+    "subtype": "not_extracted",
+    "tags": "not_extracted",
+    "aliases": "not_extracted",
+    "replaces": "not_extracted",
+    "replacedBy": "not_extracted",
+    "content.traits.0.level": "not_extracted",
+    "content.traits.1.level": "not_extracted"
+  },
+  "enrichment": {
+    "version": 1,
+    "inputHash": "f87b2973441ee8a3f6ffcf1896f4091a4ee867b2ed6a375241bdeff63c205c32",
+    "verifiedFields": [],
+    "evidence": []
+  },
+  "provenance": {
+    "provider": "Official SRD PDF",
+    "upstreamId": "SRD 5.1:7:Tiefling",
+    "url": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf",
+    "revision": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+    "license": "CC-BY-4.0",
+    "corrections": [
+      "Normalized line wraps; reconstructed reading order. Machine extraction requires source-image review."
+    ]
+  },
+  "transcription": {
+    "kind": "race",
+    "id": "tiefling-race-srd51-2014",
+    "name": "Tiefling",
+    "edition": "2014",
+    "source": {
+      "book": "SRD 5.1",
+      "page": 7
+    },
+    "sourcePages": [
+      7
+    ],
+    "reviewStatus": "reviewed",
+    "body": "#### Tiefling Traits\n\nTieflings share certain racial traits as a result of their infernal descent.\n\n**Ability Score Increase.** Your Intelligence score increases by 1, and your Charisma score increases by 2.\n\n**Age.** Tieflings mature at the same rate as humans but live a few years longer.\n\n**Alignment.** Tieflings might not have an innate tendency toward evil, but many of them end up there. Evil or not, an independent nature inclines many tieflings toward a chaotic alignment.\n\n**Size.** Tieflings are about the same size and build as humans. Your size is Medium.\n\n**Speed.** Your base walking speed is 30 feet.\n\n**Darkvision.** Thanks to your infernal heritage, you have superior vision in dark and dim conditions. You can see in dim light within 60 feet of you as if it were bright light, and in darkness as if it were dim light. You can’t discern color in darkness, only shades of gray.\n\n**Hellish Resistance.** You have resistance to fire damage.\n\n**Infernal Legacy.** You know the thaumaturgy cantrip. When you reach 3rd level, you can cast the hellish rebuke spell as a 2nd--level spell once with this trait and regain the ability to do so when you finish a long rest. When you reach 5th level, you can cast the darkness spell once with this trait and regain the ability to do so when you finish a long rest. Charisma is your spellcasting ability for these spells.\n\n**Languages.** You can speak, read, and write Common and Infernal.",
+    "provenance": {
+      "provider": "Official SRD PDF",
+      "upstreamId": "SRD 5.1:7:Tiefling",
+      "url": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf",
+      "revision": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+      "license": "CC-BY-4.0",
+      "corrections": [
+        "Normalized line wraps; reconstructed reading order. Machine extraction requires source-image review."
+      ]
+    },
+    "reviewEvidence": {
+      "source": {
+        "book": "SRD 5.1",
+        "sha256": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+        "pages": [
+          7
+        ],
+        "url": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf"
+      },
+      "contentHash": "42d79a3a9305f5821d255b0f0d6b990fa3fb5a90378ec5ed39e8f4f563927f96",
+      "method": "Complete ordered digital source comparison for an entry without non-linear tables.",
+      "checks": [
+        "Full source heading and exact section boundaries checked.",
+        "Complete ordered wording, numbers, dice, and arithmetic signs match the official source.",
+        "No table cells are inferred or excluded from this entry."
+      ]
+    }
+  },
+  "sections": [
+    {
+      "heading": "Tiefling Traits",
+      "depth": 4,
+      "markdown": "Tieflings share certain racial traits as a result of their infernal descent.\n\n**Ability Score Increase.** Your Intelligence score increases by 1, and your Charisma score increases by 2.\n\n**Age.** Tieflings mature at the same rate as humans but live a few years longer.\n\n**Alignment.** Tieflings might not have an innate tendency toward evil, but many of them end up there. Evil or not, an independent nature inclines many tieflings toward a chaotic alignment.\n\n**Size.** Tieflings are about the same size and build as humans. Your size is Medium.\n\n**Speed.** Your base walking speed is 30 feet.\n\n**Darkvision.** Thanks to your infernal heritage, you have superior vision in dark and dim conditions. You can see in dim light within 60 feet of you as if it were bright light, and in darkness as if it were dim light. You can’t discern color in darkness, only shades of gray.\n\n**Hellish Resistance.** You have resistance to fire damage.\n\n**Infernal Legacy.** You know the thaumaturgy cantrip. When you reach 3rd level, you can cast the hellish rebuke spell as a 2nd--level spell once with this trait and regain the ability to do so when you finish a long rest. When you reach 5th level, you can cast the darkness spell once with this trait and regain the ability to do so when you finish a long rest. Charisma is your spellcasting ability for these spells.\n\n**Languages.** You can speak, read, and write Common and Infernal."
+    }
+  ],
+  "tables": [],
+  "content": {
+    "parentRaceId": null,
+    "subraceIds": null,
+    "creatureType": null,
+    "sizes": [
+      "Medium"
+    ],
+    "speed": {
+      "walk": 30,
+      "fly": null,
+      "swim": null,
+      "climb": null,
+      "burrow": null
+    },
+    "abilityScoreBonuses": [
+      {
+        "abilities": [
+          "intelligence"
+        ],
+        "amount": 1,
+        "choose": null,
+        "description": "Your Intelligence score increases by 1"
+      },
+      {
+        "abilities": [
+          "charisma"
+        ],
+        "amount": 2,
+        "choose": null,
+        "description": "your Charisma score increases by 2"
+      }
+    ],
+    "languages": [
+      "Common",
+      "Infernal"
+    ],
+    "traits": [
+      {
+        "level": null,
+        "featureId": "tiefling-race-srd51-2014-feature-unknown-darkvision"
+      },
+      {
+        "level": null,
+        "featureId": "tiefling-race-srd51-2014-feature-unknown-hellish-resistance"
+      },
+      {
+        "level": 3,
+        "featureId": "tiefling-race-srd51-2014-feature-3-infernal-legacy"
+      }
+    ],
+    "grantedSpellIds": null,
+    "proficiencies": null,
+    "description": "#### Tiefling Traits\n\nTieflings share certain racial traits as a result of their infernal descent.\n\n**Ability Score Increase.** Your Intelligence score increases by 1, and your Charisma score increases by 2.\n\n**Age.** Tieflings mature at the same rate as humans but live a few years longer.\n\n**Alignment.** Tieflings might not have an innate tendency toward evil, but many of them end up there. Evil or not, an independent nature inclines many tieflings toward a chaotic alignment.\n\n**Size.** Tieflings are about the same size and build as humans. Your size is Medium.\n\n**Speed.** Your base walking speed is 30 feet.\n\n**Darkvision.** Thanks to your infernal heritage, you have superior vision in dark and dim conditions. You can see in dim light within 60 feet of you as if it were bright light, and in darkness as if it were dim light. You can’t discern color in darkness, only shades of gray.\n\n**Hellish Resistance.** You have resistance to fire damage.\n\n**Infernal Legacy.** You know the thaumaturgy cantrip. When you reach 3rd level, you can cast the hellish rebuke spell as a 2nd--level spell once with this trait and regain the ability to do so when you finish a long rest. When you reach 5th level, you can cast the darkness spell once with this trait and regain the ability to do so when you finish a long rest. Charisma is your spellcasting ability for these spells.\n\n**Languages.** You can speak, read, and write Common and Infernal."
+  }
+}

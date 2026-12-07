@@ -1,0 +1,44 @@
+{
+  "kind": "rules",
+  "id": "languages-rules-srd51-2014",
+  "name": "Languages",
+  "edition": "2014",
+  "source": {
+    "book": "SRD 5.1",
+    "page": 59
+  },
+  "sourcePages": [
+    59
+  ],
+  "reviewStatus": "reviewed",
+  "body": "Your race indicates the languages your character can speak by default, and your background might give you access to one or more additional languages of your choice. Note these languages on your character sheet. Choose your languages from the Standard Languages table, or choose one that is common in your campaign. With your GM’s permission, you can instead choose a language from the Exotic Languages table or a secret language, such as thieves’ cant or the tongue of druids. Some of these languages are actually families of languages with many dialects. For example, the Primordial language includes the Auran, Aquan, Ignan, and Terran dialects, one for each of the four elemental planes. Creatures that speak different dialects of the same language can communicate with one another.\n\n#### Standard Languages\n\n| Language | Typical Speakers | Script |\n| --- | --- | --- |\n| Common | Humans | Common |\n| Dwarvish | Dwarves | Dwarvish |\n| Elvish | Elves | Elvish |\n| Giant | Ogres, giants | Dwarvish |\n| Gnomish | Gnomes | Dwarvish |\n| Goblin | Goblinoids | Dwarvish |\n| Halfling | Halflings | Common |\n| Orc | Orcs | Dwarvish |\n\n#### Exotic Languages\n\n| Language | Typical Speakers | Script |\n| --- | --- | --- |\n| Abyssal | Demons | Infernal |\n| Celestial | Celestials | Celestial |\n| Draconic | Dragons, dragonborn | Draconic |\n| Deep Speech | Aboleths, cloakers | — |\n| Infernal | Devils | Infernal |\n| Primordial | Elementals | Dwarvish |\n| Sylvan | Fey creatures | Elvish |\n| Undercommon | Underworld traders | Elvish |",
+  "provenance": {
+    "provider": "Official SRD PDF",
+    "upstreamId": "SRD 5.1:59:Languages",
+    "url": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf",
+    "revision": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+    "license": "CC-BY-4.0",
+    "corrections": [
+      "Normalized line wraps; reconstructed reading order. Machine extraction requires source-image review."
+    ]
+  },
+  "reviewEvidence": {
+    "source": {
+      "book": "SRD 5.1",
+      "sha256": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+      "pages": [
+        59
+      ],
+      "url": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf"
+    },
+    "contentHash": "2a857854d2fc33009a3ef8c49e71f510def629b1b046c74000ec381d4c518d5b",
+    "method": "Complete digital source wording with individually source-image checked reference tables and sidebar structure.",
+    "checks": [
+      "All printed rows and columns checked, including split-column continuations and wrapped cells.",
+      "Reconstructed Travel Pace units and the Normal row’s no-effect cell; kept the −5 passive Perception penalty.",
+      "Reconstructed Exhaustion’s six levels and complete recovery/stacking paragraphs; combat sidebar restored as five numbered steps.",
+      "Checked object AC/HP dice, poison prices/types, trap DC/attack/damage ranges, coin ratios, XP/CR and proficiency bonuses.",
+      "Paragraphs outside the corrected table ranges are preserved verbatim from the source-derived entry."
+    ]
+  }
+}

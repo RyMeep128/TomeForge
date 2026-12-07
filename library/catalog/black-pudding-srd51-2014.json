@@ -1,0 +1,281 @@
+{
+  "id": "black-pudding-srd51-2014",
+  "name": "Black Pudding",
+  "type": "creature",
+  "subtype": null,
+  "ruleset": "2014",
+  "schemaVersion": 1,
+  "source": {
+    "book": "SRD 5.1",
+    "bookCode": "SRD51",
+    "pages": [
+      337
+    ],
+    "publisher": "Wizards of the Coast",
+    "publicationYear": null
+  },
+  "origin": "official",
+  "author": null,
+  "license": {
+    "type": "CC-BY-4.0",
+    "redistributable": true
+  },
+  "tags": null,
+  "aliases": null,
+  "relationships": [],
+  "replaces": null,
+  "replacedBy": null,
+  "status": {
+    "transcribed": true,
+    "reviewed": true,
+    "verified": false
+  },
+  "unknowns": {
+    "content.proficiencyBonus": "not_extracted",
+    "content.habitats": "not_extracted",
+    "source.publicationYear": "not_extracted",
+    "author": "not_extracted",
+    "subtype": "not_extracted",
+    "tags": "not_extracted",
+    "aliases": "not_extracted",
+    "replaces": "not_extracted",
+    "replacedBy": "not_extracted"
+  },
+  "enrichment": {
+    "version": 1,
+    "inputHash": "dacd009a5cd4f5a112133c19403124d3407cc6fb2a2774e0bcd9991a9248464c",
+    "verifiedFields": [],
+    "evidence": []
+  },
+  "provenance": {
+    "provider": "Open5e",
+    "upstreamId": "srd_black-pudding",
+    "url": "https://github.com/open5e/open5e-api/tree/7d21c969d9290259a04ab678addc6c758f4ffa03/data/v2/wizards-of-the-coast/srd-2014",
+    "revision": "7d21c969d9290259a04ab678addc6c758f4ffa03",
+    "license": "CC-BY-4.0",
+    "corrections": []
+  },
+  "transcription": {
+    "kind": "creature",
+    "id": "black-pudding-srd51-2014",
+    "name": "Black Pudding",
+    "edition": "2014",
+    "source": {
+      "book": "SRD 5.1",
+      "page": 337
+    },
+    "provenance": {
+      "provider": "Open5e",
+      "upstreamId": "srd_black-pudding",
+      "url": "https://github.com/open5e/open5e-api/tree/7d21c969d9290259a04ab678addc6c758f4ffa03/data/v2/wizards-of-the-coast/srd-2014",
+      "revision": "7d21c969d9290259a04ab678addc6c758f4ffa03",
+      "license": "CC-BY-4.0",
+      "corrections": []
+    },
+    "size": "Large",
+    "type": "Ooze",
+    "alignment": "unaligned",
+    "cr": 4,
+    "armorClass": 7,
+    "armorDetail": "",
+    "hitPoints": 85,
+    "hitDice": "10d10+30",
+    "speed": {
+      "walk": 20,
+      "climb": 20
+    },
+    "hover": false,
+    "swarm": false,
+    "abilities": {
+      "strength": 16,
+      "dexterity": 5,
+      "constitution": 16,
+      "intelligence": 1,
+      "wisdom": 6,
+      "charisma": 1
+    },
+    "saves": {},
+    "skills": {},
+    "defenses": [
+      {
+        "label": "Damage Immunities",
+        "text": "acid, cold, lightning, slashing"
+      },
+      {
+        "label": "Condition Immunities",
+        "text": "blinded, charmed, deafened, exhaustion, frightened, prone"
+      }
+    ],
+    "senses": "blindsight 60 ft. (blind beyond this radius), passive Perception 8",
+    "languages": "—",
+    "description": "",
+    "legendaryDescription": "",
+    "traits": [
+      {
+        "name": "Amorphous",
+        "description": "The pudding can move through a space as narrow as 1 inch wide without squeezing."
+      },
+      {
+        "name": "Corrosive Form",
+        "description": "A creature that touches the pudding or hits it with a melee attack while within 5 feet of it takes 4 (1d8) acid damage. Any nonmagical weapon made of metal or wood that hits the pudding corrodes. After dealing damage, the weapon takes a permanent and cumulative -1 penalty to damage rolls. If its penalty drops to -5, the weapon is destroyed. Nonmagical ammunition made of metal or wood that hits the pudding is destroyed after dealing damage. The pudding can eat through 2---inch---thick, nonmagical wood or metal in 1 round."
+      },
+      {
+        "name": "Spider Climb",
+        "description": "The pudding can climb difficult surfaces, including upside down on ceilings, without needing to make an ability check."
+      }
+    ],
+    "actions": [
+      {
+        "name": "Pseudopod",
+        "section": "ACTION",
+        "order": 0,
+        "description": "Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 6 (1d6 + 3) bludgeoning damage plus 18 (4d8) acid damage. In addition, nonmagical armor worn by the target is partly dissolved and takes a permanent and cumulative -1 penalty to the AC it offers. The armor is destroyed if the penalty reduces its AC to 10.",
+        "attacks": [
+          {
+            "attack_type": "WEAPON",
+            "damage_bonus": 3,
+            "damage_die_count": 1,
+            "damage_die_type": "D6",
+            "damage_type": "bludgeoning",
+            "distance_unit": null,
+            "extra_damage_bonus": null,
+            "extra_damage_die_count": null,
+            "extra_damage_die_type": null,
+            "extra_damage_type": "acid",
+            "long_range": null,
+            "name": "Pseudopod attack",
+            "parent": "srd_black-pudding_pseudopod",
+            "range": null,
+            "reach": 5,
+            "target_creature_only": false,
+            "to_hit_mod": 5
+          }
+        ]
+      },
+      {
+        "name": "Split",
+        "section": "REACTION",
+        "order": 0,
+        "description": "When a pudding that is Medium or larger is subjected to lightning or slashing damage, it splits into two new puddings if it has at least 10 hit points. Each new pudding has hit points equal to half the original pudding’s, rounded down. New puddings are one size smaller than the original pudding.",
+        "attacks": []
+      }
+    ],
+    "typeLine": "Large ooze, unaligned",
+    "experiencePoints": 1100,
+    "sourcePages": [
+      337
+    ],
+    "reviewStatus": "reviewed",
+    "reviewEvidence": {
+      "source": {
+        "book": "SRD 5.1",
+        "sha256": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+        "pages": [
+          337
+        ],
+        "url": "https://media.wizards.com/2023/downloads/dnd/SRD_CC_v5.1.pdf"
+      },
+      "contentHash": "fa70bd81bca414527fde783d77343595382f22831e0d9d1c15700a2179d3845b",
+      "method": "Complete field-by-field and ordered digital source comparison; source-image review of substantive differences and variants.",
+      "checks": [
+        "Every source stat block located independently by printed heading and column order.",
+        "All ability scores and printed modifiers, AC, HP/dice, movement, saves, skills, defenses, senses, languages, CR and XP compared.",
+        "Complete feature wording and usage limits retained in source order with separate action, reaction, and legendary-action sections.",
+        "Printed discrepancies checked on source images: bear attacks, dragon movement, Solar death threshold, devil CR/immunities, swarm skills, NPC HP/skills, Kraken attacks, Purple Worm attacks, Assassin damage and Harpy/Werewolf wording.",
+        "Structured attack hit bonuses, reach, ranges, and primary damage synchronized with source text."
+      ]
+    }
+  },
+  "sections": [],
+  "tables": [],
+  "content": {
+    "size": "Large",
+    "creatureType": "Ooze",
+    "creatureSubtypes": [],
+    "alignment": "unaligned",
+    "challengeRating": 4,
+    "experiencePoints": 1100,
+    "proficiencyBonus": null,
+    "armorClass": {
+      "value": 7,
+      "description": ""
+    },
+    "hitPoints": {
+      "average": 85,
+      "dice": "10d10+30",
+      "description": "85 (10d10+30)"
+    },
+    "speed": {
+      "walk": 20,
+      "fly": 0,
+      "swim": 0,
+      "burrow": 0,
+      "climb": 20
+    },
+    "hover": false,
+    "swarm": false,
+    "abilityScores": {
+      "strength": 16,
+      "dexterity": 5,
+      "constitution": 16,
+      "intelligence": 1,
+      "wisdom": 6,
+      "charisma": 1
+    },
+    "savingThrows": {},
+    "skills": {},
+    "damageImmunities": [
+      "acid",
+      "cold",
+      "lightning",
+      "slashing"
+    ],
+    "damageResistances": [],
+    "damageVulnerabilities": [],
+    "conditionImmunities": [
+      "blinded",
+      "charmed",
+      "deafened",
+      "exhaustion",
+      "frightened",
+      "prone"
+    ],
+    "senses": {
+      "description": "blindsight 60 ft. (blind beyond this radius), passive Perception 8"
+    },
+    "languages": [],
+    "habitats": null,
+    "traits": [
+      {
+        "name": "Amorphous",
+        "description": "The pudding can move through a space as narrow as 1 inch wide without squeezing."
+      },
+      {
+        "name": "Corrosive Form",
+        "description": "A creature that touches the pudding or hits it with a melee attack while within 5 feet of it takes 4 (1d8) acid damage. Any nonmagical weapon made of metal or wood that hits the pudding corrodes. After dealing damage, the weapon takes a permanent and cumulative -1 penalty to damage rolls. If its penalty drops to -5, the weapon is destroyed. Nonmagical ammunition made of metal or wood that hits the pudding is destroyed after dealing damage. The pudding can eat through 2---inch---thick, nonmagical wood or metal in 1 round."
+      },
+      {
+        "name": "Spider Climb",
+        "description": "The pudding can climb difficult surfaces, including upside down on ceilings, without needing to make an ability check."
+      }
+    ],
+    "actions": [
+      {
+        "name": "Pseudopod",
+        "description": "Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 6 (1d6 + 3) bludgeoning damage plus 18 (4d8) acid damage. In addition, nonmagical armor worn by the target is partly dissolved and takes a permanent and cumulative -1 penalty to the AC it offers. The armor is destroyed if the penalty reduces its AC to 10."
+      }
+    ],
+    "bonusActions": [],
+    "reactions": [
+      {
+        "name": "Split",
+        "description": "When a pudding that is Medium or larger is subjected to lightning or slashing damage, it splits into two new puddings if it has at least 10 hit points. Each new pudding has hit points equal to half the original pudding’s, rounded down. New puddings are one size smaller than the original pudding."
+      }
+    ],
+    "legendaryActions": [],
+    "mythicActions": [],
+    "lairActions": [],
+    "spellcasting": [],
+    "description": ""
+  }
+}

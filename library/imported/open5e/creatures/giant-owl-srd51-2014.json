@@ -4,7 +4,8 @@
   "name": "Giant Owl",
   "edition": "2014",
   "source": {
-    "book": "SRD 5.1"
+    "book": "SRD 5.1",
+    "page": 377
   },
   "provenance": {
     "provider": "Open5e",
@@ -43,13 +44,13 @@
   },
   "defenses": [],
   "senses": "darkvision 120 ft., passive Perception 15",
-  "languages": "Giant Owl, understands Common, Elvish, and Sylvan but can't speak",
-  "description": "**Giant owls** often befriend fey and other sylvan creatures and are guardians of their woodland realms.",
+  "languages": "Giant Owl, understands Common, Elvish, and Sylvan but can’t speak them",
+  "description": "Giant owls often befriend fey and other sylvan creatures and are guardians of their woodland realms.",
   "legendaryDescription": "",
   "traits": [
     {
       "name": "Flyby",
-      "description": "The owl doesn't provoke opportunity attacks when it flies out of an enemy's reach."
+      "description": "The owl doesn’t provoke opportunity attacks when it flies out of an enemy’s reach."
     },
     {
       "name": "Keen Hearing and Sight",
@@ -59,13 +60,13 @@
   "actions": [
     {
       "name": "Talons",
-      "description": "Melee Weapon Attack: +3 to hit, reach 5 ft., one target. Hit: 8 (2d6 + 1) slashing damage.",
       "section": "ACTION",
       "order": 0,
+      "description": "Melee Weapon Attack: +3 to hit, reach 5 ft., one target. Hit: 8 (2d6 + 1) slashing damage.",
       "attacks": [
         {
           "attack_type": "WEAPON",
-          "damage_bonus": null,
+          "damage_bonus": 1,
           "damage_die_count": 2,
           "damage_die_type": "D6",
           "damage_type": "slashing",
@@ -84,5 +85,30 @@
         }
       ]
     }
-  ]
+  ],
+  "typeLine": "Large beast, neutral",
+  "experiencePoints": 50,
+  "sourcePages": [
+    377
+  ],
+  "reviewStatus": "reviewed",
+  "reviewEvidence": {
+    "source": {
+      "book": "SRD 5.1",
+      "sha256": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+      "pages": [
+        377
+      ],
+      "url": "https://media.wizards.com/2023/downloads/dnd/SRD_CC_v5.1.pdf"
+    },
+    "contentHash": "7a686ff189bf8c7a9b4e21efe887785609dcb9bfaf9ece37e2c50a100afcd80e",
+    "method": "Complete field-by-field and ordered digital source comparison; source-image review of substantive differences and variants.",
+    "checks": [
+      "Every source stat block located independently by printed heading and column order.",
+      "All ability scores and printed modifiers, AC, HP/dice, movement, saves, skills, defenses, senses, languages, CR and XP compared.",
+      "Complete feature wording and usage limits retained in source order with separate action, reaction, and legendary-action sections.",
+      "Printed discrepancies checked on source images: bear attacks, dragon movement, Solar death threshold, devil CR/immunities, swarm skills, NPC HP/skills, Kraken attacks, Purple Worm attacks, Assassin damage and Harpy/Werewolf wording.",
+      "Structured attack hit bonuses, reach, ranges, and primary damage synchronized with source text."
+    ]
+  }
 }

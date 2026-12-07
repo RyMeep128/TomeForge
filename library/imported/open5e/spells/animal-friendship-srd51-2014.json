@@ -23,7 +23,8 @@
   "description": "This spell lets you convince a beast that you mean it no harm. Choose a beast that you can see within range. It must see and hear you. If the beast's Intelligence is 4 or higher, the spell fails. Otherwise, the beast must succeed on a Wisdom saving throw or be charmed by you for the spell's duration. If you or one of your companions harms the target, the spells ends.",
   "higherLevel": "When you cast this spell using a spell slot of 2nd level or higher, you can affect one additional beast for each slot level above 1st.",
   "source": {
-    "book": "SRD 5.1"
+    "book": "SRD 5.1",
+    "page": 115
   },
   "provenance": {
     "provider": "Open5e",
@@ -47,5 +48,26 @@
       "class": "Ranger",
       "kind": "base"
     }
-  ]
+  ],
+  "sourcePages": [
+    115
+  ],
+  "reviewStatus": "reviewed",
+  "reviewEvidence": {
+    "source": {
+      "book": "SRD 5.1",
+      "sha256": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+      "pages": [
+        115
+      ],
+      "url": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf"
+    },
+    "contentHash": "f1af5364f141a3f050c3a088677316685bd3a04ab0404ed71c390d4257776753",
+    "method": "Full official digital-source comparison; source images inspected for discrepancies and tables.",
+    "checks": [
+      "Every casting field compared to the official entry; formatting-only punctuation/case ignored.",
+      "Full description and scaling compared in source order, not a word-presence count.",
+      "SRD p.115 truncated upcasting phrase resolved against the supplied PHB p.212 image."
+    ]
+  }
 }

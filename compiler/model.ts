@@ -16,6 +16,13 @@ export interface Spell {
   description: string;
   higherLevel: string;
   source: { book: string; page?: number };
+  reviewStatus?: 'transcribed' | 'reviewed';
+  reviewEvidence?: {
+    source: { book: string; sha256: string; pages: number[]; url: string };
+    contentHash: string; method: string; checks: string[];
+  };
+  sourcePages?: number[];
+  equivalentSources?: { book: string; name: string; page?: number }[];
   provenance: {
     provider: string;
     upstreamId: string;
@@ -27,7 +34,7 @@ export interface Spell {
 }
 
 export type Provenance = Spell['provenance'];
-export interface Creature extends Pick<Spell, 'id' | 'name' | 'edition' | 'source' | 'provenance'> {
+export interface Creature extends Pick<Spell, 'id' | 'name' | 'edition' | 'source' | 'provenance' | 'reviewStatus' | 'reviewEvidence' | 'sourcePages' | 'equivalentSources'> {
   kind: 'creature';
   size: string;
   type: string;
@@ -35,6 +42,11 @@ export interface Creature extends Pick<Spell, 'id' | 'name' | 'edition' | 'sourc
   cr: number;
   armorClass: number;
   armorDetail: string;
+  armorClassText?: string;
+  typeLine?: string;
+  experiencePoints?: number;
+  speedText?: string;
+  skillsText?: string;
   hitPoints: number;
   hitDice: string;
   speed: Record<string, number>;
@@ -51,11 +63,12 @@ export interface Creature extends Pick<Spell, 'id' | 'name' | 'edition' | 'sourc
   traits: { name: string; description: string }[];
   actions: { name: string; description: string; section: string; order: number; cost?: number; attacks: Record<string, unknown>[] }[];
 }
-export interface MarkdownContent extends Pick<Spell, 'id' | 'name' | 'edition' | 'source' | 'provenance'> {
-  kind: 'subclass' | 'rules';
+export type MarkdownKind = 'subclass' | 'rules' | 'class' | 'race' | 'background' | 'feat' | 'equipment';
+export interface MarkdownContent extends Pick<Spell, 'id' | 'name' | 'edition' | 'source' | 'provenance' | 'reviewStatus' | 'reviewEvidence' | 'sourcePages' | 'equivalentSources'> {
+  kind: MarkdownKind;
   body: string;
 }
-export interface MagicItem extends Pick<Spell, 'id' | 'name' | 'edition' | 'source' | 'provenance'> {
+export interface MagicItem extends Pick<Spell, 'id' | 'name' | 'edition' | 'source' | 'provenance' | 'reviewEvidence' | 'sourcePages' | 'equivalentSources'> {
   kind: 'magic-item';
   category: string;
   rarity: string;
@@ -84,6 +97,8 @@ export function validateContent(value: unknown, file: string): Content {
   if (!c.source?.book) fail('missing source book');
   if (!c.provenance || ['provider', 'upstreamId', 'url', 'revision', 'license'].some(k =>
     typeof c.provenance[k as 'provider'] !== 'string' || !c.provenance[k as 'provider'])) fail('missing provenance');
+  if (c.reviewStatus !== undefined && !['transcribed', 'reviewed'].includes(c.reviewStatus)) fail('invalid reviewStatus');
+  if (c.sourcePages && (!Array.isArray(c.sourcePages) || c.sourcePages.some(p => !Number.isInteger(p) || p < 1))) fail('invalid sourcePages');
   if (c.kind === 'magic-item') {
     for (const field of ['category', 'rarity', 'body'] as const) if (typeof c[field] !== 'string' || !c[field].trim()) fail(`missing ${field}`);
     if (typeof c.attunement?.required !== 'boolean' || typeof c.attunement.requirement !== 'string') fail('invalid attunement');
@@ -108,7 +123,7 @@ export function validateContent(value: unknown, file: string): Content {
     if ([...c.traits, ...c.actions].some(t => typeof t.name !== 'string' || typeof t.description !== 'string')) fail('invalid trait/action text');
     return c;
   }
-  if (!['subclass', 'rules'].includes(c.kind) || typeof (c as MarkdownContent).body !== 'string') fail('unsupported content kind or missing body');
+  if (!['subclass', 'rules', 'class', 'race', 'background', 'feat', 'equipment'].includes(c.kind) || typeof (c as MarkdownContent).body !== 'string' || !(c as MarkdownContent).body.trim()) fail('unsupported content kind or missing body');
   return c;
 }
 
@@ -135,6 +150,8 @@ export function validateSpell(value: unknown, file: string): Spell {
   if (s.source.page !== undefined && (!Number.isInteger(s.source.page) || s.source.page < 1)) fail('invalid source page');
   if (!s.provenance || ['provider', 'upstreamId', 'url', 'revision', 'license'].some(k =>
     typeof s.provenance[k as 'provider'] !== 'string' || !s.provenance[k as 'provider'])) fail('missing provenance');
+  if (s.reviewStatus !== undefined && !['transcribed', 'reviewed'].includes(s.reviewStatus)) fail('invalid reviewStatus');
+  if (s.sourcePages && (!Array.isArray(s.sourcePages) || s.sourcePages.some(p => !Number.isInteger(p) || p < 1))) fail('invalid sourcePages');
   if (!Array.isArray(s.provenance.corrections) || !s.provenance.corrections.every(x => typeof x === 'string')) fail('invalid corrections');
   return s;
 }

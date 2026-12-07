@@ -1,0 +1,1556 @@
+{
+  "schemaVersion": 1,
+  "ruleset": "2014",
+  "scope": "SRD 5.1, PHB, Xanathar, and Tasha class/subclass inventories; not all 2014 publications",
+  "sources": [
+    {
+      "book": "PHB-2014",
+      "sourceHash": "3c707344a803f264dd08e1ba0b2c3f8f6b577b167f6758c33d2799f02ec81fcf",
+      "evidencePages": [
+        3
+      ],
+      "method": "Source bookmarks/contents and class-subclass summary table; factual inventory only"
+    },
+    {
+      "book": "XGtE",
+      "sourceHash": "c77f7a51603a8620cffd13fd05f31a1b594783da92ccdf4b16fec0ea5ca1fc4b",
+      "evidencePages": [
+        3,
+        7
+      ],
+      "method": "Source bookmarks/contents and class-subclass summary table; factual inventory only"
+    },
+    {
+      "book": "TCoE",
+      "sourceHash": "8e7550f9c5ba60ec0311f6349ac6a7eb2e902c6078654b4927457202e2d65d97",
+      "evidencePages": [
+        3
+      ],
+      "method": "Source bookmarks/contents and class-subclass summary table; factual inventory only"
+    }
+  ],
+  "expectedBySource": {
+    "SRD 5.1": 12,
+    "PHB-2014": 40,
+    "XGtE": 31,
+    "TCoE": 30
+  },
+  "classes": [
+    {
+      "key": "artificer",
+      "name": "Artificer",
+      "selectionLevel": 3,
+      "baseSources": [
+        {
+          "book": "TCoE",
+          "page": 9
+        }
+      ]
+    },
+    {
+      "key": "barbarian",
+      "name": "Barbarian",
+      "selectionLevel": 3,
+      "baseSources": [
+        {
+          "book": "PHB-2014",
+          "page": 46
+        },
+        {
+          "book": "SRD 5.1",
+          "page": 8
+        }
+      ]
+    },
+    {
+      "key": "bard",
+      "name": "Bard",
+      "selectionLevel": 3,
+      "baseSources": [
+        {
+          "book": "PHB-2014",
+          "page": 51
+        },
+        {
+          "book": "SRD 5.1",
+          "page": 11
+        }
+      ]
+    },
+    {
+      "key": "cleric",
+      "name": "Cleric",
+      "selectionLevel": 1,
+      "baseSources": [
+        {
+          "book": "PHB-2014",
+          "page": 56
+        },
+        {
+          "book": "SRD 5.1",
+          "page": 15
+        }
+      ]
+    },
+    {
+      "key": "druid",
+      "name": "Druid",
+      "selectionLevel": 2,
+      "baseSources": [
+        {
+          "book": "PHB-2014",
+          "page": 64
+        },
+        {
+          "book": "SRD 5.1",
+          "page": 19
+        }
+      ]
+    },
+    {
+      "key": "fighter",
+      "name": "Fighter",
+      "selectionLevel": 3,
+      "baseSources": [
+        {
+          "book": "PHB-2014",
+          "page": 70
+        },
+        {
+          "book": "SRD 5.1",
+          "page": 24
+        }
+      ]
+    },
+    {
+      "key": "monk",
+      "name": "Monk",
+      "selectionLevel": 3,
+      "baseSources": [
+        {
+          "book": "PHB-2014",
+          "page": 76
+        },
+        {
+          "book": "SRD 5.1",
+          "page": 26
+        }
+      ]
+    },
+    {
+      "key": "paladin",
+      "name": "Paladin",
+      "selectionLevel": 3,
+      "baseSources": [
+        {
+          "book": "PHB-2014",
+          "page": 82
+        },
+        {
+          "book": "SRD 5.1",
+          "page": 30
+        }
+      ]
+    },
+    {
+      "key": "ranger",
+      "name": "Ranger",
+      "selectionLevel": 3,
+      "baseSources": [
+        {
+          "book": "PHB-2014",
+          "page": 89
+        },
+        {
+          "book": "SRD 5.1",
+          "page": 35
+        }
+      ]
+    },
+    {
+      "key": "rogue",
+      "name": "Rogue",
+      "selectionLevel": 3,
+      "baseSources": [
+        {
+          "book": "PHB-2014",
+          "page": 94
+        },
+        {
+          "book": "SRD 5.1",
+          "page": 39
+        }
+      ]
+    },
+    {
+      "key": "sorcerer",
+      "name": "Sorcerer",
+      "selectionLevel": 1,
+      "baseSources": [
+        {
+          "book": "PHB-2014",
+          "page": 99
+        },
+        {
+          "book": "SRD 5.1",
+          "page": 42
+        }
+      ]
+    },
+    {
+      "key": "warlock",
+      "name": "Warlock",
+      "selectionLevel": 1,
+      "baseSources": [
+        {
+          "book": "PHB-2014",
+          "page": 105
+        },
+        {
+          "book": "SRD 5.1",
+          "page": 46
+        }
+      ]
+    },
+    {
+      "key": "wizard",
+      "name": "Wizard",
+      "selectionLevel": 2,
+      "baseSources": [
+        {
+          "book": "PHB-2014",
+          "page": 112
+        },
+        {
+          "book": "SRD 5.1",
+          "page": 52
+        }
+      ]
+    }
+  ],
+  "subclasses": [
+    {
+      "key": "alchemist",
+      "name": "Alchemist",
+      "classKey": "artificer",
+      "aliases": [],
+      "sources": [
+        {
+          "book": "TCoE",
+          "page": 14
+        }
+      ]
+    },
+    {
+      "key": "armorer",
+      "name": "Armorer",
+      "classKey": "artificer",
+      "aliases": [],
+      "sources": [
+        {
+          "book": "TCoE",
+          "page": 15
+        }
+      ]
+    },
+    {
+      "key": "artillerist",
+      "name": "Artillerist",
+      "classKey": "artificer",
+      "aliases": [],
+      "sources": [
+        {
+          "book": "TCoE",
+          "page": 17
+        }
+      ]
+    },
+    {
+      "key": "battle-smith",
+      "name": "Battle Smith",
+      "classKey": "artificer",
+      "aliases": [],
+      "sources": [
+        {
+          "book": "TCoE",
+          "page": 18
+        }
+      ]
+    },
+    {
+      "key": "path-of-wild-magic",
+      "name": "Path of Wild Magic",
+      "classKey": "barbarian",
+      "aliases": [],
+      "sources": [
+        {
+          "book": "TCoE",
+          "page": 25
+        }
+      ]
+    },
+    {
+      "key": "path-of-the-ancestral-guardian",
+      "name": "Path of the Ancestral Guardian",
+      "classKey": "barbarian",
+      "aliases": [],
+      "sources": [
+        {
+          "book": "XGtE",
+          "page": 9
+        }
+      ]
+    },
+    {
+      "key": "path-of-the-beast",
+      "name": "Path of the Beast",
+      "classKey": "barbarian",
+      "aliases": [],
+      "sources": [
+        {
+          "book": "TCoE",
+          "page": 24
+        }
+      ]
+    },
+    {
+      "key": "path-of-the-berserker",
+      "name": "Path of the Berserker",
+      "classKey": "barbarian",
+      "aliases": [
+        "Berserker"
+      ],
+      "sources": [
+        {
+          "book": "PHB-2014",
+          "page": 49
+        },
+        {
+          "book": "SRD 5.1",
+          "page": 9
+        }
+      ]
+    },
+    {
+      "key": "path-of-the-storm-herald",
+      "name": "Path of the Storm Herald",
+      "classKey": "barbarian",
+      "aliases": [],
+      "sources": [
+        {
+          "book": "XGtE",
+          "page": 10
+        }
+      ]
+    },
+    {
+      "key": "path-of-the-totem-warrior",
+      "name": "Path of the Totem Warrior",
+      "classKey": "barbarian",
+      "aliases": [
+        "Totem Warrior"
+      ],
+      "sources": [
+        {
+          "book": "PHB-2014",
+          "page": 50
+        }
+      ]
+    },
+    {
+      "key": "path-of-the-zealot",
+      "name": "Path of the Zealot",
+      "classKey": "barbarian",
+      "aliases": [],
+      "sources": [
+        {
+          "book": "XGtE",
+          "page": 11
+        }
+      ]
+    },
+    {
+      "key": "college-of-creation",
+      "name": "College of Creation",
+      "classKey": "bard",
+      "aliases": [],
+      "sources": [
+        {
+          "book": "TCoE",
+          "page": 28
+        }
+      ]
+    },
+    {
+      "key": "college-of-eloquence",
+      "name": "College of Eloquence",
+      "classKey": "bard",
+      "aliases": [],
+      "sources": [
+        {
+          "book": "TCoE",
+          "page": 29
+        }
+      ]
+    },
+    {
+      "key": "college-of-glamour",
+      "name": "College of Glamour",
+      "classKey": "bard",
+      "aliases": [],
+      "sources": [
+        {
+          "book": "XGtE",
+          "page": 14
+        }
+      ]
+    },
+    {
+      "key": "college-of-lore",
+      "name": "College of Lore",
+      "classKey": "bard",
+      "aliases": [
+        "Lore"
+      ],
+      "sources": [
+        {
+          "book": "PHB-2014",
+          "page": 54
+        },
+        {
+          "book": "SRD 5.1",
+          "page": 13
+        }
+      ]
+    },
+    {
+      "key": "college-of-swords",
+      "name": "College of Swords",
+      "classKey": "bard",
+      "aliases": [],
+      "sources": [
+        {
+          "book": "XGtE",
+          "page": 15
+        }
+      ]
+    },
+    {
+      "key": "college-of-valor",
+      "name": "College of Valor",
+      "classKey": "bard",
+      "aliases": [
+        "Valor"
+      ],
+      "sources": [
+        {
+          "book": "PHB-2014",
+          "page": 55
+        }
+      ]
+    },
+    {
+      "key": "college-of-whispers",
+      "name": "College of Whispers",
+      "classKey": "bard",
+      "aliases": [],
+      "sources": [
+        {
+          "book": "XGtE",
+          "page": 16
+        }
+      ]
+    },
+    {
+      "key": "forge-domain",
+      "name": "Forge Domain",
+      "classKey": "cleric",
+      "aliases": [],
+      "sources": [
+        {
+          "book": "XGtE",
+          "page": 18
+        }
+      ]
+    },
+    {
+      "key": "grave-domain",
+      "name": "Grave Domain",
+      "classKey": "cleric",
+      "aliases": [],
+      "sources": [
+        {
+          "book": "XGtE",
+          "page": 19
+        }
+      ]
+    },
+    {
+      "key": "knowledge-domain",
+      "name": "Knowledge Domain",
+      "classKey": "cleric",
+      "aliases": [
+        "Knowledge"
+      ],
+      "sources": [
+        {
+          "book": "PHB-2014",
+          "page": 59
+        }
+      ]
+    },
+    {
+      "key": "life-domain",
+      "name": "Life Domain",
+      "classKey": "cleric",
+      "aliases": [
+        "Life"
+      ],
+      "sources": [
+        {
+          "book": "PHB-2014",
+          "page": 60
+        },
+        {
+          "book": "SRD 5.1",
+          "page": 17
+        }
+      ]
+    },
+    {
+      "key": "light-domain",
+      "name": "Light Domain",
+      "classKey": "cleric",
+      "aliases": [
+        "Light"
+      ],
+      "sources": [
+        {
+          "book": "PHB-2014",
+          "page": 60
+        }
+      ]
+    },
+    {
+      "key": "nature-domain",
+      "name": "Nature Domain",
+      "classKey": "cleric",
+      "aliases": [
+        "Nature"
+      ],
+      "sources": [
+        {
+          "book": "PHB-2014",
+          "page": 61
+        }
+      ]
+    },
+    {
+      "key": "order-domain",
+      "name": "Order Domain",
+      "classKey": "cleric",
+      "aliases": [],
+      "sources": [
+        {
+          "book": "TCoE",
+          "page": 31
+        }
+      ]
+    },
+    {
+      "key": "peace-domain",
+      "name": "Peace Domain",
+      "classKey": "cleric",
+      "aliases": [],
+      "sources": [
+        {
+          "book": "TCoE",
+          "page": 32
+        }
+      ]
+    },
+    {
+      "key": "tempest-domain",
+      "name": "Tempest Domain",
+      "classKey": "cleric",
+      "aliases": [
+        "Tempest"
+      ],
+      "sources": [
+        {
+          "book": "PHB-2014",
+          "page": 62
+        }
+      ]
+    },
+    {
+      "key": "trickery-domain",
+      "name": "Trickery Domain",
+      "classKey": "cleric",
+      "aliases": [
+        "Trickery"
+      ],
+      "sources": [
+        {
+          "book": "PHB-2014",
+          "page": 62
+        }
+      ]
+    },
+    {
+      "key": "twilight-domain",
+      "name": "Twilight Domain",
+      "classKey": "cleric",
+      "aliases": [],
+      "sources": [
+        {
+          "book": "TCoE",
+          "page": 34
+        }
+      ]
+    },
+    {
+      "key": "war-domain",
+      "name": "War Domain",
+      "classKey": "cleric",
+      "aliases": [
+        "War"
+      ],
+      "sources": [
+        {
+          "book": "PHB-2014",
+          "page": 63
+        }
+      ]
+    },
+    {
+      "key": "circle-of-dreams",
+      "name": "Circle of Dreams",
+      "classKey": "druid",
+      "aliases": [],
+      "sources": [
+        {
+          "book": "XGtE",
+          "page": 22
+        }
+      ]
+    },
+    {
+      "key": "circle-of-spores",
+      "name": "Circle of Spores",
+      "classKey": "druid",
+      "aliases": [],
+      "sources": [
+        {
+          "book": "TCoE",
+          "page": 36
+        }
+      ]
+    },
+    {
+      "key": "circle-of-stars",
+      "name": "Circle of Stars",
+      "classKey": "druid",
+      "aliases": [],
+      "sources": [
+        {
+          "book": "TCoE",
+          "page": 38
+        }
+      ]
+    },
+    {
+      "key": "circle-of-wildfire",
+      "name": "Circle of Wildfire",
+      "classKey": "druid",
+      "aliases": [],
+      "sources": [
+        {
+          "book": "TCoE",
+          "page": 39
+        }
+      ]
+    },
+    {
+      "key": "circle-of-the-land",
+      "name": "Circle of the Land",
+      "classKey": "druid",
+      "aliases": [
+        "Land"
+      ],
+      "sources": [
+        {
+          "book": "PHB-2014",
+          "page": 68
+        },
+        {
+          "book": "SRD 5.1",
+          "page": 21
+        }
+      ]
+    },
+    {
+      "key": "circle-of-the-moon",
+      "name": "Circle of the Moon",
+      "classKey": "druid",
+      "aliases": [
+        "Moon"
+      ],
+      "sources": [
+        {
+          "book": "PHB-2014",
+          "page": 69
+        }
+      ]
+    },
+    {
+      "key": "circle-of-the-shepherd",
+      "name": "Circle of the Shepherd",
+      "classKey": "druid",
+      "aliases": [],
+      "sources": [
+        {
+          "book": "XGtE",
+          "page": 23
+        }
+      ]
+    },
+    {
+      "key": "arcane-archer",
+      "name": "Arcane Archer",
+      "classKey": "fighter",
+      "aliases": [],
+      "sources": [
+        {
+          "book": "XGtE",
+          "page": 28
+        }
+      ]
+    },
+    {
+      "key": "battle-master",
+      "name": "Battle Master",
+      "classKey": "fighter",
+      "aliases": [],
+      "sources": [
+        {
+          "book": "PHB-2014",
+          "page": 73
+        }
+      ]
+    },
+    {
+      "key": "cavalier",
+      "name": "Cavalier",
+      "classKey": "fighter",
+      "aliases": [],
+      "sources": [
+        {
+          "book": "XGtE",
+          "page": 30
+        }
+      ]
+    },
+    {
+      "key": "champion",
+      "name": "Champion",
+      "classKey": "fighter",
+      "aliases": [],
+      "sources": [
+        {
+          "book": "PHB-2014",
+          "page": 72
+        },
+        {
+          "book": "SRD 5.1",
+          "page": 25
+        }
+      ]
+    },
+    {
+      "key": "eldritch-knight",
+      "name": "Eldritch Knight",
+      "classKey": "fighter",
+      "aliases": [],
+      "sources": [
+        {
+          "book": "PHB-2014",
+          "page": 74
+        }
+      ]
+    },
+    {
+      "key": "psi-warrior",
+      "name": "Psi Warrior",
+      "classKey": "fighter",
+      "aliases": [],
+      "sources": [
+        {
+          "book": "TCoE",
+          "page": 42
+        }
+      ]
+    },
+    {
+      "key": "rune-knight",
+      "name": "Rune Knight",
+      "classKey": "fighter",
+      "aliases": [],
+      "sources": [
+        {
+          "book": "TCoE",
+          "page": 44
+        }
+      ]
+    },
+    {
+      "key": "samurai",
+      "name": "Samurai",
+      "classKey": "fighter",
+      "aliases": [],
+      "sources": [
+        {
+          "book": "XGtE",
+          "page": 31
+        }
+      ]
+    },
+    {
+      "key": "way-of-mercy",
+      "name": "Way of Mercy",
+      "classKey": "monk",
+      "aliases": [],
+      "sources": [
+        {
+          "book": "TCoE",
+          "page": 49
+        }
+      ]
+    },
+    {
+      "key": "way-of-shadow",
+      "name": "Way of Shadow",
+      "classKey": "monk",
+      "aliases": [
+        "Shadow"
+      ],
+      "sources": [
+        {
+          "book": "PHB-2014",
+          "page": 80
+        }
+      ]
+    },
+    {
+      "key": "way-of-the-astral-self",
+      "name": "Way of the Astral Self",
+      "classKey": "monk",
+      "aliases": [],
+      "sources": [
+        {
+          "book": "TCoE",
+          "page": 50
+        }
+      ]
+    },
+    {
+      "key": "way-of-the-drunken-master",
+      "name": "Way of the Drunken Master",
+      "classKey": "monk",
+      "aliases": [],
+      "sources": [
+        {
+          "book": "XGtE",
+          "page": 33
+        }
+      ]
+    },
+    {
+      "key": "way-of-the-four-elements",
+      "name": "Way of the Four Elements",
+      "classKey": "monk",
+      "aliases": [
+        "Four Elements"
+      ],
+      "sources": [
+        {
+          "book": "PHB-2014",
+          "page": 80
+        }
+      ]
+    },
+    {
+      "key": "way-of-the-kensei",
+      "name": "Way of the Kensei",
+      "classKey": "monk",
+      "aliases": [],
+      "sources": [
+        {
+          "book": "XGtE",
+          "page": 34
+        }
+      ]
+    },
+    {
+      "key": "way-of-the-open-hand",
+      "name": "Way of the Open Hand",
+      "classKey": "monk",
+      "aliases": [
+        "Open Hand"
+      ],
+      "sources": [
+        {
+          "book": "PHB-2014",
+          "page": 79
+        },
+        {
+          "book": "SRD 5.1",
+          "page": 28
+        }
+      ]
+    },
+    {
+      "key": "way-of-the-sun-soul",
+      "name": "Way of the Sun Soul",
+      "classKey": "monk",
+      "aliases": [],
+      "sources": [
+        {
+          "book": "XGtE",
+          "page": 35
+        }
+      ]
+    },
+    {
+      "key": "oath-of-conquest",
+      "name": "Oath of Conquest",
+      "classKey": "paladin",
+      "aliases": [],
+      "sources": [
+        {
+          "book": "XGtE",
+          "page": 37
+        }
+      ]
+    },
+    {
+      "key": "oath-of-devotion",
+      "name": "Oath of Devotion",
+      "classKey": "paladin",
+      "aliases": [
+        "Devotion"
+      ],
+      "sources": [
+        {
+          "book": "PHB-2014",
+          "page": 85
+        },
+        {
+          "book": "SRD 5.1",
+          "page": 32
+        }
+      ]
+    },
+    {
+      "key": "oath-of-glory",
+      "name": "Oath of Glory",
+      "classKey": "paladin",
+      "aliases": [],
+      "sources": [
+        {
+          "book": "TCoE",
+          "page": 53
+        }
+      ]
+    },
+    {
+      "key": "oath-of-redemption",
+      "name": "Oath of Redemption",
+      "classKey": "paladin",
+      "aliases": [],
+      "sources": [
+        {
+          "book": "XGtE",
+          "page": 38
+        }
+      ]
+    },
+    {
+      "key": "oath-of-vengeance",
+      "name": "Oath of Vengeance",
+      "classKey": "paladin",
+      "aliases": [
+        "Vengeance"
+      ],
+      "sources": [
+        {
+          "book": "PHB-2014",
+          "page": 87
+        }
+      ]
+    },
+    {
+      "key": "oath-of-the-ancients",
+      "name": "Oath of the Ancients",
+      "classKey": "paladin",
+      "aliases": [
+        "Ancients",
+        "Oath of Ancients"
+      ],
+      "sources": [
+        {
+          "book": "PHB-2014",
+          "page": 86
+        }
+      ]
+    },
+    {
+      "key": "oath-of-the-watchers",
+      "name": "Oath of the Watchers",
+      "classKey": "paladin",
+      "aliases": [],
+      "sources": [
+        {
+          "book": "TCoE",
+          "page": 54
+        }
+      ]
+    },
+    {
+      "key": "beast-master",
+      "name": "Beast Master",
+      "classKey": "ranger",
+      "aliases": [],
+      "sources": [
+        {
+          "book": "PHB-2014",
+          "page": 93
+        }
+      ]
+    },
+    {
+      "key": "fey-wanderer",
+      "name": "Fey Wanderer",
+      "classKey": "ranger",
+      "aliases": [],
+      "sources": [
+        {
+          "book": "TCoE",
+          "page": 58
+        }
+      ]
+    },
+    {
+      "key": "gloom-stalker",
+      "name": "Gloom Stalker",
+      "classKey": "ranger",
+      "aliases": [],
+      "sources": [
+        {
+          "book": "XGtE",
+          "page": 41
+        }
+      ]
+    },
+    {
+      "key": "horizon-walker",
+      "name": "Horizon Walker",
+      "classKey": "ranger",
+      "aliases": [],
+      "sources": [
+        {
+          "book": "XGtE",
+          "page": 42
+        }
+      ]
+    },
+    {
+      "key": "hunter",
+      "name": "Hunter",
+      "classKey": "ranger",
+      "aliases": [],
+      "sources": [
+        {
+          "book": "PHB-2014",
+          "page": 93
+        },
+        {
+          "book": "SRD 5.1",
+          "page": 37
+        }
+      ]
+    },
+    {
+      "key": "monster-slayer",
+      "name": "Monster Slayer",
+      "classKey": "ranger",
+      "aliases": [],
+      "sources": [
+        {
+          "book": "XGtE",
+          "page": 43
+        }
+      ]
+    },
+    {
+      "key": "swarmkeeper",
+      "name": "Swarmkeeper",
+      "classKey": "ranger",
+      "aliases": [],
+      "sources": [
+        {
+          "book": "TCoE",
+          "page": 59
+        }
+      ]
+    },
+    {
+      "key": "arcane-trickster",
+      "name": "Arcane Trickster",
+      "classKey": "rogue",
+      "aliases": [
+        "Arcane Trickser"
+      ],
+      "sources": [
+        {
+          "book": "PHB-2014",
+          "page": 97
+        }
+      ]
+    },
+    {
+      "key": "assassin",
+      "name": "Assassin",
+      "classKey": "rogue",
+      "aliases": [],
+      "sources": [
+        {
+          "book": "PHB-2014",
+          "page": 97
+        }
+      ]
+    },
+    {
+      "key": "inquisitive",
+      "name": "Inquisitive",
+      "classKey": "rogue",
+      "aliases": [],
+      "sources": [
+        {
+          "book": "XGtE",
+          "page": 45
+        }
+      ]
+    },
+    {
+      "key": "mastermind",
+      "name": "Mastermind",
+      "classKey": "rogue",
+      "aliases": [],
+      "sources": [
+        {
+          "book": "XGtE",
+          "page": 46
+        }
+      ]
+    },
+    {
+      "key": "phantom",
+      "name": "Phantom",
+      "classKey": "rogue",
+      "aliases": [],
+      "sources": [
+        {
+          "book": "TCoE",
+          "page": 62
+        }
+      ]
+    },
+    {
+      "key": "scout",
+      "name": "Scout",
+      "classKey": "rogue",
+      "aliases": [],
+      "sources": [
+        {
+          "book": "XGtE",
+          "page": 47
+        }
+      ]
+    },
+    {
+      "key": "soulknife",
+      "name": "Soulknife",
+      "classKey": "rogue",
+      "aliases": [],
+      "sources": [
+        {
+          "book": "TCoE",
+          "page": 63
+        }
+      ]
+    },
+    {
+      "key": "swashbuckler",
+      "name": "Swashbuckler",
+      "classKey": "rogue",
+      "aliases": [],
+      "sources": [
+        {
+          "book": "XGtE",
+          "page": 47
+        }
+      ]
+    },
+    {
+      "key": "thief",
+      "name": "Thief",
+      "classKey": "rogue",
+      "aliases": [],
+      "sources": [
+        {
+          "book": "PHB-2014",
+          "page": 97
+        },
+        {
+          "book": "SRD 5.1",
+          "page": 40
+        }
+      ]
+    },
+    {
+      "key": "aberrant-mind",
+      "name": "Aberrant Mind",
+      "classKey": "sorcerer",
+      "aliases": [],
+      "sources": [
+        {
+          "book": "TCoE",
+          "page": 66
+        }
+      ]
+    },
+    {
+      "key": "clockwork-soul",
+      "name": "Clockwork Soul",
+      "classKey": "sorcerer",
+      "aliases": [],
+      "sources": [
+        {
+          "book": "TCoE",
+          "page": 68
+        }
+      ]
+    },
+    {
+      "key": "divine-soul",
+      "name": "Divine Soul",
+      "classKey": "sorcerer",
+      "aliases": [],
+      "sources": [
+        {
+          "book": "XGtE",
+          "page": 50
+        }
+      ]
+    },
+    {
+      "key": "draconic-bloodline",
+      "name": "Draconic Bloodline",
+      "classKey": "sorcerer",
+      "aliases": [],
+      "sources": [
+        {
+          "book": "PHB-2014",
+          "page": 102
+        },
+        {
+          "book": "SRD 5.1",
+          "page": 44
+        }
+      ]
+    },
+    {
+      "key": "shadow-magic",
+      "name": "Shadow Magic",
+      "classKey": "sorcerer",
+      "aliases": [],
+      "sources": [
+        {
+          "book": "XGtE",
+          "page": 50
+        }
+      ]
+    },
+    {
+      "key": "storm-sorcery",
+      "name": "Storm Sorcery",
+      "classKey": "sorcerer",
+      "aliases": [],
+      "sources": [
+        {
+          "book": "XGtE",
+          "page": 51
+        }
+      ]
+    },
+    {
+      "key": "wild-magic",
+      "name": "Wild Magic",
+      "classKey": "sorcerer",
+      "aliases": [],
+      "sources": [
+        {
+          "book": "PHB-2014",
+          "page": 103
+        }
+      ]
+    },
+    {
+      "key": "the-archfey",
+      "name": "The Archfey",
+      "classKey": "warlock",
+      "aliases": [
+        "Archfey"
+      ],
+      "sources": [
+        {
+          "book": "PHB-2014",
+          "page": 108
+        }
+      ]
+    },
+    {
+      "key": "the-celestial",
+      "name": "The Celestial",
+      "classKey": "warlock",
+      "aliases": [],
+      "sources": [
+        {
+          "book": "XGtE",
+          "page": 54
+        }
+      ]
+    },
+    {
+      "key": "the-fathomless",
+      "name": "The Fathomless",
+      "classKey": "warlock",
+      "aliases": [],
+      "sources": [
+        {
+          "book": "TCoE",
+          "page": 72
+        }
+      ]
+    },
+    {
+      "key": "the-fiend",
+      "name": "The Fiend",
+      "classKey": "warlock",
+      "aliases": [
+        "Fiend"
+      ],
+      "sources": [
+        {
+          "book": "PHB-2014",
+          "page": 109
+        },
+        {
+          "book": "SRD 5.1",
+          "page": 50
+        }
+      ]
+    },
+    {
+      "key": "the-genie",
+      "name": "The Genie",
+      "classKey": "warlock",
+      "aliases": [],
+      "sources": [
+        {
+          "book": "TCoE",
+          "page": 73
+        }
+      ]
+    },
+    {
+      "key": "the-great-old-one",
+      "name": "The Great Old One",
+      "classKey": "warlock",
+      "aliases": [
+        "Great Old One"
+      ],
+      "sources": [
+        {
+          "book": "PHB-2014",
+          "page": 109
+        }
+      ]
+    },
+    {
+      "key": "the-hexblade",
+      "name": "The Hexblade",
+      "classKey": "warlock",
+      "aliases": [],
+      "sources": [
+        {
+          "book": "XGtE",
+          "page": 55
+        }
+      ]
+    },
+    {
+      "key": "bladesinging",
+      "name": "Bladesinging",
+      "classKey": "wizard",
+      "aliases": [],
+      "sources": [
+        {
+          "book": "TCoE",
+          "page": 76
+        }
+      ]
+    },
+    {
+      "key": "order-of-scribes",
+      "name": "Order of Scribes",
+      "classKey": "wizard",
+      "aliases": [],
+      "sources": [
+        {
+          "book": "TCoE",
+          "page": 77
+        }
+      ]
+    },
+    {
+      "key": "school-of-abjuration",
+      "name": "School of Abjuration",
+      "classKey": "wizard",
+      "aliases": [
+        "Abjuration"
+      ],
+      "sources": [
+        {
+          "book": "PHB-2014",
+          "page": 115
+        }
+      ]
+    },
+    {
+      "key": "school-of-conjuration",
+      "name": "School of Conjuration",
+      "classKey": "wizard",
+      "aliases": [
+        "Conjuration"
+      ],
+      "sources": [
+        {
+          "book": "PHB-2014",
+          "page": 116
+        }
+      ]
+    },
+    {
+      "key": "school-of-divination",
+      "name": "School of Divination",
+      "classKey": "wizard",
+      "aliases": [
+        "Divination"
+      ],
+      "sources": [
+        {
+          "book": "PHB-2014",
+          "page": 116
+        }
+      ]
+    },
+    {
+      "key": "school-of-enchantment",
+      "name": "School of Enchantment",
+      "classKey": "wizard",
+      "aliases": [
+        "Enchantment"
+      ],
+      "sources": [
+        {
+          "book": "PHB-2014",
+          "page": 117
+        }
+      ]
+    },
+    {
+      "key": "school-of-evocation",
+      "name": "School of Evocation",
+      "classKey": "wizard",
+      "aliases": [
+        "Evocation"
+      ],
+      "sources": [
+        {
+          "book": "PHB-2014",
+          "page": 117
+        },
+        {
+          "book": "SRD 5.1",
+          "page": 54
+        }
+      ]
+    },
+    {
+      "key": "school-of-illusion",
+      "name": "School of Illusion",
+      "classKey": "wizard",
+      "aliases": [
+        "Illusion"
+      ],
+      "sources": [
+        {
+          "book": "PHB-2014",
+          "page": 118
+        }
+      ]
+    },
+    {
+      "key": "school-of-necromancy",
+      "name": "School of Necromancy",
+      "classKey": "wizard",
+      "aliases": [
+        "Necromancy"
+      ],
+      "sources": [
+        {
+          "book": "PHB-2014",
+          "page": 118
+        }
+      ]
+    },
+    {
+      "key": "school-of-transmutation",
+      "name": "School of Transmutation",
+      "classKey": "wizard",
+      "aliases": [
+        "Transmutation"
+      ],
+      "sources": [
+        {
+          "book": "PHB-2014",
+          "page": 119
+        }
+      ]
+    },
+    {
+      "key": "war-magic",
+      "name": "War Magic",
+      "classKey": "wizard",
+      "aliases": [],
+      "sources": [
+        {
+          "book": "XGtE",
+          "page": 59
+        }
+      ]
+    }
+  ]
+}

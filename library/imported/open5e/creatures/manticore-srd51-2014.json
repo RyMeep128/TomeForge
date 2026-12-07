@@ -4,7 +4,8 @@
   "name": "Manticore",
   "edition": "2014",
   "source": {
-    "book": "SRD 5.1"
+    "book": "SRD 5.1",
+    "page": 329
   },
   "provenance": {
     "provider": "Open5e",
@@ -40,32 +41,32 @@
   "skills": {},
   "defenses": [],
   "senses": "darkvision 60 ft., passive Perception 11",
-  "languages": "—",
+  "languages": "Common",
   "description": "",
   "legendaryDescription": "",
   "traits": [
     {
       "name": "Tail Spike Regrowth",
-      "description": "The manticore has twenty-four tail spikes. Used spikes regrow when the manticore finishes a long rest."
+      "description": "The manticore has twenty---four tail spikes. Used spikes regrow when the manticore finishes a long rest."
     }
   ],
   "actions": [
     {
       "name": "Multiattack",
-      "description": "The manticore makes three attacks: one with its bite and two with its claws or three with its tail spikes.",
       "section": "ACTION",
       "order": 0,
+      "description": "The manticore makes three attacks: one with its bite and two with its claws or three with its tail spikes.",
       "attacks": []
     },
     {
       "name": "Bite",
-      "description": "Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 7 (1d8 + 3) piercing damage.",
       "section": "ACTION",
       "order": 1,
+      "description": "Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 7 (1d8 + 3) piercing damage.",
       "attacks": [
         {
           "attack_type": "WEAPON",
-          "damage_bonus": null,
+          "damage_bonus": 3,
           "damage_die_count": 1,
           "damage_die_type": "D8",
           "damage_type": "piercing",
@@ -86,13 +87,13 @@
     },
     {
       "name": "Claw",
-      "description": "Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 6 (1d6 + 3) slashing damage.",
       "section": "ACTION",
       "order": 2,
+      "description": "Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 6 (1d6 + 3) slashing damage.",
       "attacks": [
         {
           "attack_type": "WEAPON",
-          "damage_bonus": null,
+          "damage_bonus": 3,
           "damage_die_count": 1,
           "damage_die_type": "D6",
           "damage_type": "slashing",
@@ -113,13 +114,13 @@
     },
     {
       "name": "Tail Spike",
-      "description": "Ranged Weapon Attack: +5 to hit, range 100/200 ft., one target. Hit: 7 (1d8 + 3) piercing damage.",
       "section": "ACTION",
       "order": 3,
+      "description": "Ranged Weapon Attack: +5 to hit, range 100/200 ft., one target. Hit: 7 (1d8 + 3) piercing damage.",
       "attacks": [
         {
           "attack_type": "WEAPON",
-          "damage_bonus": null,
+          "damage_bonus": 3,
           "damage_die_count": 1,
           "damage_die_type": "D8",
           "damage_type": "piercing",
@@ -138,5 +139,32 @@
         }
       ]
     }
-  ]
+  ],
+  "typeLine": "Large monstrosity, lawful evil",
+  "experiencePoints": 700,
+  "sourcePages": [
+    329,
+    330
+  ],
+  "reviewStatus": "reviewed",
+  "reviewEvidence": {
+    "source": {
+      "book": "SRD 5.1",
+      "sha256": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+      "pages": [
+        329,
+        330
+      ],
+      "url": "https://media.wizards.com/2023/downloads/dnd/SRD_CC_v5.1.pdf"
+    },
+    "contentHash": "2d7d75ce5675e507e753bc2e301b982a72daa98cdc36f84f929fc845631cf759",
+    "method": "Complete field-by-field and ordered digital source comparison; source-image review of substantive differences and variants.",
+    "checks": [
+      "Every source stat block located independently by printed heading and column order.",
+      "All ability scores and printed modifiers, AC, HP/dice, movement, saves, skills, defenses, senses, languages, CR and XP compared.",
+      "Complete feature wording and usage limits retained in source order with separate action, reaction, and legendary-action sections.",
+      "Printed discrepancies checked on source images: bear attacks, dragon movement, Solar death threshold, devil CR/immunities, swarm skills, NPC HP/skills, Kraken attacks, Purple Worm attacks, Assassin damage and Harpy/Werewolf wording.",
+      "Structured attack hit bonuses, reach, ranges, and primary damage synchronized with source text."
+    ]
+  }
 }

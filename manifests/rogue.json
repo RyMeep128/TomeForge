@@ -35,10 +35,10 @@
     }
   ],
   "research": {
-    "subclasses": "All nine archetypes, including Arcane Trickster, remain as original class/subclass pages.",
+    "subclasses": "All nine archetypes, including Arcane Trickster, use reusable records; text review remains separate from metadata review.",
     "rules": "Shared beginner instruction, class rules, equipment, tools, combat, and optional character-building rules.",
     "companion": "Casting lessons, spell libraries, creatures, and their indexes are in Rogue: Arcane Trickster; they are not missing core-handbook expectations.",
-    "supplements": "Optional Thief magic-item and poison support remains unavailable in local PDFs."
+    "supplements": "SRD magic item operation, Spell Scroll, and poison rules provide optional Thief support."
   },
   "entries": [
     {
@@ -139,7 +139,10 @@
         "pages": "135-141"
       },
       "status": "guide-listed",
-      "category": "optional-missing"
+      "category": "optional-missing",
+      "recordIds": [
+        "using-magic-items-srd51-2014"
+      ]
     },
     {
       "kind": "rules",
@@ -149,7 +152,10 @@
         "pages": "200"
       },
       "status": "guide-listed",
-      "category": "optional-missing"
+      "category": "optional-missing",
+      "recordIds": [
+        "spell-scroll-srd51-2014"
+      ]
     },
     {
       "kind": "rules",
@@ -159,7 +165,10 @@
         "pages": "257-258"
       },
       "status": "guide-listed",
-      "category": "optional-missing"
+      "category": "optional-missing",
+      "recordIds": [
+        "poisons-rules-srd51-2014"
+      ]
     },
     {
       "kind": "rules",
@@ -169,7 +178,10 @@
         "pages": "94-98"
       },
       "status": "source-reviewed",
-      "category": "rules"
+      "category": "rules",
+      "recordIds": [
+        "rogue-class-srd51-2014"
+      ]
     },
     {
       "kind": "rules",
@@ -199,7 +211,51 @@
         "pages": "165-170"
       },
       "status": "source-reviewed",
-      "category": "rules"
+      "category": "rules",
+      "recordIds": [
+        "alert-feat-phb-2014",
+        "athlete-feat-phb-2014",
+        "actor-feat-phb-2014",
+        "charger-feat-phb-2014",
+        "crossbow-expert-feat-phb-2014",
+        "defensive-duelist-feat-phb-2014",
+        "dual-wielder-feat-phb-2014",
+        "dungeon-delver-feat-phb-2014",
+        "durable-feat-phb-2014",
+        "elemental-adept-feat-phb-2014",
+        "grappler-feat-phb-2014",
+        "great-weapon-master-feat-phb-2014",
+        "healer-feat-phb-2014",
+        "heavily-armored-feat-phb-2014",
+        "heavy-armor-master-feat-phb-2014",
+        "inspiring-leader-feat-phb-2014",
+        "keen-mind-feat-phb-2014",
+        "lightly-armored-feat-phb-2014",
+        "linguist-feat-phb-2014",
+        "lucky-feat-phb-2014",
+        "mage-slayer-feat-phb-2014",
+        "magic-initiate-feat-phb-2014",
+        "martial-adept-feat-phb-2014",
+        "medium-armor-master-feat-phb-2014",
+        "mobile-feat-phb-2014",
+        "moderately-armored-feat-phb-2014",
+        "mounted-combat-feat-phb-2014",
+        "observant-feat-phb-2014",
+        "polearm-master-feat-phb-2014",
+        "resilient-feat-phb-2014",
+        "ritual-caster-feat-phb-2014",
+        "savage-attacker-feat-phb-2014",
+        "sentinel-feat-phb-2014",
+        "sharpshooter-feat-phb-2014",
+        "shield-master-feat-phb-2014",
+        "skilled-feat-phb-2014",
+        "skulker-feat-phb-2014",
+        "spell-sniper-feat-phb-2014",
+        "tavern-brawler-feat-phb-2014",
+        "tough-feat-phb-2014",
+        "war-caster-feat-phb-2014",
+        "weapon-master-feat-phb-2014"
+      ]
     },
     {
       "kind": "rules",
@@ -209,7 +265,16 @@
         "pages": "173-179"
       },
       "status": "source-reviewed",
-      "category": "rules"
+      "category": "rules",
+      "recordIds": [
+        "scores-rules-srd51-2014",
+        "ability-scores-and-modifiers-rules-srd51-2014",
+        "disadvantage-rules-srd51-2014",
+        "proficiency-bonus-rules-srd51-2014",
+        "ability-checks-rules-srd51-2014",
+        "using-each-ability-rules-srd51-2014",
+        "saving-throws-rules-srd51-2014"
+      ]
     },
     {
       "kind": "rules",
@@ -219,7 +284,17 @@
         "pages": "189-198"
       },
       "status": "source-reviewed",
-      "category": "rules"
+      "category": "rules",
+      "recordIds": [
+        "the-order-of-combat-rules-srd51-2014",
+        "movement-and-position-rules-srd51-2014",
+        "actions-in-combat-rules-srd51-2014",
+        "making-an-attack-rules-srd51-2014",
+        "cover-rules-srd51-2014",
+        "damage-and-healing-rules-srd51-2014",
+        "mounted-combat-rules-srd51-2014",
+        "underwater-combat-rules-srd51-2014"
+      ]
     },
     {
       "kind": "rules",
@@ -229,7 +304,16 @@
         "pages": "78-85"
       },
       "status": "source-reviewed",
-      "category": "rules"
+      "category": "rules",
+      "recordIds": [
+        "xgte-supporting-rules-78-85-rules-xgte-2014",
+        "going-without-a-long-rest-rules-xgte-2014",
+        "adamantine-weapons-rules-xgte-2014",
+        "tying-knots-rules-xgte-2014",
+        "tool-proficiencies-rules-xgte-2014",
+        "tools-and-skills-together-rules-xgte-2014",
+        "tool-descriptions-rules-xgte-2014"
+      ]
     },
     {
       "kind": "rules",
@@ -239,7 +323,24 @@
         "pages": "79-81"
       },
       "status": "source-reviewed",
-      "category": "rules"
+      "category": "rules",
+      "recordIds": [
+        "artificer-initiate-feat-tcoe-2014",
+        "chef-feat-tcoe-2014",
+        "crusher-feat-tcoe-2014",
+        "eldritch-adept-feat-tcoe-2014",
+        "fey-touched-feat-tcoe-2014",
+        "fighting-initiate-feat-tcoe-2014",
+        "gunner-feat-tcoe-2014",
+        "metamagic-adept-feat-tcoe-2014",
+        "piercer-feat-tcoe-2014",
+        "poisoner-feat-tcoe-2014",
+        "shadow-touched-feat-tcoe-2014",
+        "skill-expert-feat-tcoe-2014",
+        "slasher-feat-tcoe-2014",
+        "telekinetic-feat-tcoe-2014",
+        "telepathic-feat-tcoe-2014"
+      ]
     }
   ]
 }

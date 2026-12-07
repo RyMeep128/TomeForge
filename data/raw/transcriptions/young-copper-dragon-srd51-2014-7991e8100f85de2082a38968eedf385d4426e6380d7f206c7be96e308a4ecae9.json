@@ -1,0 +1,160 @@
+{
+  "kind": "creature",
+  "id": "young-copper-dragon-srd51-2014",
+  "name": "Young Copper Dragon",
+  "edition": "2014",
+  "source": {
+    "book": "SRD 5.1",
+    "page": 297
+  },
+  "provenance": {
+    "provider": "Open5e",
+    "upstreamId": "srd_young-copper-dragon",
+    "url": "https://github.com/open5e/open5e-api/tree/7d21c969d9290259a04ab678addc6c758f4ffa03/data/v2/wizards-of-the-coast/srd-2014",
+    "revision": "7d21c969d9290259a04ab678addc6c758f4ffa03",
+    "license": "CC-BY-4.0",
+    "corrections": []
+  },
+  "size": "Large",
+  "type": "Dragon",
+  "alignment": "chaotic good",
+  "cr": 7,
+  "armorClass": 17,
+  "armorDetail": "natural armor",
+  "hitPoints": 119,
+  "hitDice": "14d10+42",
+  "speed": {
+    "walk": 40,
+    "climb": 40,
+    "fly": 80
+  },
+  "hover": false,
+  "swarm": false,
+  "abilities": {
+    "strength": 19,
+    "dexterity": 12,
+    "constitution": 17,
+    "intelligence": 16,
+    "wisdom": 13,
+    "charisma": 15
+  },
+  "saves": {
+    "Dexterity": 4,
+    "Constitution": 6,
+    "Wisdom": 4,
+    "Charisma": 5
+  },
+  "skills": {
+    "Deception": 5,
+    "Perception": 7,
+    "Stealth": 4
+  },
+  "defenses": [
+    {
+      "label": "Damage Immunities",
+      "text": "acid"
+    }
+  ],
+  "senses": "blindsight 30 ft., darkvision 120 ft., passive Perception 17",
+  "languages": "Common, Draconic",
+  "description": "",
+  "legendaryDescription": "",
+  "traits": [],
+  "actions": [
+    {
+      "name": "Multiattack",
+      "section": "ACTION",
+      "order": 0,
+      "description": "The dragon makes three attacks: one with its bite and two with its claws.",
+      "attacks": []
+    },
+    {
+      "name": "Bite",
+      "section": "ACTION",
+      "order": 1,
+      "description": "Melee Weapon Attack: +7 to hit, reach 10 ft., one target. Hit: 15 (2d10 + 4) piercing damage.",
+      "attacks": [
+        {
+          "attack_type": "WEAPON",
+          "damage_bonus": 4,
+          "damage_die_count": 2,
+          "damage_die_type": "D10",
+          "damage_type": "piercing",
+          "distance_unit": null,
+          "extra_damage_bonus": null,
+          "extra_damage_die_count": null,
+          "extra_damage_die_type": null,
+          "extra_damage_type": null,
+          "long_range": null,
+          "name": "Bite attack",
+          "parent": "srd_young-copper-dragon_bite",
+          "range": null,
+          "reach": 10,
+          "target_creature_only": false,
+          "to_hit_mod": 7
+        }
+      ]
+    },
+    {
+      "name": "Claw",
+      "section": "ACTION",
+      "order": 2,
+      "description": "Melee Weapon Attack: +7 to hit, reach 5 ft., one target. Hit: 11 (2d6 + 4) slashing damage.",
+      "attacks": [
+        {
+          "attack_type": "WEAPON",
+          "damage_bonus": 4,
+          "damage_die_count": 2,
+          "damage_die_type": "D6",
+          "damage_type": "slashing",
+          "distance_unit": null,
+          "extra_damage_bonus": null,
+          "extra_damage_die_count": null,
+          "extra_damage_die_type": null,
+          "extra_damage_type": null,
+          "long_range": null,
+          "name": "Claw attack",
+          "parent": "srd_young-copper-dragon_claw",
+          "range": null,
+          "reach": 5,
+          "target_creature_only": false,
+          "to_hit_mod": 7
+        }
+      ]
+    },
+    {
+      "name": "Breath Weapons (Recharge 5–6)",
+      "section": "ACTION",
+      "order": 3,
+      "description": "The dragon uses one of the following breath weapons. Acid Breath. The dragon exhales acid in an 40---foot line that is 5 feet wide. Each creature in that line must make a DC 14 Dexterity saving throw, taking 40 (9d8) acid damage on a failed save, or half as much damage on a successful one. Slowing Breath. The dragon exhales gas in a 30---foot cone. Each creature in that area must succeed on a DC 14 Constitution saving throw. On a failed save, the creature can’t use reactions, its speed is halved, and it can’t make more than one attack on its turn. In addition, the creature can use either an action or a bonus action on its turn, but not both. These effects last for 1 minute. The creature can repeat the saving throw at the end of each of its turns, ending the effect on itself with a successful save.",
+      "attacks": []
+    }
+  ],
+  "typeLine": "Large dragon, chaotic good",
+  "experiencePoints": 2900,
+  "sourcePages": [
+    297,
+    298
+  ],
+  "reviewStatus": "reviewed",
+  "reviewEvidence": {
+    "source": {
+      "book": "SRD 5.1",
+      "sha256": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+      "pages": [
+        297,
+        298
+      ],
+      "url": "https://media.wizards.com/2023/downloads/dnd/SRD_CC_v5.1.pdf"
+    },
+    "contentHash": "7d5a9d6928ca176943af28cd0cb923ad6f45e08a881a0fa776343b516263aeaa",
+    "method": "Complete field-by-field and ordered digital source comparison; source-image review of substantive differences and variants.",
+    "checks": [
+      "Every source stat block located independently by printed heading and column order.",
+      "All ability scores and printed modifiers, AC, HP/dice, movement, saves, skills, defenses, senses, languages, CR and XP compared.",
+      "Complete feature wording and usage limits retained in source order with separate action, reaction, and legendary-action sections.",
+      "Printed discrepancies checked on source images: bear attacks, dragon movement, Solar death threshold, devil CR/immunities, swarm skills, NPC HP/skills, Kraken attacks, Purple Worm attacks, Assassin damage and Harpy/Werewolf wording.",
+      "Structured attack hit bonuses, reach, ranges, and primary damage synchronized with source text."
+    ]
+  }
+}

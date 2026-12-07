@@ -1,0 +1,189 @@
+{
+  "id": "manual-of-golems-srd51-2014",
+  "name": "Manual of Golems",
+  "type": "magic_item",
+  "subtype": null,
+  "ruleset": "2014",
+  "schemaVersion": 1,
+  "source": {
+    "book": "SRD 5.1",
+    "bookCode": "SRD51",
+    "pages": [
+      229,
+      230
+    ],
+    "publisher": "Wizards of the Coast",
+    "publicationYear": null
+  },
+  "origin": "official",
+  "author": null,
+  "license": {
+    "type": "CC-BY-4.0",
+    "redistributable": true
+  },
+  "tags": null,
+  "aliases": [],
+  "relationships": [
+    {
+      "type": "references",
+      "targetId": "manual-of-golems-srd51-2014-table-1",
+      "conditions": [],
+      "external": false
+    }
+  ],
+  "replaces": null,
+  "replacedBy": null,
+  "status": {
+    "transcribed": true,
+    "reviewed": true,
+    "verified": false
+  },
+  "unknowns": {
+    "content.baseItemId": "not_extracted",
+    "content.charges": "not_extracted",
+    "content.recharge": "not_extracted",
+    "content.weight": "not_extracted",
+    "content.valueGP": "not_extracted",
+    "content.grantedSpellIds": "not_extracted",
+    "content.relatedCreatureIds": "not_extracted",
+    "content.cursed": "not_extracted",
+    "content.sentient": "not_extracted",
+    "content.consumable": "not_extracted",
+    "content.properties": "not_extracted",
+    "source.publicationYear": "not_extracted",
+    "author": "not_extracted",
+    "subtype": "not_extracted",
+    "tags": "not_extracted",
+    "replaces": "not_extracted",
+    "replacedBy": "not_extracted"
+  },
+  "enrichment": {
+    "version": 1,
+    "inputHash": "864addfbfe5dfc12dd352e274a0551a206f899f695f39cf92063d4282294c75c",
+    "verifiedFields": [],
+    "evidence": []
+  },
+  "provenance": {
+    "provider": "Open5e",
+    "upstreamId": "manual-of-golems",
+    "url": "https://raw.githubusercontent.com/open5e/open5e-api/7d21c969d9290259a04ab678addc6c758f4ffa03/data/v1/wotc-srd/MagicItem.json",
+    "revision": "7d21c969d9290259a04ab678addc6c758f4ffa03",
+    "license": "CC-BY-4.0",
+    "corrections": []
+  },
+  "transcription": {
+    "kind": "magic-item",
+    "id": "manual-of-golems-srd51-2014",
+    "name": "Manual of Golems",
+    "edition": "2014",
+    "source": {
+      "book": "SRD 5.1",
+      "page": 229
+    },
+    "category": "Wondrous item",
+    "rarity": "very rare",
+    "rarityOptions": [
+      "very rare"
+    ],
+    "attunement": {
+      "required": false,
+      "requirement": ""
+    },
+    "body": "This tome contains information and incantations necessary to make a particular type of golem. The GM chooses the type or determines it randomly. To decipher and use the manual, you must be a spellcaster with at least two 5th-level spell slots. A creature that can't use a _manual of golems_ and attempts to read it takes 6d6 psychic damage.\n\n| d20   | Golem | Time     | Cost       |\n|-------|-------|----------|------------|\n| 1-5   | Clay  | 30 days  | 65,000 gp  |\n| 6-17  | Flesh | 60 days  | 50,000 gp  |\n| 18    | Iron  | 120 days | 100,000 gp |\n| 19-20 | Stone | 90 days  | 80,000 gp  |\n\nTo create a golem, you must spend the time shown on the table, working without interruption with the manual at hand and resting no more than 8 hours per day. You must also pay the specified cost to purchase supplies.\n\nOnce you finish creating the golem, the book is consumed in eldritch flames. The golem becomes animate when the ashes of the manual are sprinkled on it. It is under your control, and it understands and obeys your spoken commands.",
+    "aliases": [],
+    "reprints": [],
+    "srd51Status": "SRD/SKIP",
+    "reviewStatus": "reviewed",
+    "provenance": {
+      "provider": "Open5e",
+      "upstreamId": "manual-of-golems",
+      "url": "https://raw.githubusercontent.com/open5e/open5e-api/7d21c969d9290259a04ab678addc6c758f4ffa03/data/v1/wotc-srd/MagicItem.json",
+      "revision": "7d21c969d9290259a04ab678addc6c758f4ffa03",
+      "license": "CC-BY-4.0",
+      "corrections": []
+    },
+    "sourceComparison": {
+      "url": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf",
+      "page": 229,
+      "method": "Official metadata and normalized full-entry token comparison; documented corrections applied."
+    },
+    "sourcePages": [
+      229,
+      230
+    ],
+    "reviewEvidence": {
+      "source": {
+        "book": "SRD 5.1",
+        "sha256": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+        "pages": [
+          229,
+          230
+        ],
+        "url": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf"
+      },
+      "contentHash": "d7a39cbc6e0c842b8c50e9d68924d0ace5611654ebbc65679a198477c7c9bbee",
+      "method": "Whole-entry source comparison with separate image review of non-linear tables and stat panels.",
+      "checks": [
+        "Category, rarity, and attunement compared to complete official metadata.",
+        "Complete ordered source wording, quantities, dice, and signs compared."
+      ]
+    }
+  },
+  "sections": [],
+  "tables": [
+    {
+      "caption": null,
+      "columns": [
+        "d20",
+        "Golem",
+        "Time",
+        "Cost"
+      ],
+      "rows": [
+        [
+          "1-5",
+          "Clay",
+          "30 days",
+          "65,000 gp"
+        ],
+        [
+          "6-17",
+          "Flesh",
+          "60 days",
+          "50,000 gp"
+        ],
+        [
+          "18",
+          "Iron",
+          "120 days",
+          "100,000 gp"
+        ],
+        [
+          "19-20",
+          "Stone",
+          "90 days",
+          "80,000 gp"
+        ]
+      ],
+      "markdown": "| d20   | Golem | Time     | Cost       |\n|-------|-------|----------|------------|\n| 1-5   | Clay  | 30 days  | 65,000 gp  |\n| 6-17  | Flesh | 60 days  | 50,000 gp  |\n| 18    | Iron  | 120 days | 100,000 gp |\n| 19-20 | Stone | 90 days  | 80,000 gp  |\n"
+    }
+  ],
+  "content": {
+    "itemType": "Wondrous item",
+    "rarity": "very rare",
+    "requiresAttunement": false,
+    "attunementRequirements": [],
+    "baseItemId": null,
+    "charges": null,
+    "recharge": null,
+    "weight": null,
+    "valueGP": null,
+    "grantedSpellIds": null,
+    "relatedCreatureIds": null,
+    "cursed": null,
+    "sentient": null,
+    "consumable": null,
+    "properties": null,
+    "description": "This tome contains information and incantations necessary to make a particular type of golem. The GM chooses the type or determines it randomly. To decipher and use the manual, you must be a spellcaster with at least two 5th-level spell slots. A creature that can't use a _manual of golems_ and attempts to read it takes 6d6 psychic damage.\n\n| d20   | Golem | Time     | Cost       |\n|-------|-------|----------|------------|\n| 1-5   | Clay  | 30 days  | 65,000 gp  |\n| 6-17  | Flesh | 60 days  | 50,000 gp  |\n| 18    | Iron  | 120 days | 100,000 gp |\n| 19-20 | Stone | 90 days  | 80,000 gp  |\n\nTo create a golem, you must spend the time shown on the table, working without interruption with the manual at hand and resting no more than 8 hours per day. You must also pay the specified cost to purchase supplies.\n\nOnce you finish creating the golem, the book is consumed in eldritch flames. The golem becomes animate when the ashes of the manual are sprinkled on it. It is under your control, and it understands and obeys your spoken commands."
+  }
+}

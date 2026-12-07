@@ -1,3 +1,6 @@
 {
-  "title": "Tomeforge — Beginner Introduction Pilots (2014)"
+  "title": "Tomeforge — Beginner Introduction Pilots (2014)",
+  "privateLibraryRoots": [
+    "private/content"
+  ]
 }

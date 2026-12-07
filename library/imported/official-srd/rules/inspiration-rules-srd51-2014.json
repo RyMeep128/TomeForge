@@ -1,0 +1,44 @@
+{
+  "kind": "rules",
+  "id": "inspiration-rules-srd51-2014",
+  "name": "Inspiration",
+  "edition": "2014",
+  "source": {
+    "book": "SRD 5.1",
+    "page": 59
+  },
+  "sourcePages": [
+    59,
+    60
+  ],
+  "reviewStatus": "reviewed",
+  "body": "Inspiration is a rule the game master can use to reward you for playing your character in a way that’s true to his or her personality traits, ideal, bond, and flaw. By using inspiration, you can draw on your personality trait of compassion for the downtrodden to give you an edge in negotiating with the Beggar Prince. Or inspiration can let you call on your bond to the defense of your home village to push past the effect of a spell that has been laid on you.\n\n#### Gaining Inspiration\n\nYour GM can choose to give you inspiration for a variety of reasons. Typically, GMs award it when you play out your personality traits, give in to the drawbacks presented by a flaw or bond, and otherwise portray your character in a compelling way. Your GM will tell you how you can earn inspiration in the game. You either have inspiration or you don’t—you can’t stockpile multiple “inspirations” for later use.\n\n#### Using Inspiration\n\nIf you have inspiration, you can expend it when you make an attack roll, saving throw, or ability check. Spending your inspiration gives you advantage on that roll. Additionally, if you have inspiration, you can reward another player for good roleplaying, clever thinking, or simply doing something exciting in the game. When another player character does something that really contributes to the story in a fun and interesting way, you can give up your inspiration to give that character inspiration.",
+  "provenance": {
+    "provider": "Official SRD PDF",
+    "upstreamId": "SRD 5.1:59:Inspiration",
+    "url": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf",
+    "revision": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+    "license": "CC-BY-4.0",
+    "corrections": [
+      "Normalized line wraps; reconstructed reading order. Machine extraction requires source-image review."
+    ]
+  },
+  "reviewEvidence": {
+    "source": {
+      "book": "SRD 5.1",
+      "sha256": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+      "pages": [
+        59,
+        60
+      ],
+      "url": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf"
+    },
+    "contentHash": "5b490c673db03b8dcf92aa649570f7f5458212c8d4ee2f8a3e488cffbec3c989",
+    "method": "Complete ordered digital source comparison for an entry without non-linear tables.",
+    "checks": [
+      "Full source heading and exact section boundaries checked.",
+      "Complete ordered wording, numbers, dice, and arithmetic signs match the official source.",
+      "No table cells are inferred or excluded from this entry."
+    ]
+  }
+}

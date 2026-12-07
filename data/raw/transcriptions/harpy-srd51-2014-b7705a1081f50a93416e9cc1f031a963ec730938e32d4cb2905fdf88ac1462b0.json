@@ -1,0 +1,143 @@
+{
+  "kind": "creature",
+  "id": "harpy-srd51-2014",
+  "name": "Harpy",
+  "edition": "2014",
+  "source": {
+    "book": "SRD 5.1",
+    "page": 321
+  },
+  "provenance": {
+    "provider": "Open5e",
+    "upstreamId": "srd_harpy",
+    "url": "https://github.com/open5e/open5e-api/tree/7d21c969d9290259a04ab678addc6c758f4ffa03/data/v2/wizards-of-the-coast/srd-2014",
+    "revision": "7d21c969d9290259a04ab678addc6c758f4ffa03",
+    "license": "CC-BY-4.0",
+    "corrections": []
+  },
+  "size": "Medium",
+  "type": "Monstrosity",
+  "alignment": "chaotic evil",
+  "cr": 1,
+  "armorClass": 11,
+  "armorDetail": "",
+  "hitPoints": 38,
+  "hitDice": "7d8+7",
+  "speed": {
+    "walk": 20,
+    "fly": 40
+  },
+  "hover": false,
+  "swarm": false,
+  "abilities": {
+    "strength": 12,
+    "dexterity": 13,
+    "constitution": 12,
+    "intelligence": 7,
+    "wisdom": 10,
+    "charisma": 13
+  },
+  "saves": {},
+  "skills": {},
+  "defenses": [],
+  "senses": "passive Perception 10",
+  "languages": "Common",
+  "description": "",
+  "legendaryDescription": "",
+  "traits": [],
+  "actions": [
+    {
+      "name": "Multiattack",
+      "section": "ACTION",
+      "order": 0,
+      "description": "The harpy makes two attacks: one with its claws and one with its club.",
+      "attacks": []
+    },
+    {
+      "name": "Claws",
+      "section": "ACTION",
+      "order": 1,
+      "description": "Melee Weapon Attack: +3 to hit, reach 5 ft., one target. Hit: 6 (2d4 + 1) slashing damage.",
+      "attacks": [
+        {
+          "attack_type": "WEAPON",
+          "damage_bonus": 1,
+          "damage_die_count": 2,
+          "damage_die_type": "D4",
+          "damage_type": "slashing",
+          "distance_unit": null,
+          "extra_damage_bonus": null,
+          "extra_damage_die_count": null,
+          "extra_damage_die_type": null,
+          "extra_damage_type": null,
+          "long_range": null,
+          "name": "Claws attack",
+          "parent": "srd_harpy_claws",
+          "range": null,
+          "reach": 5,
+          "target_creature_only": false,
+          "to_hit_mod": 3
+        }
+      ]
+    },
+    {
+      "name": "Club",
+      "section": "ACTION",
+      "order": 2,
+      "description": "Melee Weapon Attack: +3 to hit, reach 5 ft., one target. Hit: 3 (1d4 + 1) bludgeoning damage.",
+      "attacks": [
+        {
+          "attack_type": "WEAPON",
+          "damage_bonus": 1,
+          "damage_die_count": 1,
+          "damage_die_type": "D4",
+          "damage_type": "bludgeoning",
+          "distance_unit": null,
+          "extra_damage_bonus": null,
+          "extra_damage_die_count": null,
+          "extra_damage_die_type": null,
+          "extra_damage_type": null,
+          "long_range": null,
+          "name": "Club attack",
+          "parent": "srd_harpy_club",
+          "range": null,
+          "reach": 5,
+          "target_creature_only": false,
+          "to_hit_mod": 3
+        }
+      ]
+    },
+    {
+      "name": "Luring Song",
+      "section": "ACTION",
+      "order": 3,
+      "description": "The harpy sings a magical melody. Every humanoid and giant within 300 feet of the harpy that can hear the song must succeed on a DC 11 Wisdom saving throw or be charmed until the song ends. The harpy must take a bonus action on its subsequent turns to continue singing. It can stop singing at any time. The song ends if the harpy is incapacitated. While charmed by the harpy, a target is incapacitated and ignores the songs of other harpies. If the charmed target is more than 5 feet away from the harpy, the target must move on its turn toward the harpy by the most direct route, trying to get within 5 feet. It doesn’t avoid opportunity attacks, but before moving into damaging terrain, such as lava or a pit, and whenever it takes damage from a source other than the harpy, the target can repeat the saving throw. A charmed target can also repeat the saving throw at the end of each of its turns. If the saving throw is successful, the effect ends on it. A target that successfully saves is immune to this harpy’s song for the next 24 hours.",
+      "attacks": []
+    }
+  ],
+  "typeLine": "Medium monstrosity, chaotic evil",
+  "experiencePoints": 200,
+  "sourcePages": [
+    321
+  ],
+  "reviewStatus": "reviewed",
+  "reviewEvidence": {
+    "source": {
+      "book": "SRD 5.1",
+      "sha256": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+      "pages": [
+        321
+      ],
+      "url": "https://media.wizards.com/2023/downloads/dnd/SRD_CC_v5.1.pdf"
+    },
+    "contentHash": "2e60def15b3c83997d94cc0c7cfc44afabcb9bd043f7c174c02733d817eb01e0",
+    "method": "Complete field-by-field and ordered digital source comparison; source-image review of substantive differences and variants.",
+    "checks": [
+      "Every source stat block located independently by printed heading and column order.",
+      "All ability scores and printed modifiers, AC, HP/dice, movement, saves, skills, defenses, senses, languages, CR and XP compared.",
+      "Complete feature wording and usage limits retained in source order with separate action, reaction, and legendary-action sections.",
+      "Printed discrepancies checked on source images: bear attacks, dragon movement, Solar death threshold, devil CR/immunities, swarm skills, NPC HP/skills, Kraken attacks, Purple Worm attacks, Assassin damage and Harpy/Werewolf wording.",
+      "Structured attack hit bonuses, reach, ranges, and primary damage synchronized with source text."
+    ]
+  }
+}

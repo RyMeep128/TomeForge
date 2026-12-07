@@ -1,0 +1,265 @@
+{
+  "id": "lemure-srd51-2014",
+  "name": "Lemure",
+  "type": "creature",
+  "subtype": null,
+  "ruleset": "2014",
+  "schemaVersion": 1,
+  "source": {
+    "book": "SRD 5.1",
+    "bookCode": "SRD51",
+    "pages": [
+      278
+    ],
+    "publisher": "Wizards of the Coast",
+    "publicationYear": null
+  },
+  "origin": "official",
+  "author": null,
+  "license": {
+    "type": "CC-BY-4.0",
+    "redistributable": true
+  },
+  "tags": null,
+  "aliases": null,
+  "relationships": [],
+  "replaces": null,
+  "replacedBy": null,
+  "status": {
+    "transcribed": true,
+    "reviewed": true,
+    "verified": false
+  },
+  "unknowns": {
+    "content.proficiencyBonus": "not_extracted",
+    "content.habitats": "not_extracted",
+    "source.publicationYear": "not_extracted",
+    "author": "not_extracted",
+    "subtype": "not_extracted",
+    "tags": "not_extracted",
+    "aliases": "not_extracted",
+    "replaces": "not_extracted",
+    "replacedBy": "not_extracted"
+  },
+  "enrichment": {
+    "version": 1,
+    "inputHash": "1ba43bbdc5d5113e10331831d2a614f273237ebf344a07181db34b37e80da301",
+    "verifiedFields": [],
+    "evidence": []
+  },
+  "provenance": {
+    "provider": "Open5e",
+    "upstreamId": "srd_lemure",
+    "url": "https://github.com/open5e/open5e-api/tree/7d21c969d9290259a04ab678addc6c758f4ffa03/data/v2/wizards-of-the-coast/srd-2014",
+    "revision": "7d21c969d9290259a04ab678addc6c758f4ffa03",
+    "license": "CC-BY-4.0",
+    "corrections": []
+  },
+  "transcription": {
+    "kind": "creature",
+    "id": "lemure-srd51-2014",
+    "name": "Lemure",
+    "edition": "2014",
+    "source": {
+      "book": "SRD 5.1",
+      "page": 278
+    },
+    "provenance": {
+      "provider": "Open5e",
+      "upstreamId": "srd_lemure",
+      "url": "https://github.com/open5e/open5e-api/tree/7d21c969d9290259a04ab678addc6c758f4ffa03/data/v2/wizards-of-the-coast/srd-2014",
+      "revision": "7d21c969d9290259a04ab678addc6c758f4ffa03",
+      "license": "CC-BY-4.0",
+      "corrections": []
+    },
+    "size": "Medium",
+    "type": "Fiend (devil)",
+    "alignment": "lawful evil",
+    "cr": 0,
+    "armorClass": 7,
+    "armorDetail": "",
+    "hitPoints": 13,
+    "hitDice": "3d8",
+    "speed": {
+      "walk": 15
+    },
+    "hover": false,
+    "swarm": false,
+    "abilities": {
+      "strength": 10,
+      "dexterity": 5,
+      "constitution": 11,
+      "intelligence": 1,
+      "wisdom": 11,
+      "charisma": 3
+    },
+    "saves": {},
+    "skills": {},
+    "defenses": [
+      {
+        "label": "Damage Resistances",
+        "text": "cold"
+      },
+      {
+        "label": "Damage Immunities",
+        "text": "fire, poison"
+      },
+      {
+        "label": "Condition Immunities",
+        "text": "charmed, frightened, poisoned"
+      }
+    ],
+    "senses": "darkvision 120 ft., passive Perception 10",
+    "languages": "understands Infernal but can’t speak",
+    "description": "",
+    "legendaryDescription": "",
+    "traits": [
+      {
+        "name": "Devil’s Sight",
+        "description": "Magical darkness doesn’t impede the lemure’s darkvision."
+      },
+      {
+        "name": "Hellish Rejuvenation",
+        "description": "A lemure that dies in the Nine Hells comes back to life with all its hit points in 1d10 days unless it is killed by a good---aligned creature with a bless spell cast on that creature or its remains are sprinkled with holy water."
+      }
+    ],
+    "actions": [
+      {
+        "name": "Fist",
+        "section": "ACTION",
+        "order": 0,
+        "description": "Melee Weapon Attack: +3 to hit, reach 5 ft., one target. Hit: 2 (1d4) bludgeoning damage.",
+        "attacks": [
+          {
+            "attack_type": "WEAPON",
+            "damage_bonus": 0,
+            "damage_die_count": 1,
+            "damage_die_type": "D4",
+            "damage_type": "bludgeoning",
+            "distance_unit": null,
+            "extra_damage_bonus": null,
+            "extra_damage_die_count": null,
+            "extra_damage_die_type": null,
+            "extra_damage_type": null,
+            "long_range": null,
+            "name": "Fist attack",
+            "parent": "srd_lemure_fist",
+            "range": null,
+            "reach": 5,
+            "target_creature_only": false,
+            "to_hit_mod": 3
+          }
+        ]
+      }
+    ],
+    "typeLine": "Medium fiend (devil), lawful evil",
+    "experiencePoints": 10,
+    "sourcePages": [
+      278
+    ],
+    "reviewStatus": "reviewed",
+    "reviewEvidence": {
+      "source": {
+        "book": "SRD 5.1",
+        "sha256": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+        "pages": [
+          278
+        ],
+        "url": "https://media.wizards.com/2023/downloads/dnd/SRD_CC_v5.1.pdf"
+      },
+      "contentHash": "e8358a32d05d504671e0de619b32e31aa9773db46e3335b50d9a17d3dfb271d3",
+      "method": "Complete field-by-field and ordered digital source comparison; source-image review of substantive differences and variants.",
+      "checks": [
+        "Every source stat block located independently by printed heading and column order.",
+        "All ability scores and printed modifiers, AC, HP/dice, movement, saves, skills, defenses, senses, languages, CR and XP compared.",
+        "Complete feature wording and usage limits retained in source order with separate action, reaction, and legendary-action sections.",
+        "Printed discrepancies checked on source images: bear attacks, dragon movement, Solar death threshold, devil CR/immunities, swarm skills, NPC HP/skills, Kraken attacks, Purple Worm attacks, Assassin damage and Harpy/Werewolf wording.",
+        "Structured attack hit bonuses, reach, ranges, and primary damage synchronized with source text."
+      ]
+    }
+  },
+  "sections": [],
+  "tables": [],
+  "content": {
+    "size": "Medium",
+    "creatureType": "Fiend",
+    "creatureSubtypes": [
+      "devil"
+    ],
+    "alignment": "lawful evil",
+    "challengeRating": 0,
+    "experiencePoints": 10,
+    "proficiencyBonus": null,
+    "armorClass": {
+      "value": 7,
+      "description": ""
+    },
+    "hitPoints": {
+      "average": 13,
+      "dice": "3d8",
+      "description": "13 (3d8)"
+    },
+    "speed": {
+      "walk": 15,
+      "fly": 0,
+      "swim": 0,
+      "burrow": 0,
+      "climb": 0
+    },
+    "hover": false,
+    "swarm": false,
+    "abilityScores": {
+      "strength": 10,
+      "dexterity": 5,
+      "constitution": 11,
+      "intelligence": 1,
+      "wisdom": 11,
+      "charisma": 3
+    },
+    "savingThrows": {},
+    "skills": {},
+    "damageImmunities": [
+      "fire",
+      "poison"
+    ],
+    "damageResistances": [
+      "cold"
+    ],
+    "damageVulnerabilities": [],
+    "conditionImmunities": [
+      "charmed",
+      "frightened",
+      "poisoned"
+    ],
+    "senses": {
+      "description": "darkvision 120 ft., passive Perception 10"
+    },
+    "languages": [
+      "understands Infernal but can’t speak"
+    ],
+    "habitats": null,
+    "traits": [
+      {
+        "name": "Devil’s Sight",
+        "description": "Magical darkness doesn’t impede the lemure’s darkvision."
+      },
+      {
+        "name": "Hellish Rejuvenation",
+        "description": "A lemure that dies in the Nine Hells comes back to life with all its hit points in 1d10 days unless it is killed by a good---aligned creature with a bless spell cast on that creature or its remains are sprinkled with holy water."
+      }
+    ],
+    "actions": [
+      {
+        "name": "Fist",
+        "description": "Melee Weapon Attack: +3 to hit, reach 5 ft., one target. Hit: 2 (1d4) bludgeoning damage."
+      }
+    ],
+    "bonusActions": [],
+    "reactions": [],
+    "legendaryActions": [],
+    "mythicActions": [],
+    "lairActions": [],
+    "spellcasting": [],
+    "description": ""
+  }
+}

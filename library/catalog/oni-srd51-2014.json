@@ -1,0 +1,330 @@
+{
+  "id": "oni-srd51-2014",
+  "name": "Oni",
+  "type": "creature",
+  "subtype": null,
+  "ruleset": "2014",
+  "schemaVersion": 1,
+  "source": {
+    "book": "SRD 5.1",
+    "bookCode": "SRD51",
+    "pages": [
+      336,
+      337
+    ],
+    "publisher": "Wizards of the Coast",
+    "publicationYear": null
+  },
+  "origin": "official",
+  "author": null,
+  "license": {
+    "type": "CC-BY-4.0",
+    "redistributable": true
+  },
+  "tags": null,
+  "aliases": null,
+  "relationships": [],
+  "replaces": null,
+  "replacedBy": null,
+  "status": {
+    "transcribed": true,
+    "reviewed": true,
+    "verified": false
+  },
+  "unknowns": {
+    "content.proficiencyBonus": "not_extracted",
+    "content.habitats": "not_extracted",
+    "source.publicationYear": "not_extracted",
+    "author": "not_extracted",
+    "subtype": "not_extracted",
+    "tags": "not_extracted",
+    "aliases": "not_extracted",
+    "replaces": "not_extracted",
+    "replacedBy": "not_extracted"
+  },
+  "enrichment": {
+    "version": 1,
+    "inputHash": "ab45a561755a55f676a495f153f359fe131bab641b298e4b2bcb657b109c991c",
+    "verifiedFields": [],
+    "evidence": []
+  },
+  "provenance": {
+    "provider": "Open5e",
+    "upstreamId": "srd_oni",
+    "url": "https://github.com/open5e/open5e-api/tree/7d21c969d9290259a04ab678addc6c758f4ffa03/data/v2/wizards-of-the-coast/srd-2014",
+    "revision": "7d21c969d9290259a04ab678addc6c758f4ffa03",
+    "license": "CC-BY-4.0",
+    "corrections": []
+  },
+  "transcription": {
+    "kind": "creature",
+    "id": "oni-srd51-2014",
+    "name": "Oni",
+    "edition": "2014",
+    "source": {
+      "book": "SRD 5.1",
+      "page": 336
+    },
+    "provenance": {
+      "provider": "Open5e",
+      "upstreamId": "srd_oni",
+      "url": "https://github.com/open5e/open5e-api/tree/7d21c969d9290259a04ab678addc6c758f4ffa03/data/v2/wizards-of-the-coast/srd-2014",
+      "revision": "7d21c969d9290259a04ab678addc6c758f4ffa03",
+      "license": "CC-BY-4.0",
+      "corrections": []
+    },
+    "size": "Large",
+    "type": "Giant",
+    "alignment": "lawful evil",
+    "cr": 7,
+    "armorClass": 16,
+    "armorDetail": "chain mail",
+    "hitPoints": 110,
+    "hitDice": "13d10+39",
+    "speed": {
+      "walk": 30,
+      "fly": 30
+    },
+    "hover": false,
+    "swarm": false,
+    "abilities": {
+      "strength": 19,
+      "dexterity": 11,
+      "constitution": 16,
+      "intelligence": 14,
+      "wisdom": 12,
+      "charisma": 15
+    },
+    "saves": {
+      "Dexterity": 3,
+      "Constitution": 6,
+      "Wisdom": 4,
+      "Charisma": 5
+    },
+    "skills": {
+      "Arcana": 5,
+      "Deception": 8,
+      "Perception": 4
+    },
+    "defenses": [],
+    "senses": "darkvision 60 ft., passive Perception 14",
+    "languages": "Common, Giant",
+    "description": "",
+    "legendaryDescription": "",
+    "traits": [
+      {
+        "name": "Innate Spellcasting",
+        "description": "The oni’s innate spellcasting ability is Charisma (spell save DC 13). The oni can innately cast the following spells, requiring no material components: At will: darkness, invisibility 1/day each: charm person, cone of cold, gaseous form, sleep"
+      },
+      {
+        "name": "Magic Weapons",
+        "description": "The oni’s weapon attacks are magical."
+      },
+      {
+        "name": "Regeneration",
+        "description": "The oni regains 10 hit points at the start of its turn if it has at least 1 hit point."
+      }
+    ],
+    "actions": [
+      {
+        "name": "Multiattack",
+        "section": "ACTION",
+        "order": 0,
+        "description": "The oni makes two attacks, either with its claws or its glaive.",
+        "attacks": []
+      },
+      {
+        "name": "Claw (Oni Form Only)",
+        "section": "ACTION",
+        "order": 1,
+        "description": "Melee Weapon Attack: +7 to hit, reach 5 ft., one target. Hit: 8 (1d8 + 4) slashing damage.",
+        "attacks": [
+          {
+            "attack_type": "WEAPON",
+            "damage_bonus": 4,
+            "damage_die_count": 1,
+            "damage_die_type": "D8",
+            "damage_type": "slashing",
+            "distance_unit": null,
+            "extra_damage_bonus": null,
+            "extra_damage_die_count": null,
+            "extra_damage_die_type": null,
+            "extra_damage_type": null,
+            "long_range": null,
+            "name": "Claw attack",
+            "parent": "srd_oni_claw",
+            "range": null,
+            "reach": 5,
+            "target_creature_only": false,
+            "to_hit_mod": 7
+          }
+        ]
+      },
+      {
+        "name": "Glaive",
+        "section": "ACTION",
+        "order": 2,
+        "description": "Melee Weapon Attack: +7 to hit, reach 10 ft., one target. Hit: 15 (2d10 + 4) slashing damage, or 9 (1d10 + 4) slashing damage in Small or Medium form.",
+        "attacks": [
+          {
+            "attack_type": "WEAPON",
+            "damage_bonus": 4,
+            "damage_die_count": 2,
+            "damage_die_type": "D10",
+            "damage_type": "slashing",
+            "distance_unit": null,
+            "extra_damage_bonus": null,
+            "extra_damage_die_count": null,
+            "extra_damage_die_type": null,
+            "extra_damage_type": null,
+            "long_range": null,
+            "name": "Glaive attack",
+            "parent": "srd_oni_glaive",
+            "range": null,
+            "reach": 10,
+            "target_creature_only": false,
+            "to_hit_mod": 7
+          }
+        ]
+      },
+      {
+        "name": "Change Shape",
+        "section": "ACTION",
+        "order": 3,
+        "description": "The oni magically polymorphs into a Small or Medium humanoid, into a Large giant, or back into its true form. Other than its size, its statistics are the same in each form. The only equipment that is transformed is its glaive, which shrinks so that it can be wielded in humanoid form. If the oni dies, it reverts to its true form, and its glaive reverts to its normal size.",
+        "attacks": []
+      }
+    ],
+    "typeLine": "Large giant, lawful evil",
+    "experiencePoints": 2900,
+    "sourcePages": [
+      336,
+      337
+    ],
+    "reviewStatus": "reviewed",
+    "reviewEvidence": {
+      "source": {
+        "book": "SRD 5.1",
+        "sha256": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+        "pages": [
+          336,
+          337
+        ],
+        "url": "https://media.wizards.com/2023/downloads/dnd/SRD_CC_v5.1.pdf"
+      },
+      "contentHash": "d31a9ba2b8bb162d7839298ecd9dfec957b54a5670b721c37a59b4670c4b2bc9",
+      "method": "Complete field-by-field and ordered digital source comparison; source-image review of substantive differences and variants.",
+      "checks": [
+        "Every source stat block located independently by printed heading and column order.",
+        "All ability scores and printed modifiers, AC, HP/dice, movement, saves, skills, defenses, senses, languages, CR and XP compared.",
+        "Complete feature wording and usage limits retained in source order with separate action, reaction, and legendary-action sections.",
+        "Printed discrepancies checked on source images: bear attacks, dragon movement, Solar death threshold, devil CR/immunities, swarm skills, NPC HP/skills, Kraken attacks, Purple Worm attacks, Assassin damage and Harpy/Werewolf wording.",
+        "Structured attack hit bonuses, reach, ranges, and primary damage synchronized with source text."
+      ]
+    }
+  },
+  "sections": [],
+  "tables": [],
+  "content": {
+    "size": "Large",
+    "creatureType": "Giant",
+    "creatureSubtypes": [],
+    "alignment": "lawful evil",
+    "challengeRating": 7,
+    "experiencePoints": 2900,
+    "proficiencyBonus": null,
+    "armorClass": {
+      "value": 16,
+      "description": "chain mail"
+    },
+    "hitPoints": {
+      "average": 110,
+      "dice": "13d10+39",
+      "description": "110 (13d10+39)"
+    },
+    "speed": {
+      "walk": 30,
+      "fly": 30,
+      "swim": 0,
+      "burrow": 0,
+      "climb": 0
+    },
+    "hover": false,
+    "swarm": false,
+    "abilityScores": {
+      "strength": 19,
+      "dexterity": 11,
+      "constitution": 16,
+      "intelligence": 14,
+      "wisdom": 12,
+      "charisma": 15
+    },
+    "savingThrows": {
+      "Dexterity": 3,
+      "Constitution": 6,
+      "Wisdom": 4,
+      "Charisma": 5
+    },
+    "skills": {
+      "Arcana": 5,
+      "Deception": 8,
+      "Perception": 4
+    },
+    "damageImmunities": [],
+    "damageResistances": [],
+    "damageVulnerabilities": [],
+    "conditionImmunities": [],
+    "senses": {
+      "description": "darkvision 60 ft., passive Perception 14"
+    },
+    "languages": [
+      "Common",
+      "Giant"
+    ],
+    "habitats": null,
+    "traits": [
+      {
+        "name": "Innate Spellcasting",
+        "description": "The oni’s innate spellcasting ability is Charisma (spell save DC 13). The oni can innately cast the following spells, requiring no material components: At will: darkness, invisibility 1/day each: charm person, cone of cold, gaseous form, sleep"
+      },
+      {
+        "name": "Magic Weapons",
+        "description": "The oni’s weapon attacks are magical."
+      },
+      {
+        "name": "Regeneration",
+        "description": "The oni regains 10 hit points at the start of its turn if it has at least 1 hit point."
+      }
+    ],
+    "actions": [
+      {
+        "name": "Multiattack",
+        "description": "The oni makes two attacks, either with its claws or its glaive."
+      },
+      {
+        "name": "Claw (Oni Form Only)",
+        "description": "Melee Weapon Attack: +7 to hit, reach 5 ft., one target. Hit: 8 (1d8 + 4) slashing damage."
+      },
+      {
+        "name": "Glaive",
+        "description": "Melee Weapon Attack: +7 to hit, reach 10 ft., one target. Hit: 15 (2d10 + 4) slashing damage, or 9 (1d10 + 4) slashing damage in Small or Medium form."
+      },
+      {
+        "name": "Change Shape",
+        "description": "The oni magically polymorphs into a Small or Medium humanoid, into a Large giant, or back into its true form. Other than its size, its statistics are the same in each form. The only equipment that is transformed is its glaive, which shrinks so that it can be wielded in humanoid form. If the oni dies, it reverts to its true form, and its glaive reverts to its normal size."
+      }
+    ],
+    "bonusActions": [],
+    "reactions": [],
+    "legendaryActions": [],
+    "mythicActions": [],
+    "lairActions": [],
+    "spellcasting": [
+      {
+        "name": "Innate Spellcasting",
+        "description": "The oni’s innate spellcasting ability is Charisma (spell save DC 13). The oni can innately cast the following spells, requiring no material components: At will: darkness, invisibility 1/day each: charm person, cone of cold, gaseous form, sleep"
+      }
+    ],
+    "description": ""
+  }
+}

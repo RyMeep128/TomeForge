@@ -1,0 +1,103 @@
+{
+  "id": "armor-equipment-srd51-2014-table-2",
+  "name": "Armor: table 2",
+  "type": "table",
+  "subtype": null,
+  "ruleset": "2014",
+  "schemaVersion": 1,
+  "source": {
+    "book": "SRD 5.1",
+    "bookCode": "SRD51",
+    "pages": [
+      62,
+      63,
+      64
+    ],
+    "publisher": "Wizards of the Coast",
+    "publicationYear": null
+  },
+  "origin": "official",
+  "author": null,
+  "license": {
+    "type": "CC-BY-4.0",
+    "redistributable": true
+  },
+  "tags": null,
+  "aliases": [],
+  "relationships": [
+    {
+      "type": "belongs_to",
+      "targetId": "armor-equipment-srd51-2014",
+      "external": false,
+      "conditions": []
+    }
+  ],
+  "replaces": null,
+  "replacedBy": null,
+  "status": {
+    "transcribed": true,
+    "reviewed": true,
+    "verified": false
+  },
+  "unknowns": {
+    "content.caption": "not_extracted",
+    "source.publicationYear": "not_extracted",
+    "author": "not_extracted",
+    "subtype": "not_extracted",
+    "tags": "not_extracted",
+    "replaces": "not_extracted",
+    "replacedBy": "not_extracted"
+  },
+  "enrichment": {
+    "version": 1,
+    "inputHash": "aa879f822f4b9ff8bba7aef8c0facad808c894e6c6d2012b4682a81215be9e31",
+    "verifiedFields": [],
+    "evidence": []
+  },
+  "provenance": {
+    "provider": "Official SRD PDF",
+    "upstreamId": "SRD 5.1:62:Armor",
+    "url": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf",
+    "revision": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+    "license": "CC-BY-4.0",
+    "corrections": [
+      "Normalized line wraps; reconstructed reading order. Machine extraction requires source-image review."
+    ]
+  },
+  "transcription": null,
+  "sections": [],
+  "tables": [],
+  "content": {
+    "caption": null,
+    "columns": [
+      "Category",
+      "Don",
+      "Doff"
+    ],
+    "rows": [
+      [
+        "Light Armor",
+        "1 minute",
+        "1 minute"
+      ],
+      [
+        "Medium Armor",
+        "5 minutes",
+        "1 minute"
+      ],
+      [
+        "Heavy Armor",
+        "10 minutes",
+        "5 minutes"
+      ],
+      [
+        "Shield",
+        "1 action",
+        "1 action"
+      ]
+    ],
+    "markdown": "| Category | Don | Doff |\n| --- | --- | --- |\n| Light Armor | 1 minute | 1 minute |\n| Medium Armor | 5 minutes | 1 minute |\n| Heavy Armor | 10 minutes | 5 minutes |\n| Shield | 1 action | 1 action |",
+    "parentSectionId": "armor-equipment-srd51-2014",
+    "description": "| Category | Don | Doff |\n| --- | --- | --- |\n| Light Armor | 1 minute | 1 minute |\n| Medium Armor | 5 minutes | 1 minute |\n| Heavy Armor | 10 minutes | 5 minutes |\n| Shield | 1 action | 1 action |"
+  }
+}

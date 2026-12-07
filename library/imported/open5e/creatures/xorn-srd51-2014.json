@@ -4,7 +4,8 @@
   "name": "Xorn",
   "edition": "2014",
   "source": {
-    "book": "SRD 5.1"
+    "book": "SRD 5.1",
+    "page": 356
   },
   "provenance": {
     "provider": "Open5e",
@@ -44,7 +45,7 @@
   "defenses": [
     {
       "label": "Damage Resistances",
-      "text": "piercing and slashing from nonmagical attacks not made with adamantine weapons"
+      "text": "piercing and slashing from nonmagical attacks that aren’t adamantine"
     }
   ],
   "senses": "darkvision 60 ft., tremorsense 60 ft., passive Perception 16",
@@ -54,7 +55,7 @@
   "traits": [
     {
       "name": "Earth Glide",
-      "description": "The xorn can burrow through nonmagical, unworked earth and stone. While doing so, the xorn doesn't disturb the material it moves through."
+      "description": "The xorn can burrow through nonmagical, unworked earth and stone. While doing so, the xorn doesn’t disturb the material it moves through."
     },
     {
       "name": "Stone Camouflage",
@@ -62,53 +63,26 @@
     },
     {
       "name": "Treasure Sense",
-      "description": "The xorn can pinpoint, by scent, the location of precious metals and stones, such as coins and gems, within 60 ft. of it."
+      "description": "The xorn can pinpoint, by scent, the location of precious metals and stones, such as coins and gems, within 60 feet of it."
     }
   ],
   "actions": [
     {
       "name": "Multiattack",
-      "description": "The xorn makes three claw attacks and one bite attack.",
       "section": "ACTION",
       "order": 0,
+      "description": "The xorn makes three claw attacks and one bite attack.",
       "attacks": []
     },
     {
-      "name": "Bite",
-      "description": "Melee Weapon Attack: +6 to hit, reach 5 ft., one target. Hit: 13 (3d6 + 3) piercing damage.",
+      "name": "Claw",
       "section": "ACTION",
       "order": 1,
-      "attacks": [
-        {
-          "attack_type": "WEAPON",
-          "damage_bonus": null,
-          "damage_die_count": 3,
-          "damage_die_type": "D6",
-          "damage_type": "piercing",
-          "distance_unit": null,
-          "extra_damage_bonus": null,
-          "extra_damage_die_count": null,
-          "extra_damage_die_type": null,
-          "extra_damage_type": null,
-          "long_range": null,
-          "name": "Bite attack",
-          "parent": "srd_xorn_bite",
-          "range": null,
-          "reach": 5,
-          "target_creature_only": false,
-          "to_hit_mod": 6
-        }
-      ]
-    },
-    {
-      "name": "Claw",
       "description": "Melee Weapon Attack: +6 to hit, reach 5 ft., one target. Hit: 6 (1d6 + 3) slashing damage.",
-      "section": "ACTION",
-      "order": 2,
       "attacks": [
         {
           "attack_type": "WEAPON",
-          "damage_bonus": null,
+          "damage_bonus": 3,
           "damage_die_count": 1,
           "damage_die_type": "D6",
           "damage_type": "slashing",
@@ -126,6 +100,58 @@
           "to_hit_mod": 6
         }
       ]
+    },
+    {
+      "name": "Bite",
+      "section": "ACTION",
+      "order": 2,
+      "description": "Melee Weapon Attack: +6 to hit, reach 5 ft., one target. Hit: 13 (3d6 + 3) piercing damage.",
+      "attacks": [
+        {
+          "attack_type": "WEAPON",
+          "damage_bonus": 3,
+          "damage_die_count": 3,
+          "damage_die_type": "D6",
+          "damage_type": "piercing",
+          "distance_unit": null,
+          "extra_damage_bonus": null,
+          "extra_damage_die_count": null,
+          "extra_damage_die_type": null,
+          "extra_damage_type": null,
+          "long_range": null,
+          "name": "Bite attack",
+          "parent": "srd_xorn_bite",
+          "range": null,
+          "reach": 5,
+          "target_creature_only": false,
+          "to_hit_mod": 6
+        }
+      ]
     }
-  ]
+  ],
+  "typeLine": "Medium elemental, neutral",
+  "experiencePoints": 1800,
+  "sourcePages": [
+    356
+  ],
+  "reviewStatus": "reviewed",
+  "reviewEvidence": {
+    "source": {
+      "book": "SRD 5.1",
+      "sha256": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+      "pages": [
+        356
+      ],
+      "url": "https://media.wizards.com/2023/downloads/dnd/SRD_CC_v5.1.pdf"
+    },
+    "contentHash": "cb81e2c7b670840d4fec31baf74da6f6f7d1a3c53874d76eeedd5c74433af617",
+    "method": "Complete field-by-field and ordered digital source comparison; source-image review of substantive differences and variants.",
+    "checks": [
+      "Every source stat block located independently by printed heading and column order.",
+      "All ability scores and printed modifiers, AC, HP/dice, movement, saves, skills, defenses, senses, languages, CR and XP compared.",
+      "Complete feature wording and usage limits retained in source order with separate action, reaction, and legendary-action sections.",
+      "Printed discrepancies checked on source images: bear attacks, dragon movement, Solar death threshold, devil CR/immunities, swarm skills, NPC HP/skills, Kraken attacks, Purple Worm attacks, Assassin damage and Harpy/Werewolf wording.",
+      "Structured attack hit bonuses, reach, ranges, and primary damage synchronized with source text."
+    ]
+  }
 }

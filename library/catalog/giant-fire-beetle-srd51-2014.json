@@ -1,0 +1,234 @@
+{
+  "id": "giant-fire-beetle-srd51-2014",
+  "name": "Giant Fire Beetle",
+  "type": "creature",
+  "subtype": null,
+  "ruleset": "2014",
+  "schemaVersion": 1,
+  "source": {
+    "book": "SRD 5.1",
+    "bookCode": "SRD51",
+    "pages": [
+      375,
+      376
+    ],
+    "publisher": "Wizards of the Coast",
+    "publicationYear": null
+  },
+  "origin": "official",
+  "author": null,
+  "license": {
+    "type": "CC-BY-4.0",
+    "redistributable": true
+  },
+  "tags": null,
+  "aliases": null,
+  "relationships": [],
+  "replaces": null,
+  "replacedBy": null,
+  "status": {
+    "transcribed": true,
+    "reviewed": true,
+    "verified": false
+  },
+  "unknowns": {
+    "content.proficiencyBonus": "not_extracted",
+    "content.habitats": "not_extracted",
+    "source.publicationYear": "not_extracted",
+    "author": "not_extracted",
+    "subtype": "not_extracted",
+    "tags": "not_extracted",
+    "aliases": "not_extracted",
+    "replaces": "not_extracted",
+    "replacedBy": "not_extracted"
+  },
+  "enrichment": {
+    "version": 1,
+    "inputHash": "2314548f79d299cf7dd4a13c8abcd8c4a7619e9cc0c56a72bd5c159970ca8ca6",
+    "verifiedFields": [],
+    "evidence": []
+  },
+  "provenance": {
+    "provider": "Open5e",
+    "upstreamId": "srd_giant-fire-beetle",
+    "url": "https://github.com/open5e/open5e-api/tree/7d21c969d9290259a04ab678addc6c758f4ffa03/data/v2/wizards-of-the-coast/srd-2014",
+    "revision": "7d21c969d9290259a04ab678addc6c758f4ffa03",
+    "license": "CC-BY-4.0",
+    "corrections": []
+  },
+  "transcription": {
+    "kind": "creature",
+    "id": "giant-fire-beetle-srd51-2014",
+    "name": "Giant Fire Beetle",
+    "edition": "2014",
+    "source": {
+      "book": "SRD 5.1",
+      "page": 375
+    },
+    "provenance": {
+      "provider": "Open5e",
+      "upstreamId": "srd_giant-fire-beetle",
+      "url": "https://github.com/open5e/open5e-api/tree/7d21c969d9290259a04ab678addc6c758f4ffa03/data/v2/wizards-of-the-coast/srd-2014",
+      "revision": "7d21c969d9290259a04ab678addc6c758f4ffa03",
+      "license": "CC-BY-4.0",
+      "corrections": []
+    },
+    "size": "Small",
+    "type": "Beast",
+    "alignment": "unaligned",
+    "cr": 0,
+    "armorClass": 13,
+    "armorDetail": "natural armor",
+    "hitPoints": 4,
+    "hitDice": "1d6+1",
+    "speed": {
+      "walk": 30
+    },
+    "hover": false,
+    "swarm": false,
+    "abilities": {
+      "strength": 8,
+      "dexterity": 10,
+      "constitution": 12,
+      "intelligence": 1,
+      "wisdom": 7,
+      "charisma": 3
+    },
+    "saves": {},
+    "skills": {},
+    "defenses": [],
+    "senses": "blindsight 30 ft., passive Perception 8",
+    "languages": "—",
+    "description": "A giant fire beetle is a nocturnal creature that takes its name from a pair of glowing glands that give off light. Miners and adventurers prize these creatures, for a giant fire beetle’s glands continue to shed light for 1d6 days after the beetle dies. Giant fire beetles are most commonly found underground and in dark forests.",
+    "legendaryDescription": "",
+    "traits": [
+      {
+        "name": "Illumination",
+        "description": "The beetle sheds bright light in a 10---foot radius and dim light for an additional 10 feet."
+      }
+    ],
+    "actions": [
+      {
+        "name": "Bite",
+        "section": "ACTION",
+        "order": 0,
+        "description": "Melee Weapon Attack: +1 to hit, reach 5 ft., one target. Hit: 2 (1d6 - 1) slashing damage.",
+        "attacks": [
+          {
+            "attack_type": "WEAPON",
+            "damage_bonus": -1,
+            "damage_die_count": 1,
+            "damage_die_type": "D6",
+            "damage_type": "slashing",
+            "distance_unit": null,
+            "extra_damage_bonus": null,
+            "extra_damage_die_count": null,
+            "extra_damage_die_type": null,
+            "extra_damage_type": null,
+            "long_range": null,
+            "name": "Bite attack",
+            "parent": "srd_giant-fire-beetle_bite",
+            "range": null,
+            "reach": 5,
+            "target_creature_only": false,
+            "to_hit_mod": 1
+          }
+        ]
+      }
+    ],
+    "typeLine": "Small beast, unaligned",
+    "experiencePoints": 10,
+    "sourcePages": [
+      375,
+      376
+    ],
+    "reviewStatus": "reviewed",
+    "reviewEvidence": {
+      "source": {
+        "book": "SRD 5.1",
+        "sha256": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+        "pages": [
+          375,
+          376
+        ],
+        "url": "https://media.wizards.com/2023/downloads/dnd/SRD_CC_v5.1.pdf"
+      },
+      "contentHash": "02a457a9cb922b7b2a560031366d6308cc61f125e76e051c955938e154ff914f",
+      "method": "Complete field-by-field and ordered digital source comparison; source-image review of substantive differences and variants.",
+      "checks": [
+        "Every source stat block located independently by printed heading and column order.",
+        "All ability scores and printed modifiers, AC, HP/dice, movement, saves, skills, defenses, senses, languages, CR and XP compared.",
+        "Complete feature wording and usage limits retained in source order with separate action, reaction, and legendary-action sections.",
+        "Printed discrepancies checked on source images: bear attacks, dragon movement, Solar death threshold, devil CR/immunities, swarm skills, NPC HP/skills, Kraken attacks, Purple Worm attacks, Assassin damage and Harpy/Werewolf wording.",
+        "Structured attack hit bonuses, reach, ranges, and primary damage synchronized with source text."
+      ]
+    }
+  },
+  "sections": [],
+  "tables": [],
+  "content": {
+    "size": "Small",
+    "creatureType": "Beast",
+    "creatureSubtypes": [],
+    "alignment": "unaligned",
+    "challengeRating": 0,
+    "experiencePoints": 10,
+    "proficiencyBonus": null,
+    "armorClass": {
+      "value": 13,
+      "description": "natural armor"
+    },
+    "hitPoints": {
+      "average": 4,
+      "dice": "1d6+1",
+      "description": "4 (1d6+1)"
+    },
+    "speed": {
+      "walk": 30,
+      "fly": 0,
+      "swim": 0,
+      "burrow": 0,
+      "climb": 0
+    },
+    "hover": false,
+    "swarm": false,
+    "abilityScores": {
+      "strength": 8,
+      "dexterity": 10,
+      "constitution": 12,
+      "intelligence": 1,
+      "wisdom": 7,
+      "charisma": 3
+    },
+    "savingThrows": {},
+    "skills": {},
+    "damageImmunities": [],
+    "damageResistances": [],
+    "damageVulnerabilities": [],
+    "conditionImmunities": [],
+    "senses": {
+      "description": "blindsight 30 ft., passive Perception 8"
+    },
+    "languages": [],
+    "habitats": null,
+    "traits": [
+      {
+        "name": "Illumination",
+        "description": "The beetle sheds bright light in a 10---foot radius and dim light for an additional 10 feet."
+      }
+    ],
+    "actions": [
+      {
+        "name": "Bite",
+        "description": "Melee Weapon Attack: +1 to hit, reach 5 ft., one target. Hit: 2 (1d6 - 1) slashing damage."
+      }
+    ],
+    "bonusActions": [],
+    "reactions": [],
+    "legendaryActions": [],
+    "mythicActions": [],
+    "lairActions": [],
+    "spellcasting": [],
+    "description": "A giant fire beetle is a nocturnal creature that takes its name from a pair of glowing glands that give off light. Miners and adventurers prize these creatures, for a giant fire beetle’s glands continue to shed light for 1d6 days after the beetle dies. Giant fire beetles are most commonly found underground and in dark forests."
+  }
+}

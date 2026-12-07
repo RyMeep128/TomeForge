@@ -8,15 +8,30 @@
 
 <SectionBreak />
 # Rogue Class and Archetypes
-<OfficialPDF source="PHB-2014" pages="94-98" />
+<Class id="rogue-class-srd51-2014" />
+<Subclass id="thief-subclass-srd51-2014" />
+<Subclass id="assassin-subclass-phb-2014" />
+<Subclass id="arcane-trickster-subclass-phb-2014" />
 
 <SectionBreak />
 # Inquisitive, Mastermind, Scout, and Swashbuckler
-<OfficialPDF source="XGtE" pages="44-48" />
+<Rules id="r-ogue-rules-xgte-2014" />
+<Rules id="guilty-pleasure-rules-xgte-2014" />
+<Rules id="adversary-rules-xgte-2014" />
+<Rules id="benefactor-rules-xgte-2014" />
+<Rules id="roguish-archetypes-rules-xgte-2014" />
+<Subclass id="inquisitive-subclass-xgte-2014" />
+<Subclass id="mastermind-subclass-xgte-2014" />
+<Subclass id="scout-subclass-xgte-2014" />
+<Subclass id="swashbuckler-subclass-xgte-2014" />
 
 <SectionBreak />
 # Steady Aim, Phantom, and Soulknife
-<OfficialPDF source="TCoE" pages="62-64" />
+<Rules id="rogue-rules-tcoe-2014" />
+<Rules id="optional-class-feature-rules-tcoe-2014" />
+<Rules id="roguish-archetypes-rules-tcoe-2014" />
+<Subclass id="phantom-subclass-tcoe-2014" />
+<Subclass id="soulknife-subclass-tcoe-2014" />
 
 <SectionBreak />
 <Include file="sections/rogue-support.brew" />

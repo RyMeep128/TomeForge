@@ -4,7 +4,8 @@
   "name": "Minotaur Skeleton",
   "edition": "2014",
   "source": {
-    "book": "SRD 5.1"
+    "book": "SRD 5.1",
+    "page": 346
   },
   "provenance": {
     "provider": "Open5e",
@@ -15,7 +16,7 @@
     "corrections": []
   },
   "size": "Large",
-  "type": "Undead (Skeletons)",
+  "type": "Undead",
   "alignment": "lawful evil",
   "cr": 2,
   "armorClass": 12,
@@ -52,7 +53,7 @@
     }
   ],
   "senses": "darkvision 60 ft., passive Perception 9",
-  "languages": "understands Abyssal but can't speak",
+  "languages": "understands Abyssal but can’t speak",
   "description": "",
   "legendaryDescription": "",
   "traits": [
@@ -64,13 +65,13 @@
   "actions": [
     {
       "name": "Greataxe",
-      "description": "Melee Weapon Attack: +6 to hit, reach 5 ft., one target. Hit: 17 (2d12 + 4) slashing damage.",
       "section": "ACTION",
       "order": 0,
+      "description": "Melee Weapon Attack: +6 to hit, reach 5 ft., one target. Hit: 17 (2d12 + 4) slashing damage.",
       "attacks": [
         {
           "attack_type": "WEAPON",
-          "damage_bonus": null,
+          "damage_bonus": 4,
           "damage_die_count": 2,
           "damage_die_type": "D12",
           "damage_type": "slashing",
@@ -91,13 +92,13 @@
     },
     {
       "name": "Gore",
-      "description": "Melee Weapon Attack: +6 to hit, reach 5 ft., one target. Hit: 13 (2d8 + 4) piercing damage.",
       "section": "ACTION",
       "order": 1,
+      "description": "Melee Weapon Attack: +6 to hit, reach 5 ft., one target. Hit: 13 (2d8 + 4) piercing damage.",
       "attacks": [
         {
           "attack_type": "WEAPON",
-          "damage_bonus": null,
+          "damage_bonus": 4,
           "damage_die_count": 2,
           "damage_die_type": "D8",
           "damage_type": "piercing",
@@ -116,5 +117,30 @@
         }
       ]
     }
-  ]
+  ],
+  "typeLine": "Large undead, lawful evil",
+  "experiencePoints": 450,
+  "sourcePages": [
+    346
+  ],
+  "reviewStatus": "reviewed",
+  "reviewEvidence": {
+    "source": {
+      "book": "SRD 5.1",
+      "sha256": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+      "pages": [
+        346
+      ],
+      "url": "https://media.wizards.com/2023/downloads/dnd/SRD_CC_v5.1.pdf"
+    },
+    "contentHash": "58738b07fdc0e616d96ad0a7aabe3f95438787319c36867e263231467794bee2",
+    "method": "Complete field-by-field and ordered digital source comparison; source-image review of substantive differences and variants.",
+    "checks": [
+      "Every source stat block located independently by printed heading and column order.",
+      "All ability scores and printed modifiers, AC, HP/dice, movement, saves, skills, defenses, senses, languages, CR and XP compared.",
+      "Complete feature wording and usage limits retained in source order with separate action, reaction, and legendary-action sections.",
+      "Printed discrepancies checked on source images: bear attacks, dragon movement, Solar death threshold, devil CR/immunities, swarm skills, NPC HP/skills, Kraken attacks, Purple Worm attacks, Assassin damage and Harpy/Werewolf wording.",
+      "Structured attack hit bonuses, reach, ranges, and primary damage synchronized with source text."
+    ]
+  }
 }

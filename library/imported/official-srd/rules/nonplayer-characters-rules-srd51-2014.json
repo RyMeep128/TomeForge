@@ -1,0 +1,43 @@
+{
+  "kind": "rules",
+  "id": "nonplayer-characters-rules-srd51-2014",
+  "name": "Nonplayer Characters",
+  "edition": "2014",
+  "source": {
+    "book": "SRD 5.1",
+    "page": 395
+  },
+  "sourcePages": [
+    395
+  ],
+  "reviewStatus": "reviewed",
+  "body": "This appendix contains statistics for various humanoid nonplayer characters (NPCs) that adventurers might encounter during a campaign, including lowly commoners and mighty archmages. These stat blocks can be used to represent both human and nonhuman NPCs.\n\n#### Customizing NPCs\n\nThere are many easy ways to customize the NPCs in this appendix for your home campaign.\n\n**Racial Traits.** You can add racial traits to an NPC. For example, a halfling druid might have a speed of 25 feet and the Lucky trait. Adding racial traits to an NPC doesn’t alter its challenge rating. For more on racial traits, see the Player’s Handbook.\n\n**Spell Swaps.** One way to customize an NPC spellcaster is to replace one or more of its spells. You can substitute any spell on the NPC’s spell list with a different spell of the same level from the same spell list. Swapping spells in this manner doesn’t alter an NPC’s challenge rating.\n\n**Armor and Weapon Swaps.** You can upgrade or downgrade an NPC’s armor, or add or switch weapons. Adjustments to Armor Class and damage can change an NPC’s challenge rating.\n\n**Magic Items.** The more powerful an NPC, the more likely it has one or more magic items in its possession. An archmage, for example, might have a magic staff or wand, as well as one or more potions and scrolls. Giving an NPC a potent damage--dealing magic item could alter its challenge rating.",
+  "provenance": {
+    "provider": "Official SRD PDF",
+    "upstreamId": "SRD 5.1:395:Nonplayer Characters",
+    "url": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf",
+    "revision": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+    "license": "CC-BY-4.0",
+    "corrections": [
+      "Normalized line wraps; reconstructed reading order. Machine extraction requires source-image review."
+    ]
+  },
+  "reviewEvidence": {
+    "source": {
+      "book": "SRD 5.1",
+      "sha256": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+      "pages": [
+        395
+      ],
+      "url": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf"
+    },
+    "contentHash": "112353d555cef8490df58d1412281f009aec6b5bb969d9f0dff3888b768661bf",
+    "method": "Independent monster-chapter coverage audit plus complete ordered wording and source-image checked template/variant tables.",
+    "checks": [
+      "Source rows outside all 317 base stat blocks audited; five omitted reusable sections identified and retained.",
+      "Half-Dragon resistance colors, breath forms, challenge thresholds, senses and complete template prose checked on p.320–321 images.",
+      "Complete Diseased Giant Rat and Insect Swarm variant boxes checked on p.378 and p.391 images.",
+      "Complete miscellaneous-creature introduction and NPC customization guidance checked on p.366 and p.395 images."
+    ]
+  }
+}

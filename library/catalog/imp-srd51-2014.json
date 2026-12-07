@@ -1,0 +1,300 @@
+{
+  "id": "imp-srd51-2014",
+  "name": "Imp",
+  "type": "creature",
+  "subtype": null,
+  "ruleset": "2014",
+  "schemaVersion": 1,
+  "source": {
+    "book": "SRD 5.1",
+    "bookCode": "SRD51",
+    "pages": [
+      277,
+      278
+    ],
+    "publisher": "Wizards of the Coast",
+    "publicationYear": null
+  },
+  "origin": "official",
+  "author": null,
+  "license": {
+    "type": "CC-BY-4.0",
+    "redistributable": true
+  },
+  "tags": null,
+  "aliases": null,
+  "relationships": [],
+  "replaces": null,
+  "replacedBy": null,
+  "status": {
+    "transcribed": true,
+    "reviewed": true,
+    "verified": false
+  },
+  "unknowns": {
+    "content.proficiencyBonus": "not_extracted",
+    "content.habitats": "not_extracted",
+    "source.publicationYear": "not_extracted",
+    "author": "not_extracted",
+    "subtype": "not_extracted",
+    "tags": "not_extracted",
+    "aliases": "not_extracted",
+    "replaces": "not_extracted",
+    "replacedBy": "not_extracted"
+  },
+  "enrichment": {
+    "version": 1,
+    "inputHash": "132fa3f539d5b8589babffbc06c1d0ddcd55c63abf71ba409d47c608545b4ce3",
+    "verifiedFields": [],
+    "evidence": []
+  },
+  "provenance": {
+    "provider": "Open5e",
+    "upstreamId": "srd_imp",
+    "url": "https://github.com/open5e/open5e-api/tree/7d21c969d9290259a04ab678addc6c758f4ffa03/data/v2/wizards-of-the-coast/srd-2014",
+    "revision": "7d21c969d9290259a04ab678addc6c758f4ffa03",
+    "license": "CC-BY-4.0",
+    "corrections": []
+  },
+  "transcription": {
+    "kind": "creature",
+    "id": "imp-srd51-2014",
+    "name": "Imp",
+    "edition": "2014",
+    "source": {
+      "book": "SRD 5.1",
+      "page": 277
+    },
+    "provenance": {
+      "provider": "Open5e",
+      "upstreamId": "srd_imp",
+      "url": "https://github.com/open5e/open5e-api/tree/7d21c969d9290259a04ab678addc6c758f4ffa03/data/v2/wizards-of-the-coast/srd-2014",
+      "revision": "7d21c969d9290259a04ab678addc6c758f4ffa03",
+      "license": "CC-BY-4.0",
+      "corrections": []
+    },
+    "size": "Tiny",
+    "type": "Fiend (devil, shapechanger)",
+    "alignment": "lawful evil",
+    "cr": 1,
+    "armorClass": 13,
+    "armorDetail": "",
+    "hitPoints": 10,
+    "hitDice": "3d4+3",
+    "speed": {
+      "walk": 20,
+      "fly": 40
+    },
+    "hover": false,
+    "swarm": false,
+    "abilities": {
+      "strength": 6,
+      "dexterity": 17,
+      "constitution": 13,
+      "intelligence": 11,
+      "wisdom": 12,
+      "charisma": 14
+    },
+    "saves": {},
+    "skills": {
+      "Deception": 4,
+      "Insight": 3,
+      "Persuasion": 4,
+      "Stealth": 5
+    },
+    "defenses": [
+      {
+        "label": "Damage Resistances",
+        "text": "cold; bludgeoning, piercing, and slashing from nonmagical attacks that aren’t silvered"
+      },
+      {
+        "label": "Damage Immunities",
+        "text": "fire, poison"
+      },
+      {
+        "label": "Condition Immunities",
+        "text": "poisoned"
+      }
+    ],
+    "senses": "darkvision 120 ft., passive Perception 11",
+    "languages": "Infernal, Common",
+    "description": "",
+    "legendaryDescription": "",
+    "traits": [
+      {
+        "name": "Shapechanger",
+        "description": "The imp can use its action to polymorph into a beast form that resembles a rat (speed 20 ft.), a raven (20 ft., fly 60 ft.), or a spider (20 ft., climb 20 ft.), or back into its true form. Its statistics are the same in each form, except for the speed changes noted. Any equipment it is wearing or carrying isn’t transformed. It reverts to its true form if it dies."
+      },
+      {
+        "name": "Devil’s Sight",
+        "description": "Magical darkness doesn’t impede the imp’s darkvision."
+      },
+      {
+        "name": "Magic Resistance",
+        "description": "The imp has advantage on saving throws against spells and other magical effects."
+      }
+    ],
+    "actions": [
+      {
+        "name": "Sting (Bite in Beast Form)",
+        "section": "ACTION",
+        "order": 0,
+        "description": "Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 5 (1d4 + 3) piercing damage, and the target must make on a DC 11 Constitution saving throw, taking 10 (3d6) poison damage on a failed save, or half as much damage on a successful one.",
+        "attacks": [
+          {
+            "attack_type": "WEAPON",
+            "damage_bonus": 3,
+            "damage_die_count": 1,
+            "damage_die_type": "D4",
+            "damage_type": "piercing",
+            "distance_unit": null,
+            "extra_damage_bonus": null,
+            "extra_damage_die_count": null,
+            "extra_damage_die_type": null,
+            "extra_damage_type": null,
+            "long_range": null,
+            "name": "Sting attack",
+            "parent": "srd_imp_sting",
+            "range": null,
+            "reach": 5,
+            "target_creature_only": false,
+            "to_hit_mod": 5
+          }
+        ]
+      },
+      {
+        "name": "Invisibility",
+        "section": "ACTION",
+        "order": 1,
+        "description": "The imp magically turns invisible until it attacks or until its concentration ends (as if concentrating on a spell). Any equipment the imp wears or carries is invisible with it.",
+        "attacks": []
+      }
+    ],
+    "typeLine": "Tiny fiend (devil, shapechanger), lawful evil",
+    "experiencePoints": 200,
+    "sourcePages": [
+      277,
+      278
+    ],
+    "reviewStatus": "reviewed",
+    "reviewEvidence": {
+      "source": {
+        "book": "SRD 5.1",
+        "sha256": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+        "pages": [
+          277,
+          278
+        ],
+        "url": "https://media.wizards.com/2023/downloads/dnd/SRD_CC_v5.1.pdf"
+      },
+      "contentHash": "dc420a24731bb222108742ea3d7ae9fa1a64fab53bf61ae9e5855eff1b12af7f",
+      "method": "Complete field-by-field and ordered digital source comparison; source-image review of substantive differences and variants.",
+      "checks": [
+        "Every source stat block located independently by printed heading and column order.",
+        "All ability scores and printed modifiers, AC, HP/dice, movement, saves, skills, defenses, senses, languages, CR and XP compared.",
+        "Complete feature wording and usage limits retained in source order with separate action, reaction, and legendary-action sections.",
+        "Printed discrepancies checked on source images: bear attacks, dragon movement, Solar death threshold, devil CR/immunities, swarm skills, NPC HP/skills, Kraken attacks, Purple Worm attacks, Assassin damage and Harpy/Werewolf wording.",
+        "Structured attack hit bonuses, reach, ranges, and primary damage synchronized with source text."
+      ]
+    }
+  },
+  "sections": [],
+  "tables": [],
+  "content": {
+    "size": "Tiny",
+    "creatureType": "Fiend",
+    "creatureSubtypes": [
+      "devil, shapechanger"
+    ],
+    "alignment": "lawful evil",
+    "challengeRating": 1,
+    "experiencePoints": 200,
+    "proficiencyBonus": null,
+    "armorClass": {
+      "value": 13,
+      "description": ""
+    },
+    "hitPoints": {
+      "average": 10,
+      "dice": "3d4+3",
+      "description": "10 (3d4+3)"
+    },
+    "speed": {
+      "walk": 20,
+      "fly": 40,
+      "swim": 0,
+      "burrow": 0,
+      "climb": 0
+    },
+    "hover": false,
+    "swarm": false,
+    "abilityScores": {
+      "strength": 6,
+      "dexterity": 17,
+      "constitution": 13,
+      "intelligence": 11,
+      "wisdom": 12,
+      "charisma": 14
+    },
+    "savingThrows": {},
+    "skills": {
+      "Deception": 4,
+      "Insight": 3,
+      "Persuasion": 4,
+      "Stealth": 5
+    },
+    "damageImmunities": [
+      "fire",
+      "poison"
+    ],
+    "damageResistances": [
+      "cold",
+      "bludgeoning",
+      "piercing",
+      "and slashing from nonmagical attacks that aren’t silvered"
+    ],
+    "damageVulnerabilities": [],
+    "conditionImmunities": [
+      "poisoned"
+    ],
+    "senses": {
+      "description": "darkvision 120 ft., passive Perception 11"
+    },
+    "languages": [
+      "Infernal",
+      "Common"
+    ],
+    "habitats": null,
+    "traits": [
+      {
+        "name": "Shapechanger",
+        "description": "The imp can use its action to polymorph into a beast form that resembles a rat (speed 20 ft.), a raven (20 ft., fly 60 ft.), or a spider (20 ft., climb 20 ft.), or back into its true form. Its statistics are the same in each form, except for the speed changes noted. Any equipment it is wearing or carrying isn’t transformed. It reverts to its true form if it dies."
+      },
+      {
+        "name": "Devil’s Sight",
+        "description": "Magical darkness doesn’t impede the imp’s darkvision."
+      },
+      {
+        "name": "Magic Resistance",
+        "description": "The imp has advantage on saving throws against spells and other magical effects."
+      }
+    ],
+    "actions": [
+      {
+        "name": "Sting (Bite in Beast Form)",
+        "description": "Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 5 (1d4 + 3) piercing damage, and the target must make on a DC 11 Constitution saving throw, taking 10 (3d6) poison damage on a failed save, or half as much damage on a successful one."
+      },
+      {
+        "name": "Invisibility",
+        "description": "The imp magically turns invisible until it attacks or until its concentration ends (as if concentrating on a spell). Any equipment the imp wears or carries is invisible with it."
+      }
+    ],
+    "bonusActions": [],
+    "reactions": [],
+    "legendaryActions": [],
+    "mythicActions": [],
+    "lairActions": [],
+    "spellcasting": [],
+    "description": ""
+  }
+}

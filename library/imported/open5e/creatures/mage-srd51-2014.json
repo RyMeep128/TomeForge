@@ -4,7 +4,8 @@
   "name": "Mage",
   "edition": "2014",
   "source": {
-    "book": "SRD 5.1"
+    "book": "SRD 5.1",
+    "page": 400
   },
   "provenance": {
     "provider": "Open5e",
@@ -15,11 +16,11 @@
     "corrections": []
   },
   "size": "Medium",
-  "type": "Humanoid",
+  "type": "Humanoid (any race)",
   "alignment": "any alignment",
   "cr": 6,
   "armorClass": 12,
-  "armorDetail": "15 with _mage armor_",
+  "armorDetail": "15 with mage armor",
   "hitPoints": 40,
   "hitDice": "9d8",
   "speed": {
@@ -46,24 +47,24 @@
   "defenses": [],
   "senses": "passive Perception 11",
   "languages": "any four languages",
-  "description": "**Mages** spend their lives in the study and practice of magic. Good-aligned mages offer counsel to nobles and others in power, while evil mages dwell in isolated sites to perform unspeakable experiments without interference.",
+  "description": "Mages spend their lives in the study and practice of magic. Good--aligned mages offer counsel to nobles and others in power, while evil mages dwell in isolated sites to perform unspeakable experiments without interference.",
   "legendaryDescription": "",
   "traits": [
     {
       "name": "Spellcasting",
-      "description": "The mage is a 9th-level spellcaster. Its spellcasting ability is Intelligence (spell save DC 14, +6 to hit with spell attacks). The mage has the following wizard spells prepared:\n\n* Cantrips (at will): fire bolt, light, mage hand, prestidigitation\n* 1st level (4 slots): detect magic, mage armor, magic missile, shield\n* 2nd level (3 slots): misty step, suggestion\n* 3rd level (3 slots): counterspell, fireball, fly\n* 4th level (3 slots): greater invisibility, ice storm\n* 5th level (1 slot): cone of cold"
+      "description": "The mage is a 9th---level spellcaster. Its spellcasting ability is Intelligence (spell save DC 14, +6 to hit with spell attacks). The mage has the following wizard spells prepared: Cantrips (at will): fire bolt, light, mage hand, prestidigitation 1st level (4 slots): detect magic, mage armor, magic missile, shield 2nd level (3 slots): misty step, suggestion 3rd level (3 slots): counterspell, fireball, fly 4th level (3 slots): greater invisibility, ice storm 5th level (1 slot): cone of cold"
     }
   ],
   "actions": [
     {
       "name": "Dagger",
-      "description": "Melee or Ranged Weapon Attack: +5 to hit, reach 5 ft. or range 20/60 ft., one target. Hit: 4 (1d4 + 2) piercing damage.",
       "section": "ACTION",
       "order": 0,
+      "description": "Melee or Ranged Weapon Attack: +5 to hit, reach 5 ft. or range 20/60 ft., one target. Hit: 4 (1d4 + 2) piercing damage.",
       "attacks": [
         {
           "attack_type": "WEAPON",
-          "damage_bonus": null,
+          "damage_bonus": 2,
           "damage_die_count": 1,
           "damage_die_type": "D4",
           "damage_type": "piercing",
@@ -82,7 +83,7 @@
         },
         {
           "attack_type": "WEAPON",
-          "damage_bonus": null,
+          "damage_bonus": 2,
           "damage_die_count": 1,
           "damage_die_type": "D4",
           "damage_type": "piercing",
@@ -95,11 +96,36 @@
           "name": "Dagger Ranged attack",
           "parent": "srd_mage_dagger",
           "range": 20,
-          "reach": null,
+          "reach": 5,
           "target_creature_only": false,
           "to_hit_mod": 5
         }
       ]
     }
-  ]
+  ],
+  "typeLine": "Medium humanoid (any race), any alignment",
+  "experiencePoints": 2300,
+  "sourcePages": [
+    400
+  ],
+  "reviewStatus": "reviewed",
+  "reviewEvidence": {
+    "source": {
+      "book": "SRD 5.1",
+      "sha256": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+      "pages": [
+        400
+      ],
+      "url": "https://media.wizards.com/2023/downloads/dnd/SRD_CC_v5.1.pdf"
+    },
+    "contentHash": "bcd7ae5391fa300f8371fbe0692a30a3db459467d2fb9e8ca6e9c39994ae68fc",
+    "method": "Complete field-by-field and ordered digital source comparison; source-image review of substantive differences and variants.",
+    "checks": [
+      "Every source stat block located independently by printed heading and column order.",
+      "All ability scores and printed modifiers, AC, HP/dice, movement, saves, skills, defenses, senses, languages, CR and XP compared.",
+      "Complete feature wording and usage limits retained in source order with separate action, reaction, and legendary-action sections.",
+      "Printed discrepancies checked on source images: bear attacks, dragon movement, Solar death threshold, devil CR/immunities, swarm skills, NPC HP/skills, Kraken attacks, Purple Worm attacks, Assassin damage and Harpy/Werewolf wording.",
+      "Structured attack hit bonuses, reach, ranges, and primary damage synchronized with source text."
+    ]
+  }
 }

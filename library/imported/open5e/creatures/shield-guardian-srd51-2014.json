@@ -4,7 +4,8 @@
   "name": "Shield Guardian",
   "edition": "2014",
   "source": {
-    "book": "SRD 5.1"
+    "book": "SRD 5.1",
+    "page": 345
   },
   "provenance": {
     "provider": "Open5e",
@@ -48,47 +49,40 @@
     }
   ],
   "senses": "blindsight 10 ft., darkvision 60 ft., passive Perception 10",
-  "languages": "understands commands given in any language but can't speak",
+  "languages": "understands commands given in any language but can’t speak",
   "description": "",
   "legendaryDescription": "",
   "traits": [
     {
       "name": "Bound",
-      "description": "The shield guardian is magically bound to an amulet. As long as the guardian and its amulet are on the same plane of existence, the amulet's wearer can telepathically call the guardian to travel to it, and the guardian knows the distance and direction to the amulet. If the guardian is within 60 feet of the amulet's wearer, half of any damage the wearer takes (rounded up) is transferred to the guardian."
+      "description": "The shield guardian is magically bound to an amulet. As long as the guardian and its amulet are on the same plane of existence, the amulet’s wearer can telepathically call the guardian to travel to it, and the guardian knows the distance and direction to the amulet. If the guardian is within 60 feet of the amulet’s wearer, half of any damage the wearer takes (rounded up) is transferred to the guardian."
     },
     {
       "name": "Regeneration",
-      "description": "The shield guardian regains 10 hit points at the start of its turn if it has at least 1 hit. point."
+      "description": "The shield guardian regains 10 hit points at the start of its turn if it has at least 1 hit point."
     },
     {
       "name": "Spell Storing",
-      "description": "A spellcaster who wears the shield guardian's amulet can cause the guardian to store one spell of 4th level or lower. To do so, the wearer must cast the spell on the guardian. The spell has no effect but is stored within the guardian. When commanded to do so by the wearer or when a situation arises that was predefined by the spellcaster, the guardian casts the stored spell with any parameters set by the original caster, requiring no components. When the spell is cast or a new spell is stored, any previously stored spell is lost."
+      "description": "A spellcaster who wears the shield guardian’s amulet can cause the guardian to store one spell of 4th level or lower. To do so, the wearer must cast the spell on the guardian. The spell has no effect but is stored within the guardian. When commanded to do so by the wearer or when a situation arises that was predefined by the spellcaster, the guardian casts the stored spell with any parameters set by the original caster, requiring no components. When the spell is cast or a new spell is stored, any previously stored spell is lost."
     }
   ],
   "actions": [
     {
       "name": "Multiattack",
-      "description": "The guardian makes two fist attacks.",
       "section": "ACTION",
       "order": 0,
-      "attacks": []
-    },
-    {
-      "name": "Shield",
-      "description": "When a creature makes an attack against the wearer of the guardian's amulet, the guardian grants a +2 bonus to the wearer's AC if the guardian is within 5 feet of the wearer.",
-      "section": "REACTION",
-      "order": 0,
+      "description": "The guardian makes two fist attacks.",
       "attacks": []
     },
     {
       "name": "Fist",
-      "description": "Melee Weapon Attack: +7 to hit, reach 5 ft., one target. Hit: 11 (2d6 + 4) bludgeoning damage.",
       "section": "ACTION",
       "order": 1,
+      "description": "Melee Weapon Attack: +7 to hit, reach 5 ft., one target. Hit: 11 (2d6 + 4) bludgeoning damage.",
       "attacks": [
         {
           "attack_type": "WEAPON",
-          "damage_bonus": null,
+          "damage_bonus": 4,
           "damage_die_count": 2,
           "damage_die_type": "D6",
           "damage_type": "bludgeoning",
@@ -106,6 +100,40 @@
           "to_hit_mod": 7
         }
       ]
+    },
+    {
+      "name": "Shield",
+      "section": "REACTION",
+      "order": 0,
+      "description": "When a creature makes an attack against the wearer of the guardian’s amulet, the guardian grants a +2 bonus to the wearer’s AC if the guardian is within 5 feet of the wearer.",
+      "attacks": []
     }
-  ]
+  ],
+  "typeLine": "Large construct, unaligned",
+  "experiencePoints": 2900,
+  "sourcePages": [
+    345,
+    346
+  ],
+  "reviewStatus": "reviewed",
+  "reviewEvidence": {
+    "source": {
+      "book": "SRD 5.1",
+      "sha256": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+      "pages": [
+        345,
+        346
+      ],
+      "url": "https://media.wizards.com/2023/downloads/dnd/SRD_CC_v5.1.pdf"
+    },
+    "contentHash": "d98e17c7dd73fb3807c4e6685a0bab03e07e32a098568b4aa59104ef9178f7fa",
+    "method": "Complete field-by-field and ordered digital source comparison; source-image review of substantive differences and variants.",
+    "checks": [
+      "Every source stat block located independently by printed heading and column order.",
+      "All ability scores and printed modifiers, AC, HP/dice, movement, saves, skills, defenses, senses, languages, CR and XP compared.",
+      "Complete feature wording and usage limits retained in source order with separate action, reaction, and legendary-action sections.",
+      "Printed discrepancies checked on source images: bear attacks, dragon movement, Solar death threshold, devil CR/immunities, swarm skills, NPC HP/skills, Kraken attacks, Purple Worm attacks, Assassin damage and Harpy/Werewolf wording.",
+      "Structured attack hit bonuses, reach, ranges, and primary damage synchronized with source text."
+    ]
+  }
 }

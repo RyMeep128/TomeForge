@@ -1,0 +1,105 @@
+{
+  "id": "acolyte-background-srd51-2014-table-3",
+  "name": "Acolyte: table 3",
+  "type": "table",
+  "subtype": null,
+  "ruleset": "2014",
+  "schemaVersion": 1,
+  "source": {
+    "book": "SRD 5.1",
+    "bookCode": "SRD51",
+    "pages": [
+      60,
+      61
+    ],
+    "publisher": "Wizards of the Coast",
+    "publicationYear": null
+  },
+  "origin": "official",
+  "author": null,
+  "license": {
+    "type": "CC-BY-4.0",
+    "redistributable": true
+  },
+  "tags": null,
+  "aliases": [],
+  "relationships": [
+    {
+      "type": "belongs_to",
+      "targetId": "acolyte-background-srd51-2014",
+      "external": false,
+      "conditions": []
+    }
+  ],
+  "replaces": null,
+  "replacedBy": null,
+  "status": {
+    "transcribed": true,
+    "reviewed": true,
+    "verified": false
+  },
+  "unknowns": {
+    "content.caption": "not_extracted",
+    "source.publicationYear": "not_extracted",
+    "author": "not_extracted",
+    "subtype": "not_extracted",
+    "tags": "not_extracted",
+    "replaces": "not_extracted",
+    "replacedBy": "not_extracted"
+  },
+  "enrichment": {
+    "version": 1,
+    "inputHash": "cab83a99c75769669109b150fa5fdb4f4bdfcf5739536d4ede153c89ddbca91b",
+    "verifiedFields": [],
+    "evidence": []
+  },
+  "provenance": {
+    "provider": "Official SRD PDF",
+    "upstreamId": "SRD 5.1:60:Acolyte",
+    "url": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf",
+    "revision": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+    "license": "CC-BY-4.0",
+    "corrections": [
+      "Normalized line wraps; reconstructed reading order. Machine extraction requires source-image review."
+    ]
+  },
+  "transcription": null,
+  "sections": [],
+  "tables": [],
+  "content": {
+    "caption": null,
+    "columns": [
+      "d6",
+      "Bond"
+    ],
+    "rows": [
+      [
+        "1",
+        "I would die to recover an ancient relic of my faith that was lost long ago."
+      ],
+      [
+        "2",
+        "I will someday get revenge on the corrupt temple hierarchy who branded me a heretic."
+      ],
+      [
+        "3",
+        "I owe my life to the priest who took me in when my parents died."
+      ],
+      [
+        "4",
+        "Everything I do is for the common people."
+      ],
+      [
+        "5",
+        "I will do anything to protect the temple where I served."
+      ],
+      [
+        "6",
+        "I seek to preserve a sacred text that my enemies consider heretical and seek to destroy."
+      ]
+    ],
+    "markdown": "| d6 | Bond |\n| --- | --- |\n| 1 | I would die to recover an ancient relic of my faith that was lost long ago. |\n| 2 | I will someday get revenge on the corrupt temple hierarchy who branded me a heretic. |\n| 3 | I owe my life to the priest who took me in when my parents died. |\n| 4 | Everything I do is for the common people. |\n| 5 | I will do anything to protect the temple where I served. |\n| 6 | I seek to preserve a sacred text that my enemies consider heretical and seek to destroy. |\n",
+    "parentSectionId": "acolyte-background-srd51-2014",
+    "description": "| d6 | Bond |\n| --- | --- |\n| 1 | I would die to recover an ancient relic of my faith that was lost long ago. |\n| 2 | I will someday get revenge on the corrupt temple hierarchy who branded me a heretic. |\n| 3 | I owe my life to the priest who took me in when my parents died. |\n| 4 | Everything I do is for the common people. |\n| 5 | I will do anything to protect the temple where I served. |\n| 6 | I seek to preserve a sacred text that my enemies consider heretical and seek to destroy. |\n"
+  }
+}

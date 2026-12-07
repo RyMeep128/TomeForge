@@ -1,4 +1,7 @@
 {
-  "title": "Tomeforge \u2014 Your First Druid Adventure (2014)",
-  "tocDepth": 1
+  "title": "Tomeforge — Your First Druid Adventure (2014)",
+  "tocDepth": 1,
+  "privateLibraryRoots": [
+    "private/content"
+  ]
 }

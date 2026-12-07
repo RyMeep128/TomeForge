@@ -4,7 +4,8 @@
   "name": "Flying Sword",
   "edition": "2014",
   "source": {
-    "book": "SRD 5.1"
+    "book": "SRD 5.1",
+    "page": 264
   },
   "provenance": {
     "provider": "Open5e",
@@ -15,7 +16,7 @@
     "corrections": []
   },
   "size": "Small",
-  "type": "Construct (Animated Objects)",
+  "type": "Construct",
   "alignment": "unaligned",
   "cr": 0.25,
   "armorClass": 17,
@@ -50,30 +51,30 @@
       "text": "blinded, charmed, deafened, frightened, paralyzed, petrified, poisoned"
     }
   ],
-  "senses": "blindsight 60 ft., passive Perception 7",
+  "senses": "blindsight 60 ft. (blind beyond this radius), passive Perception 7",
   "languages": "—",
   "description": "",
   "legendaryDescription": "",
   "traits": [
     {
       "name": "Antimagic Susceptibility",
-      "description": "The sword is incapacitated while in the area of an antimagic field. If targeted by dispel magic, the sword must succeed on a Constitution saving throw against the caster's spell save DC or fall unconscious for 1 minute."
+      "description": "The sword is incapacitated while in the area of an antimagic field. If targeted by dispel magic, the sword must succeed on a Constitution saving throw against the caster’s spell save DC or fall unconscious for 1 minute."
     },
     {
       "name": "False Appearance",
-      "description": "While the sword remains motionless and isn't flying, it is indistinguishable from a normal sword."
+      "description": "While the sword remains motionless and isn’t flying, it is indistinguishable from a normal sword."
     }
   ],
   "actions": [
     {
       "name": "Longsword",
-      "description": "Melee Weapon Attack: +3 to hit, reach 5 ft., one target. Hit: 5 (1d8 + 1) slashing damage.",
       "section": "ACTION",
       "order": 0,
+      "description": "Melee Weapon Attack: +3 to hit, reach 5 ft., one target. Hit: 5 (1d8 + 1) slashing damage.",
       "attacks": [
         {
           "attack_type": "WEAPON",
-          "damage_bonus": null,
+          "damage_bonus": 1,
           "damage_die_count": 1,
           "damage_die_type": "D8",
           "damage_type": "slashing",
@@ -92,5 +93,30 @@
         }
       ]
     }
-  ]
+  ],
+  "typeLine": "Small construct, unaligned",
+  "experiencePoints": 50,
+  "sourcePages": [
+    264
+  ],
+  "reviewStatus": "reviewed",
+  "reviewEvidence": {
+    "source": {
+      "book": "SRD 5.1",
+      "sha256": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+      "pages": [
+        264
+      ],
+      "url": "https://media.wizards.com/2023/downloads/dnd/SRD_CC_v5.1.pdf"
+    },
+    "contentHash": "b2beecf9980cae2a7ee456ef50885f1a7464ceb0fd8c17c78ca1577b8c058350",
+    "method": "Complete field-by-field and ordered digital source comparison; source-image review of substantive differences and variants.",
+    "checks": [
+      "Every source stat block located independently by printed heading and column order.",
+      "All ability scores and printed modifiers, AC, HP/dice, movement, saves, skills, defenses, senses, languages, CR and XP compared.",
+      "Complete feature wording and usage limits retained in source order with separate action, reaction, and legendary-action sections.",
+      "Printed discrepancies checked on source images: bear attacks, dragon movement, Solar death threshold, devil CR/immunities, swarm skills, NPC HP/skills, Kraken attacks, Purple Worm attacks, Assassin damage and Harpy/Werewolf wording.",
+      "Structured attack hit bonuses, reach, ranges, and primary damage synchronized with source text."
+    ]
+  }
 }

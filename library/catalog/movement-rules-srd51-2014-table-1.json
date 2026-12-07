@@ -1,0 +1,105 @@
+{
+  "id": "movement-rules-srd51-2014-table-1",
+  "name": "Movement: table 1",
+  "type": "table",
+  "subtype": null,
+  "ruleset": "2014",
+  "schemaVersion": 1,
+  "source": {
+    "book": "SRD 5.1",
+    "bookCode": "SRD51",
+    "pages": [
+      84,
+      85
+    ],
+    "publisher": "Wizards of the Coast",
+    "publicationYear": null
+  },
+  "origin": "official",
+  "author": null,
+  "license": {
+    "type": "CC-BY-4.0",
+    "redistributable": true
+  },
+  "tags": null,
+  "aliases": [],
+  "relationships": [
+    {
+      "type": "belongs_to",
+      "targetId": "movement-rules-srd51-2014",
+      "external": false,
+      "conditions": []
+    }
+  ],
+  "replaces": null,
+  "replacedBy": null,
+  "status": {
+    "transcribed": true,
+    "reviewed": true,
+    "verified": false
+  },
+  "unknowns": {
+    "content.caption": "not_extracted",
+    "source.publicationYear": "not_extracted",
+    "author": "not_extracted",
+    "subtype": "not_extracted",
+    "tags": "not_extracted",
+    "replaces": "not_extracted",
+    "replacedBy": "not_extracted"
+  },
+  "enrichment": {
+    "version": 1,
+    "inputHash": "946215ecd05cb619de654ce0a0cfe0267c0e15340cdd383a7357a7e6d57369e8",
+    "verifiedFields": [],
+    "evidence": []
+  },
+  "provenance": {
+    "provider": "Official SRD PDF",
+    "upstreamId": "SRD 5.1:84:Movement",
+    "url": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf",
+    "revision": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+    "license": "CC-BY-4.0",
+    "corrections": [
+      "Normalized line wraps; reconstructed reading order. Machine extraction requires source-image review."
+    ]
+  },
+  "transcription": null,
+  "sections": [],
+  "tables": [],
+  "content": {
+    "caption": null,
+    "columns": [
+      "Pace",
+      "Distance per Minute",
+      "Distance per Hour",
+      "Distance per Day",
+      "Effect"
+    ],
+    "rows": [
+      [
+        "Fast",
+        "400 feet",
+        "4 miles",
+        "30 miles",
+        "−5 penalty to passive Wisdom (Perception) scores"
+      ],
+      [
+        "Normal",
+        "300 feet",
+        "3 miles",
+        "24 miles",
+        "—"
+      ],
+      [
+        "Slow",
+        "200 feet",
+        "2 miles",
+        "18 miles",
+        "Able to use stealth"
+      ]
+    ],
+    "markdown": "| Pace | Distance per Minute | Distance per Hour | Distance per Day | Effect |\n| --- | --- | --- | --- | --- |\n| Fast | 400 feet | 4 miles | 30 miles | −5 penalty to passive Wisdom (Perception) scores |\n| Normal | 300 feet | 3 miles | 24 miles | — |\n| Slow | 200 feet | 2 miles | 18 miles | Able to use stealth |\n",
+    "parentSectionId": "movement-rules-srd51-2014",
+    "description": "| Pace | Distance per Minute | Distance per Hour | Distance per Day | Effect |\n| --- | --- | --- | --- | --- |\n| Fast | 400 feet | 4 miles | 30 miles | −5 penalty to passive Wisdom (Perception) scores |\n| Normal | 300 feet | 3 miles | 24 miles | — |\n| Slow | 200 feet | 2 miles | 18 miles | Able to use stealth |\n"
+  }
+}

@@ -1,0 +1,258 @@
+{
+  "id": "swarm-of-ravens-srd51-2014",
+  "name": "Swarm of Ravens",
+  "type": "creature",
+  "subtype": null,
+  "ruleset": "2014",
+  "schemaVersion": 1,
+  "source": {
+    "book": "SRD 5.1",
+    "bookCode": "SRD51",
+    "pages": [
+      391
+    ],
+    "publisher": "Wizards of the Coast",
+    "publicationYear": null
+  },
+  "origin": "official",
+  "author": null,
+  "license": {
+    "type": "CC-BY-4.0",
+    "redistributable": true
+  },
+  "tags": null,
+  "aliases": null,
+  "relationships": [],
+  "replaces": null,
+  "replacedBy": null,
+  "status": {
+    "transcribed": true,
+    "reviewed": true,
+    "verified": false
+  },
+  "unknowns": {
+    "content.proficiencyBonus": "not_extracted",
+    "content.habitats": "not_extracted",
+    "source.publicationYear": "not_extracted",
+    "author": "not_extracted",
+    "subtype": "not_extracted",
+    "tags": "not_extracted",
+    "aliases": "not_extracted",
+    "replaces": "not_extracted",
+    "replacedBy": "not_extracted"
+  },
+  "enrichment": {
+    "version": 1,
+    "inputHash": "d00a7892c497f25e6afa7b0c2083c0fcc9185a0642485b7ae0cec08777fa3de8",
+    "verifiedFields": [],
+    "evidence": []
+  },
+  "provenance": {
+    "provider": "Open5e",
+    "upstreamId": "srd_swarm-of-ravens",
+    "url": "https://github.com/open5e/open5e-api/tree/7d21c969d9290259a04ab678addc6c758f4ffa03/data/v2/wizards-of-the-coast/srd-2014",
+    "revision": "7d21c969d9290259a04ab678addc6c758f4ffa03",
+    "license": "CC-BY-4.0",
+    "corrections": []
+  },
+  "transcription": {
+    "kind": "creature",
+    "id": "swarm-of-ravens-srd51-2014",
+    "name": "Swarm of Ravens",
+    "edition": "2014",
+    "source": {
+      "book": "SRD 5.1",
+      "page": 391
+    },
+    "provenance": {
+      "provider": "Open5e",
+      "upstreamId": "srd_swarm-of-ravens",
+      "url": "https://github.com/open5e/open5e-api/tree/7d21c969d9290259a04ab678addc6c758f4ffa03/data/v2/wizards-of-the-coast/srd-2014",
+      "revision": "7d21c969d9290259a04ab678addc6c758f4ffa03",
+      "license": "CC-BY-4.0",
+      "corrections": []
+    },
+    "size": "Medium",
+    "type": "Beast",
+    "alignment": "unaligned",
+    "cr": 0.25,
+    "armorClass": 12,
+    "armorDetail": "",
+    "hitPoints": 24,
+    "hitDice": "7d8−7",
+    "speed": {
+      "walk": 10,
+      "fly": 50
+    },
+    "hover": false,
+    "swarm": true,
+    "abilities": {
+      "strength": 6,
+      "dexterity": 14,
+      "constitution": 8,
+      "intelligence": 3,
+      "wisdom": 12,
+      "charisma": 6
+    },
+    "saves": {},
+    "skills": {
+      "Perception": 5
+    },
+    "defenses": [
+      {
+        "label": "Damage Resistances",
+        "text": "bludgeoning, piercing, slashing"
+      },
+      {
+        "label": "Condition Immunities",
+        "text": "charmed, frightened, grappled, paralyzed, petrified, prone, restrained, stunned"
+      }
+    ],
+    "senses": "passive Perception 15",
+    "languages": "—",
+    "description": "",
+    "legendaryDescription": "",
+    "traits": [
+      {
+        "name": "Swarm",
+        "description": "The swarm can occupy another creature’s space and vice versa, and the swarm can move through any opening large enough for a Tiny raven. The swarm can’t regain hit points or gain temporary hit points."
+      }
+    ],
+    "actions": [
+      {
+        "name": "Beaks",
+        "section": "ACTION",
+        "order": 0,
+        "description": "Melee Weapon Attack: +4 to hit, reach 5 ft., one target in the swarm’s space. Hit: 7 (2d6) piercing damage, or 3 (1d6) piercing damage if the swarm has half of its hit points or fewer.",
+        "attacks": [
+          {
+            "attack_type": "WEAPON",
+            "damage_bonus": 0,
+            "damage_die_count": 2,
+            "damage_die_type": "D6",
+            "damage_type": "piercing",
+            "distance_unit": null,
+            "extra_damage_bonus": null,
+            "extra_damage_die_count": null,
+            "extra_damage_die_type": null,
+            "extra_damage_type": null,
+            "long_range": null,
+            "name": "Beaks attack",
+            "parent": "srd_swarm-of-ravens_beaks",
+            "range": null,
+            "reach": 5,
+            "target_creature_only": false,
+            "to_hit_mod": 4
+          }
+        ]
+      }
+    ],
+    "typeLine": "Medium swarm of Tiny beasts, unaligned",
+    "experiencePoints": 50,
+    "sourcePages": [
+      391
+    ],
+    "reviewStatus": "reviewed",
+    "reviewEvidence": {
+      "source": {
+        "book": "SRD 5.1",
+        "sha256": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+        "pages": [
+          391
+        ],
+        "url": "https://media.wizards.com/2023/downloads/dnd/SRD_CC_v5.1.pdf"
+      },
+      "contentHash": "61be9e330473583cfe5d49f329ed1cd880acf7bc30337bbaf6d81323b7931c0a",
+      "method": "Complete field-by-field and ordered digital source comparison; source-image review of substantive differences and variants.",
+      "checks": [
+        "Every source stat block located independently by printed heading and column order.",
+        "All ability scores and printed modifiers, AC, HP/dice, movement, saves, skills, defenses, senses, languages, CR and XP compared.",
+        "Complete feature wording and usage limits retained in source order with separate action, reaction, and legendary-action sections.",
+        "Printed discrepancies checked on source images: bear attacks, dragon movement, Solar death threshold, devil CR/immunities, swarm skills, NPC HP/skills, Kraken attacks, Purple Worm attacks, Assassin damage and Harpy/Werewolf wording.",
+        "Structured attack hit bonuses, reach, ranges, and primary damage synchronized with source text."
+      ]
+    }
+  },
+  "sections": [],
+  "tables": [],
+  "content": {
+    "size": "Medium",
+    "creatureType": "Beast",
+    "creatureSubtypes": [],
+    "alignment": "unaligned",
+    "challengeRating": 0.25,
+    "experiencePoints": 50,
+    "proficiencyBonus": null,
+    "armorClass": {
+      "value": 12,
+      "description": ""
+    },
+    "hitPoints": {
+      "average": 24,
+      "dice": "7d8−7",
+      "description": "24 (7d8−7)"
+    },
+    "speed": {
+      "walk": 10,
+      "fly": 50,
+      "swim": 0,
+      "burrow": 0,
+      "climb": 0
+    },
+    "hover": false,
+    "swarm": true,
+    "abilityScores": {
+      "strength": 6,
+      "dexterity": 14,
+      "constitution": 8,
+      "intelligence": 3,
+      "wisdom": 12,
+      "charisma": 6
+    },
+    "savingThrows": {},
+    "skills": {
+      "Perception": 5
+    },
+    "damageImmunities": [],
+    "damageResistances": [
+      "bludgeoning",
+      "piercing",
+      "slashing"
+    ],
+    "damageVulnerabilities": [],
+    "conditionImmunities": [
+      "charmed",
+      "frightened",
+      "grappled",
+      "paralyzed",
+      "petrified",
+      "prone",
+      "restrained",
+      "stunned"
+    ],
+    "senses": {
+      "description": "passive Perception 15"
+    },
+    "languages": [],
+    "habitats": null,
+    "traits": [
+      {
+        "name": "Swarm",
+        "description": "The swarm can occupy another creature’s space and vice versa, and the swarm can move through any opening large enough for a Tiny raven. The swarm can’t regain hit points or gain temporary hit points."
+      }
+    ],
+    "actions": [
+      {
+        "name": "Beaks",
+        "description": "Melee Weapon Attack: +4 to hit, reach 5 ft., one target in the swarm’s space. Hit: 7 (2d6) piercing damage, or 3 (1d6) piercing damage if the swarm has half of its hit points or fewer."
+      }
+    ],
+    "bonusActions": [],
+    "reactions": [],
+    "legendaryActions": [],
+    "mythicActions": [],
+    "lairActions": [],
+    "spellcasting": [],
+    "description": ""
+  }
+}

@@ -1,0 +1,308 @@
+{
+  "id": "succubusincubus-srd51-2014",
+  "name": "Succubus/Incubus",
+  "type": "creature",
+  "subtype": null,
+  "ruleset": "2014",
+  "schemaVersion": 1,
+  "source": {
+    "book": "SRD 5.1",
+    "bookCode": "SRD51",
+    "pages": [
+      349,
+      350
+    ],
+    "publisher": "Wizards of the Coast",
+    "publicationYear": null
+  },
+  "origin": "official",
+  "author": null,
+  "license": {
+    "type": "CC-BY-4.0",
+    "redistributable": true
+  },
+  "tags": null,
+  "aliases": null,
+  "relationships": [],
+  "replaces": null,
+  "replacedBy": null,
+  "status": {
+    "transcribed": true,
+    "reviewed": true,
+    "verified": false
+  },
+  "unknowns": {
+    "content.proficiencyBonus": "not_extracted",
+    "content.habitats": "not_extracted",
+    "source.publicationYear": "not_extracted",
+    "author": "not_extracted",
+    "subtype": "not_extracted",
+    "tags": "not_extracted",
+    "aliases": "not_extracted",
+    "replaces": "not_extracted",
+    "replacedBy": "not_extracted"
+  },
+  "enrichment": {
+    "version": 1,
+    "inputHash": "77ea01f8bf448c7ae2fa6c4d0d2d3d1e6c976a2f55bbb17453588b3f4872f051",
+    "verifiedFields": [],
+    "evidence": []
+  },
+  "provenance": {
+    "provider": "Open5e",
+    "upstreamId": "srd_succubusincubus",
+    "url": "https://github.com/open5e/open5e-api/tree/7d21c969d9290259a04ab678addc6c758f4ffa03/data/v2/wizards-of-the-coast/srd-2014",
+    "revision": "7d21c969d9290259a04ab678addc6c758f4ffa03",
+    "license": "CC-BY-4.0",
+    "corrections": []
+  },
+  "transcription": {
+    "kind": "creature",
+    "id": "succubusincubus-srd51-2014",
+    "name": "Succubus/Incubus",
+    "edition": "2014",
+    "source": {
+      "book": "SRD 5.1",
+      "page": 349
+    },
+    "provenance": {
+      "provider": "Open5e",
+      "upstreamId": "srd_succubusincubus",
+      "url": "https://github.com/open5e/open5e-api/tree/7d21c969d9290259a04ab678addc6c758f4ffa03/data/v2/wizards-of-the-coast/srd-2014",
+      "revision": "7d21c969d9290259a04ab678addc6c758f4ffa03",
+      "license": "CC-BY-4.0",
+      "corrections": []
+    },
+    "size": "Medium",
+    "type": "Fiend (shapechanger)",
+    "alignment": "neutral evil",
+    "cr": 4,
+    "armorClass": 15,
+    "armorDetail": "natural armor",
+    "hitPoints": 66,
+    "hitDice": "12d8+12",
+    "speed": {
+      "walk": 30,
+      "fly": 60
+    },
+    "hover": false,
+    "swarm": false,
+    "abilities": {
+      "strength": 8,
+      "dexterity": 17,
+      "constitution": 13,
+      "intelligence": 15,
+      "wisdom": 12,
+      "charisma": 20
+    },
+    "saves": {},
+    "skills": {
+      "Deception": 9,
+      "Insight": 5,
+      "Perception": 5,
+      "Persuasion": 9,
+      "Stealth": 7
+    },
+    "defenses": [
+      {
+        "label": "Damage Resistances",
+        "text": "cold, fire, lightning, poison; bludgeoning, piercing, and slashing from nonmagical attacks"
+      }
+    ],
+    "senses": "darkvision 60 ft., passive Perception 15",
+    "languages": "Abyssal, Common, Infernal, telepathy 60 ft.",
+    "description": "",
+    "legendaryDescription": "",
+    "traits": [
+      {
+        "name": "Telepathic Bond",
+        "description": "The fiend ignores the range restriction on its telepathy when communicating with a creature it has charmed. The two don’t even need to be on the same plane of existence."
+      },
+      {
+        "name": "Shapechanger",
+        "description": "The fiend can use its action to polymorph into a Small or Medium humanoid, or back into its true form. Without wings, the fiend loses its flying speed. Other than its size and speed, its statistics are the same in each form. Any equipment it is wearing or carrying isn’t transformed. It reverts to its true form if it dies."
+      }
+    ],
+    "actions": [
+      {
+        "name": "Claw (Fiend Form Only)",
+        "section": "ACTION",
+        "order": 0,
+        "description": "Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 6 (1d6 + 3) slashing damage.",
+        "attacks": [
+          {
+            "attack_type": "WEAPON",
+            "damage_bonus": 3,
+            "damage_die_count": 1,
+            "damage_die_type": "D6",
+            "damage_type": "slashing",
+            "distance_unit": null,
+            "extra_damage_bonus": null,
+            "extra_damage_die_count": null,
+            "extra_damage_die_type": null,
+            "extra_damage_type": null,
+            "long_range": null,
+            "name": "Claw attack",
+            "parent": "srd_succubusincubus_claw",
+            "range": null,
+            "reach": 5,
+            "target_creature_only": false,
+            "to_hit_mod": 5
+          }
+        ]
+      },
+      {
+        "name": "Charm",
+        "section": "ACTION",
+        "order": 1,
+        "description": "One humanoid the fiend can see within 30 feet of it must succeed on a DC 15 Wisdom saving throw or be magically charmed for 1 day. The charmed target obeys the fiend’s verbal or telepathic commands. If the target suffers any harm or receives a suicidal command, it can repeat the saving throw, ending the effect on a success. If the target successfully saves against the effect, or if the effect on it ends, the target is immune to this fiend’s Charm for the next 24 hours. The fiend can have only one target charmed at a time. If it charms another, the effect on the previous target ends.",
+        "attacks": []
+      },
+      {
+        "name": "Draining Kiss",
+        "section": "ACTION",
+        "order": 2,
+        "description": "The fiend kisses a creature charmed by it or a willing creature. The target must make a DC 15 Constitution saving throw against this magic, taking 32 (5d10 + 5) psychic damage on a failed save, or half as much damage on a successful one. The target’s hit point maximum is reduced by an amount equal to the damage taken. This reduction lasts until the target finishes a long rest. The target dies if this effect reduces its hit point maximum to 0.",
+        "attacks": []
+      },
+      {
+        "name": "Etherealness",
+        "section": "ACTION",
+        "order": 3,
+        "description": "The fiend magically enters the Ethereal Plane from the Material Plane, or vice versa.",
+        "attacks": []
+      }
+    ],
+    "typeLine": "Medium fiend (shapechanger), neutral evil",
+    "experiencePoints": 1100,
+    "sourcePages": [
+      349,
+      350
+    ],
+    "reviewStatus": "reviewed",
+    "reviewEvidence": {
+      "source": {
+        "book": "SRD 5.1",
+        "sha256": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+        "pages": [
+          349,
+          350
+        ],
+        "url": "https://media.wizards.com/2023/downloads/dnd/SRD_CC_v5.1.pdf"
+      },
+      "contentHash": "a946056b20851150111ded262b4fcb649e67cda7fb3d11bff510f7d553555555",
+      "method": "Complete field-by-field and ordered digital source comparison; source-image review of substantive differences and variants.",
+      "checks": [
+        "Every source stat block located independently by printed heading and column order.",
+        "All ability scores and printed modifiers, AC, HP/dice, movement, saves, skills, defenses, senses, languages, CR and XP compared.",
+        "Complete feature wording and usage limits retained in source order with separate action, reaction, and legendary-action sections.",
+        "Printed discrepancies checked on source images: bear attacks, dragon movement, Solar death threshold, devil CR/immunities, swarm skills, NPC HP/skills, Kraken attacks, Purple Worm attacks, Assassin damage and Harpy/Werewolf wording.",
+        "Structured attack hit bonuses, reach, ranges, and primary damage synchronized with source text."
+      ]
+    }
+  },
+  "sections": [],
+  "tables": [],
+  "content": {
+    "size": "Medium",
+    "creatureType": "Fiend",
+    "creatureSubtypes": [
+      "shapechanger"
+    ],
+    "alignment": "neutral evil",
+    "challengeRating": 4,
+    "experiencePoints": 1100,
+    "proficiencyBonus": null,
+    "armorClass": {
+      "value": 15,
+      "description": "natural armor"
+    },
+    "hitPoints": {
+      "average": 66,
+      "dice": "12d8+12",
+      "description": "66 (12d8+12)"
+    },
+    "speed": {
+      "walk": 30,
+      "fly": 60,
+      "swim": 0,
+      "burrow": 0,
+      "climb": 0
+    },
+    "hover": false,
+    "swarm": false,
+    "abilityScores": {
+      "strength": 8,
+      "dexterity": 17,
+      "constitution": 13,
+      "intelligence": 15,
+      "wisdom": 12,
+      "charisma": 20
+    },
+    "savingThrows": {},
+    "skills": {
+      "Deception": 9,
+      "Insight": 5,
+      "Perception": 5,
+      "Persuasion": 9,
+      "Stealth": 7
+    },
+    "damageImmunities": [],
+    "damageResistances": [
+      "cold",
+      "fire",
+      "lightning",
+      "poison",
+      "bludgeoning",
+      "piercing",
+      "and slashing from nonmagical attacks"
+    ],
+    "damageVulnerabilities": [],
+    "conditionImmunities": [],
+    "senses": {
+      "description": "darkvision 60 ft., passive Perception 15"
+    },
+    "languages": [
+      "Abyssal",
+      "Common",
+      "Infernal",
+      "telepathy 60 ft."
+    ],
+    "habitats": null,
+    "traits": [
+      {
+        "name": "Telepathic Bond",
+        "description": "The fiend ignores the range restriction on its telepathy when communicating with a creature it has charmed. The two don’t even need to be on the same plane of existence."
+      },
+      {
+        "name": "Shapechanger",
+        "description": "The fiend can use its action to polymorph into a Small or Medium humanoid, or back into its true form. Without wings, the fiend loses its flying speed. Other than its size and speed, its statistics are the same in each form. Any equipment it is wearing or carrying isn’t transformed. It reverts to its true form if it dies."
+      }
+    ],
+    "actions": [
+      {
+        "name": "Claw (Fiend Form Only)",
+        "description": "Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 6 (1d6 + 3) slashing damage."
+      },
+      {
+        "name": "Charm",
+        "description": "One humanoid the fiend can see within 30 feet of it must succeed on a DC 15 Wisdom saving throw or be magically charmed for 1 day. The charmed target obeys the fiend’s verbal or telepathic commands. If the target suffers any harm or receives a suicidal command, it can repeat the saving throw, ending the effect on a success. If the target successfully saves against the effect, or if the effect on it ends, the target is immune to this fiend’s Charm for the next 24 hours. The fiend can have only one target charmed at a time. If it charms another, the effect on the previous target ends."
+      },
+      {
+        "name": "Draining Kiss",
+        "description": "The fiend kisses a creature charmed by it or a willing creature. The target must make a DC 15 Constitution saving throw against this magic, taking 32 (5d10 + 5) psychic damage on a failed save, or half as much damage on a successful one. The target’s hit point maximum is reduced by an amount equal to the damage taken. This reduction lasts until the target finishes a long rest. The target dies if this effect reduces its hit point maximum to 0."
+      },
+      {
+        "name": "Etherealness",
+        "description": "The fiend magically enters the Ethereal Plane from the Material Plane, or vice versa."
+      }
+    ],
+    "bonusActions": [],
+    "reactions": [],
+    "legendaryActions": [],
+    "mythicActions": [],
+    "lairActions": [],
+    "spellcasting": [],
+    "description": ""
+  }
+}

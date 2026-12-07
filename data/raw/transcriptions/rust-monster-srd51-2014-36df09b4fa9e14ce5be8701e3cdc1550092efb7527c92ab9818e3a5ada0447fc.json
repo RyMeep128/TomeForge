@@ -1,0 +1,117 @@
+{
+  "kind": "creature",
+  "id": "rust-monster-srd51-2014",
+  "name": "Rust Monster",
+  "edition": "2014",
+  "source": {
+    "book": "SRD 5.1",
+    "page": 343
+  },
+  "provenance": {
+    "provider": "Open5e",
+    "upstreamId": "srd_rust-monster",
+    "url": "https://github.com/open5e/open5e-api/tree/7d21c969d9290259a04ab678addc6c758f4ffa03/data/v2/wizards-of-the-coast/srd-2014",
+    "revision": "7d21c969d9290259a04ab678addc6c758f4ffa03",
+    "license": "CC-BY-4.0",
+    "corrections": []
+  },
+  "size": "Medium",
+  "type": "Monstrosity",
+  "alignment": "unaligned",
+  "cr": 0.5,
+  "armorClass": 14,
+  "armorDetail": "natural armor",
+  "hitPoints": 27,
+  "hitDice": "5d8+5",
+  "speed": {
+    "walk": 40
+  },
+  "hover": false,
+  "swarm": false,
+  "abilities": {
+    "strength": 13,
+    "dexterity": 12,
+    "constitution": 13,
+    "intelligence": 2,
+    "wisdom": 13,
+    "charisma": 6
+  },
+  "saves": {},
+  "skills": {},
+  "defenses": [],
+  "senses": "darkvision 60 ft., passive Perception 11",
+  "languages": "—",
+  "description": "",
+  "legendaryDescription": "",
+  "traits": [
+    {
+      "name": "Iron Scent",
+      "description": "The rust monster can pinpoint, by scent, the location of ferrous metal within 30 feet of it."
+    },
+    {
+      "name": "Rust Metal",
+      "description": "Any nonmagical weapon made of metal that hits the rust monster corrodes. After dealing damage, the weapon takes a permanent and cumulative -1 penalty to damage rolls. If its penalty drops to -5, the weapon is destroyed. Nonmagical ammunition made of metal that hits the rust monster is destroyed after dealing damage."
+    }
+  ],
+  "actions": [
+    {
+      "name": "Bite",
+      "section": "ACTION",
+      "order": 0,
+      "description": "Melee Weapon Attack: +3 to hit, reach 5 ft., one target. Hit: 5 (1d8 + 1) piercing damage.",
+      "attacks": [
+        {
+          "attack_type": "WEAPON",
+          "damage_bonus": 1,
+          "damage_die_count": 1,
+          "damage_die_type": "D8",
+          "damage_type": "piercing",
+          "distance_unit": null,
+          "extra_damage_bonus": null,
+          "extra_damage_die_count": null,
+          "extra_damage_die_type": null,
+          "extra_damage_type": null,
+          "long_range": null,
+          "name": "Bite attack",
+          "parent": "srd_rust-monster_bite",
+          "range": null,
+          "reach": 5,
+          "target_creature_only": false,
+          "to_hit_mod": 3
+        }
+      ]
+    },
+    {
+      "name": "Antennae",
+      "section": "ACTION",
+      "order": 1,
+      "description": "The rust monster corrodes a nonmagical ferrous metal object it can see within 5 feet of it. If the object isn’t being worn or carried, the touch destroys a 1---foot cube of it. If the object is being worn or carried by a creature, the creature can make a DC 11 Dexterity saving throw to avoid the rust monster’s touch. If the object touched is either metal armor or a metal shield being worn or carried, its takes a permanent and cumulative -1 penalty to the AC it offers. Armor reduced to an AC of 10 or a shield that drops to a +0 bonus is destroyed. If the object touched is a held metal weapon, it rusts as described in the Rust Metal trait.",
+      "attacks": []
+    }
+  ],
+  "typeLine": "Medium monstrosity, unaligned",
+  "experiencePoints": 100,
+  "sourcePages": [
+    343
+  ],
+  "reviewStatus": "reviewed",
+  "reviewEvidence": {
+    "source": {
+      "book": "SRD 5.1",
+      "sha256": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+      "pages": [
+        343
+      ],
+      "url": "https://media.wizards.com/2023/downloads/dnd/SRD_CC_v5.1.pdf"
+    },
+    "contentHash": "b856d9ae6e1c9601653b593bfe79008af9d5b950aed723420598768ebfc405c2",
+    "method": "Complete field-by-field and ordered digital source comparison; source-image review of substantive differences and variants.",
+    "checks": [
+      "Every source stat block located independently by printed heading and column order.",
+      "All ability scores and printed modifiers, AC, HP/dice, movement, saves, skills, defenses, senses, languages, CR and XP compared.",
+      "Complete feature wording and usage limits retained in source order with separate action, reaction, and legendary-action sections.",
+      "Printed discrepancies checked on source images: bear attacks, dragon movement, Solar death threshold, devil CR/immunities, swarm skills, NPC HP/skills, Kraken attacks, Purple Worm attacks, Assassin damage and Harpy/Werewolf wording.",
+      "Structured attack hit bonuses, reach, ranges, and primary damage synchronized with source text."
+    ]
+  }
+}

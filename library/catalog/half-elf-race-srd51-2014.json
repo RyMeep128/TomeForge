@@ -1,0 +1,187 @@
+{
+  "id": "half-elf-race-srd51-2014",
+  "name": "Half-Elf",
+  "type": "race",
+  "subtype": null,
+  "ruleset": "2014",
+  "schemaVersion": 1,
+  "source": {
+    "book": "SRD 5.1",
+    "bookCode": "SRD51",
+    "pages": [
+      6,
+      7
+    ],
+    "publisher": "Wizards of the Coast",
+    "publicationYear": null
+  },
+  "origin": "official",
+  "author": null,
+  "license": {
+    "type": "CC-BY-4.0",
+    "redistributable": true
+  },
+  "tags": null,
+  "aliases": null,
+  "relationships": [
+    {
+      "type": "grants",
+      "targetId": "half-elf-race-srd51-2014-feature-unknown-darkvision",
+      "conditions": [],
+      "external": false
+    },
+    {
+      "type": "grants",
+      "targetId": "half-elf-race-srd51-2014-feature-unknown-fey-ancestry",
+      "conditions": [],
+      "external": false
+    },
+    {
+      "type": "grants",
+      "targetId": "half-elf-race-srd51-2014-feature-unknown-skill-versatility",
+      "conditions": [],
+      "external": false
+    }
+  ],
+  "replaces": null,
+  "replacedBy": null,
+  "status": {
+    "transcribed": true,
+    "reviewed": true,
+    "verified": false
+  },
+  "unknowns": {
+    "content.parentRaceId": "not_extracted",
+    "content.subraceIds": "not_extracted",
+    "content.creatureType": "not_extracted",
+    "content.speed.fly": "not_extracted",
+    "content.speed.swim": "not_extracted",
+    "content.speed.climb": "not_extracted",
+    "content.speed.burrow": "not_extracted",
+    "content.abilityScoreBonuses.0.choose": "not_extracted",
+    "content.languages": "not_extracted",
+    "content.grantedSpellIds": "not_extracted",
+    "content.proficiencies": "not_extracted",
+    "source.publicationYear": "not_extracted",
+    "author": "not_extracted",
+    "subtype": "not_extracted",
+    "tags": "not_extracted",
+    "aliases": "not_extracted",
+    "replaces": "not_extracted",
+    "replacedBy": "not_extracted",
+    "content.traits.0.level": "not_extracted",
+    "content.traits.1.level": "not_extracted",
+    "content.traits.2.level": "not_extracted"
+  },
+  "enrichment": {
+    "version": 1,
+    "inputHash": "834635b9e74dbcb73b210473836924e5642f5a3f3ab42a810c93be6c20fdd8aa",
+    "verifiedFields": [],
+    "evidence": []
+  },
+  "provenance": {
+    "provider": "Official SRD PDF",
+    "upstreamId": "SRD 5.1:6:Half-Elf",
+    "url": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf",
+    "revision": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+    "license": "CC-BY-4.0",
+    "corrections": [
+      "Normalized line wraps; reconstructed reading order. Machine extraction requires source-image review."
+    ]
+  },
+  "transcription": {
+    "kind": "race",
+    "id": "half-elf-race-srd51-2014",
+    "name": "Half-Elf",
+    "edition": "2014",
+    "source": {
+      "book": "SRD 5.1",
+      "page": 6
+    },
+    "sourcePages": [
+      6,
+      7
+    ],
+    "reviewStatus": "reviewed",
+    "body": "#### Half-Elf Traits\n\nYour half--elf character has some qualities in common with elves and some that are unique to half--elves.\n\n**Ability Score Increase.** Your Charisma score increases by 2, and two other ability scores of your choice increase by 1.\n\n**Age.** Half--elves mature at the same rate humans do and reach adulthood around the age of 20. They live much longer than humans, however, often exceeding 180 years.\n\n**Alignment.** Half--elves share the chaotic bent of their elven heritage. They value both personal freedom and creative expression, demonstrating neither love of leaders nor desire for followers. They chafe at rules, resent others’ demands, and sometimes prove unreliable, or at least unpredictable.\n\n**Size.** Half--elves are about the same size as humans, ranging from 5 to 6 feet tall. Your size is Medium.\n\n**Speed.** Your base walking speed is 30 feet.\n\n**Darkvision.** Thanks to your elf blood, you have superior vision in dark and dim conditions. You can see in dim light within 60 feet of you as if it were bright light, and in darkness as if it were dim light. You can’t discern color in darkness, only shades of gray.\n\n**Fey Ancestry.** You have advantage on saving throws against being charmed, and magic can’t put you to sleep.\n\n**Skill Versatility.** You gain proficiency in two skills of your choice.\n\n**Languages.** You can speak, read, and write Common, Elvish, and one extra language of your choice.",
+    "provenance": {
+      "provider": "Official SRD PDF",
+      "upstreamId": "SRD 5.1:6:Half-Elf",
+      "url": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf",
+      "revision": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+      "license": "CC-BY-4.0",
+      "corrections": [
+        "Normalized line wraps; reconstructed reading order. Machine extraction requires source-image review."
+      ]
+    },
+    "reviewEvidence": {
+      "source": {
+        "book": "SRD 5.1",
+        "sha256": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+        "pages": [
+          6,
+          7
+        ],
+        "url": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf"
+      },
+      "contentHash": "6ad26dccc9b499afaf36c0a3aeabc5dd94b48e82fb3e91d3a2330b18543967c0",
+      "method": "Complete ordered digital source comparison for an entry without non-linear tables.",
+      "checks": [
+        "Full source heading and exact section boundaries checked.",
+        "Complete ordered wording, numbers, dice, and arithmetic signs match the official source.",
+        "No table cells are inferred or excluded from this entry."
+      ]
+    }
+  },
+  "sections": [
+    {
+      "heading": "Half-Elf Traits",
+      "depth": 4,
+      "markdown": "Your half--elf character has some qualities in common with elves and some that are unique to half--elves.\n\n**Ability Score Increase.** Your Charisma score increases by 2, and two other ability scores of your choice increase by 1.\n\n**Age.** Half--elves mature at the same rate humans do and reach adulthood around the age of 20. They live much longer than humans, however, often exceeding 180 years.\n\n**Alignment.** Half--elves share the chaotic bent of their elven heritage. They value both personal freedom and creative expression, demonstrating neither love of leaders nor desire for followers. They chafe at rules, resent others’ demands, and sometimes prove unreliable, or at least unpredictable.\n\n**Size.** Half--elves are about the same size as humans, ranging from 5 to 6 feet tall. Your size is Medium.\n\n**Speed.** Your base walking speed is 30 feet.\n\n**Darkvision.** Thanks to your elf blood, you have superior vision in dark and dim conditions. You can see in dim light within 60 feet of you as if it were bright light, and in darkness as if it were dim light. You can’t discern color in darkness, only shades of gray.\n\n**Fey Ancestry.** You have advantage on saving throws against being charmed, and magic can’t put you to sleep.\n\n**Skill Versatility.** You gain proficiency in two skills of your choice.\n\n**Languages.** You can speak, read, and write Common, Elvish, and one extra language of your choice."
+    }
+  ],
+  "tables": [],
+  "content": {
+    "parentRaceId": null,
+    "subraceIds": null,
+    "creatureType": null,
+    "sizes": [
+      "Medium"
+    ],
+    "speed": {
+      "walk": 30,
+      "fly": null,
+      "swim": null,
+      "climb": null,
+      "burrow": null
+    },
+    "abilityScoreBonuses": [
+      {
+        "abilities": [
+          "charisma"
+        ],
+        "amount": 2,
+        "choose": null,
+        "description": "Your Charisma score increases by 2"
+      }
+    ],
+    "languages": null,
+    "traits": [
+      {
+        "level": null,
+        "featureId": "half-elf-race-srd51-2014-feature-unknown-darkvision"
+      },
+      {
+        "level": null,
+        "featureId": "half-elf-race-srd51-2014-feature-unknown-fey-ancestry"
+      },
+      {
+        "level": null,
+        "featureId": "half-elf-race-srd51-2014-feature-unknown-skill-versatility"
+      }
+    ],
+    "grantedSpellIds": null,
+    "proficiencies": null,
+    "description": "#### Half-Elf Traits\n\nYour half--elf character has some qualities in common with elves and some that are unique to half--elves.\n\n**Ability Score Increase.** Your Charisma score increases by 2, and two other ability scores of your choice increase by 1.\n\n**Age.** Half--elves mature at the same rate humans do and reach adulthood around the age of 20. They live much longer than humans, however, often exceeding 180 years.\n\n**Alignment.** Half--elves share the chaotic bent of their elven heritage. They value both personal freedom and creative expression, demonstrating neither love of leaders nor desire for followers. They chafe at rules, resent others’ demands, and sometimes prove unreliable, or at least unpredictable.\n\n**Size.** Half--elves are about the same size as humans, ranging from 5 to 6 feet tall. Your size is Medium.\n\n**Speed.** Your base walking speed is 30 feet.\n\n**Darkvision.** Thanks to your elf blood, you have superior vision in dark and dim conditions. You can see in dim light within 60 feet of you as if it were bright light, and in darkness as if it were dim light. You can’t discern color in darkness, only shades of gray.\n\n**Fey Ancestry.** You have advantage on saving throws against being charmed, and magic can’t put you to sleep.\n\n**Skill Versatility.** You gain proficiency in two skills of your choice.\n\n**Languages.** You can speak, read, and write Common, Elvish, and one extra language of your choice."
+  }
+}

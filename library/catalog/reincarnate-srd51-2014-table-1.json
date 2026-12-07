@@ -1,0 +1,134 @@
+{
+  "id": "reincarnate-srd51-2014-table-1",
+  "name": "Reincarnate: table 1",
+  "type": "table",
+  "subtype": null,
+  "ruleset": "2014",
+  "schemaVersion": 1,
+  "source": {
+    "book": "SRD 5.1",
+    "bookCode": "SRD51",
+    "pages": [
+      174
+    ],
+    "publisher": "Wizards of the Coast",
+    "publicationYear": null
+  },
+  "origin": "official",
+  "author": null,
+  "license": {
+    "type": "CC-BY-4.0",
+    "redistributable": true
+  },
+  "tags": null,
+  "aliases": [],
+  "relationships": [
+    {
+      "type": "belongs_to",
+      "targetId": "reincarnate-srd51-2014",
+      "external": false,
+      "conditions": []
+    }
+  ],
+  "replaces": null,
+  "replacedBy": null,
+  "status": {
+    "transcribed": true,
+    "reviewed": true,
+    "verified": false
+  },
+  "unknowns": {
+    "content.caption": "not_extracted",
+    "source.publicationYear": "not_extracted",
+    "author": "not_extracted",
+    "subtype": "not_extracted",
+    "tags": "not_extracted",
+    "replaces": "not_extracted",
+    "replacedBy": "not_extracted"
+  },
+  "enrichment": {
+    "version": 1,
+    "inputHash": "6354c79348dc84616580e7d6a7991f7bc4ff83d17e064e8160267639c9dbf59f",
+    "verifiedFields": [],
+    "evidence": []
+  },
+  "provenance": {
+    "provider": "Open5e",
+    "upstreamId": "srd_reincarnate",
+    "url": "https://github.com/open5e/open5e-api/blob/7d21c969d9290259a04ab678addc6c758f4ffa03/data/v2/wizards-of-the-coast/srd-2014/Spell.json",
+    "revision": "7d21c969d9290259a04ab678addc6c758f4ffa03",
+    "license": "CC-BY-4.0",
+    "corrections": []
+  },
+  "transcription": null,
+  "sections": [],
+  "tables": [],
+  "content": {
+    "caption": null,
+    "columns": [
+      "d100",
+      "Race"
+    ],
+    "rows": [
+      [
+        "01-04",
+        "Dragonborn"
+      ],
+      [
+        "05-13",
+        "Dwarf, hill"
+      ],
+      [
+        "14-21",
+        "Dwarf, mountain"
+      ],
+      [
+        "22-25",
+        "Elf, dark"
+      ],
+      [
+        "26-34",
+        "Elf, high"
+      ],
+      [
+        "35-42",
+        "Elf, wood"
+      ],
+      [
+        "43-46",
+        "Gnome, forest"
+      ],
+      [
+        "47-52",
+        "Gnome, rock"
+      ],
+      [
+        "53-56",
+        "Half-elf"
+      ],
+      [
+        "57-60",
+        "Half-orc"
+      ],
+      [
+        "61-68",
+        "Halfling, lightfoot"
+      ],
+      [
+        "69-76",
+        "Halfling, stout"
+      ],
+      [
+        "77-96",
+        "Human"
+      ],
+      [
+        "97-00",
+        "Tiefling"
+      ]
+    ],
+    "markdown": "| d100 | Race |\n| --- | --- |\n| 01-04 | Dragonborn |\n| 05-13 | Dwarf, hill |\n| 14-21 | Dwarf, mountain |\n| 22-25 | Elf, dark |\n| 26-34 | Elf, high |\n| 35-42 | Elf, wood |\n| 43-46 | Gnome, forest |\n| 47-52 | Gnome, rock |\n| 53-56 | Half-elf |\n| 57-60 | Half-orc |\n| 61-68 | Halfling, lightfoot |\n| 69-76 | Halfling, stout |\n| 77-96 | Human |\n| 97-00 | Tiefling |\n",
+    "parentSectionId": "reincarnate-srd51-2014",
+    "description": "| d100 | Race |\n| --- | --- |\n| 01-04 | Dragonborn |\n| 05-13 | Dwarf, hill |\n| 14-21 | Dwarf, mountain |\n| 22-25 | Elf, dark |\n| 26-34 | Elf, high |\n| 35-42 | Elf, wood |\n| 43-46 | Gnome, forest |\n| 47-52 | Gnome, rock |\n| 53-56 | Half-elf |\n| 57-60 | Half-orc |\n| 61-68 | Halfling, lightfoot |\n| 69-76 | Halfling, stout |\n| 77-96 | Human |\n| 97-00 | Tiefling |\n"
+  }
+}

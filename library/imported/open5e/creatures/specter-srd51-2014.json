@@ -4,7 +4,8 @@
   "name": "Specter",
   "edition": "2014",
   "source": {
-    "book": "SRD 5.1"
+    "book": "SRD 5.1",
+    "page": 346
   },
   "provenance": {
     "provider": "Open5e",
@@ -53,7 +54,7 @@
     }
   ],
   "senses": "darkvision 60 ft., passive Perception 10",
-  "languages": "understands all languages it knew in life but can't speak",
+  "languages": "understands all languages it knew in life but can’t speak",
   "description": "",
   "legendaryDescription": "",
   "traits": [
@@ -69,15 +70,15 @@
   "actions": [
     {
       "name": "Life Drain",
-      "description": "Melee Spell Attack: +4 to hit, reach 5 ft., one creature. Hit: 10 (3d6) necrotic damage. The target must succeed on a DC 10 Constitution saving throw or its hit point maximum is reduced by an amount equal to the damage taken. This reduction lasts until the creature finishes a long rest. The target dies if this effect reduces its hit point maximum to 0.",
       "section": "ACTION",
       "order": 0,
+      "description": "Melee Spell Attack: +4 to hit, reach 5 ft., one creature. Hit: 10 (3d6) necrotic damage. The target must succeed on a DC 10 Constitution saving throw or its hit point maximum is reduced by an amount equal to the damage taken. This reduction lasts until the creature finishes a long rest. The target dies if this effect reduces its hit point maximum to 0.",
       "attacks": [
         {
           "attack_type": "SPELL",
-          "damage_bonus": null,
-          "damage_die_count": null,
-          "damage_die_type": null,
+          "damage_bonus": 0,
+          "damage_die_count": 3,
+          "damage_die_type": "D6",
           "damage_type": "necrotic",
           "distance_unit": null,
           "extra_damage_bonus": null,
@@ -94,5 +95,32 @@
         }
       ]
     }
-  ]
+  ],
+  "typeLine": "Medium undead, chaotic evil",
+  "experiencePoints": 200,
+  "sourcePages": [
+    346,
+    347
+  ],
+  "reviewStatus": "reviewed",
+  "reviewEvidence": {
+    "source": {
+      "book": "SRD 5.1",
+      "sha256": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+      "pages": [
+        346,
+        347
+      ],
+      "url": "https://media.wizards.com/2023/downloads/dnd/SRD_CC_v5.1.pdf"
+    },
+    "contentHash": "6e9f0c8f33eef7db7b637db139302baa8c65a2c9994269523ffbacb1db8bd90b",
+    "method": "Complete field-by-field and ordered digital source comparison; source-image review of substantive differences and variants.",
+    "checks": [
+      "Every source stat block located independently by printed heading and column order.",
+      "All ability scores and printed modifiers, AC, HP/dice, movement, saves, skills, defenses, senses, languages, CR and XP compared.",
+      "Complete feature wording and usage limits retained in source order with separate action, reaction, and legendary-action sections.",
+      "Printed discrepancies checked on source images: bear attacks, dragon movement, Solar death threshold, devil CR/immunities, swarm skills, NPC HP/skills, Kraken attacks, Purple Worm attacks, Assassin damage and Harpy/Werewolf wording.",
+      "Structured attack hit bonuses, reach, ranges, and primary damage synchronized with source text."
+    ]
+  }
 }

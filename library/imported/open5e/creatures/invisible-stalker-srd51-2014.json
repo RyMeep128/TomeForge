@@ -4,7 +4,8 @@
   "name": "Invisible Stalker",
   "edition": "2014",
   "source": {
-    "book": "SRD 5.1"
+    "book": "SRD 5.1",
+    "page": 323
   },
   "provenance": {
     "provider": "Open5e",
@@ -56,36 +57,36 @@
     }
   ],
   "senses": "darkvision 60 ft., passive Perception 18",
-  "languages": "Auran, understands Common but doesn't speak it",
+  "languages": "Auran, understands Common but doesn’t speak it",
   "description": "",
   "legendaryDescription": "",
   "traits": [
     {
-      "name": "Faultless Tracker",
-      "description": "The stalker is given a quarry by its summoner. The stalker knows the direction and distance to its quarry as long as the two of them are on the same plane of existence. The stalker also knows the location of its summoner."
-    },
-    {
       "name": "Invisibility",
       "description": "The stalker is invisible."
+    },
+    {
+      "name": "Faultless Tracker",
+      "description": "The stalker is given a quarry by its summoner. The stalker knows the direction and distance to its quarry as long as the two of them are on the same plane of existence. The stalker also knows the location of its summoner."
     }
   ],
   "actions": [
     {
       "name": "Multiattack",
-      "description": "The stalker makes two slam attacks.",
       "section": "ACTION",
       "order": 0,
+      "description": "The stalker makes two slam attacks.",
       "attacks": []
     },
     {
       "name": "Slam",
-      "description": "Melee Weapon Attack: +6 to hit, reach 5 ft., one target. Hit: 10 (2d6 + 3) bludgeoning damage.",
       "section": "ACTION",
       "order": 1,
+      "description": "Melee Weapon Attack: +6 to hit, reach 5 ft., one target. Hit: 10 (2d6 + 3) bludgeoning damage.",
       "attacks": [
         {
           "attack_type": "WEAPON",
-          "damage_bonus": null,
+          "damage_bonus": 3,
           "damage_die_count": 2,
           "damage_die_type": "D6",
           "damage_type": "bludgeoning",
@@ -104,5 +105,30 @@
         }
       ]
     }
-  ]
+  ],
+  "typeLine": "Medium elemental, neutral",
+  "experiencePoints": 2300,
+  "sourcePages": [
+    323
+  ],
+  "reviewStatus": "reviewed",
+  "reviewEvidence": {
+    "source": {
+      "book": "SRD 5.1",
+      "sha256": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+      "pages": [
+        323
+      ],
+      "url": "https://media.wizards.com/2023/downloads/dnd/SRD_CC_v5.1.pdf"
+    },
+    "contentHash": "c529beb74ea456a35a7e727c186e853279261c669c50e12e5f44561558412a75",
+    "method": "Complete field-by-field and ordered digital source comparison; source-image review of substantive differences and variants.",
+    "checks": [
+      "Every source stat block located independently by printed heading and column order.",
+      "All ability scores and printed modifiers, AC, HP/dice, movement, saves, skills, defenses, senses, languages, CR and XP compared.",
+      "Complete feature wording and usage limits retained in source order with separate action, reaction, and legendary-action sections.",
+      "Printed discrepancies checked on source images: bear attacks, dragon movement, Solar death threshold, devil CR/immunities, swarm skills, NPC HP/skills, Kraken attacks, Purple Worm attacks, Assassin damage and Harpy/Werewolf wording.",
+      "Structured attack hit bonuses, reach, ranges, and primary damage synchronized with source text."
+    ]
+  }
 }

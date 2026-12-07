@@ -4,7 +4,8 @@
   "name": "Solar",
   "edition": "2014",
   "source": {
-    "book": "SRD 5.1"
+    "book": "SRD 5.1",
+    "page": 262
   },
   "provenance": {
     "provider": "Open5e",
@@ -15,7 +16,7 @@
     "corrections": []
   },
   "size": "Large",
-  "type": "Celestial (Angels)",
+  "type": "Celestial",
   "alignment": "lawful good",
   "cr": 21,
   "armorClass": 21,
@@ -61,11 +62,11 @@
   "senses": "truesight 120 ft., passive Perception 24",
   "languages": "all, telepathy 120 ft.",
   "description": "",
-  "legendaryDescription": "The solar can take 3 legendary actions, choosing from the options below. Only one legendary action option can be used at a time and only at the end of another creature's turn. The solar regains spent legendary actions at the start of its turn.",
+  "legendaryDescription": "The solar can take 3 legendary actions, choosing from the options below. Only one legendary action option can be used at a time and only at the end of another creature’s turn. The solar regains spent legendary actions at the start of its turn.",
   "traits": [
     {
       "name": "Angelic Weapons",
-      "description": "The solar's weapon attacks are magical. When the solar hits with any weapon, the weapon deals an extra 6d8 radiant damage (included in the attack)."
+      "description": "The solar’s weapon attacks are magical. When the solar hits with any weapon, the weapon deals an extra 6d8 radiant damage (included in the attack)."
     },
     {
       "name": "Divine Awareness",
@@ -73,7 +74,7 @@
     },
     {
       "name": "Innate Spellcasting",
-      "description": "The solar's spell casting ability is Charisma (spell save DC 25). It can innately cast the following spells, requiring no material components:\nAt will: detect evil and good, invisibility (self only)\n3/day each: blade barrier, dispel evil and good, resurrection\n1/day each: commune, control weather"
+      "description": "The solar’s spellcasting ability is Charisma (spell save DC 25). It can innately cast the following spells, requiring no material components: At will: detect evil and good, invisibility (self only) 3/day each: blade barrier, dispel evil and good, resurrection 1/day each: commune, control weather"
     },
     {
       "name": "Magic Resistance",
@@ -83,28 +84,20 @@
   "actions": [
     {
       "name": "Multiattack",
-      "description": "The solar makes two greatsword attacks.",
       "section": "ACTION",
       "order": 0,
-      "attacks": []
-    },
-    {
-      "name": "Teleport",
-      "description": "The solar magically teleports, along with any equipment it is wearing or carrying, up to 120 ft. to an unoccupied space it can see.",
-      "section": "LEGENDARY_ACTION",
-      "order": 0,
-      "cost": 1,
+      "description": "The solar makes two greatsword attacks.",
       "attacks": []
     },
     {
       "name": "Greatsword",
-      "description": "Melee Weapon Attack: +15 to hit, reach 5 ft., one target. Hit: 22 (4d6 + 8) slashing damage plus 27 (6d8) radiant damage.",
       "section": "ACTION",
       "order": 1,
+      "description": "Melee Weapon Attack: +15 to hit, reach 5 ft., one target. Hit: 22 (4d6 + 8) slashing damage plus 27 (6d8) radiant damage.",
       "attacks": [
         {
           "attack_type": "WEAPON",
-          "damage_bonus": null,
+          "damage_bonus": 8,
           "damage_die_count": 4,
           "damage_die_type": "D6",
           "damage_type": "slashing",
@@ -124,30 +117,14 @@
       ]
     },
     {
-      "name": "Searing Burst",
-      "description": "The solar emits magical, divine energy. Each creature of its choice in a 10 -foot radius must make a DC 23 Dexterity saving throw, taking 14 (4d6) fire damage plus 14 (4d6) radiant damage on a failed save, or half as much damage on a successful one.",
-      "section": "LEGENDARY_ACTION",
-      "order": 1,
-      "cost": 2,
-      "attacks": []
-    },
-    {
-      "name": "Blinding Gaze",
-      "description": "The solar targets one creature it can see within 30 ft. of it. If the target can see it, the target must succeed on a DC 15 Constitution saving throw or be blinded until magic such as the lesser restoration spell removes the blindness.",
-      "section": "LEGENDARY_ACTION",
-      "order": 2,
-      "cost": 3,
-      "attacks": []
-    },
-    {
       "name": "Slaying Longbow",
-      "description": "Ranged Weapon Attack: +13 to hit, range 150/600 ft., one target. Hit: 15 (2d8 + 6) piercing damage plus 27 (6d8) radiant damage. If the target is a creature that has 190 hit points or fewer, it must succeed on a DC 15 Constitution saving throw or die.",
       "section": "ACTION",
       "order": 2,
+      "description": "Ranged Weapon Attack: +13 to hit, range 150/600 ft., one target. Hit: 15 (2d8 + 6) piercing damage plus 27 (6d8) radiant damage. If the target is a creature that has 100 hit points or fewer, it must succeed on a DC 15 Constitution saving throw or die.",
       "attacks": [
         {
           "attack_type": "WEAPON",
-          "damage_bonus": null,
+          "damage_bonus": 6,
           "damage_die_count": 2,
           "damage_die_type": "D8",
           "damage_type": "piercing",
@@ -168,17 +145,67 @@
     },
     {
       "name": "Flying Sword",
-      "description": "The solar releases its greatsword to hover magically in an unoccupied space within 5 ft. of it. If the solar can see the sword, the solar can mentally command it as a bonus action to fly up to 50 ft. and either make one attack against a target or return to the solar's hands. If the hovering sword is targeted by any effect, the solar is considered to be holding it. The hovering sword falls if the solar dies.",
       "section": "ACTION",
       "order": 3,
+      "description": "The solar releases its greatsword to hover magically in an unoccupied space within 5 feet of it. If the solar can see the sword, the solar can mentally command it as a bonus action to fly up to 50 feet and either make one attack against a target or return to the solar’s hands. If the hovering sword is targeted by any effect, the solar is considered to be holding it. The hovering sword falls if the solar dies.",
       "attacks": []
     },
     {
-      "name": "Healing Touch",
-      "description": "The solar touches another creature. The target magically regains 40 (8d8 + 4) hit points and is freed from any curse, disease, poison, blindness, or deafness.",
+      "name": "Healing Touch (4/Day)",
       "section": "ACTION",
       "order": 4,
+      "description": "The solar touches another creature. The target magically regains 40 (8d8 + 4) hit points and is freed from any curse, disease, poison, blindness, or deafness.",
+      "attacks": []
+    },
+    {
+      "name": "Teleport",
+      "section": "LEGENDARY_ACTION",
+      "order": 0,
+      "description": "The solar magically teleports, along with any equipment it is wearing or carrying, up to 120 feet to an unoccupied space it can see.",
+      "attacks": []
+    },
+    {
+      "name": "Searing Burst",
+      "section": "LEGENDARY_ACTION",
+      "order": 1,
+      "cost": 2,
+      "description": "The solar emits magical, divine energy. Each creature of its choice in a 10---foot radius must make a DC 23 Dexterity saving throw, taking 14 (4d6) fire damage plus 14 (4d6) radiant damage on a failed save, or half as much damage on a successful one.",
+      "attacks": []
+    },
+    {
+      "name": "Blinding Gaze",
+      "section": "LEGENDARY_ACTION",
+      "order": 2,
+      "cost": 3,
+      "description": "The solar targets one creature it can see within 30 feet of it. If the target can see it, the target must succeed on a DC 15 Constitution saving throw or be blinded until magic such as the lesser restoration spell removes the blindness.",
       "attacks": []
     }
-  ]
+  ],
+  "typeLine": "Large celestial, lawful good",
+  "experiencePoints": 33000,
+  "sourcePages": [
+    262,
+    263
+  ],
+  "reviewStatus": "reviewed",
+  "reviewEvidence": {
+    "source": {
+      "book": "SRD 5.1",
+      "sha256": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+      "pages": [
+        262,
+        263
+      ],
+      "url": "https://media.wizards.com/2023/downloads/dnd/SRD_CC_v5.1.pdf"
+    },
+    "contentHash": "3e1f8b660259def772fef37997a87829df1f05f72f45438d9bc68774f94cd8e8",
+    "method": "Complete field-by-field and ordered digital source comparison; source-image review of substantive differences and variants.",
+    "checks": [
+      "Every source stat block located independently by printed heading and column order.",
+      "All ability scores and printed modifiers, AC, HP/dice, movement, saves, skills, defenses, senses, languages, CR and XP compared.",
+      "Complete feature wording and usage limits retained in source order with separate action, reaction, and legendary-action sections.",
+      "Printed discrepancies checked on source images: bear attacks, dragon movement, Solar death threshold, devil CR/immunities, swarm skills, NPC HP/skills, Kraken attacks, Purple Worm attacks, Assassin damage and Harpy/Werewolf wording.",
+      "Structured attack hit bonuses, reach, ranges, and primary damage synchronized with source text."
+    ]
+  }
 }

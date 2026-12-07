@@ -20,7 +20,7 @@
   "aliases": [],
   "reprints": [],
   "srd51Status": "SRD/SKIP",
-  "reviewStatus": "transcribed",
+  "reviewStatus": "reviewed",
   "provenance": {
     "provider": "Open5e",
     "upstreamId": "necklace-of-adaptation",
@@ -33,5 +33,24 @@
     "url": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf",
     "page": 231,
     "method": "Official metadata and normalized full-entry token comparison; documented corrections applied."
+  },
+  "sourcePages": [
+    231
+  ],
+  "reviewEvidence": {
+    "source": {
+      "book": "SRD 5.1",
+      "sha256": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+      "pages": [
+        231
+      ],
+      "url": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf"
+    },
+    "contentHash": "97901e07661c06e42ad80d4bfc36211523b4054ef78fea9b2ebcf6faa1a8ab79",
+    "method": "Whole-entry source comparison with separate image review of non-linear tables and stat panels.",
+    "checks": [
+      "Category, rarity, and attunement compared to complete official metadata.",
+      "Complete ordered source wording, quantities, dice, and signs compared."
+    ]
   }
 }

@@ -1,0 +1,99 @@
+{
+  "id": "fighter-class-srd51-2014-feature-13-indomitable",
+  "name": "Indomitable",
+  "type": "feature",
+  "subtype": null,
+  "ruleset": "2014",
+  "schemaVersion": 1,
+  "source": {
+    "book": "SRD 5.1",
+    "bookCode": "SRD51",
+    "pages": [
+      24,
+      25
+    ],
+    "publisher": "Wizards of the Coast",
+    "publicationYear": null
+  },
+  "origin": "official",
+  "author": null,
+  "license": {
+    "type": "CC-BY-4.0",
+    "redistributable": true
+  },
+  "tags": null,
+  "aliases": [],
+  "relationships": [
+    {
+      "type": "belongs_to",
+      "targetId": "fighter-class-srd51-2014",
+      "conditions": [],
+      "external": false
+    }
+  ],
+  "replaces": null,
+  "replacedBy": null,
+  "status": {
+    "transcribed": true,
+    "reviewed": true,
+    "verified": false
+  },
+  "unknowns": {
+    "content.parentSubclassId": "not_extracted",
+    "content.prerequisites": "not_extracted",
+    "content.grantedSpellIds": "not_extracted",
+    "content.relatedCreatureIds": "not_extracted",
+    "content.resource": "not_extracted",
+    "content.recharge": "not_extracted",
+    "content.activationType": "not_extracted",
+    "source.publicationYear": "not_extracted",
+    "author": "not_extracted",
+    "subtype": "not_extracted",
+    "tags": "not_extracted",
+    "replaces": "not_extracted",
+    "replacedBy": "not_extracted"
+  },
+  "enrichment": {
+    "version": 1,
+    "inputHash": "46fc5caaa8acaf6591003d45a8fe44a9123781576a79ff13d3f683d66780295a",
+    "verifiedFields": [
+      "content.requiredLevel"
+    ],
+    "evidence": [
+      {
+        "field": "content.requiredLevel",
+        "sourceHash": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+        "pages": [
+          24,
+          25
+        ],
+        "method": "Exact class progression row in reviewed transcription"
+      }
+    ]
+  },
+  "provenance": {
+    "provider": "Official SRD PDF",
+    "upstreamId": "SRD 5.1:24:Fighter",
+    "url": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf",
+    "revision": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+    "license": "CC-BY-4.0",
+    "corrections": [
+      "Normalized line wraps; reconstructed reading order. Machine extraction requires source-image review."
+    ]
+  },
+  "transcription": null,
+  "sections": [],
+  "tables": [],
+  "content": {
+    "parentClassId": "fighter-class-srd51-2014",
+    "parentSubclassId": null,
+    "requiredLevel": 13,
+    "prerequisites": null,
+    "grantedSpellIds": null,
+    "relatedCreatureIds": null,
+    "resource": null,
+    "recharge": null,
+    "activationType": null,
+    "description": "Beginning at 9th level, you can reroll a saving throw that you fail. If you do so, you must use the new roll, and you can’t use this feature again until you finish a You can use this feature twice between long rests long rest.\n\nstarting at 13th level and three times between long rests starting at 17th level."
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "kind": "rules",
+  "id": "ability-scores-and-modifiers-rules-srd51-2014",
+  "name": "Ability Scores and Modifiers",
+  "edition": "2014",
+  "source": {
+    "book": "SRD 5.1",
+    "page": 76
+  },
+  "sourcePages": [
+    76
+  ],
+  "reviewStatus": "reviewed",
+  "body": "Each of a creature’s abilities has a score, a number that defines the magnitude of that ability. An ability score is not just a measure of innate capabilities, but also encompasses a creature’s training and competence in activities related to that ability. A score of 10 or 11 is the normal human average, but adventurers and many monsters are a cut above average in most abilities. A score of 18 is the highest that a person usually reaches. Adventurers can have scores as high as 20, and monsters and divine beings can have scores as high as 30. Each ability also has a modifier, derived from the score and ranging from −5 (for an ability score of 1) to +10 (for a score of 30). The Ability Scores and Modifiers table notes the ability modifiers for the range of possible ability scores, from 1 to 30.\n\n#### Ability Scores and Modifiers\n\n| Score | Modifier |\n| --- | --- |\n| 1 | −5 |\n| 2–3 | −4 |\n| 4–5 | −3 |\n| 6–7 | −2 |\n| 8–9 | −1 |\n| 10–11 | +0 |\n| 12–13 | +1 |\n| 14–15 | +2 |\n| 16–17 | +3 |\n| 18–19 | +4 |\n| 20–21 | +5 |\n| 22–23 | +6 |\n| 24–25 | +7 |\n| 26–27 | +8 |\n| 28–29 | +9 |\n| 30 | +10 |\n\n\n\nTo determine an ability modifier without consulting the table, subtract 10 from the ability score and then divide the total by 2 (round down). Because ability modifiers affect almost every attack roll, ability check, and saving throw, ability modifiers come up in play more often than their associated scores.",
+  "provenance": {
+    "provider": "Official SRD PDF",
+    "upstreamId": "SRD 5.1:76:Ability Scores and Modifiers",
+    "url": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf",
+    "revision": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+    "license": "CC-BY-4.0",
+    "corrections": [
+      "Normalized line wraps; reconstructed reading order. Machine extraction requires source-image review."
+    ]
+  },
+  "reviewEvidence": {
+    "source": {
+      "book": "SRD 5.1",
+      "sha256": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+      "pages": [
+        76
+      ],
+      "url": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf"
+    },
+    "contentHash": "d43e8ba0692b7a0d32c4e9a7ba58d7e021427ac74a49e6a6db16d16ec7cc81b0",
+    "method": "Complete digital source wording with individually source-image checked reference tables and sidebar structure.",
+    "checks": [
+      "All printed rows and columns checked, including split-column continuations and wrapped cells.",
+      "Reconstructed Travel Pace units and the Normal row’s no-effect cell; kept the −5 passive Perception penalty.",
+      "Reconstructed Exhaustion’s six levels and complete recovery/stacking paragraphs; combat sidebar restored as five numbered steps.",
+      "Checked object AC/HP dice, poison prices/types, trap DC/attack/damage ranges, coin ratios, XP/CR and proficiency bonuses.",
+      "Paragraphs outside the corrected table ranges are preserved verbatim from the source-derived entry."
+    ]
+  }
+}

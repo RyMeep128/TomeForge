@@ -1,18 +1,109 @@
 # Equipment, Tools, and Shared Rules
 
-Use this reference for armor, weapons, supplies, checks, hiding, combat, and optional character choices. General Basics and Combat already teach these ideas; original pages provide their complete operating rules.
+Use this reference for armor, weapons, supplies, checks, hiding, combat, and optional character choices. General Basics and Combat already teach these ideas; reusable entries provide their complete operating rules.
 
 Equipment, feats, and multiclassing remain choices, not extra Rogue features. The optional feat and multiclassing rules require the DM's approval. Xanathar's tool guidance is optional. Its whole pp. 78–85 packet includes the full thieves' tools and poisoner's kit material, rather than cutting off a tool entry.
 
-<OfficialPDF source="PHB-2014" pages="143-157,163-179,189-198" />
-<OfficialPDF source="XGtE" pages="78-85" />
+<Equipment id="starting-equipment-equipment-phb-2014" />
+<Equipment id="wealth-equipment-phb-2014" />
+<Equipment id="armor-and-shields-equipment-phb-2014" />
+<Equipment id="weapons-equipment-srd51-2014" />
+<Equipment id="adventuring-gear-equipment-srd51-2014" />
+<Equipment id="tools-equipment-srd51-2014" />
+<Equipment id="mounts-and-vehicles-equipment-srd51-2014" />
+<Equipment id="trade-goods-equipment-srd51-2014" />
+<Equipment id="expenses-equipment-srd51-2014" />
+<Rules id="multiclassing-rules-srd51-2014" />
+<Rules id="feats-rules-srd51-2014" />
+<Feat id="alert-feat-phb-2014" />
+<Feat id="athlete-feat-phb-2014" />
+<Feat id="actor-feat-phb-2014" />
+<Feat id="charger-feat-phb-2014" />
+<Feat id="crossbow-expert-feat-phb-2014" />
+<Feat id="defensive-duelist-feat-phb-2014" />
+<Feat id="dual-wielder-feat-phb-2014" />
+<Feat id="dungeon-delver-feat-phb-2014" />
+<Feat id="durable-feat-phb-2014" />
+<Feat id="elemental-adept-feat-phb-2014" />
+<Feat id="grappler-feat-srd51-2014" />
+<Feat id="great-weapon-master-feat-phb-2014" />
+<Feat id="healer-feat-phb-2014" />
+<Feat id="heavily-armored-feat-phb-2014" />
+<Feat id="heavy-armor-master-feat-phb-2014" />
+<Feat id="inspiring-leader-feat-phb-2014" />
+<Feat id="keen-mind-feat-phb-2014" />
+<Feat id="lightly-armored-feat-phb-2014" />
+<Feat id="linguist-feat-phb-2014" />
+<Feat id="lucky-feat-phb-2014" />
+<Feat id="mage-slayer-feat-phb-2014" />
+<Feat id="magic-initiate-feat-phb-2014" />
+<Feat id="martial-adept-feat-phb-2014" />
+<Feat id="medium-armor-master-feat-phb-2014" />
+<Feat id="mobile-feat-phb-2014" />
+<Feat id="moderately-armored-feat-phb-2014" />
+<Feat id="mounted-combat-feat-phb-2014" />
+<Feat id="observant-feat-phb-2014" />
+<Feat id="polearm-master-feat-phb-2014" />
+<Feat id="resilient-feat-phb-2014" />
+<Feat id="ritual-caster-feat-phb-2014" />
+<Feat id="savage-attacker-feat-phb-2014" />
+<Feat id="sentinel-feat-phb-2014" />
+<Feat id="sharpshooter-feat-phb-2014" />
+<Feat id="shield-master-feat-phb-2014" />
+<Feat id="skilled-feat-phb-2014" />
+<Feat id="skulker-feat-phb-2014" />
+<Feat id="spell-sniper-feat-phb-2014" />
+<Feat id="tavern-brawler-feat-phb-2014" />
+<Feat id="tough-feat-phb-2014" />
+<Feat id="war-caster-feat-phb-2014" />
+<Feat id="weapon-master-feat-phb-2014" />
+<Rules id="ability-scores-and-modifiers-rules-srd51-2014" />
+<Rules id="advantage-and-disadvantage-rules-phb-2014" />
+<Rules id="proficiency-bonus-rules-srd51-2014" />
+<Rules id="ability-checks-rules-srd51-2014" />
+<Rules id="using-each-ability-rules-srd51-2014" />
+<Rules id="saving-throws-rules-srd51-2014" />
+<Rules id="the-order-of-combat-rules-srd51-2014" />
+<Rules id="movement-and-position-rules-srd51-2014" />
+<Rules id="actions-in-combat-rules-srd51-2014" />
+<Rules id="making-an-attack-rules-srd51-2014" />
+<Rules id="cover-rules-srd51-2014" />
+<Rules id="damage-and-healing-rules-srd51-2014" />
+<Rules id="mounted-combat-rules-srd51-2014" />
+<Rules id="underwater-combat-rules-srd51-2014" />
+<Rules id="xgte-supporting-rules-78-85-rules-xgte-2014" />
+<Rules id="going-without-a-long-rest-rules-xgte-2014" />
+<Rules id="adamantine-weapons-rules-xgte-2014" />
+<Rules id="tying-knots-rules-xgte-2014" />
+<Rules id="tool-proficiencies-rules-xgte-2014" />
+<Rules id="tools-and-skills-together-rules-xgte-2014" />
+<Rules id="tool-descriptions-rules-xgte-2014" />
+<Rules id="spellcasting-rules-xgte-2014" />
+<Rules id="perceiving-a-caster-at-work-rules-xgte-2014" />
+<Rules id="identifying-a-spell-rules-xgte-2014" />
+<Rules id="invalid-spell-targets-rules-xgte-2014" />
 
 <SectionBreak />
 # Optional Feats
 
 These feats are optional character-building choices, not additional Rogue features. Check campaign permission and prerequisites. Arcane Trickster spell choices and optional Wizard-list expansions are in **Rogue: Arcane Trickster**.
 
-<OfficialPDF source="TCoE" pages="79-81" />
+<Rules id="feats-rules-tcoe-2014" />
+<Feat id="artificer-initiate-feat-tcoe-2014" />
+<Feat id="chef-feat-tcoe-2014" />
+<Feat id="crusher-feat-tcoe-2014" />
+<Feat id="eldritch-adept-feat-tcoe-2014" />
+<Feat id="fey-touched-feat-tcoe-2014" />
+<Feat id="fighting-initiate-feat-tcoe-2014" />
+<Feat id="gunner-feat-tcoe-2014" />
+<Feat id="metamagic-adept-feat-tcoe-2014" />
+<Feat id="piercer-feat-tcoe-2014" />
+<Feat id="poisoner-feat-tcoe-2014" />
+<Feat id="shadow-touched-feat-tcoe-2014" />
+<Feat id="skill-expert-feat-tcoe-2014" />
+<Feat id="slasher-feat-tcoe-2014" />
+<Feat id="telekinetic-feat-tcoe-2014" />
+<Feat id="telepathic-feat-tcoe-2014" />
 
 <SectionBreak />
 # Printing Checklist and Reference Gaps
@@ -27,11 +118,18 @@ This handbook contains shared beginner lessons, Rogue skills and combat advice, 
 
 | Source | Supplied guide locator | Purpose / status |
 |:---|:---|:---|
-| DMG (2014) | 135–141; 200 | Magic item operation; Spell Scroll. Optional Thief support; local PDF unavailable. |
-| DMG (2014) | 257–258 | Poisons. Optional; local PDF unavailable. |
+| DMG (2014) | 135–141; 200 | Magic item operation; Spell Scroll. Reusable SRD operating rules and Spell Scroll are included below. |
+| DMG (2014) | 257–258 | Reusable SRD poison rules are included below. |
 | SCAG | 135–136 | Alternate Mastermind/Swashbuckler printings; omitted in favor of Xanathar's. |
 
 The table retains the supplied guide's missing-book locators; it does not independently certify those pages. Add only the magic items and poisons your character actually uses. No 2024 rules, UA, third-party content, or homebrew options are included.
+
+<SectionBreak />
+# Magic Items and Poisons
+
+<Rules id="using-magic-items-srd51-2014" />
+<MagicItem id="spell-scroll-srd51-2014" />
+<Rules id="poisons-rules-srd51-2014" />
 
 ## Thief Use Magic Device
 

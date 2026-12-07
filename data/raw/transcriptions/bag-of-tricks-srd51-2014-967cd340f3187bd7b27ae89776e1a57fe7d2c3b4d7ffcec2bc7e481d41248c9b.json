@@ -1,0 +1,61 @@
+{
+  "kind": "magic-item",
+  "id": "bag-of-tricks-srd51-2014",
+  "name": "Bag of Tricks",
+  "edition": "2014",
+  "source": {
+    "book": "SRD 5.1",
+    "page": 210
+  },
+  "category": "Wondrous item",
+  "rarity": "uncommon",
+  "rarityOptions": [
+    "uncommon"
+  ],
+  "attunement": {
+    "required": false,
+    "requirement": ""
+  },
+  "body": "This ordinary bag, made from gray, rust, or tan cloth, appears empty. Reaching inside the bag, however, reveals the presence of a small, fuzzy object. The bag weighs 1/2 pound.\n\nYou can use an action to pull the fuzzy object from the bag and throw it up to 20 feet. When the object lands, it transforms into a creature you determine by rolling a d8 and consulting the table that corresponds to the bag's color.\n\nThe creature vanishes at the next dawn or when it is reduced to 0 hit points.\n\nThe creature is friendly to you and your companions, and it acts on your turn. You can use a bonus action to command how the creature moves and what action it takes on its next turn, or to give it general orders, such as to attack your enemies. In the absence of such orders, the creature acts in a fashion appropriate to its nature.\n\nOnce three fuzzy objects have been pulled from the bag, the bag can't be used again until the next dawn.\n\n**Gray Bag of Tricks (table)**\n\n| d8 | Creature     |\n|----|--------------|\n| 1  | Weasel       |\n| 2  | Giant rat    |\n| 3  | Badger       |\n| 4  | Boar         |\n| 5  | Panther      |\n| 6  | Giant badger |\n| 7  | Dire wolf    |\n| 8  | Giant elk    |\n\n**Rust Bag of Tricks (table)**\n\n| d8 | Creature   |\n|----|------------|\n| 1  | Rat        |\n| 2  | Owl        |\n| 3  | Mastiff    |\n| 4  | Goat       |\n| 5  | Giant goat |\n| 6  | Giant boar |\n| 7  | Lion       |\n| 8  | Brown bear |\n\n**Tan Bag of Tricks (table)**\n\n| d8 | Creature     |\n|----|--------------|\n| 1  | Jackal       |\n| 2  | Ape          |\n| 3  | Baboon       |\n| 4  | Axe beak     |\n| 5  | Black bear   |\n| 6  | Giant weasel |\n| 7  | Giant hyena  |\n| 8  | Tiger        |",
+  "aliases": [],
+  "reprints": [],
+  "srd51Status": "SRD/SKIP",
+  "reviewStatus": "reviewed",
+  "provenance": {
+    "provider": "Open5e",
+    "upstreamId": "bag-of-tricks",
+    "url": "https://raw.githubusercontent.com/open5e/open5e-api/7d21c969d9290259a04ab678addc6c758f4ffa03/data/v1/wotc-srd/MagicItem.json",
+    "revision": "7d21c969d9290259a04ab678addc6c758f4ffa03",
+    "license": "CC-BY-4.0",
+    "corrections": [
+      "Restored official creature disappearance rule omitted by the provider."
+    ]
+  },
+  "sourceComparison": {
+    "url": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf",
+    "page": 210,
+    "method": "Official metadata and normalized full-entry token comparison; documented corrections applied."
+  },
+  "sourcePages": [
+    210,
+    211
+  ],
+  "reviewEvidence": {
+    "source": {
+      "book": "SRD 5.1",
+      "sha256": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+      "pages": [
+        210,
+        211
+      ],
+      "url": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf"
+    },
+    "contentHash": "1d7162fb766ab09ed9f2f279f145dfc0fdfd8c4134a248753f0bca91aecfeabd",
+    "method": "Whole-entry source comparison with separate image review of non-linear tables and stat panels.",
+    "checks": [
+      "Category, rarity, and attunement compared to complete official metadata.",
+      "Complete ordered source wording, quantities, dice, and signs compared.",
+      "Table rows/cells, split columns, wrapping, and d100 00=100 endpoints checked against official page images."
+    ]
+  }
+}

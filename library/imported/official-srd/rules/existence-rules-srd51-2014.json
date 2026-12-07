@@ -1,0 +1,42 @@
+{
+  "kind": "rules",
+  "id": "existence-rules-srd51-2014",
+  "name": "The Planes of Existence",
+  "edition": "2014",
+  "source": {
+    "book": "SRD 5.1",
+    "page": 363
+  },
+  "sourcePages": [
+    363
+  ],
+  "reviewStatus": "reviewed",
+  "body": "The cosmos teems with a multitude of worlds as well as myriad alternate dimensions of reality, called the\n\n**planes of existence.** It encompasses every world where GMs run their adventures, all within the relatively mundane realm of the Material Plane. Beyond that plane are domains of raw elemental matter and energy, realms of pure thought and ethos, the homes of demons and angels, and the dominions of the gods. Many spells and magic items can draw energy from these planes, summon the creatures that dwell there, communicate with their denizens, and allow adventurers to travel there. As your character achieves greater power and higher levels, you might walk on streets made of solid fire or test your mettle on a battlefield where the fallen are resurrected with each dawn.",
+  "provenance": {
+    "provider": "Official SRD PDF",
+    "upstreamId": "SRD 5.1:363:The Planes of Existence",
+    "url": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf",
+    "revision": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+    "license": "CC-BY-4.0",
+    "corrections": [
+      "Normalized line wraps; reconstructed reading order. Machine extraction requires source-image review."
+    ]
+  },
+  "reviewEvidence": {
+    "source": {
+      "book": "SRD 5.1",
+      "sha256": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+      "pages": [
+        363
+      ],
+      "url": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf"
+    },
+    "contentHash": "36349bf459ec2524b18de265cce16a12b547ed4761f4b12e646025457fa67c8e",
+    "method": "Complete ordered digital source comparison for an entry without non-linear tables.",
+    "checks": [
+      "Full source heading and exact section boundaries checked.",
+      "Complete ordered wording, numbers, dice, and arithmetic signs match the official source.",
+      "No table cells are inferred or excluded from this entry."
+    ]
+  }
+}

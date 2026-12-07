@@ -19,7 +19,10 @@ test('pinned sources and normalized records match the raw five-spell fixture', a
   for (const record of raw) {
     const normalized = normalizeSpell(record);
     const actual = library.get(normalized.id)!;
-    const { kind: _kind, availability: _availability, ...legacyShape } = actual;
+    const { kind: _kind, availability: _availability, reviewStatus: _status, reviewEvidence, sourcePages: _pages, ...legacyShape } = actual;
+    assert.equal(actual.reviewStatus, 'reviewed');
+    assert(reviewEvidence?.source.pages.includes(actual.source.page!));
+    legacyShape.source = { book: legacyShape.source.book };
     assert.deepEqual({ ...normalized, classes: actual.classes }, legacyShape);
     const reviewedDescription = record.pk === 'srd_shillelagh'
       ? record.fields.desc.replace('club or a quarterstaff', 'club or quarterstaff') : record.fields.desc;

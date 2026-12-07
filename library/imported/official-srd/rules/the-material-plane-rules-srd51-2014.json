@@ -1,0 +1,42 @@
+{
+  "kind": "rules",
+  "id": "the-material-plane-rules-srd51-2014",
+  "name": "The Material Plane",
+  "edition": "2014",
+  "source": {
+    "book": "SRD 5.1",
+    "page": 363
+  },
+  "sourcePages": [
+    363
+  ],
+  "reviewStatus": "reviewed",
+  "body": "The Material Plane is the nexus where the philosophical and elemental forces that define the other planes collide in the jumbled existence of mortal life and mundane matter. All fantasy gaming worlds exist within the Material Plane, making it the starting point for most campaigns and adventures. The rest of the multiverse is defined in relation to the Material Plane. The worlds of the Material Plane are infinitely diverse, for they reflect the creative imagination of the GMs who set their games there, as well as the players whose heroes adventure there. They include magic--wasted desert planets and island--dotted water worlds, worlds where magic combines with advanced technology and others trapped in an endless Stone Age, worlds where the gods walk and places they have abandoned.",
+  "provenance": {
+    "provider": "Official SRD PDF",
+    "upstreamId": "SRD 5.1:363:The Material Plane",
+    "url": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf",
+    "revision": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+    "license": "CC-BY-4.0",
+    "corrections": [
+      "Normalized line wraps; reconstructed reading order. Machine extraction requires source-image review."
+    ]
+  },
+  "reviewEvidence": {
+    "source": {
+      "book": "SRD 5.1",
+      "sha256": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+      "pages": [
+        363
+      ],
+      "url": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf"
+    },
+    "contentHash": "722c67ac4db3d3dc0a8046d57486df881eecb699ad00c13078b02f43db21f2b3",
+    "method": "Complete ordered digital source comparison for an entry without non-linear tables.",
+    "checks": [
+      "Full source heading and exact section boundaries checked.",
+      "Complete ordered wording, numbers, dice, and arithmetic signs match the official source.",
+      "No table cells are inferred or excluded from this entry."
+    ]
+  }
+}

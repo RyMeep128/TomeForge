@@ -4,7 +4,8 @@
   "name": "Axe Beak",
   "edition": "2014",
   "source": {
-    "book": "SRD 5.1"
+    "book": "SRD 5.1",
+    "page": 366
   },
   "provenance": {
     "provider": "Open5e",
@@ -40,19 +41,19 @@
   "defenses": [],
   "senses": "passive Perception 10",
   "languages": "—",
-  "description": "An **axe beak** is a tall flightless bird with strong legs and a heavy, wedge-shaped beak. It has a nasty disposition and tends to attack any unfamiliar creature that wanders too close.",
+  "description": "An axe beak is a tall flightless bird with strong legs and a heavy, wedge--shaped beak. It has a nasty disposition and tends to attack any unfamiliar creature that wanders too close.",
   "legendaryDescription": "",
   "traits": [],
   "actions": [
     {
       "name": "Beak",
-      "description": "Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 6 (1d8 + 2) slashing damage.",
       "section": "ACTION",
       "order": 0,
+      "description": "Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 6 (1d8 + 2) slashing damage.",
       "attacks": [
         {
           "attack_type": "WEAPON",
-          "damage_bonus": null,
+          "damage_bonus": 2,
           "damage_die_count": 1,
           "damage_die_type": "D8",
           "damage_type": "slashing",
@@ -71,5 +72,32 @@
         }
       ]
     }
-  ]
+  ],
+  "typeLine": "Large beast, unaligned",
+  "experiencePoints": 50,
+  "sourcePages": [
+    366,
+    367
+  ],
+  "reviewStatus": "reviewed",
+  "reviewEvidence": {
+    "source": {
+      "book": "SRD 5.1",
+      "sha256": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+      "pages": [
+        366,
+        367
+      ],
+      "url": "https://media.wizards.com/2023/downloads/dnd/SRD_CC_v5.1.pdf"
+    },
+    "contentHash": "945cf053af5fcab37a5b7992588c0c04c7c4bc471294361b1957fdc7eebe2262",
+    "method": "Complete field-by-field and ordered digital source comparison; source-image review of substantive differences and variants.",
+    "checks": [
+      "Every source stat block located independently by printed heading and column order.",
+      "All ability scores and printed modifiers, AC, HP/dice, movement, saves, skills, defenses, senses, languages, CR and XP compared.",
+      "Complete feature wording and usage limits retained in source order with separate action, reaction, and legendary-action sections.",
+      "Printed discrepancies checked on source images: bear attacks, dragon movement, Solar death threshold, devil CR/immunities, swarm skills, NPC HP/skills, Kraken attacks, Purple Worm attacks, Assassin damage and Harpy/Werewolf wording.",
+      "Structured attack hit bonuses, reach, ranges, and primary damage synchronized with source text."
+    ]
+  }
 }

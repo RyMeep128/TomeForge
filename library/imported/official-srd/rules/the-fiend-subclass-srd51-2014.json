@@ -1,0 +1,45 @@
+{
+  "kind": "subclass",
+  "id": "the-fiend-subclass-srd51-2014",
+  "name": "The Fiend",
+  "edition": "2014",
+  "source": {
+    "book": "SRD 5.1",
+    "page": 50
+  },
+  "sourcePages": [
+    50,
+    51
+  ],
+  "reviewStatus": "reviewed",
+  "body": "You have made a pact with a fiend from the lower planes of existence, a being whose aims are evil, even if you strive against those aims. Such beings desire the corruption or destruction of all things, ultimately including you. Fiends powerful enough to forge a pact include demon lords such as Demogorgon, Orcus, Fraz’Urb--luu, and Baphomet; archdevils such as Asmodeus, Dispater, Mephistopheles, and Belial; pit fiends and balors that are especially mighty; and ultroloths and other lords of the yugoloths.\n\n#### Expanded Spell List\n\nThe Fiend lets you choose from an expanded list of spells when you learn a warlock spell. The following spells are added to the warlock spell list for you.\n\n#### Fiend Expanded Spells\n\n| Spell Level | Spells |\n| --- | --- |\n| 1st | burning hands, command |\n| 2nd | blindness/deafness, scorching ray |\n| 3rd | fireball, stinking cloud |\n| 4th | fire shield, wall of fire |\n| 5th | flame strike, hallow |\n\n#### Dark One’s Blessing\n\nStarting at 1st level, when you reduce a hostile creature to 0 hit points, you gain temporary hit points equal to your Charisma modifier + your warlock level (minimum of 1).\n\n#### Dark One’s Own Luck\n\nStarting at 6th level, you can call on your patron to alter fate in your favor. When you make an ability check or a saving throw, you can use this feature to add a d10 to your roll. You can do so after seeing the initial roll but before any of the roll’s effects occur. Once you use this feature, you can’t use it again until you finish a short or long rest.\n\n#### Fiendish Resilience\n\nStarting at 10th level, you can choose one damage type when you finish a short or long rest. You gain resistance to that damage type until you choose a different one with this feature. Damage from magical weapons or silver weapons ignores this resistance.\n\n#### Hurl Through Hell\n\nStarting at 14th level, when you hit a creature with an attack, you can use this feature to instantly transport the target through the lower planes. The creature disappears and hurtles through a nightmare landscape. At the end of your next turn, the target returns to the space it previously occupied, or the nearest unoccupied space. If the target is not a fiend, it takes 10d10 psychic damage as it reels from its horrific experience. Once you use this feature, you can’t use it again until you finish a long rest.\n\n#### Your Pact Boon\n\nEach Pact Boon option produces a special creature or an\n\nobject that reflects your patron’s nature.\n\nPact of the Chain. Your familiar is more cunning than a\n\ntypical familiar. Its default form can be a reflection of your\n\npatron, with imps and quasits tied to the Fiend.\n\nPact of the Blade. If you serve the Fiend, your weapon\n\ncould be an axe made of black metal and adorned with\n\ndecorative flames.\n\nPact of the Tome. Your Book of Shadows could be a\n\nweighty tome bound in demon hide studded with iron,\n\nholding spells of conjuration and a wealth of forbidden lore\n\nabout the sinister regions of the cosmos, a gift of the Fiend.",
+  "provenance": {
+    "provider": "Official SRD PDF",
+    "upstreamId": "SRD 5.1:50:The Fiend",
+    "url": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf",
+    "revision": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+    "license": "CC-BY-4.0",
+    "corrections": [
+      "Normalized line wraps; reconstructed reading order. Machine extraction requires source-image review."
+    ]
+  },
+  "reviewEvidence": {
+    "source": {
+      "book": "SRD 5.1",
+      "sha256": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+      "pages": [
+        50,
+        51
+      ],
+      "url": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf"
+    },
+    "contentHash": "999ed50c2cc791d5231f3bf06bb4d1518cbcd6b54c4285626a95315c30ad02e0",
+    "method": "Complete source wording plus individually image-checked ancestry and subclass spell table cells.",
+    "checks": [
+      "All table headers, every row/cell, saving throw abilities, breath dimensions, spell names and level thresholds checked on source page images.",
+      "Joined split tables and wrapped spell names; promoted table titles to headings without discarding cells.",
+      "Circle spells retain all seven SRD environments and their four rows; no PHB-only environment is invented.",
+      "Generic druid and paladin sidebars retained with their base class records."
+    ]
+  }
+}

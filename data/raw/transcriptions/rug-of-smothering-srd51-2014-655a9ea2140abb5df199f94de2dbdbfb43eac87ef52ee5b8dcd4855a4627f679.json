@@ -1,0 +1,123 @@
+{
+  "kind": "creature",
+  "id": "rug-of-smothering-srd51-2014",
+  "name": "Rug of Smothering",
+  "edition": "2014",
+  "source": {
+    "book": "SRD 5.1",
+    "page": 264
+  },
+  "provenance": {
+    "provider": "Open5e",
+    "upstreamId": "srd_rug-of-smothering",
+    "url": "https://github.com/open5e/open5e-api/tree/7d21c969d9290259a04ab678addc6c758f4ffa03/data/v2/wizards-of-the-coast/srd-2014",
+    "revision": "7d21c969d9290259a04ab678addc6c758f4ffa03",
+    "license": "CC-BY-4.0",
+    "corrections": []
+  },
+  "size": "Large",
+  "type": "Construct",
+  "alignment": "unaligned",
+  "cr": 2,
+  "armorClass": 12,
+  "armorDetail": "",
+  "hitPoints": 33,
+  "hitDice": "6d10",
+  "speed": {
+    "walk": 10
+  },
+  "hover": false,
+  "swarm": false,
+  "abilities": {
+    "strength": 17,
+    "dexterity": 14,
+    "constitution": 10,
+    "intelligence": 1,
+    "wisdom": 3,
+    "charisma": 1
+  },
+  "saves": {},
+  "skills": {},
+  "defenses": [
+    {
+      "label": "Damage Immunities",
+      "text": "poison, psychic"
+    },
+    {
+      "label": "Condition Immunities",
+      "text": "blinded, charmed, deafened, frightened, paralyzed, petrified, poisoned"
+    }
+  ],
+  "senses": "blindsight 60 ft. (blind beyond this radius), passive Perception 6",
+  "languages": "—",
+  "description": "",
+  "legendaryDescription": "",
+  "traits": [
+    {
+      "name": "Antimagic Susceptibility",
+      "description": "The rug is incapacitated while in the area of an antimagic field. If targeted by dispel magic, the rug must succeed on a Constitution saving throw against the caster’s spell save DC or fall unconscious for 1 minute."
+    },
+    {
+      "name": "Damage Transfer",
+      "description": "While it is grappling a creature, the rug takes only half the damage dealt to it, and the creature grappled by the rug takes the other half."
+    },
+    {
+      "name": "False Appearance",
+      "description": "While the rug remains motionless, it is indistinguishable from a normal rug."
+    }
+  ],
+  "actions": [
+    {
+      "name": "Smother",
+      "section": "ACTION",
+      "order": 0,
+      "description": "Melee Weapon Attack: +5 to hit, reach 5 ft., one Medium or smaller creature. Hit: The creature is grappled (escape DC 13). Until this grapple ends, the target is restrained, blinded, and at risk of suffocating, and the rug can’t smother another target. In addition, at the start of each of the target’s turns, the target takes 10 (2d6 + 3) bludgeoning damage.",
+      "attacks": [
+        {
+          "attack_type": "WEAPON",
+          "damage_bonus": null,
+          "damage_die_count": null,
+          "damage_die_type": null,
+          "damage_type": "bludgeoning",
+          "distance_unit": null,
+          "extra_damage_bonus": null,
+          "extra_damage_die_count": null,
+          "extra_damage_die_type": null,
+          "extra_damage_type": null,
+          "long_range": null,
+          "name": "Smother attack",
+          "parent": "srd_rug-of-smothering_smother",
+          "range": null,
+          "reach": 5,
+          "target_creature_only": true,
+          "to_hit_mod": 5
+        }
+      ]
+    }
+  ],
+  "typeLine": "Large construct, unaligned",
+  "experiencePoints": 450,
+  "sourcePages": [
+    264
+  ],
+  "reviewStatus": "reviewed",
+  "reviewEvidence": {
+    "source": {
+      "book": "SRD 5.1",
+      "sha256": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+      "pages": [
+        264
+      ],
+      "url": "https://media.wizards.com/2023/downloads/dnd/SRD_CC_v5.1.pdf"
+    },
+    "contentHash": "164efbe0e39e8e26128aec17d6f73f44889e8630a20a9c387dea9f213c58e724",
+    "method": "Complete field-by-field and ordered digital source comparison; source-image review of substantive differences and variants.",
+    "checks": [
+      "Every source stat block located independently by printed heading and column order.",
+      "All ability scores and printed modifiers, AC, HP/dice, movement, saves, skills, defenses, senses, languages, CR and XP compared.",
+      "Complete feature wording and usage limits retained in source order with separate action, reaction, and legendary-action sections.",
+      "Printed discrepancies checked on source images: bear attacks, dragon movement, Solar death threshold, devil CR/immunities, swarm skills, NPC HP/skills, Kraken attacks, Purple Worm attacks, Assassin damage and Harpy/Werewolf wording.",
+      "Structured attack hit bonuses, reach, ranges, and primary damage synchronized with source text."
+    ]
+  }
+}

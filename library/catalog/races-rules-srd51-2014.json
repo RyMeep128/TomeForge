@@ -1,0 +1,197 @@
+{
+  "id": "races-rules-srd51-2014",
+  "name": "Races",
+  "type": "rule",
+  "subtype": null,
+  "ruleset": "2014",
+  "schemaVersion": 1,
+  "source": {
+    "book": "SRD 5.1",
+    "bookCode": "SRD51",
+    "pages": [
+      3
+    ],
+    "publisher": "Wizards of the Coast",
+    "publicationYear": null
+  },
+  "origin": "official",
+  "author": null,
+  "license": {
+    "type": "CC-BY-4.0",
+    "redistributable": true
+  },
+  "tags": null,
+  "aliases": null,
+  "relationships": [],
+  "replaces": null,
+  "replacedBy": null,
+  "status": {
+    "transcribed": true,
+    "reviewed": true,
+    "verified": false
+  },
+  "unknowns": {
+    "content.category": "not_extracted",
+    "content.parentSectionId": "not_extracted",
+    "content.relatedClassIds": "not_extracted",
+    "content.relatedRecordIds": "not_extracted",
+    "source.publicationYear": "not_extracted",
+    "author": "not_extracted",
+    "subtype": "not_extracted",
+    "tags": "not_extracted",
+    "aliases": "not_extracted",
+    "replaces": "not_extracted",
+    "replacedBy": "not_extracted"
+  },
+  "enrichment": {
+    "version": 1,
+    "inputHash": "645914cf22ad5b5a262bae881714f07645305c9cc8cdbfaa20df89247bdce527",
+    "verifiedFields": [],
+    "evidence": []
+  },
+  "provenance": {
+    "provider": "Official SRD PDF",
+    "upstreamId": "SRD 5.1:3:Races",
+    "url": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf",
+    "revision": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+    "license": "CC-BY-4.0",
+    "corrections": [
+      "Normalized line wraps; reconstructed reading order. Machine extraction requires source-image review."
+    ]
+  },
+  "transcription": {
+    "kind": "rules",
+    "id": "races-rules-srd51-2014",
+    "name": "Races",
+    "edition": "2014",
+    "source": {
+      "book": "SRD 5.1",
+      "page": 3
+    },
+    "sourcePages": [
+      3
+    ],
+    "reviewStatus": "reviewed",
+    "body": "#### Racial Traits\n\nThe description of each race includes racial traits that are common to members of that race. The following entries appear among the traits of most races.\n\n#### Ability Score Increase\n\nEvery race increases one or more of a character’s ability scores.\n\n#### Age\n\nThe age entry notes the age when a member of the race is considered an adult, as well as the race’s expected lifespan. This information can help you decide how old your character is at the start of the game. You can choose any age for your character, which could provide an explanation for some of your ability scores. For example, if you play a young or very old character, your age could explain a particularly low Strength or Constitution score, while advanced age could account for a high Intelligence or Wisdom.\n\n#### Alignment\n\nMost races have tendencies toward certain alignments, described in this entry. These are not binding for player characters, but considering why your dwarf is chaotic, for example, in defiance of lawful dwarf society can help you better define your character.\n\n#### Size\n\nCharacters of most races are Medium, a size category including creatures that are roughly 4 to 8 feet tall. Members of a few races are Small (between 2 and 4 feet tall), which means that certain rules of the game affect them differently. The most important of these rules is that Small characters have trouble wielding heavy weapons, as explained in “Equipment.”\n\n#### Speed\n\nYour speed determines how far you can move when traveling ( “Adventuring”) and fighting (“Combat”).\n\n#### Languages\n\nBy virtue of your race, your character can speak, read, and write certain languages.\n\n#### Subraces\n\nSome races have subraces. Members of a subrace have the traits of the parent race in addition to the traits specified for their subrace. Relationships among subraces vary significantly from race to race and world to world.",
+    "provenance": {
+      "provider": "Official SRD PDF",
+      "upstreamId": "SRD 5.1:3:Races",
+      "url": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf",
+      "revision": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+      "license": "CC-BY-4.0",
+      "corrections": [
+        "Normalized line wraps; reconstructed reading order. Machine extraction requires source-image review."
+      ]
+    },
+    "reviewEvidence": {
+      "source": {
+        "book": "SRD 5.1",
+        "sha256": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+        "pages": [
+          3
+        ],
+        "url": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf"
+      },
+      "contentHash": "223724df310a46b9e04ced12c8aaf2aba10b1b9bbd6b4178f352b2addbc17e28",
+      "method": "Complete ordered digital source comparison for an entry without non-linear tables.",
+      "checks": [
+        "Full source heading and exact section boundaries checked.",
+        "Complete ordered wording, numbers, dice, and arithmetic signs match the official source.",
+        "No table cells are inferred or excluded from this entry."
+      ]
+    }
+  },
+  "sections": [
+    {
+      "heading": "Racial Traits",
+      "depth": 4,
+      "markdown": "The description of each race includes racial traits that are common to members of that race. The following entries appear among the traits of most races."
+    },
+    {
+      "heading": "Ability Score Increase",
+      "depth": 4,
+      "markdown": "Every race increases one or more of a character’s ability scores."
+    },
+    {
+      "heading": "Age",
+      "depth": 4,
+      "markdown": "The age entry notes the age when a member of the race is considered an adult, as well as the race’s expected lifespan. This information can help you decide how old your character is at the start of the game. You can choose any age for your character, which could provide an explanation for some of your ability scores. For example, if you play a young or very old character, your age could explain a particularly low Strength or Constitution score, while advanced age could account for a high Intelligence or Wisdom."
+    },
+    {
+      "heading": "Alignment",
+      "depth": 4,
+      "markdown": "Most races have tendencies toward certain alignments, described in this entry. These are not binding for player characters, but considering why your dwarf is chaotic, for example, in defiance of lawful dwarf society can help you better define your character."
+    },
+    {
+      "heading": "Size",
+      "depth": 4,
+      "markdown": "Characters of most races are Medium, a size category including creatures that are roughly 4 to 8 feet tall. Members of a few races are Small (between 2 and 4 feet tall), which means that certain rules of the game affect them differently. The most important of these rules is that Small characters have trouble wielding heavy weapons, as explained in “Equipment.”"
+    },
+    {
+      "heading": "Speed",
+      "depth": 4,
+      "markdown": "Your speed determines how far you can move when traveling ( “Adventuring”) and fighting (“Combat”)."
+    },
+    {
+      "heading": "Languages",
+      "depth": 4,
+      "markdown": "By virtue of your race, your character can speak, read, and write certain languages."
+    },
+    {
+      "heading": "Subraces",
+      "depth": 4,
+      "markdown": "Some races have subraces. Members of a subrace have the traits of the parent race in addition to the traits specified for their subrace. Relationships among subraces vary significantly from race to race and world to world."
+    }
+  ],
+  "tables": [],
+  "content": {
+    "category": null,
+    "parentSectionId": null,
+    "relatedClassIds": null,
+    "relatedRecordIds": null,
+    "sections": [
+      {
+        "heading": "Racial Traits",
+        "depth": 4,
+        "markdown": "The description of each race includes racial traits that are common to members of that race. The following entries appear among the traits of most races."
+      },
+      {
+        "heading": "Ability Score Increase",
+        "depth": 4,
+        "markdown": "Every race increases one or more of a character’s ability scores."
+      },
+      {
+        "heading": "Age",
+        "depth": 4,
+        "markdown": "The age entry notes the age when a member of the race is considered an adult, as well as the race’s expected lifespan. This information can help you decide how old your character is at the start of the game. You can choose any age for your character, which could provide an explanation for some of your ability scores. For example, if you play a young or very old character, your age could explain a particularly low Strength or Constitution score, while advanced age could account for a high Intelligence or Wisdom."
+      },
+      {
+        "heading": "Alignment",
+        "depth": 4,
+        "markdown": "Most races have tendencies toward certain alignments, described in this entry. These are not binding for player characters, but considering why your dwarf is chaotic, for example, in defiance of lawful dwarf society can help you better define your character."
+      },
+      {
+        "heading": "Size",
+        "depth": 4,
+        "markdown": "Characters of most races are Medium, a size category including creatures that are roughly 4 to 8 feet tall. Members of a few races are Small (between 2 and 4 feet tall), which means that certain rules of the game affect them differently. The most important of these rules is that Small characters have trouble wielding heavy weapons, as explained in “Equipment.”"
+      },
+      {
+        "heading": "Speed",
+        "depth": 4,
+        "markdown": "Your speed determines how far you can move when traveling ( “Adventuring”) and fighting (“Combat”)."
+      },
+      {
+        "heading": "Languages",
+        "depth": 4,
+        "markdown": "By virtue of your race, your character can speak, read, and write certain languages."
+      },
+      {
+        "heading": "Subraces",
+        "depth": 4,
+        "markdown": "Some races have subraces. Members of a subrace have the traits of the parent race in addition to the traits specified for their subrace. Relationships among subraces vary significantly from race to race and world to world."
+      }
+    ],
+    "tables": [],
+    "description": "#### Racial Traits\n\nThe description of each race includes racial traits that are common to members of that race. The following entries appear among the traits of most races.\n\n#### Ability Score Increase\n\nEvery race increases one or more of a character’s ability scores.\n\n#### Age\n\nThe age entry notes the age when a member of the race is considered an adult, as well as the race’s expected lifespan. This information can help you decide how old your character is at the start of the game. You can choose any age for your character, which could provide an explanation for some of your ability scores. For example, if you play a young or very old character, your age could explain a particularly low Strength or Constitution score, while advanced age could account for a high Intelligence or Wisdom.\n\n#### Alignment\n\nMost races have tendencies toward certain alignments, described in this entry. These are not binding for player characters, but considering why your dwarf is chaotic, for example, in defiance of lawful dwarf society can help you better define your character.\n\n#### Size\n\nCharacters of most races are Medium, a size category including creatures that are roughly 4 to 8 feet tall. Members of a few races are Small (between 2 and 4 feet tall), which means that certain rules of the game affect them differently. The most important of these rules is that Small characters have trouble wielding heavy weapons, as explained in “Equipment.”\n\n#### Speed\n\nYour speed determines how far you can move when traveling ( “Adventuring”) and fighting (“Combat”).\n\n#### Languages\n\nBy virtue of your race, your character can speak, read, and write certain languages.\n\n#### Subraces\n\nSome races have subraces. Members of a subrace have the traits of the parent race in addition to the traits specified for their subrace. Relationships among subraces vary significantly from race to race and world to world."
+  }
+}

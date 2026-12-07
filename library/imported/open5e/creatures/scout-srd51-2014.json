@@ -4,7 +4,8 @@
   "name": "Scout",
   "edition": "2014",
   "source": {
-    "book": "SRD 5.1"
+    "book": "SRD 5.1",
+    "page": 401
   },
   "provenance": {
     "provider": "Open5e",
@@ -15,7 +16,7 @@
     "corrections": []
   },
   "size": "Medium",
-  "type": "Humanoid",
+  "type": "Humanoid (any race)",
   "alignment": "any alignment",
   "cr": 0.5,
   "armorClass": 13,
@@ -45,7 +46,7 @@
   "defenses": [],
   "senses": "passive Perception 15",
   "languages": "any one language (usually Common)",
-  "description": "**Scouts** are skilled hunters and trackers who offer their services for a fee. Most hunt wild game, but a few work as bounty hunters, serve as guides, or provide military reconnaissance.",
+  "description": "Scouts are skilled hunters and trackers who offer their services for a fee. Most hunt wild game, but a few work as bounty hunters, serve as guides, or provide military reconnaissance.",
   "legendaryDescription": "",
   "traits": [
     {
@@ -56,20 +57,20 @@
   "actions": [
     {
       "name": "Multiattack",
-      "description": "The scout makes two melee attacks or two ranged attacks.",
       "section": "ACTION",
       "order": 0,
+      "description": "The scout makes two melee attacks or two ranged attacks.",
       "attacks": []
     },
     {
       "name": "Shortsword",
-      "description": "Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 5 (1d6 + 2) piercing damage.",
       "section": "ACTION",
       "order": 1,
+      "description": "Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 5 (1d6 + 2) piercing damage.",
       "attacks": [
         {
           "attack_type": "WEAPON",
-          "damage_bonus": null,
+          "damage_bonus": 2,
           "damage_die_count": 1,
           "damage_die_type": "D6",
           "damage_type": "piercing",
@@ -90,13 +91,13 @@
     },
     {
       "name": "Longbow",
-      "description": "Ranged Weapon Attack: +4 to hit, range 150/600 ft., one target. Hit: 6 (1d8 + 2) piercing damage.",
       "section": "ACTION",
       "order": 2,
+      "description": "Ranged Weapon Attack: +4 to hit, ranged 150/600 ft., one target. Hit: 6 (1d8 + 2) piercing damage.",
       "attacks": [
         {
           "attack_type": "WEAPON",
-          "damage_bonus": null,
+          "damage_bonus": 2,
           "damage_die_count": 1,
           "damage_die_type": "D8",
           "damage_type": "piercing",
@@ -105,15 +106,42 @@
           "extra_damage_die_count": null,
           "extra_damage_die_type": null,
           "extra_damage_type": null,
-          "long_range": 600,
+          "long_range": null,
           "name": "Longbow attack",
           "parent": "srd_scout_longbow",
-          "range": 150,
+          "range": null,
           "reach": null,
           "target_creature_only": false,
           "to_hit_mod": 4
         }
       ]
     }
-  ]
+  ],
+  "typeLine": "Medium humanoid (any race), any alignment",
+  "experiencePoints": 100,
+  "sourcePages": [
+    401,
+    402
+  ],
+  "reviewStatus": "reviewed",
+  "reviewEvidence": {
+    "source": {
+      "book": "SRD 5.1",
+      "sha256": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+      "pages": [
+        401,
+        402
+      ],
+      "url": "https://media.wizards.com/2023/downloads/dnd/SRD_CC_v5.1.pdf"
+    },
+    "contentHash": "f00f9dfc171d5150ac7c0457b04ee9158d2a565eb102c6f91db91e711dbd2eab",
+    "method": "Complete field-by-field and ordered digital source comparison; source-image review of substantive differences and variants.",
+    "checks": [
+      "Every source stat block located independently by printed heading and column order.",
+      "All ability scores and printed modifiers, AC, HP/dice, movement, saves, skills, defenses, senses, languages, CR and XP compared.",
+      "Complete feature wording and usage limits retained in source order with separate action, reaction, and legendary-action sections.",
+      "Printed discrepancies checked on source images: bear attacks, dragon movement, Solar death threshold, devil CR/immunities, swarm skills, NPC HP/skills, Kraken attacks, Purple Worm attacks, Assassin damage and Harpy/Werewolf wording.",
+      "Structured attack hit bonuses, reach, ranges, and primary damage synchronized with source text."
+    ]
+  }
 }

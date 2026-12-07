@@ -99,5 +99,5 @@ test('private transcriptions retain all teeth rows, spellwrought DCs, and Mighty
 });
 
 test('structured-only books reject original page insertions', async () => {
-  await assert.rejects(compileFile(path.join(ROOT, 'handbooks/rogue.brew'), ROOT, { allowOriginalPDF: false }), /original PDF insertions are disabled/);
+  assert.throws(() => compile('<OfficialPDF source="PHB-2014" pages="94-98" />', 'test.brew', publicLibrary, template), /original PDF insertions are disabled/);
 });

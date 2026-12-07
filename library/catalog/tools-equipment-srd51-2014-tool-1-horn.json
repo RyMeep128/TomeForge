@@ -1,0 +1,93 @@
+{
+  "id": "tools-equipment-srd51-2014-tool-1-horn",
+  "name": "Horn",
+  "type": "tool",
+  "subtype": null,
+  "ruleset": "2014",
+  "schemaVersion": 1,
+  "source": {
+    "book": "SRD 5.1",
+    "bookCode": "SRD51",
+    "pages": [
+      70,
+      71
+    ],
+    "publisher": "Wizards of the Coast",
+    "publicationYear": null
+  },
+  "origin": "official",
+  "author": null,
+  "license": {
+    "type": "CC-BY-4.0",
+    "redistributable": true
+  },
+  "tags": null,
+  "aliases": [],
+  "relationships": [
+    {
+      "type": "belongs_to",
+      "targetId": "tools-equipment-srd51-2014",
+      "conditions": [],
+      "external": false
+    }
+  ],
+  "replaces": null,
+  "replacedBy": null,
+  "status": {
+    "transcribed": true,
+    "reviewed": true,
+    "verified": false
+  },
+  "unknowns": {
+    "content.properties": "not_extracted",
+    "source.publicationYear": "not_extracted",
+    "author": "not_extracted",
+    "subtype": "not_extracted",
+    "tags": "not_extracted",
+    "replaces": "not_extracted",
+    "replacedBy": "not_extracted"
+  },
+  "enrichment": {
+    "version": 1,
+    "inputHash": "2f115888edd04e3067c50e3f9ffd1c82e992dc23cccb288817dd71611cbf40a6",
+    "verifiedFields": [],
+    "evidence": []
+  },
+  "provenance": {
+    "provider": "Official SRD PDF",
+    "upstreamId": "SRD 5.1:70:Tools",
+    "url": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf",
+    "revision": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+    "license": "CC-BY-4.0",
+    "corrections": [
+      "Normalized line wraps; reconstructed reading order. Machine extraction requires source-image review."
+    ]
+  },
+  "transcription": null,
+  "sections": [],
+  "tables": [
+    {
+      "caption": null,
+      "columns": [
+        "Item",
+        "Cost",
+        "Weight"
+      ],
+      "rows": [
+        [
+          "Horn",
+          "3 gp",
+          "2 lb."
+        ]
+      ],
+      "markdown": "| Item | Cost | Weight |\n| --- | --- | --- |\n| Horn | 3 gp | 2 lb. |"
+    }
+  ],
+  "content": {
+    "category": "Musical instrument",
+    "costGP": 3,
+    "weight": 2,
+    "properties": null,
+    "description": "| Item | Cost | Weight |\n| --- | --- | --- |\n| Horn | 3 gp | 2 lb. |"
+  }
+}

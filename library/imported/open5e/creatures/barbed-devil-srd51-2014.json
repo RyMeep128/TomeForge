@@ -4,7 +4,8 @@
   "name": "Barbed Devil",
   "edition": "2014",
   "source": {
-    "book": "SRD 5.1"
+    "book": "SRD 5.1",
+    "page": 274
   },
   "provenance": {
     "provider": "Open5e",
@@ -15,7 +16,7 @@
     "corrections": []
   },
   "size": "Medium",
-  "type": "Fiend (Devils)",
+  "type": "Fiend (devil)",
   "alignment": "lawful evil",
   "cr": 5,
   "armorClass": 15,
@@ -49,7 +50,7 @@
   "defenses": [
     {
       "label": "Damage Resistances",
-      "text": "cold; bludgeoning, piercing, and slashing from nonmagical attacks not made with silvered weapons"
+      "text": "cold; bludgeoning, piercing, and slashing from nonmagical attacks that aren’t silvered"
     },
     {
       "label": "Damage Immunities",
@@ -70,8 +71,8 @@
       "description": "At the start of each of its turns, the barbed devil deals 5 (1d10) piercing damage to any creature grappling it."
     },
     {
-      "name": "Devil's Sight",
-      "description": "Magical darkness doesn't impede the devil's darkvision."
+      "name": "Devil’s Sight",
+      "description": "Magical darkness doesn’t impede the devil’s darkvision."
     },
     {
       "name": "Magic Resistance",
@@ -81,20 +82,20 @@
   "actions": [
     {
       "name": "Multiattack",
-      "description": "The devil makes three melee attacks: one with its tail and two with its claws. Alternatively, it can use Hurl Flame twice.",
       "section": "ACTION",
       "order": 0,
+      "description": "The devil makes three melee attacks: one with its tail and two with its claws. Alternatively, it can use Hurl Flame twice.",
       "attacks": []
     },
     {
       "name": "Claw",
-      "description": "Melee Weapon Attack: +6 to hit, reach 5 ft., one target. Hit: 6 (1d6 + 3) piercing damage.",
       "section": "ACTION",
       "order": 1,
+      "description": "Melee Weapon Attack: +6 to hit, reach 5 ft., one target. Hit: 6 (1d6 + 3) piercing damage.",
       "attacks": [
         {
           "attack_type": "WEAPON",
-          "damage_bonus": null,
+          "damage_bonus": 3,
           "damage_die_count": 1,
           "damage_die_type": "D6",
           "damage_type": "piercing",
@@ -115,13 +116,13 @@
     },
     {
       "name": "Tail",
-      "description": "Melee Weapon Attack: +6 to hit, reach 5 ft., one target. Hit: 10 (2d6 + 3) piercing damage.",
       "section": "ACTION",
       "order": 2,
+      "description": "Melee Weapon Attack: +6 to hit, reach 5 ft., one target. Hit: 10 (2d6 + 3) piercing damage.",
       "attacks": [
         {
           "attack_type": "WEAPON",
-          "damage_bonus": null,
+          "damage_bonus": 3,
           "damage_die_count": 2,
           "damage_die_type": "D6",
           "damage_type": "piercing",
@@ -142,15 +143,15 @@
     },
     {
       "name": "Hurl Flame",
-      "description": "Ranged Spell Attack: +5 to hit, range 150 ft., one target. Hit: 10 (3d6) fire damage. If the target is a flammable object that isn't being worn or carried, it also catches fire.",
       "section": "ACTION",
       "order": 3,
+      "description": "Ranged Spell Attack: +5 to hit, range 150 ft., one target. Hit: 10 (3d6) fire damage. If the target is a flammable object that isn’t being worn or carried, it also catches fire.",
       "attacks": [
         {
           "attack_type": "SPELL",
-          "damage_bonus": null,
-          "damage_die_count": null,
-          "damage_die_type": null,
+          "damage_bonus": 0,
+          "damage_die_count": 3,
+          "damage_die_type": "D6",
           "damage_type": "fire",
           "distance_unit": null,
           "extra_damage_bonus": null,
@@ -167,5 +168,30 @@
         }
       ]
     }
-  ]
+  ],
+  "typeLine": "Medium fiend (devil), lawful evil",
+  "experiencePoints": 1800,
+  "sourcePages": [
+    274
+  ],
+  "reviewStatus": "reviewed",
+  "reviewEvidence": {
+    "source": {
+      "book": "SRD 5.1",
+      "sha256": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+      "pages": [
+        274
+      ],
+      "url": "https://media.wizards.com/2023/downloads/dnd/SRD_CC_v5.1.pdf"
+    },
+    "contentHash": "4d60c2821ced7a3fadaaa9b7a3f0bbbab29f0a44c2538d0c186a831ff181221c",
+    "method": "Complete field-by-field and ordered digital source comparison; source-image review of substantive differences and variants.",
+    "checks": [
+      "Every source stat block located independently by printed heading and column order.",
+      "All ability scores and printed modifiers, AC, HP/dice, movement, saves, skills, defenses, senses, languages, CR and XP compared.",
+      "Complete feature wording and usage limits retained in source order with separate action, reaction, and legendary-action sections.",
+      "Printed discrepancies checked on source images: bear attacks, dragon movement, Solar death threshold, devil CR/immunities, swarm skills, NPC HP/skills, Kraken attacks, Purple Worm attacks, Assassin damage and Harpy/Werewolf wording.",
+      "Structured attack hit bonuses, reach, ranges, and primary damage synchronized with source text."
+    ]
+  }
 }

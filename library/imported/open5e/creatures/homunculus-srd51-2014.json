@@ -4,7 +4,8 @@
   "name": "Homunculus",
   "edition": "2014",
   "source": {
-    "book": "SRD 5.1"
+    "book": "SRD 5.1",
+    "page": 322
   },
   "provenance": {
     "provider": "Open5e",
@@ -49,7 +50,7 @@
     }
   ],
   "senses": "darkvision 60 ft., passive Perception 10",
-  "languages": "understands the languages of its creator but can't speak",
+  "languages": "understands the languages of its creator but can’t speak",
   "description": "",
   "legendaryDescription": "",
   "traits": [
@@ -86,5 +87,32 @@
         }
       ]
     }
-  ]
+  ],
+  "typeLine": "Tiny construct, neutral",
+  "experiencePoints": 10,
+  "sourcePages": [
+    322,
+    323
+  ],
+  "reviewStatus": "reviewed",
+  "reviewEvidence": {
+    "source": {
+      "book": "SRD 5.1",
+      "sha256": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+      "pages": [
+        322,
+        323
+      ],
+      "url": "https://media.wizards.com/2023/downloads/dnd/SRD_CC_v5.1.pdf"
+    },
+    "contentHash": "c2652b42e63f003c132c1cd44aeabafeb1e9acb55fddc18390bf8a94deeea4ae",
+    "method": "Complete field-by-field and ordered digital source comparison; source-image review of substantive differences and variants.",
+    "checks": [
+      "Every source stat block located independently by printed heading and column order.",
+      "All ability scores and printed modifiers, AC, HP/dice, movement, saves, skills, defenses, senses, languages, CR and XP compared.",
+      "Complete feature wording and usage limits retained in source order with separate action, reaction, and legendary-action sections.",
+      "Printed discrepancies checked on source images: bear attacks, dragon movement, Solar death threshold, devil CR/immunities, swarm skills, NPC HP/skills, Kraken attacks, Purple Worm attacks, Assassin damage and Harpy/Werewolf wording.",
+      "Structured attack hit bonuses, reach, ranges, and primary damage synchronized with source text."
+    ]
+  }
 }

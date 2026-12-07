@@ -1,0 +1,286 @@
+{
+  "id": "frost-giant-srd51-2014",
+  "name": "Frost Giant",
+  "type": "creature",
+  "subtype": null,
+  "ruleset": "2014",
+  "schemaVersion": 1,
+  "source": {
+    "book": "SRD 5.1",
+    "bookCode": "SRD51",
+    "pages": [
+      313
+    ],
+    "publisher": "Wizards of the Coast",
+    "publicationYear": null
+  },
+  "origin": "official",
+  "author": null,
+  "license": {
+    "type": "CC-BY-4.0",
+    "redistributable": true
+  },
+  "tags": null,
+  "aliases": null,
+  "relationships": [],
+  "replaces": null,
+  "replacedBy": null,
+  "status": {
+    "transcribed": true,
+    "reviewed": true,
+    "verified": false
+  },
+  "unknowns": {
+    "content.proficiencyBonus": "not_extracted",
+    "content.habitats": "not_extracted",
+    "source.publicationYear": "not_extracted",
+    "author": "not_extracted",
+    "subtype": "not_extracted",
+    "tags": "not_extracted",
+    "aliases": "not_extracted",
+    "replaces": "not_extracted",
+    "replacedBy": "not_extracted"
+  },
+  "enrichment": {
+    "version": 1,
+    "inputHash": "9f1afd64699cb4e27e48c7a7d1b6234316c16f42d010df17591af1b6fb8c12f0",
+    "verifiedFields": [],
+    "evidence": []
+  },
+  "provenance": {
+    "provider": "Open5e",
+    "upstreamId": "srd_frost-giant",
+    "url": "https://github.com/open5e/open5e-api/tree/7d21c969d9290259a04ab678addc6c758f4ffa03/data/v2/wizards-of-the-coast/srd-2014",
+    "revision": "7d21c969d9290259a04ab678addc6c758f4ffa03",
+    "license": "CC-BY-4.0",
+    "corrections": []
+  },
+  "transcription": {
+    "kind": "creature",
+    "id": "frost-giant-srd51-2014",
+    "name": "Frost Giant",
+    "edition": "2014",
+    "source": {
+      "book": "SRD 5.1",
+      "page": 313
+    },
+    "provenance": {
+      "provider": "Open5e",
+      "upstreamId": "srd_frost-giant",
+      "url": "https://github.com/open5e/open5e-api/tree/7d21c969d9290259a04ab678addc6c758f4ffa03/data/v2/wizards-of-the-coast/srd-2014",
+      "revision": "7d21c969d9290259a04ab678addc6c758f4ffa03",
+      "license": "CC-BY-4.0",
+      "corrections": []
+    },
+    "size": "Huge",
+    "type": "Giant",
+    "alignment": "neutral evil",
+    "cr": 8,
+    "armorClass": 15,
+    "armorDetail": "patchwork armor",
+    "hitPoints": 138,
+    "hitDice": "12d12+60",
+    "speed": {
+      "walk": 40
+    },
+    "hover": false,
+    "swarm": false,
+    "abilities": {
+      "strength": 23,
+      "dexterity": 9,
+      "constitution": 21,
+      "intelligence": 9,
+      "wisdom": 10,
+      "charisma": 12
+    },
+    "saves": {
+      "Constitution": 8,
+      "Wisdom": 3,
+      "Charisma": 4
+    },
+    "skills": {
+      "Athletics": 9,
+      "Perception": 3
+    },
+    "defenses": [
+      {
+        "label": "Damage Immunities",
+        "text": "cold"
+      }
+    ],
+    "senses": "passive Perception 13",
+    "languages": "Giant",
+    "description": "",
+    "legendaryDescription": "",
+    "traits": [],
+    "actions": [
+      {
+        "name": "Multiattack",
+        "section": "ACTION",
+        "order": 0,
+        "description": "The giant makes two greataxe attacks.",
+        "attacks": []
+      },
+      {
+        "name": "Greataxe",
+        "section": "ACTION",
+        "order": 1,
+        "description": "Melee Weapon Attack: +9 to hit, reach 10 ft., one target. Hit: 25 (3d12 + 6) slashing damage.",
+        "attacks": [
+          {
+            "attack_type": "WEAPON",
+            "damage_bonus": 6,
+            "damage_die_count": 3,
+            "damage_die_type": "D12",
+            "damage_type": "slashing",
+            "distance_unit": null,
+            "extra_damage_bonus": null,
+            "extra_damage_die_count": null,
+            "extra_damage_die_type": null,
+            "extra_damage_type": null,
+            "long_range": null,
+            "name": "Greataxe attack",
+            "parent": "srd_frost-giant_greataxe",
+            "range": null,
+            "reach": 10,
+            "target_creature_only": false,
+            "to_hit_mod": 9
+          }
+        ]
+      },
+      {
+        "name": "Rock",
+        "section": "ACTION",
+        "order": 2,
+        "description": "Ranged Weapon Attack: +9 to hit, range 60/240 ft., one target. Hit: 28 (4d10 + 6) bludgeoning damage.",
+        "attacks": [
+          {
+            "attack_type": "WEAPON",
+            "damage_bonus": 6,
+            "damage_die_count": 4,
+            "damage_die_type": "D10",
+            "damage_type": "bludgeoning",
+            "distance_unit": null,
+            "extra_damage_bonus": null,
+            "extra_damage_die_count": null,
+            "extra_damage_die_type": null,
+            "extra_damage_type": null,
+            "long_range": 240,
+            "name": "Rock attack",
+            "parent": "srd_frost-giant_rock",
+            "range": 60,
+            "reach": null,
+            "target_creature_only": false,
+            "to_hit_mod": 9
+          }
+        ]
+      }
+    ],
+    "typeLine": "Huge giant, neutral evil",
+    "experiencePoints": 3900,
+    "sourcePages": [
+      313
+    ],
+    "reviewStatus": "reviewed",
+    "reviewEvidence": {
+      "source": {
+        "book": "SRD 5.1",
+        "sha256": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+        "pages": [
+          313
+        ],
+        "url": "https://media.wizards.com/2023/downloads/dnd/SRD_CC_v5.1.pdf"
+      },
+      "contentHash": "857904493de427aca7191f13cf57272ae6ed6a9b11db6e4771c4062d0040e463",
+      "method": "Complete field-by-field and ordered digital source comparison; source-image review of substantive differences and variants.",
+      "checks": [
+        "Every source stat block located independently by printed heading and column order.",
+        "All ability scores and printed modifiers, AC, HP/dice, movement, saves, skills, defenses, senses, languages, CR and XP compared.",
+        "Complete feature wording and usage limits retained in source order with separate action, reaction, and legendary-action sections.",
+        "Printed discrepancies checked on source images: bear attacks, dragon movement, Solar death threshold, devil CR/immunities, swarm skills, NPC HP/skills, Kraken attacks, Purple Worm attacks, Assassin damage and Harpy/Werewolf wording.",
+        "Structured attack hit bonuses, reach, ranges, and primary damage synchronized with source text."
+      ]
+    }
+  },
+  "sections": [],
+  "tables": [],
+  "content": {
+    "size": "Huge",
+    "creatureType": "Giant",
+    "creatureSubtypes": [],
+    "alignment": "neutral evil",
+    "challengeRating": 8,
+    "experiencePoints": 3900,
+    "proficiencyBonus": null,
+    "armorClass": {
+      "value": 15,
+      "description": "patchwork armor"
+    },
+    "hitPoints": {
+      "average": 138,
+      "dice": "12d12+60",
+      "description": "138 (12d12+60)"
+    },
+    "speed": {
+      "walk": 40,
+      "fly": 0,
+      "swim": 0,
+      "burrow": 0,
+      "climb": 0
+    },
+    "hover": false,
+    "swarm": false,
+    "abilityScores": {
+      "strength": 23,
+      "dexterity": 9,
+      "constitution": 21,
+      "intelligence": 9,
+      "wisdom": 10,
+      "charisma": 12
+    },
+    "savingThrows": {
+      "Constitution": 8,
+      "Wisdom": 3,
+      "Charisma": 4
+    },
+    "skills": {
+      "Athletics": 9,
+      "Perception": 3
+    },
+    "damageImmunities": [
+      "cold"
+    ],
+    "damageResistances": [],
+    "damageVulnerabilities": [],
+    "conditionImmunities": [],
+    "senses": {
+      "description": "passive Perception 13"
+    },
+    "languages": [
+      "Giant"
+    ],
+    "habitats": null,
+    "traits": [],
+    "actions": [
+      {
+        "name": "Multiattack",
+        "description": "The giant makes two greataxe attacks."
+      },
+      {
+        "name": "Greataxe",
+        "description": "Melee Weapon Attack: +9 to hit, reach 10 ft., one target. Hit: 25 (3d12 + 6) slashing damage."
+      },
+      {
+        "name": "Rock",
+        "description": "Ranged Weapon Attack: +9 to hit, range 60/240 ft., one target. Hit: 28 (4d10 + 6) bludgeoning damage."
+      }
+    ],
+    "bonusActions": [],
+    "reactions": [],
+    "legendaryActions": [],
+    "mythicActions": [],
+    "lairActions": [],
+    "spellcasting": [],
+    "description": ""
+  }
+}

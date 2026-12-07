@@ -4,7 +4,8 @@
   "name": "Ettercap",
   "edition": "2014",
   "source": {
-    "book": "SRD 5.1"
+    "book": "SRD 5.1",
+    "page": 308
   },
   "provenance": {
     "provider": "Open5e",
@@ -64,20 +65,20 @@
   "actions": [
     {
       "name": "Multiattack",
-      "description": "The ettercap makes two attacks: one with its bite and one with its claws.",
       "section": "ACTION",
       "order": 0,
+      "description": "The ettercap makes two attacks: one with its bite and one with its claws.",
       "attacks": []
     },
     {
       "name": "Bite",
-      "description": "Melee Weapon Attack: +4 to hit, reach 5 ft., one creature. Hit: 6 (1d8 + 2) piercing damage plus 4 (1d8) poison damage. The target must succeed on a DC 11 Constitution saving throw or be poisoned for 1 minute. The creature can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success.",
       "section": "ACTION",
       "order": 1,
+      "description": "Melee Weapon Attack: +4 to hit, reach 5 ft., one creature. Hit: 6 (1d8 + 2) piercing damage plus 4 (1d8) poison damage. The target must succeed on a DC 11 Constitution saving throw or be poisoned for 1 minute. The creature can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success.",
       "attacks": [
         {
           "attack_type": "WEAPON",
-          "damage_bonus": null,
+          "damage_bonus": 2,
           "damage_die_count": 1,
           "damage_die_type": "D8",
           "damage_type": "piercing",
@@ -98,13 +99,13 @@
     },
     {
       "name": "Claws",
-      "description": "Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 7 (2d4 + 2) slashing damage.",
       "section": "ACTION",
       "order": 2,
+      "description": "Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 7 (2d4 + 2) slashing damage.",
       "attacks": [
         {
           "attack_type": "WEAPON",
-          "damage_bonus": null,
+          "damage_bonus": 2,
           "damage_die_count": 2,
           "damage_die_type": "D4",
           "damage_type": "slashing",
@@ -124,10 +125,10 @@
       ]
     },
     {
-      "name": "Web",
-      "description": "Ranged Weapon Attack: +4 to hit, range 30/60 ft., one Large or smaller creature. Hit: The creature is restrained by webbing. As an action, the restrained creature can make a DC 11 Strength check, escaping from the webbing on a success. The effect ends if the webbing is destroyed. The webbing has AC 10, 5 hit points, vulnerability to fire damage and immunity to bludgeoning, poison, and psychic damage.",
+      "name": "Web (Recharge 5–6)",
       "section": "ACTION",
       "order": 3,
+      "description": "Ranged Weapon Attack: +4 to hit, range 30/60 ft., one Large or smaller creature. Hit: The creature is restrained by webbing. As an action, the restrained creature can make a DC 11 Strength check, escaping from the webbing on a success. The effect also ends if the webbing is destroyed. The webbing has AC 10, 5 hit points, vulnerability to fire damage, and immunity to bludgeoning, poison, and psychic damage.",
       "attacks": [
         {
           "attack_type": "WEAPON",
@@ -149,33 +150,31 @@
           "to_hit_mod": 4
         }
       ]
-    },
-    {
-      "name": "Variant: Web Garrote",
-      "description": "Melee Weapon Attack: +4 to hit, reach 5 ft., one Medium or Small creature against which the ettercap has advantage on the attack roll. Hit: 4 (1d4 + 2) bludgeoning damage, and the target is grappled (escape DC 12). Until this grapple ends, the target can't breathe, and the ettercap has advantage on attack rolls against it.",
-      "section": "ACTION",
-      "order": 4,
-      "attacks": [
-        {
-          "attack_type": "WEAPON",
-          "damage_bonus": null,
-          "damage_die_count": null,
-          "damage_die_type": null,
-          "damage_type": "bludgeoning",
-          "distance_unit": null,
-          "extra_damage_bonus": null,
-          "extra_damage_die_count": null,
-          "extra_damage_die_type": null,
-          "extra_damage_type": null,
-          "long_range": null,
-          "name": "Variant: Web Garrote attack",
-          "parent": "srd_ettercap_variant-web-garrote",
-          "range": null,
-          "reach": 5,
-          "target_creature_only": true,
-          "to_hit_mod": 4
-        }
-      ]
     }
-  ]
+  ],
+  "typeLine": "Medium monstrosity, neutral evil",
+  "experiencePoints": 450,
+  "sourcePages": [
+    308
+  ],
+  "reviewStatus": "reviewed",
+  "reviewEvidence": {
+    "source": {
+      "book": "SRD 5.1",
+      "sha256": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+      "pages": [
+        308
+      ],
+      "url": "https://media.wizards.com/2023/downloads/dnd/SRD_CC_v5.1.pdf"
+    },
+    "contentHash": "4ff207197321f0dc18ecc1832fb5cf32952c42043c9ca996386ee1e4166aa05e",
+    "method": "Complete field-by-field and ordered digital source comparison; source-image review of substantive differences and variants.",
+    "checks": [
+      "Every source stat block located independently by printed heading and column order.",
+      "All ability scores and printed modifiers, AC, HP/dice, movement, saves, skills, defenses, senses, languages, CR and XP compared.",
+      "Complete feature wording and usage limits retained in source order with separate action, reaction, and legendary-action sections.",
+      "Printed discrepancies checked on source images: bear attacks, dragon movement, Solar death threshold, devil CR/immunities, swarm skills, NPC HP/skills, Kraken attacks, Purple Worm attacks, Assassin damage and Harpy/Werewolf wording.",
+      "Structured attack hit bonuses, reach, ranges, and primary damage synchronized with source text."
+    ]
+  }
 }

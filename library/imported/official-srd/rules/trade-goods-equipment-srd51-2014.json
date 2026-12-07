@@ -1,0 +1,44 @@
+{
+  "kind": "equipment",
+  "id": "trade-goods-equipment-srd51-2014",
+  "name": "Trade Goods",
+  "edition": "2014",
+  "source": {
+    "book": "SRD 5.1",
+    "page": 72
+  },
+  "sourcePages": [
+    72
+  ],
+  "reviewStatus": "reviewed",
+  "body": "Most wealth is not in coins. It is measured in livestock, grain, land, rights to collect taxes, or rights to resources (such as a mine or a forest). Guilds, nobles, and royalty regulate trade. Chartered companies are granted rights to conduct trade along certain routes, to send merchant ships to various ports, or to buy or sell specific goods. Guilds set prices for the goods or services that they control, and determine who may or may not offer those goods and services. Merchants commonly exchange trade goods without using currency. The Trade Goods table shows the value of commonly exchanged goods.\n\n#### Trade Goods\n\n| Cost | Goods |\n| --- | --- |\n| 1 cp | 1 lb. of wheat |\n| 2 cp | 1 lb. of flour or one chicken |\n| 5 cp | 1 lb. of salt |\n| 1 sp | 1 lb. of iron or 1 sq. yd. of canvas |\n| 5 sp | 1 lb. of copper or 1 sq. yd. of cotton cloth |\n| 1 gp | 1 lb. of ginger or one goat |\n| 2 gp | 1 lb. of cinnamon or pepper, or one sheep |\n| 3 gp | 1 lb. of cloves or one pig |\n| 5 gp | 1 lb. of silver or 1 sq. yd. of linen |\n| 10 gp | 1 sq. yd. of silk or one cow |\n| 15 gp | 1 lb. of saffron or one ox |\n| 50 gp | 1 lb. of gold |\n| 500 gp | 1 lb. of platinum |",
+  "provenance": {
+    "provider": "Official SRD PDF",
+    "upstreamId": "SRD 5.1:72:Trade Goods",
+    "url": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf",
+    "revision": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+    "license": "CC-BY-4.0",
+    "corrections": [
+      "Normalized line wraps; reconstructed reading order. Machine extraction requires source-image review."
+    ]
+  },
+  "reviewEvidence": {
+    "source": {
+      "book": "SRD 5.1",
+      "sha256": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+      "pages": [
+        72
+      ],
+      "url": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf"
+    },
+    "contentHash": "062c0794e8d46ac2ee91f86d947c8c03a8e0902fbd49bb9b80b90b229f8e5d8d",
+    "method": "Complete digital source wording with individually source-image checked reference tables and sidebar structure.",
+    "checks": [
+      "All printed rows and columns checked, including split-column continuations and wrapped cells.",
+      "Reconstructed Travel Pace units and the Normal row’s no-effect cell; kept the −5 passive Perception penalty.",
+      "Reconstructed Exhaustion’s six levels and complete recovery/stacking paragraphs; combat sidebar restored as five numbered steps.",
+      "Checked object AC/HP dice, poison prices/types, trap DC/attack/damage ranges, coin ratios, XP/CR and proficiency bonuses.",
+      "Paragraphs outside the corrected table ranges are preserved verbatim from the source-derived entry."
+    ]
+  }
+}

@@ -1,0 +1,154 @@
+{
+  "kind": "creature",
+  "id": "gargoyle-srd51-2014",
+  "name": "Gargoyle",
+  "edition": "2014",
+  "source": {
+    "book": "SRD 5.1",
+    "page": 309
+  },
+  "provenance": {
+    "provider": "Open5e",
+    "upstreamId": "srd_gargoyle",
+    "url": "https://github.com/open5e/open5e-api/tree/7d21c969d9290259a04ab678addc6c758f4ffa03/data/v2/wizards-of-the-coast/srd-2014",
+    "revision": "7d21c969d9290259a04ab678addc6c758f4ffa03",
+    "license": "CC-BY-4.0",
+    "corrections": []
+  },
+  "size": "Medium",
+  "type": "Elemental",
+  "alignment": "chaotic evil",
+  "cr": 2,
+  "armorClass": 15,
+  "armorDetail": "natural armor",
+  "hitPoints": 52,
+  "hitDice": "7d8+21",
+  "speed": {
+    "walk": 30,
+    "fly": 60
+  },
+  "hover": false,
+  "swarm": false,
+  "abilities": {
+    "strength": 15,
+    "dexterity": 11,
+    "constitution": 16,
+    "intelligence": 6,
+    "wisdom": 11,
+    "charisma": 7
+  },
+  "saves": {},
+  "skills": {},
+  "defenses": [
+    {
+      "label": "Damage Resistances",
+      "text": "bludgeoning, piercing, and slashing from nonmagical attacks that aren’t adamantine"
+    },
+    {
+      "label": "Damage Immunities",
+      "text": "poison"
+    },
+    {
+      "label": "Condition Immunities",
+      "text": "exhaustion, petrified, poisoned"
+    }
+  ],
+  "senses": "darkvision 60 ft., passive Perception 10",
+  "languages": "Terran",
+  "description": "",
+  "legendaryDescription": "",
+  "traits": [
+    {
+      "name": "False Appearance",
+      "description": "While the gargoyle remains motionless, it is indistinguishable from an inanimate statue."
+    }
+  ],
+  "actions": [
+    {
+      "name": "Multiattack",
+      "section": "ACTION",
+      "order": 0,
+      "description": "The gargoyle makes two attacks: one with its bite and one with its claws.",
+      "attacks": []
+    },
+    {
+      "name": "Bite",
+      "section": "ACTION",
+      "order": 1,
+      "description": "Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 5 (1d6 + 2) piercing damage.",
+      "attacks": [
+        {
+          "attack_type": "WEAPON",
+          "damage_bonus": 2,
+          "damage_die_count": 1,
+          "damage_die_type": "D6",
+          "damage_type": "piercing",
+          "distance_unit": null,
+          "extra_damage_bonus": null,
+          "extra_damage_die_count": null,
+          "extra_damage_die_type": null,
+          "extra_damage_type": null,
+          "long_range": null,
+          "name": "Bite attack",
+          "parent": "srd_gargoyle_bite",
+          "range": null,
+          "reach": 5,
+          "target_creature_only": false,
+          "to_hit_mod": 4
+        }
+      ]
+    },
+    {
+      "name": "Claws",
+      "section": "ACTION",
+      "order": 2,
+      "description": "Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 5 (1d6 + 2) slashing damage.",
+      "attacks": [
+        {
+          "attack_type": "WEAPON",
+          "damage_bonus": 2,
+          "damage_die_count": 1,
+          "damage_die_type": "D6",
+          "damage_type": "slashing",
+          "distance_unit": null,
+          "extra_damage_bonus": null,
+          "extra_damage_die_count": null,
+          "extra_damage_die_type": null,
+          "extra_damage_type": null,
+          "long_range": null,
+          "name": "Claws attack",
+          "parent": "srd_gargoyle_claws",
+          "range": null,
+          "reach": 5,
+          "target_creature_only": false,
+          "to_hit_mod": 4
+        }
+      ]
+    }
+  ],
+  "typeLine": "Medium elemental, chaotic evil",
+  "experiencePoints": 450,
+  "sourcePages": [
+    309
+  ],
+  "reviewStatus": "reviewed",
+  "reviewEvidence": {
+    "source": {
+      "book": "SRD 5.1",
+      "sha256": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+      "pages": [
+        309
+      ],
+      "url": "https://media.wizards.com/2023/downloads/dnd/SRD_CC_v5.1.pdf"
+    },
+    "contentHash": "5b7ed35747b3633bf1bf5da6b6611bbc47624daff5217fd25671151ca875cf48",
+    "method": "Complete field-by-field and ordered digital source comparison; source-image review of substantive differences and variants.",
+    "checks": [
+      "Every source stat block located independently by printed heading and column order.",
+      "All ability scores and printed modifiers, AC, HP/dice, movement, saves, skills, defenses, senses, languages, CR and XP compared.",
+      "Complete feature wording and usage limits retained in source order with separate action, reaction, and legendary-action sections.",
+      "Printed discrepancies checked on source images: bear attacks, dragon movement, Solar death threshold, devil CR/immunities, swarm skills, NPC HP/skills, Kraken attacks, Purple Worm attacks, Assassin damage and Harpy/Werewolf wording.",
+      "Structured attack hit bonuses, reach, ranges, and primary damage synchronized with source text."
+    ]
+  }
+}

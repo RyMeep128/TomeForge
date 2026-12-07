@@ -1,0 +1,167 @@
+{
+  "id": "backgrounds-rules-srd51-2014",
+  "name": "Backgrounds",
+  "type": "rule",
+  "subtype": null,
+  "ruleset": "2014",
+  "schemaVersion": 1,
+  "source": {
+    "book": "SRD 5.1",
+    "bookCode": "SRD51",
+    "pages": [
+      60
+    ],
+    "publisher": "Wizards of the Coast",
+    "publicationYear": null
+  },
+  "origin": "official",
+  "author": null,
+  "license": {
+    "type": "CC-BY-4.0",
+    "redistributable": true
+  },
+  "tags": null,
+  "aliases": null,
+  "relationships": [],
+  "replaces": null,
+  "replacedBy": null,
+  "status": {
+    "transcribed": true,
+    "reviewed": true,
+    "verified": false
+  },
+  "unknowns": {
+    "content.category": "not_extracted",
+    "content.parentSectionId": "not_extracted",
+    "content.relatedClassIds": "not_extracted",
+    "content.relatedRecordIds": "not_extracted",
+    "source.publicationYear": "not_extracted",
+    "author": "not_extracted",
+    "subtype": "not_extracted",
+    "tags": "not_extracted",
+    "aliases": "not_extracted",
+    "replaces": "not_extracted",
+    "replacedBy": "not_extracted"
+  },
+  "enrichment": {
+    "version": 1,
+    "inputHash": "b34e599415b4cd5d0d52a0581d0a7ca19235c0f135b5a9b5dc7628cf1bd805e5",
+    "verifiedFields": [],
+    "evidence": []
+  },
+  "provenance": {
+    "provider": "Official SRD PDF",
+    "upstreamId": "SRD 5.1:60:Backgrounds",
+    "url": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf",
+    "revision": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+    "license": "CC-BY-4.0",
+    "corrections": [
+      "Normalized line wraps; reconstructed reading order. Machine extraction requires source-image review."
+    ]
+  },
+  "transcription": {
+    "kind": "rules",
+    "id": "backgrounds-rules-srd51-2014",
+    "name": "Backgrounds",
+    "edition": "2014",
+    "source": {
+      "book": "SRD 5.1",
+      "page": 60
+    },
+    "sourcePages": [
+      60
+    ],
+    "reviewStatus": "reviewed",
+    "body": "Every story has a beginning. Your character’s background reveals where you came from, how you became an adventurer, and your place in the world. Your fighter might have been a courageous knight or a grizzled soldier. Your wizard could have been a sage or an artisan. Your rogue might have gotten by as a guild thief or commanded audiences as a jester. Choosing a background provides you with important story cues about your character’s identity. The most important question to ask about your background is what changed? Why did you stop doing whatever your background describes and start adventuring? Where did you get the money to purchase your starting gear, or, if you come from a wealthy background, why don’t you have more money? How did you learn the skills of your class? What sets you apart from ordinary people who share your background? The sample background presented here provides both concrete benefits (features, proficiencies, and languages) and roleplaying suggestions.\n\n#### Proficiencies\n\nEach background gives a character proficiency in two skills (described in “Using Ability Scores”). In addition, most backgrounds give a character proficiency with one or more tools (detailed in “Equipment”). If a character would gain the same proficiency from two different sources, he or she can choose a different proficiency of the same kind (skill or tool) instead.\n\n#### Languages\n\nSome backgrounds also allow characters to learn additional languages beyond those given by race. See “Languages.”\n\n#### Equipment\n\nEach background provides a package of starting equipment. If you use the optional rule to spend coin on gear, you do not receive the starting equipment from your background.\n\n#### Suggested Characteristics\n\nA background contains suggested personal characteristics based on your background. You can pick characteristics, roll dice to determine them randomly, or use the suggestions as inspiration for characteristics of your own creation.\n\n#### Customizing a Background\n\nYou might want to tweak some of the features of a background so it better fits your character or the campaign setting. To customize a background, you can replace one feature with any other one, choose any two skills, and choose a total of two tool proficiencies or languages from the sample backgrounds. You can either use the equipment package from your background or spend coin on gear as described in the equipment section. (If you spend coin, you can’t also take the equipment package suggested for your class.) Finally, choose two personality traits, one ideal, one bond, and one flaw. If you can’t find a feature that matches your desired background, work with your GM to create one.",
+    "provenance": {
+      "provider": "Official SRD PDF",
+      "upstreamId": "SRD 5.1:60:Backgrounds",
+      "url": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf",
+      "revision": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+      "license": "CC-BY-4.0",
+      "corrections": [
+        "Normalized line wraps; reconstructed reading order. Machine extraction requires source-image review."
+      ]
+    },
+    "reviewEvidence": {
+      "source": {
+        "book": "SRD 5.1",
+        "sha256": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+        "pages": [
+          60
+        ],
+        "url": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf"
+      },
+      "contentHash": "4e13b5b5eddd524b300887106bb8a68ae314b49fd1bd5bc1357b71378ed1525d",
+      "method": "Complete ordered digital source comparison for an entry without non-linear tables.",
+      "checks": [
+        "Full source heading and exact section boundaries checked.",
+        "Complete ordered wording, numbers, dice, and arithmetic signs match the official source.",
+        "No table cells are inferred or excluded from this entry."
+      ]
+    }
+  },
+  "sections": [
+    {
+      "heading": "Proficiencies",
+      "depth": 4,
+      "markdown": "Each background gives a character proficiency in two skills (described in “Using Ability Scores”). In addition, most backgrounds give a character proficiency with one or more tools (detailed in “Equipment”). If a character would gain the same proficiency from two different sources, he or she can choose a different proficiency of the same kind (skill or tool) instead."
+    },
+    {
+      "heading": "Languages",
+      "depth": 4,
+      "markdown": "Some backgrounds also allow characters to learn additional languages beyond those given by race. See “Languages.”"
+    },
+    {
+      "heading": "Equipment",
+      "depth": 4,
+      "markdown": "Each background provides a package of starting equipment. If you use the optional rule to spend coin on gear, you do not receive the starting equipment from your background."
+    },
+    {
+      "heading": "Suggested Characteristics",
+      "depth": 4,
+      "markdown": "A background contains suggested personal characteristics based on your background. You can pick characteristics, roll dice to determine them randomly, or use the suggestions as inspiration for characteristics of your own creation."
+    },
+    {
+      "heading": "Customizing a Background",
+      "depth": 4,
+      "markdown": "You might want to tweak some of the features of a background so it better fits your character or the campaign setting. To customize a background, you can replace one feature with any other one, choose any two skills, and choose a total of two tool proficiencies or languages from the sample backgrounds. You can either use the equipment package from your background or spend coin on gear as described in the equipment section. (If you spend coin, you can’t also take the equipment package suggested for your class.) Finally, choose two personality traits, one ideal, one bond, and one flaw. If you can’t find a feature that matches your desired background, work with your GM to create one."
+    }
+  ],
+  "tables": [],
+  "content": {
+    "category": null,
+    "parentSectionId": null,
+    "relatedClassIds": null,
+    "relatedRecordIds": null,
+    "sections": [
+      {
+        "heading": "Proficiencies",
+        "depth": 4,
+        "markdown": "Each background gives a character proficiency in two skills (described in “Using Ability Scores”). In addition, most backgrounds give a character proficiency with one or more tools (detailed in “Equipment”). If a character would gain the same proficiency from two different sources, he or she can choose a different proficiency of the same kind (skill or tool) instead."
+      },
+      {
+        "heading": "Languages",
+        "depth": 4,
+        "markdown": "Some backgrounds also allow characters to learn additional languages beyond those given by race. See “Languages.”"
+      },
+      {
+        "heading": "Equipment",
+        "depth": 4,
+        "markdown": "Each background provides a package of starting equipment. If you use the optional rule to spend coin on gear, you do not receive the starting equipment from your background."
+      },
+      {
+        "heading": "Suggested Characteristics",
+        "depth": 4,
+        "markdown": "A background contains suggested personal characteristics based on your background. You can pick characteristics, roll dice to determine them randomly, or use the suggestions as inspiration for characteristics of your own creation."
+      },
+      {
+        "heading": "Customizing a Background",
+        "depth": 4,
+        "markdown": "You might want to tweak some of the features of a background so it better fits your character or the campaign setting. To customize a background, you can replace one feature with any other one, choose any two skills, and choose a total of two tool proficiencies or languages from the sample backgrounds. You can either use the equipment package from your background or spend coin on gear as described in the equipment section. (If you spend coin, you can’t also take the equipment package suggested for your class.) Finally, choose two personality traits, one ideal, one bond, and one flaw. If you can’t find a feature that matches your desired background, work with your GM to create one."
+      }
+    ],
+    "tables": [],
+    "description": "Every story has a beginning. Your character’s background reveals where you came from, how you became an adventurer, and your place in the world. Your fighter might have been a courageous knight or a grizzled soldier. Your wizard could have been a sage or an artisan. Your rogue might have gotten by as a guild thief or commanded audiences as a jester. Choosing a background provides you with important story cues about your character’s identity. The most important question to ask about your background is what changed? Why did you stop doing whatever your background describes and start adventuring? Where did you get the money to purchase your starting gear, or, if you come from a wealthy background, why don’t you have more money? How did you learn the skills of your class? What sets you apart from ordinary people who share your background? The sample background presented here provides both concrete benefits (features, proficiencies, and languages) and roleplaying suggestions.\n\n#### Proficiencies\n\nEach background gives a character proficiency in two skills (described in “Using Ability Scores”). In addition, most backgrounds give a character proficiency with one or more tools (detailed in “Equipment”). If a character would gain the same proficiency from two different sources, he or she can choose a different proficiency of the same kind (skill or tool) instead.\n\n#### Languages\n\nSome backgrounds also allow characters to learn additional languages beyond those given by race. See “Languages.”\n\n#### Equipment\n\nEach background provides a package of starting equipment. If you use the optional rule to spend coin on gear, you do not receive the starting equipment from your background.\n\n#### Suggested Characteristics\n\nA background contains suggested personal characteristics based on your background. You can pick characteristics, roll dice to determine them randomly, or use the suggestions as inspiration for characteristics of your own creation.\n\n#### Customizing a Background\n\nYou might want to tweak some of the features of a background so it better fits your character or the campaign setting. To customize a background, you can replace one feature with any other one, choose any two skills, and choose a total of two tool proficiencies or languages from the sample backgrounds. You can either use the equipment package from your background or spend coin on gear as described in the equipment section. (If you spend coin, you can’t also take the equipment package suggested for your class.) Finally, choose two personality traits, one ideal, one bond, and one flaw. If you can’t find a feature that matches your desired background, work with your GM to create one."
+  }
+}

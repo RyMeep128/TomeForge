@@ -4,7 +4,8 @@
   "name": "Erinyes",
   "edition": "2014",
   "source": {
-    "book": "SRD 5.1"
+    "book": "SRD 5.1",
+    "page": 276
   },
   "provenance": {
     "provider": "Open5e",
@@ -15,7 +16,7 @@
     "corrections": []
   },
   "size": "Medium",
-  "type": "Fiend (Devils)",
+  "type": "Fiend (devil)",
   "alignment": "lawful evil",
   "cr": 12,
   "armorClass": 18,
@@ -46,7 +47,7 @@
   "defenses": [
     {
       "label": "Damage Resistances",
-      "text": "cold; bludgeoning, piercing, and slashing from nonmagical attacks not made with silvered weapons"
+      "text": "cold; bludgeoning, piercing, and slashing from nonmagical attacks that aren’t silvered"
     },
     {
       "label": "Damage Immunities",
@@ -64,7 +65,7 @@
   "traits": [
     {
       "name": "Hellish Weapons",
-      "description": "The erinyes's weapon attacks are magical and deal an extra 13 (3d8) poison damage on a hit (included in the attacks)."
+      "description": "The erinyes’s weapon attacks are magical and deal an extra 13 (3d8) poison damage on a hit (included in the attacks)."
     },
     {
       "name": "Magic Resistance",
@@ -74,29 +75,22 @@
   "actions": [
     {
       "name": "Multiattack",
-      "description": "The erinyes makes three attacks",
       "section": "ACTION",
       "order": 0,
-      "attacks": []
-    },
-    {
-      "name": "Parry",
-      "description": "The erinyes adds 4 to its AC against one melee attack that would hit it. To do so, the erinyes must see the attacker and be wielding a melee weapon.",
-      "section": "REACTION",
-      "order": 0,
+      "description": "The erinyes makes three attacks.",
       "attacks": []
     },
     {
       "name": "Longsword",
-      "description": "Melee Weapon Attack: +8 to hit, reach 5 ft., one target. Hit: 8 (1d8 + 4) slashing damage, or 9 (1d10 + 4) slashing damage if used with two hands, plus 13 (3d8) poison damage.",
       "section": "ACTION",
       "order": 1,
+      "description": "Melee Weapon Attack: +8 to hit, reach 5 ft., one target. Hit: 8 (1d8 + 4) slashing damage, or 9 (1d10 + 4) slashing damage if used with two hands, plus 13 (3d8) poison damage.",
       "attacks": [
         {
           "attack_type": "WEAPON",
-          "damage_bonus": null,
+          "damage_bonus": 4,
           "damage_die_count": 1,
-          "damage_die_type": "D10",
+          "damage_die_type": "D8",
           "damage_type": "slashing",
           "distance_unit": null,
           "extra_damage_bonus": null,
@@ -115,13 +109,13 @@
     },
     {
       "name": "Longbow",
-      "description": "Ranged Weapon Attack: +7 to hit, range 150/600 ft., one target. Hit: 7 (1d8 + 3) piercing damage plus 13 (3d8) poison damage, and the target must succeed on a DC 14 Constitution saving throw or be poisoned. The poison lasts until it is removed by the lesser restoration spell or similar magic.",
       "section": "ACTION",
       "order": 2,
+      "description": "Ranged Weapon Attack: +7 to hit, range 150/600 ft., one target. Hit: 7 (1d8 + 3) piercing damage plus 13 (3d8) poison damage, and the target must succeed on a DC 14 Constitution saving throw or be poisoned. The poison lasts until it is removed by the lesser restoration spell or similar magic.",
       "attacks": [
         {
           "attack_type": "WEAPON",
-          "damage_bonus": null,
+          "damage_bonus": 3,
           "damage_die_count": 1,
           "damage_die_type": "D8",
           "damage_type": "piercing",
@@ -141,11 +135,36 @@
       ]
     },
     {
-      "name": "Variant: Rope of Entanglement",
-      "description": "Some erinyes carry a rope of entanglement (detailed in the Dungeon Master's Guide). When such an erinyes uses its Multiattack, the erinyes can use the rope in place of two of the attacks.",
-      "section": "ACTION",
-      "order": 3,
+      "name": "Parry",
+      "section": "REACTION",
+      "order": 0,
+      "description": "The erinyes adds 4 to its AC against one melee attack that would hit it. To do so, the erinyes must see the attacker and be wielding a melee weapon.",
       "attacks": []
     }
-  ]
+  ],
+  "typeLine": "Medium fiend (devil), lawful evil",
+  "experiencePoints": 8400,
+  "sourcePages": [
+    276
+  ],
+  "reviewStatus": "reviewed",
+  "reviewEvidence": {
+    "source": {
+      "book": "SRD 5.1",
+      "sha256": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+      "pages": [
+        276
+      ],
+      "url": "https://media.wizards.com/2023/downloads/dnd/SRD_CC_v5.1.pdf"
+    },
+    "contentHash": "d8f89cb62037106ded883d2438946c7b411558ce72f80eb350ac21a97ad346f0",
+    "method": "Complete field-by-field and ordered digital source comparison; source-image review of substantive differences and variants.",
+    "checks": [
+      "Every source stat block located independently by printed heading and column order.",
+      "All ability scores and printed modifiers, AC, HP/dice, movement, saves, skills, defenses, senses, languages, CR and XP compared.",
+      "Complete feature wording and usage limits retained in source order with separate action, reaction, and legendary-action sections.",
+      "Printed discrepancies checked on source images: bear attacks, dragon movement, Solar death threshold, devil CR/immunities, swarm skills, NPC HP/skills, Kraken attacks, Purple Worm attacks, Assassin damage and Harpy/Werewolf wording.",
+      "Structured attack hit bonuses, reach, ranges, and primary damage synchronized with source text."
+    ]
+  }
 }

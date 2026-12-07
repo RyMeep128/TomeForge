@@ -1,0 +1,155 @@
+{
+  "kind": "creature",
+  "id": "hezrou-srd51-2014",
+  "name": "Hezrou",
+  "edition": "2014",
+  "source": {
+    "book": "SRD 5.1",
+    "page": 271
+  },
+  "provenance": {
+    "provider": "Open5e",
+    "upstreamId": "srd_hezrou",
+    "url": "https://github.com/open5e/open5e-api/tree/7d21c969d9290259a04ab678addc6c758f4ffa03/data/v2/wizards-of-the-coast/srd-2014",
+    "revision": "7d21c969d9290259a04ab678addc6c758f4ffa03",
+    "license": "CC-BY-4.0",
+    "corrections": []
+  },
+  "size": "Large",
+  "type": "Fiend (demon)",
+  "alignment": "chaotic evil",
+  "cr": 8,
+  "armorClass": 16,
+  "armorDetail": "natural armor",
+  "hitPoints": 136,
+  "hitDice": "13d10+65",
+  "speed": {
+    "walk": 30
+  },
+  "hover": false,
+  "swarm": false,
+  "abilities": {
+    "strength": 19,
+    "dexterity": 17,
+    "constitution": 20,
+    "intelligence": 5,
+    "wisdom": 12,
+    "charisma": 13
+  },
+  "saves": {
+    "Strength": 7,
+    "Constitution": 8,
+    "Wisdom": 4
+  },
+  "skills": {},
+  "defenses": [
+    {
+      "label": "Damage Resistances",
+      "text": "cold, fire, lightning; bludgeoning, piercing, and slashing from nonmagical attacks"
+    },
+    {
+      "label": "Damage Immunities",
+      "text": "poison"
+    },
+    {
+      "label": "Condition Immunities",
+      "text": "poisoned"
+    }
+  ],
+  "senses": "darkvision 120 ft., passive Perception 11",
+  "languages": "Abyssal, telepathy 120 ft.",
+  "description": "",
+  "legendaryDescription": "",
+  "traits": [
+    {
+      "name": "Magic Resistance",
+      "description": "The hezrou has advantage on saving throws against spells and other magical effects."
+    },
+    {
+      "name": "Stench",
+      "description": "Any creature that starts its turn within 10 feet of the hezrou must succeed on a DC 14 Constitution saving throw or be poisoned until the start of its next turn. On a successful saving throw, the creature is immune to the hezrou’s stench for 24 hours."
+    }
+  ],
+  "actions": [
+    {
+      "name": "Multiattack",
+      "section": "ACTION",
+      "order": 0,
+      "description": "The hezrou makes three attacks: one with its bite and two with its claws.",
+      "attacks": []
+    },
+    {
+      "name": "Bite",
+      "section": "ACTION",
+      "order": 1,
+      "description": "Melee Weapon Attack: +7 to hit, reach 5 ft., one target. Hit: 15 (2d10 + 4) piercing damage.",
+      "attacks": [
+        {
+          "attack_type": "WEAPON",
+          "damage_bonus": 4,
+          "damage_die_count": 2,
+          "damage_die_type": "D10",
+          "damage_type": "piercing",
+          "distance_unit": null,
+          "extra_damage_bonus": null,
+          "extra_damage_die_count": null,
+          "extra_damage_die_type": null,
+          "extra_damage_type": null,
+          "long_range": null,
+          "name": "Bite attack",
+          "parent": "srd_hezrou_bite",
+          "range": null,
+          "reach": 5,
+          "target_creature_only": false,
+          "to_hit_mod": 7
+        }
+      ]
+    },
+    {
+      "name": "Claw",
+      "section": "ACTION",
+      "order": 2,
+      "description": "Melee Weapon Attack: +7 to hit, reach 5 ft., one target. Hit: 11 (2d6 + 4) slashing damage.",
+      "attacks": [
+        {
+          "to_hit_mod": 7,
+          "attack_type": "WEAPON",
+          "reach": 5,
+          "range": null,
+          "long_range": null,
+          "damage_die_count": 2,
+          "damage_die_type": "D6",
+          "damage_bonus": 4,
+          "damage_type": "slashing"
+        }
+      ]
+    }
+  ],
+  "typeLine": "Large fiend (demon), chaotic evil",
+  "experiencePoints": 3900,
+  "sourcePages": [
+    271,
+    272
+  ],
+  "reviewStatus": "reviewed",
+  "reviewEvidence": {
+    "source": {
+      "book": "SRD 5.1",
+      "sha256": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+      "pages": [
+        271,
+        272
+      ],
+      "url": "https://media.wizards.com/2023/downloads/dnd/SRD_CC_v5.1.pdf"
+    },
+    "contentHash": "4e2da5bdae8c23fb7c0ed8e18fbfa0cdf8e12058d20d8e3081d0298cfd67467e",
+    "method": "Complete field-by-field and ordered digital source comparison; source-image review of substantive differences and variants.",
+    "checks": [
+      "Every source stat block located independently by printed heading and column order.",
+      "All ability scores and printed modifiers, AC, HP/dice, movement, saves, skills, defenses, senses, languages, CR and XP compared.",
+      "Complete feature wording and usage limits retained in source order with separate action, reaction, and legendary-action sections.",
+      "Printed discrepancies checked on source images: bear attacks, dragon movement, Solar death threshold, devil CR/immunities, swarm skills, NPC HP/skills, Kraken attacks, Purple Worm attacks, Assassin damage and Harpy/Werewolf wording.",
+      "Structured attack hit bonuses, reach, ranges, and primary damage synchronized with source text."
+    ]
+  }
+}

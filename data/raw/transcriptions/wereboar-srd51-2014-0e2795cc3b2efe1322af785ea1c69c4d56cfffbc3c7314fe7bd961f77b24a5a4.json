@@ -1,0 +1,157 @@
+{
+  "kind": "creature",
+  "id": "wereboar-srd51-2014",
+  "name": "Wereboar",
+  "edition": "2014",
+  "source": {
+    "book": "SRD 5.1",
+    "page": 327
+  },
+  "provenance": {
+    "provider": "Open5e",
+    "upstreamId": "srd_wereboar",
+    "url": "https://github.com/open5e/open5e-api/tree/7d21c969d9290259a04ab678addc6c758f4ffa03/data/v2/wizards-of-the-coast/srd-2014",
+    "revision": "7d21c969d9290259a04ab678addc6c758f4ffa03",
+    "license": "CC-BY-4.0",
+    "corrections": []
+  },
+  "size": "Medium",
+  "type": "Humanoid (human, shapechanger)",
+  "alignment": "neutral evil",
+  "cr": 4,
+  "armorClass": 10,
+  "armorDetail": "10 in humanoid form, 11 (natural armor) in boar or hybrid form",
+  "hitPoints": 78,
+  "hitDice": "12d8+24",
+  "speed": {
+    "walk": 30
+  },
+  "hover": false,
+  "swarm": false,
+  "abilities": {
+    "strength": 17,
+    "dexterity": 10,
+    "constitution": 15,
+    "intelligence": 10,
+    "wisdom": 11,
+    "charisma": 8
+  },
+  "saves": {},
+  "skills": {
+    "Perception": 2
+  },
+  "defenses": [
+    {
+      "label": "Damage Immunities",
+      "text": "bludgeoning, piercing, and slashing from nonmagical attacks not made with silvered weapons Senses passive Perception 12"
+    }
+  ],
+  "senses": "",
+  "languages": "Common (can’t speak in boar form)",
+  "description": "",
+  "legendaryDescription": "",
+  "traits": [
+    {
+      "name": "Shapechanger",
+      "description": "The wereboar can use its action to polymorph into a boar---humanoid hybrid or into a boar, or back into its true form, which is humanoid. Its statistics, other than its AC, are the same in each form. Any equipment it is wearing or carrying isn’t transformed. It reverts to its true form if it dies."
+    },
+    {
+      "name": "Charge (Boar or Hybrid Form Only)",
+      "description": "If the wereboar moves at least 15 feet straight toward a target and then hits it with its tusks on the same turn, the target takes an extra 7 (2d6) slashing damage. If the target is a creature, it must succeed on a DC 13 Strength saving throw or be knocked prone."
+    },
+    {
+      "name": "Relentless (Recharges after a Short or Long Rest)",
+      "description": "If the wereboar takes 14 damage or less that would reduce it to 0 hit points, it is reduced to 1 hit point instead."
+    }
+  ],
+  "actions": [
+    {
+      "name": "Multiattack (Humanoid or Hybrid Form Only)",
+      "section": "ACTION",
+      "order": 0,
+      "description": "The wereboar makes two attacks, only one of which can be with its tusks.",
+      "attacks": []
+    },
+    {
+      "name": "Maul (Humanoid or Hybrid Form Only)",
+      "section": "ACTION",
+      "order": 1,
+      "description": "Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 10 (2d6 + 3) bludgeoning damage.",
+      "attacks": [
+        {
+          "attack_type": "WEAPON",
+          "damage_bonus": 3,
+          "damage_die_count": 2,
+          "damage_die_type": "D6",
+          "damage_type": "bludgeoning",
+          "distance_unit": null,
+          "extra_damage_bonus": null,
+          "extra_damage_die_count": null,
+          "extra_damage_die_type": null,
+          "extra_damage_type": null,
+          "long_range": null,
+          "name": "Maul attack",
+          "parent": "srd_wereboar_maul",
+          "range": null,
+          "reach": 5,
+          "target_creature_only": false,
+          "to_hit_mod": 5
+        }
+      ]
+    },
+    {
+      "name": "Tusks (Boar or Hybrid Form Only)",
+      "section": "ACTION",
+      "order": 2,
+      "description": "Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 10 (2d6 + 3) slashing damage. If the target is a humanoid, it must succeed on a DC 12 Constitution saving throw or be cursed with wereboar lycanthropy.",
+      "attacks": [
+        {
+          "attack_type": "WEAPON",
+          "damage_bonus": 3,
+          "damage_die_count": 2,
+          "damage_die_type": "D6",
+          "damage_type": "slashing",
+          "distance_unit": null,
+          "extra_damage_bonus": null,
+          "extra_damage_die_count": null,
+          "extra_damage_die_type": null,
+          "extra_damage_type": null,
+          "long_range": null,
+          "name": "Tusks attack",
+          "parent": "srd_wereboar_tusks",
+          "range": null,
+          "reach": 5,
+          "target_creature_only": false,
+          "to_hit_mod": 5
+        }
+      ]
+    }
+  ],
+  "typeLine": "Medium humanoid (human, shapechanger), neutral evil",
+  "armorClassText": "10 in humanoid form, 11 (natural armor) in boar or hybrid form",
+  "speedText": "30 ft. (40 ft. in boar form)",
+  "experiencePoints": 1100,
+  "sourcePages": [
+    327
+  ],
+  "reviewStatus": "reviewed",
+  "reviewEvidence": {
+    "source": {
+      "book": "SRD 5.1",
+      "sha256": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+      "pages": [
+        327
+      ],
+      "url": "https://media.wizards.com/2023/downloads/dnd/SRD_CC_v5.1.pdf"
+    },
+    "contentHash": "d761e1b7870214e937b90e75d547cb4b9d194eb285d3e60a9ddd9236b63523a0",
+    "method": "Complete field-by-field and ordered digital source comparison; source-image review of substantive differences and variants.",
+    "checks": [
+      "Every source stat block located independently by printed heading and column order.",
+      "All ability scores and printed modifiers, AC, HP/dice, movement, saves, skills, defenses, senses, languages, CR and XP compared.",
+      "Complete feature wording and usage limits retained in source order with separate action, reaction, and legendary-action sections.",
+      "Printed discrepancies checked on source images: bear attacks, dragon movement, Solar death threshold, devil CR/immunities, swarm skills, NPC HP/skills, Kraken attacks, Purple Worm attacks, Assassin damage and Harpy/Werewolf wording.",
+      "Structured attack hit bonuses, reach, ranges, and primary damage synchronized with source text."
+    ]
+  }
+}

@@ -4,7 +4,8 @@
   "name": "Chain Devil",
   "edition": "2014",
   "source": {
-    "book": "SRD 5.1"
+    "book": "SRD 5.1",
+    "page": 275
   },
   "provenance": {
     "provider": "Open5e",
@@ -15,9 +16,9 @@
     "corrections": []
   },
   "size": "Medium",
-  "type": "Fiend (Devils)",
+  "type": "Fiend (devil)",
   "alignment": "lawful evil",
-  "cr": 11,
+  "cr": 8,
   "armorClass": 16,
   "armorDetail": "natural armor",
   "hitPoints": 85,
@@ -44,7 +45,7 @@
   "defenses": [
     {
       "label": "Damage Resistances",
-      "text": "cold; bludgeoning, piercing, and slashing from nonmagical attacks not made with silvered weapons"
+      "text": "cold; bludgeoning, piercing, and slashing from nonmagical attacks that aren’t silvered"
     },
     {
       "label": "Damage Immunities",
@@ -55,14 +56,14 @@
       "text": "poisoned"
     }
   ],
-  "senses": "darkvision 120 ft., passive Perception 8",
+  "senses": "darkvision 120 ft., passive Perception 11",
   "languages": "Infernal, telepathy 120 ft.",
   "description": "",
   "legendaryDescription": "",
   "traits": [
     {
-      "name": "Devil's Sight",
-      "description": "Magical darkness doesn't impede the devil's darkvision."
+      "name": "Devil’s Sight",
+      "description": "Magical darkness doesn’t impede the devil’s darkvision."
     },
     {
       "name": "Magic Resistance",
@@ -72,27 +73,20 @@
   "actions": [
     {
       "name": "Multiattack",
-      "description": "The devil makes two attacks with its chains.",
       "section": "ACTION",
       "order": 0,
-      "attacks": []
-    },
-    {
-      "name": "Unnerving Mask",
-      "description": "When a creature the devil can see starts its turn within 30 feet of the devil, the devil can create the illusion that it looks like one of the creature's departed loved ones or bitter enemies. If the creature can see the devil, it must succeed on a DC 14 Wisdom saving throw or be frightened until the end of its turn.",
-      "section": "REACTION",
-      "order": 0,
+      "description": "The devil makes two attacks with its chains.",
       "attacks": []
     },
     {
       "name": "Chain",
-      "description": "Melee Weapon Attack: +8 to hit, reach 10 ft., one target. Hit: 11 (2d6 + 4) slashing damage. The target is grappled (escape DC 14) if the devil isn't already grappling a creature. Until this grapple ends, the target is restrained and takes 7 (2d6) piercing damage at the start of each of its turns.",
       "section": "ACTION",
       "order": 1,
+      "description": "Melee Weapon Attack: +8 to hit, reach 10 ft., one target. Hit: 11 (2d6 + 4) slashing damage. The target is grappled (escape DC 14) if the devil isn’t already grappling a creature. Until this grapple ends, the target is restrained and takes 7 (2d6) piercing damage at the start of each of its turns.",
       "attacks": [
         {
           "attack_type": "WEAPON",
-          "damage_bonus": null,
+          "damage_bonus": 4,
           "damage_die_count": 2,
           "damage_die_type": "D6",
           "damage_type": "slashing",
@@ -112,11 +106,45 @@
       ]
     },
     {
-      "name": "Animate Chains",
-      "description": "Up to four chains the devil can see within 60 feet of it magically sprout razor-edged barbs and animate under the devil's control, provided that the chains aren't being worn or carried.\nEach animated chain is an object with AC 20, 20 hit points, resistance to piercing damage, and immunity to psychic and thunder damage. When the devil uses Multiattack on its turn, it can use each animated chain to make one additional chain attack. An animated chain can grapple one creature of its own but can't make attacks while grappling. An animated chain reverts to its inanimate state if reduced to 0 hit points or if the devil is incapacitated or dies.",
+      "name": "Animate Chains (Recharges after a Short or Long Rest)",
       "section": "ACTION",
       "order": 2,
+      "description": "Up to four chains the devil can see within 60 feet of it magically sprout razor---edged barbs and animate under the devil’s control, provided that the chains aren’t being worn or carried. Each animated chain is an object with AC 20, 20 hit points, resistance to piercing damage, and immunity to psychic and thunder damage. When the devil uses Multiattack on its turn, it can use each animated chain to make one additional chain attack. An animated chain can grapple one creature of its own but can’t make attacks while grappling. An animated chain reverts to its inanimate state if reduced to 0 hit points or if the devil is incapacitated or dies.",
+      "attacks": []
+    },
+    {
+      "name": "Unnerving Mask",
+      "section": "REACTION",
+      "order": 0,
+      "description": "When a creature the devil can see starts its turn within 30 feet of the devil, the devil can create the illusion that it looks like one of the creature’s departed loved ones or bitter enemies. If the creature can see the devil, it must succeed on a DC 14 Wisdom saving throw or be frightened until the end of its turn.",
       "attacks": []
     }
-  ]
+  ],
+  "typeLine": "Medium fiend (devil), lawful evil",
+  "experiencePoints": 3900,
+  "sourcePages": [
+    275,
+    276
+  ],
+  "reviewStatus": "reviewed",
+  "reviewEvidence": {
+    "source": {
+      "book": "SRD 5.1",
+      "sha256": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+      "pages": [
+        275,
+        276
+      ],
+      "url": "https://media.wizards.com/2023/downloads/dnd/SRD_CC_v5.1.pdf"
+    },
+    "contentHash": "ed258a0ac7118ace49d50ea11be09a596513d4ac0457b32a165017a285a5d21a",
+    "method": "Complete field-by-field and ordered digital source comparison; source-image review of substantive differences and variants.",
+    "checks": [
+      "Every source stat block located independently by printed heading and column order.",
+      "All ability scores and printed modifiers, AC, HP/dice, movement, saves, skills, defenses, senses, languages, CR and XP compared.",
+      "Complete feature wording and usage limits retained in source order with separate action, reaction, and legendary-action sections.",
+      "Printed discrepancies checked on source images: bear attacks, dragon movement, Solar death threshold, devil CR/immunities, swarm skills, NPC HP/skills, Kraken attacks, Purple Worm attacks, Assassin damage and Harpy/Werewolf wording.",
+      "Structured attack hit bonuses, reach, ranges, and primary damage synchronized with source text."
+    ]
+  }
 }

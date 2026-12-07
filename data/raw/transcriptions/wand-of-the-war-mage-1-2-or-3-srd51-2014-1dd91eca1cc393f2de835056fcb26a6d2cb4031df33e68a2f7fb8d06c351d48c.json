@@ -1,0 +1,39 @@
+{
+  "kind": "magic-item",
+  "id": "wand-of-the-war-mage-1-2-or-3-srd51-2014",
+  "name": "Wand of the War Mage, +1, +2, or +3",
+  "edition": "2014",
+  "source": {
+    "book": "SRD 5.1",
+    "page": 249
+  },
+  "category": "Wand",
+  "rarity": "uncommon (+1), rare (+2), or very rare (+3)",
+  "rarityOptions": [
+    "uncommon",
+    "rare",
+    "very rare"
+  ],
+  "attunement": {
+    "required": true,
+    "requirement": "by a spellcaster"
+  },
+  "body": "While holding this wand, you gain a bonus to spell attack rolls determined by the wand's rarity. In addition, you ignore half cover when making a spell attack.",
+  "aliases": [],
+  "reprints": [],
+  "srd51Status": "SRD/SKIP",
+  "reviewStatus": "transcribed",
+  "provenance": {
+    "provider": "Open5e",
+    "upstreamId": "wand-of-the-war-mage-1-2-or-3",
+    "url": "https://raw.githubusercontent.com/open5e/open5e-api/7d21c969d9290259a04ab678addc6c758f4ffa03/data/v1/wotc-srd/MagicItem.json",
+    "revision": "7d21c969d9290259a04ab678addc6c758f4ffa03",
+    "license": "CC-BY-4.0",
+    "corrections": []
+  },
+  "sourceComparison": {
+    "url": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf",
+    "page": 249,
+    "method": "Official metadata and normalized full-entry token comparison; documented corrections applied."
+  }
+}

@@ -1,0 +1,137 @@
+{
+  "kind": "creature",
+  "id": "elephant-srd51-2014",
+  "name": "Elephant",
+  "edition": "2014",
+  "source": {
+    "book": "SRD 5.1",
+    "page": 371
+  },
+  "provenance": {
+    "provider": "Open5e",
+    "upstreamId": "srd_elephant",
+    "url": "https://github.com/open5e/open5e-api/tree/7d21c969d9290259a04ab678addc6c758f4ffa03/data/v2/wizards-of-the-coast/srd-2014",
+    "revision": "7d21c969d9290259a04ab678addc6c758f4ffa03",
+    "license": "CC-BY-4.0",
+    "corrections": [
+      "Removed dense all-zero saving throw and skill placeholders; the legacy stat block lists neither bonus section."
+    ]
+  },
+  "size": "Huge",
+  "type": "Beast",
+  "alignment": "unaligned",
+  "cr": 4,
+  "armorClass": 12,
+  "armorDetail": "natural armor",
+  "hitPoints": 76,
+  "hitDice": "8d12+24",
+  "speed": {
+    "walk": 40
+  },
+  "hover": false,
+  "swarm": false,
+  "abilities": {
+    "strength": 22,
+    "dexterity": 9,
+    "constitution": 17,
+    "intelligence": 3,
+    "wisdom": 11,
+    "charisma": 6
+  },
+  "saves": {},
+  "skills": {},
+  "defenses": [],
+  "senses": "passive Perception 10",
+  "languages": "—",
+  "description": "",
+  "legendaryDescription": "",
+  "traits": [
+    {
+      "name": "Trampling Charge",
+      "description": "If the elephant moves at least 20 feet straight toward a creature and then hits it with a gore attack on the same turn, that target must succeed on a DC 12 Strength saving throw or be knocked prone. If the target is prone, the elephant can make one stomp attack against it as a bonus action."
+    }
+  ],
+  "actions": [
+    {
+      "name": "Gore",
+      "section": "ACTION",
+      "order": 0,
+      "description": "Melee Weapon Attack: +8 to hit, reach 5 ft., one target. Hit: 19 (3d8 + 6) piercing damage.",
+      "attacks": [
+        {
+          "attack_type": "WEAPON",
+          "damage_bonus": 6,
+          "damage_die_count": 3,
+          "damage_die_type": "D8",
+          "damage_type": "piercing",
+          "distance_unit": null,
+          "extra_damage_bonus": null,
+          "extra_damage_die_count": null,
+          "extra_damage_die_type": null,
+          "extra_damage_type": null,
+          "long_range": null,
+          "name": "Gore attack",
+          "parent": "srd_elephant_gore",
+          "range": null,
+          "reach": 5,
+          "target_creature_only": false,
+          "to_hit_mod": 8
+        }
+      ]
+    },
+    {
+      "name": "Stomp",
+      "section": "ACTION",
+      "order": 1,
+      "description": "Melee Weapon Attack: +8 to hit, reach 5 ft., one prone creature. Hit: 22 (3d10 + 6) bludgeoning damage.",
+      "attacks": [
+        {
+          "attack_type": "WEAPON",
+          "damage_bonus": 6,
+          "damage_die_count": 3,
+          "damage_die_type": "D10",
+          "damage_type": "bludgeoning",
+          "distance_unit": null,
+          "extra_damage_bonus": null,
+          "extra_damage_die_count": null,
+          "extra_damage_die_type": null,
+          "extra_damage_type": null,
+          "long_range": null,
+          "name": "Stomp attack",
+          "parent": "srd_elephant_stomp",
+          "range": null,
+          "reach": 5,
+          "target_creature_only": true,
+          "to_hit_mod": 8
+        }
+      ]
+    }
+  ],
+  "typeLine": "Huge beast, unaligned",
+  "experiencePoints": 1100,
+  "sourcePages": [
+    371,
+    372
+  ],
+  "reviewStatus": "reviewed",
+  "reviewEvidence": {
+    "source": {
+      "book": "SRD 5.1",
+      "sha256": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+      "pages": [
+        371,
+        372
+      ],
+      "url": "https://media.wizards.com/2023/downloads/dnd/SRD_CC_v5.1.pdf"
+    },
+    "contentHash": "c4b6087b6da1674fe3f397fa1d3d5f5ab480f6f5a3d727e3ac31902c64e6197c",
+    "method": "Complete field-by-field and ordered digital source comparison; source-image review of substantive differences and variants.",
+    "checks": [
+      "Every source stat block located independently by printed heading and column order.",
+      "All ability scores and printed modifiers, AC, HP/dice, movement, saves, skills, defenses, senses, languages, CR and XP compared.",
+      "Complete feature wording and usage limits retained in source order with separate action, reaction, and legendary-action sections.",
+      "Printed discrepancies checked on source images: bear attacks, dragon movement, Solar death threshold, devil CR/immunities, swarm skills, NPC HP/skills, Kraken attacks, Purple Worm attacks, Assassin damage and Harpy/Werewolf wording.",
+      "Structured attack hit bonuses, reach, ranges, and primary damage synchronized with source text."
+    ]
+  }
+}

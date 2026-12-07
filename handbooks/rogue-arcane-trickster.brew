@@ -7,7 +7,7 @@
 
 **Rogue: Arcane Trickster** is the spellcasting reference companion to **The Rogue Handbook**. Keep the main handbook for the Rogue class, all nine subclasses, skills, combat, equipment, and tools. This companion holds the Arcane Trickster lessons, spell choices, complete spell entries, and creature references.
 
-The Arcane Trickster subclass remains in the main handbook's original PHB pp. 97–98. Its level table and class features determine which choices you can learn and cast. This reference library does not give one character every spell or creature in the book.
+The Arcane Trickster subclass remains in the main handbook's reusable Arcane Trickster entry. Its level table and class features determine which choices you can learn and cast. This reference library does not give one character every spell or creature in the book.
 
 Start with Understanding Magic if spellcasting is new to you, then read Arcane Trickster Spellcasting and Choosing and Using Spells. Use the alphabetical selector and final indexes to find a full reference when choosing or casting a spell. You only need to print a creature reference when a spell you actually learn uses it.
 
@@ -28,13 +28,15 @@ This book uses the 2014 rules and official options published through 2023. Optio
 <SectionBreak />
 # Arcane Trickster Rules and Errata
 
-Arcane Trickster uses Intelligence and a limited known-spell selection, not daily preparation. The following source pages include general spellcasting and the Wizard list; other class lists on neighboring pages are not additional access. The full Wizard list includes higher-level spells an Arcane Trickster cannot learn through its class progression.
+Arcane Trickster uses Intelligence and a limited known-spell selection, not daily preparation. The following reusable rules explain spellcasting. Use the spell selector for Wizard eligibility and the Arcane Trickster progression for learnable spell levels.
 
 **Use current 2014 errata with this early PHB printing.** When replacing a known leveled spell, the usual enchantment/illusion restriction does not apply to replacing the unrestricted selection obtained at Rogue level **3, 8, 14, or 20**. Track those selections individually. Tasha's revised melee cantrips below take precedence over their earlier SCAG printings.
 
 Official errata: https://www.dndbeyond.com/sources/dnd/sae/players-handbook-2014
 
-<OfficialPDF source="PHB-2014" pages="201-205,210-211" />
+<Rules id="what-is-a-spell-rules-srd51-2014" />
+<Rules id="casting-a-spell-rules-srd51-2014" />
+<Rules id="wizard-spell-list-rules-phb-2014" />
 
 <SectionBreak />
 <Include file="sections/rogue-spell-selector.brew" />

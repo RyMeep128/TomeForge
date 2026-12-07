@@ -1,0 +1,185 @@
+{
+  "id": "way-of-the-open-hand-subclass-srd51-2014",
+  "name": "Way of the Open Hand",
+  "type": "subclass",
+  "subtype": null,
+  "ruleset": "2014",
+  "schemaVersion": 1,
+  "source": {
+    "book": "SRD 5.1",
+    "bookCode": "SRD51",
+    "pages": [
+      28,
+      29
+    ],
+    "publisher": "Wizards of the Coast",
+    "publicationYear": null
+  },
+  "origin": "official",
+  "author": null,
+  "license": {
+    "type": "CC-BY-4.0",
+    "redistributable": true
+  },
+  "tags": null,
+  "aliases": [
+    "Open Hand"
+  ],
+  "relationships": [
+    {
+      "type": "belongs_to",
+      "targetId": "monk-class-srd51-2014",
+      "conditions": [],
+      "external": false
+    },
+    {
+      "type": "grants",
+      "targetId": "way-of-the-open-hand-subclass-srd51-2014-feature-3-open-hand-technique",
+      "conditions": [],
+      "external": false
+    },
+    {
+      "type": "grants",
+      "targetId": "way-of-the-open-hand-subclass-srd51-2014-feature-6-wholeness-of-body",
+      "conditions": [],
+      "external": false
+    },
+    {
+      "type": "grants",
+      "targetId": "way-of-the-open-hand-subclass-srd51-2014-feature-11-tranquility",
+      "conditions": [],
+      "external": false
+    },
+    {
+      "type": "grants",
+      "targetId": "way-of-the-open-hand-subclass-srd51-2014-feature-17-quivering-palm",
+      "conditions": [],
+      "external": false
+    }
+  ],
+  "replaces": null,
+  "replacedBy": null,
+  "status": {
+    "transcribed": true,
+    "reviewed": true,
+    "verified": false
+  },
+  "unknowns": {
+    "content.spellGrants": "not_extracted",
+    "content.expandedSpellList": "not_extracted",
+    "source.publicationYear": "not_extracted",
+    "author": "not_extracted",
+    "subtype": "not_extracted",
+    "tags": "not_extracted",
+    "replaces": "not_extracted",
+    "replacedBy": "not_extracted"
+  },
+  "enrichment": {
+    "version": 1,
+    "inputHash": "dea71b956e8a987d3569271fe4999758db71534190428195757a68bd739a84fb",
+    "verifiedFields": [],
+    "evidence": []
+  },
+  "provenance": {
+    "provider": "Official SRD PDF",
+    "upstreamId": "SRD 5.1:28:Way of the Open Hand",
+    "url": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf",
+    "revision": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+    "license": "CC-BY-4.0",
+    "corrections": [
+      "Normalized line wraps; reconstructed reading order. Machine extraction requires source-image review."
+    ]
+  },
+  "transcription": {
+    "kind": "subclass",
+    "id": "way-of-the-open-hand-subclass-srd51-2014",
+    "name": "Way of the Open Hand",
+    "edition": "2014",
+    "source": {
+      "book": "SRD 5.1",
+      "page": 28
+    },
+    "sourcePages": [
+      28,
+      29
+    ],
+    "reviewStatus": "reviewed",
+    "body": "Monks of the Way of the Open Hand are the ultimate masters of martial arts combat, whether armed or unarmed. They learn techniques to push and trip their opponents, manipulate ki to heal damage to their bodies, and practice advanced meditation that can protect them from harm.\n\n#### Open Hand Technique\n\nStarting when you choose this tradition at 3rd level, you can manipulate your enemy’s ki when you harness your own. Whenever you hit a creature with one of the attacks granted by your Flurry of Blows, you can impose one of the following effects on that target:\n\n- It must succeed on a Dexterity saving throw or be\n\nknocked prone.\n\n- It must make a Strength saving throw. If it fails,\n\nyou can push it up to 15 feet away from you.\n\n- It can’t take reactions until the end of your next\n\nturn.\n\n#### Wholeness of Body\n\nAt 6th level, you gain the ability to heal yourself. As an action, you can regain hit points equal to three times your monk level. You must finish a long rest before you can use this feature again.\n\n#### Tranquility\n\nBeginning at 11th level, you can enter a special meditation that surrounds you with an aura of peace. At the end of a long rest, you gain the effect of a sanctuary spell that lasts until the start of your next long rest (the spell can end early as normal). The saving throw DC for the spell equals 8 + your Wisdom modifier + your proficiency bonus.\n\n#### Quivering Palm\n\nAt 17th level, you gain the ability to set up lethal vibrations in someone’s body. When you hit a creature with an unarmed strike, you can spend 3 ki points to start these imperceptible vibrations, which last for a number of days equal to your monk level. The vibrations are harmless unless you use your action to end them. To do so, you and the target must be on the same plane of existence. When you use this action, the creature must make a Constitution saving throw. If it fails, it is reduced to 0 hit points. If it succeeds, it takes 10d10 necrotic damage. You can have only one creature under the effect of this feature at a time. You can choose to end the vibrations harmlessly without using an action.",
+    "provenance": {
+      "provider": "Official SRD PDF",
+      "upstreamId": "SRD 5.1:28:Way of the Open Hand",
+      "url": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf",
+      "revision": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+      "license": "CC-BY-4.0",
+      "corrections": [
+        "Normalized line wraps; reconstructed reading order. Machine extraction requires source-image review."
+      ]
+    },
+    "reviewEvidence": {
+      "source": {
+        "book": "SRD 5.1",
+        "sha256": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+        "pages": [
+          28,
+          29
+        ],
+        "url": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf"
+      },
+      "contentHash": "3522e082b92f2d52b20332dd18c3140daaabaedf4ed54b452417f4f6916e66fd",
+      "method": "Complete ordered digital source comparison for an entry without non-linear tables.",
+      "checks": [
+        "Full source heading and exact section boundaries checked.",
+        "Complete ordered wording, numbers, dice, and arithmetic signs match the official source.",
+        "No table cells are inferred or excluded from this entry."
+      ]
+    }
+  },
+  "sections": [
+    {
+      "heading": "Open Hand Technique",
+      "depth": 4,
+      "markdown": "Starting when you choose this tradition at 3rd level, you can manipulate your enemy’s ki when you harness your own. Whenever you hit a creature with one of the attacks granted by your Flurry of Blows, you can impose one of the following effects on that target:\n\n- It must succeed on a Dexterity saving throw or be\n\nknocked prone.\n\n- It must make a Strength saving throw. If it fails,\n\nyou can push it up to 15 feet away from you.\n\n- It can’t take reactions until the end of your next\n\nturn."
+    },
+    {
+      "heading": "Wholeness of Body",
+      "depth": 4,
+      "markdown": "At 6th level, you gain the ability to heal yourself. As an action, you can regain hit points equal to three times your monk level. You must finish a long rest before you can use this feature again."
+    },
+    {
+      "heading": "Tranquility",
+      "depth": 4,
+      "markdown": "Beginning at 11th level, you can enter a special meditation that surrounds you with an aura of peace. At the end of a long rest, you gain the effect of a sanctuary spell that lasts until the start of your next long rest (the spell can end early as normal). The saving throw DC for the spell equals 8 + your Wisdom modifier + your proficiency bonus."
+    },
+    {
+      "heading": "Quivering Palm",
+      "depth": 4,
+      "markdown": "At 17th level, you gain the ability to set up lethal vibrations in someone’s body. When you hit a creature with an unarmed strike, you can spend 3 ki points to start these imperceptible vibrations, which last for a number of days equal to your monk level. The vibrations are harmless unless you use your action to end them. To do so, you and the target must be on the same plane of existence. When you use this action, the creature must make a Constitution saving throw. If it fails, it is reduced to 0 hit points. If it succeeds, it takes 10d10 necrotic damage. You can have only one creature under the effect of this feature at a time. You can choose to end the vibrations harmlessly without using an action."
+    }
+  ],
+  "tables": [],
+  "content": {
+    "parentClassId": "monk-class-srd51-2014",
+    "selectionLevel": 3,
+    "features": [
+      {
+        "level": 3,
+        "featureId": "way-of-the-open-hand-subclass-srd51-2014-feature-3-open-hand-technique"
+      },
+      {
+        "level": 6,
+        "featureId": "way-of-the-open-hand-subclass-srd51-2014-feature-6-wholeness-of-body"
+      },
+      {
+        "level": 11,
+        "featureId": "way-of-the-open-hand-subclass-srd51-2014-feature-11-tranquility"
+      },
+      {
+        "level": 17,
+        "featureId": "way-of-the-open-hand-subclass-srd51-2014-feature-17-quivering-palm"
+      }
+    ],
+    "spellGrants": null,
+    "expandedSpellList": null,
+    "description": "Monks of the Way of the Open Hand are the ultimate masters of martial arts combat, whether armed or unarmed. They learn techniques to push and trip their opponents, manipulate ki to heal damage to their bodies, and practice advanced meditation that can protect them from harm.\n\n#### Open Hand Technique\n\nStarting when you choose this tradition at 3rd level, you can manipulate your enemy’s ki when you harness your own. Whenever you hit a creature with one of the attacks granted by your Flurry of Blows, you can impose one of the following effects on that target:\n\n- It must succeed on a Dexterity saving throw or be\n\nknocked prone.\n\n- It must make a Strength saving throw. If it fails,\n\nyou can push it up to 15 feet away from you.\n\n- It can’t take reactions until the end of your next\n\nturn.\n\n#### Wholeness of Body\n\nAt 6th level, you gain the ability to heal yourself. As an action, you can regain hit points equal to three times your monk level. You must finish a long rest before you can use this feature again.\n\n#### Tranquility\n\nBeginning at 11th level, you can enter a special meditation that surrounds you with an aura of peace. At the end of a long rest, you gain the effect of a sanctuary spell that lasts until the start of your next long rest (the spell can end early as normal). The saving throw DC for the spell equals 8 + your Wisdom modifier + your proficiency bonus.\n\n#### Quivering Palm\n\nAt 17th level, you gain the ability to set up lethal vibrations in someone’s body. When you hit a creature with an unarmed strike, you can spend 3 ki points to start these imperceptible vibrations, which last for a number of days equal to your monk level. The vibrations are harmless unless you use your action to end them. To do so, you and the target must be on the same plane of existence. When you use this action, the creature must make a Constitution saving throw. If it fails, it is reduced to 0 hit points. If it succeeds, it takes 10d10 necrotic damage. You can have only one creature under the effect of this feature at a time. You can choose to end the vibrations harmlessly without using an action."
+  }
+}

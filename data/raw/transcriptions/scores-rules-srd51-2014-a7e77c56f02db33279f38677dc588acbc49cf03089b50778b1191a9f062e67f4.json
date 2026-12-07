@@ -1,0 +1,42 @@
+{
+  "kind": "rules",
+  "id": "scores-rules-srd51-2014",
+  "name": "Using Ability Scores",
+  "edition": "2014",
+  "source": {
+    "book": "SRD 5.1",
+    "page": 76
+  },
+  "sourcePages": [
+    76
+  ],
+  "reviewStatus": "reviewed",
+  "body": "Six abilities provide a quick description of every creature’s physical and mental characteristics:\n\n- Strength, measuring physical power\n\n- Dexterity, measuring agility\n\n- Constitution, measuring endurance\n\n- Intelligence, measuring reasoning and memory\n\n- Wisdom, measuring perception and insight\n\n- Charisma, measuring force of personality\n\nIs a character muscle--bound and insightful? Brilliant and charming? Nimble and hardy? Ability scores define these qualities—a creature’s assets as well as weaknesses. The three main rolls of the game—the ability check, the saving throw, and the attack roll—rely on the six ability scores. The book’s introduction describes the basic rule behind these rolls: roll a d20, add an ability modifier derived from one of the six ability scores, and compare the total to a target number.",
+  "provenance": {
+    "provider": "Official SRD PDF",
+    "upstreamId": "SRD 5.1:76:Using Ability Scores",
+    "url": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf",
+    "revision": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+    "license": "CC-BY-4.0",
+    "corrections": [
+      "Normalized line wraps; reconstructed reading order. Machine extraction requires source-image review."
+    ]
+  },
+  "reviewEvidence": {
+    "source": {
+      "book": "SRD 5.1",
+      "sha256": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+      "pages": [
+        76
+      ],
+      "url": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf"
+    },
+    "contentHash": "8081f78ba70d8876ecd13ab3f29ce081da93702416f3924cae5169df7186e48a",
+    "method": "Complete ordered digital source comparison for an entry without non-linear tables.",
+    "checks": [
+      "Full source heading and exact section boundaries checked.",
+      "Complete ordered wording, numbers, dice, and arithmetic signs match the official source.",
+      "No table cells are inferred or excluded from this entry."
+    ]
+  }
+}

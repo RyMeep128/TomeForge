@@ -1,0 +1,114 @@
+{
+  "id": "sentient-magic-items-srd51-2014-table-3",
+  "name": "Sentient Magic Items: table 3",
+  "type": "table",
+  "subtype": null,
+  "ruleset": "2014",
+  "schemaVersion": 1,
+  "source": {
+    "book": "SRD 5.1",
+    "bookCode": "SRD51",
+    "pages": [
+      251,
+      252
+    ],
+    "publisher": "Wizards of the Coast",
+    "publicationYear": null
+  },
+  "origin": "homebrew",
+  "author": null,
+  "license": {
+    "type": "CC-BY-4.0",
+    "redistributable": true
+  },
+  "tags": null,
+  "aliases": [],
+  "relationships": [
+    {
+      "type": "belongs_to",
+      "targetId": "sentient-magic-items-srd51-2014",
+      "external": false,
+      "conditions": []
+    }
+  ],
+  "replaces": null,
+  "replacedBy": null,
+  "status": {
+    "transcribed": true,
+    "reviewed": true,
+    "verified": false
+  },
+  "unknowns": {
+    "content.caption": "not_extracted",
+    "source.publicationYear": "not_extracted",
+    "author": "not_extracted",
+    "subtype": "not_extracted",
+    "tags": "not_extracted",
+    "replaces": "not_extracted",
+    "replacedBy": "not_extracted"
+  },
+  "enrichment": {
+    "version": 1,
+    "inputHash": "cf6c5b7840c8064d2baeab1692e5f3e13e209daec7bf6870f60fc25a38f5d159",
+    "verifiedFields": [],
+    "evidence": []
+  },
+  "provenance": {
+    "provider": "Official SRD PDF",
+    "upstreamId": "Sentient Magic Items",
+    "url": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf",
+    "revision": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+    "license": "CC-BY-4.0",
+    "corrections": [
+      "Reconstructed tables and normalized line wraps.",
+      "Complete source images compared on SRD p.206–207 or p.251–252, including every table cell and paragraph continuation. Wrapped bullets rejoined and duplicate hyphen glyphs normalized; unrelated Artifacts heading excluded."
+    ]
+  },
+  "transcription": null,
+  "sections": [],
+  "tables": [],
+  "content": {
+    "caption": null,
+    "columns": [
+      "d100",
+      "Alignment",
+      "d100",
+      "Alignment"
+    ],
+    "rows": [
+      [
+        "01-15",
+        "Lawful good",
+        "74–85",
+        "Chaotic neutral"
+      ],
+      [
+        "16-35",
+        "Neutral good",
+        "86–89",
+        "Lawful evil"
+      ],
+      [
+        "36-50",
+        "Chaotic good",
+        "90–96",
+        "Neutral evil"
+      ],
+      [
+        "51-63",
+        "Lawful neutral",
+        "97–00",
+        "Chaotic evil"
+      ],
+      [
+        "64-73",
+        "Neutral",
+        "",
+        ""
+      ]
+    ],
+    "markdown": "| d100 | Alignment | d100 | Alignment |\n| --- | --- | --- | --- |\n| 01-15 | Lawful good | 74–85 | Chaotic neutral |\n| 16-35 | Neutral good | 86–89 | Lawful evil |\n| 36-50 | Chaotic good | 90–96 | Neutral evil |\n| 51-63 | Lawful neutral | 97–00 | Chaotic evil |\n| 64-73 | Neutral |  |  |\n",
+    "parentSectionId": "sentient-magic-items-srd51-2014",
+    "description": "| d100 | Alignment | d100 | Alignment |\n| --- | --- | --- | --- |\n| 01-15 | Lawful good | 74–85 | Chaotic neutral |\n| 16-35 | Neutral good | 86–89 | Lawful evil |\n| 36-50 | Chaotic good | 90–96 | Neutral evil |\n| 51-63 | Lawful neutral | 97–00 | Chaotic evil |\n| 64-73 | Neutral |  |  |\n"
+  }
+}

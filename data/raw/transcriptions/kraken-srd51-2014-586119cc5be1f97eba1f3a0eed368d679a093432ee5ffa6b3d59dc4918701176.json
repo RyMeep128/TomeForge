@@ -1,0 +1,203 @@
+{
+  "kind": "creature",
+  "id": "kraken-srd51-2014",
+  "name": "Kraken",
+  "edition": "2014",
+  "source": {
+    "book": "SRD 5.1",
+    "page": 324
+  },
+  "provenance": {
+    "provider": "Open5e",
+    "upstreamId": "srd_kraken",
+    "url": "https://github.com/open5e/open5e-api/tree/7d21c969d9290259a04ab678addc6c758f4ffa03/data/v2/wizards-of-the-coast/srd-2014",
+    "revision": "7d21c969d9290259a04ab678addc6c758f4ffa03",
+    "license": "CC-BY-4.0",
+    "corrections": []
+  },
+  "size": "Gargantuan",
+  "type": "Monstrosity (titan)",
+  "alignment": "chaotic evil",
+  "cr": 23,
+  "armorClass": 18,
+  "armorDetail": "natural armor",
+  "hitPoints": 472,
+  "hitDice": "27d20+189",
+  "speed": {
+    "walk": 20,
+    "swim": 60
+  },
+  "hover": false,
+  "swarm": false,
+  "abilities": {
+    "strength": 30,
+    "dexterity": 11,
+    "constitution": 25,
+    "intelligence": 22,
+    "wisdom": 18,
+    "charisma": 20
+  },
+  "saves": {
+    "Strength": 17,
+    "Dexterity": 7,
+    "Constitution": 14,
+    "Intelligence": 13,
+    "Wisdom": 11
+  },
+  "skills": {},
+  "defenses": [
+    {
+      "label": "Damage Immunities",
+      "text": "lightning; bludgeoning, piercing, and slashing from nonmagical attacks"
+    },
+    {
+      "label": "Condition Immunities",
+      "text": "frightened, paralyzed"
+    }
+  ],
+  "senses": "truesight 120 ft., passive Perception 14",
+  "languages": "understands Abyssal, Celestial, Infernal, and Primordial but can’t speak, telepathy 120 ft.",
+  "description": "",
+  "legendaryDescription": "The kraken can take 3 legendary actions, choosing from the options below. Only one legendary action option can be used at a time and only at the end of another creature’s turn. The kraken regains spent legendary actions at the start of its turn.",
+  "traits": [
+    {
+      "name": "Amphibious",
+      "description": "The kraken can breathe air and water."
+    },
+    {
+      "name": "Freedom of Movement",
+      "description": "The kraken ignores difficult terrain, and magical effects can’t reduce its speed or cause it to be restrained. It can spend 5 feet of movement to escape from nonmagical restraints or being grappled."
+    },
+    {
+      "name": "Siege Monster",
+      "description": "The kraken deals double damage to objects and structures."
+    }
+  ],
+  "actions": [
+    {
+      "name": "Multiattack",
+      "section": "ACTION",
+      "order": 0,
+      "description": "The kraken makes three tentacle attacks, each of which it can replace with one use of Fling.",
+      "attacks": []
+    },
+    {
+      "name": "Bite",
+      "section": "ACTION",
+      "order": 1,
+      "description": "Melee Weapon Attack: +17 to hit, reach 5 ft., one target. Hit: 23 (3d8 + 10) piercing damage. If the target is a Large or smaller creature grappled by the kraken, that creature is swallowed, and the grapple ends. While swallowed, the creature is blinded and restrained, it has total cover against attacks and other effects outside the kraken, and it takes 42 (12d6) acid damage at the start of each of the kraken’s turns. If the kraken takes 50 damage or more on a single turn from a creature inside it, the kraken must succeed on a DC 25 Constitution saving throw at the end of that turn or regurgitate all swallowed creatures, which fall prone in a space within 10 feet of the kraken. If the kraken dies, a swallowed creature is no longer restrained by it and can escape from the corpse using 15 feet of movement, exiting prone.",
+      "attacks": [
+        {
+          "attack_type": "WEAPON",
+          "damage_bonus": 10,
+          "damage_die_count": 3,
+          "damage_die_type": "D8",
+          "damage_type": "piercing",
+          "distance_unit": null,
+          "extra_damage_bonus": null,
+          "extra_damage_die_count": null,
+          "extra_damage_die_type": null,
+          "extra_damage_type": null,
+          "long_range": null,
+          "name": "Bite attack",
+          "parent": "srd_kraken_bite",
+          "range": null,
+          "reach": 5,
+          "target_creature_only": false,
+          "to_hit_mod": 17
+        }
+      ]
+    },
+    {
+      "name": "Tentacle",
+      "section": "ACTION",
+      "order": 2,
+      "description": "Melee Weapon Attack: +17 to hit, reach 30 ft., one target. Hit: 20 (3d6 + 10) bludgeoning damage, and the target is grappled (escape DC 18). Until this grapple ends, the target is restrained. The kraken has ten tentacles, each of which can grapple one target.",
+      "attacks": [
+        {
+          "attack_type": "WEAPON",
+          "damage_bonus": 10,
+          "damage_die_count": 3,
+          "damage_die_type": "D6",
+          "damage_type": "bludgeoning",
+          "distance_unit": null,
+          "extra_damage_bonus": null,
+          "extra_damage_die_count": null,
+          "extra_damage_die_type": null,
+          "extra_damage_type": null,
+          "long_range": null,
+          "name": "Tentacle attack",
+          "parent": "srd_kraken_tentacle",
+          "range": null,
+          "reach": 30,
+          "target_creature_only": false,
+          "to_hit_mod": 17
+        }
+      ]
+    },
+    {
+      "name": "Fling",
+      "section": "ACTION",
+      "order": 3,
+      "description": "One Large or smaller object held or creature grappled by the kraken is thrown up to 60 feet in a random direction and knocked prone. If a thrown target strikes a solid surface, the target takes 3 (1d6) bludgeoning damage for every 10 feet it was thrown. If the target is thrown at another creature, that creature must succeed on a DC 18 Dexterity saving throw or take the same damage and be knocked prone.",
+      "attacks": []
+    },
+    {
+      "name": "Lightning Storm",
+      "section": "ACTION",
+      "order": 4,
+      "description": "The kraken magically creates three bolts of lightning, each of which can strike a target the kraken can see within 120 feet of it. A target must make a DC 23 Dexterity saving throw, taking 22 (4d10) lightning damage on a failed save, or half as much damage on a successful one.",
+      "attacks": []
+    },
+    {
+      "name": "Tentacle Attack or Fling",
+      "section": "LEGENDARY_ACTION",
+      "order": 0,
+      "description": "The kraken makes one tentacle attack or uses its Fling.",
+      "attacks": []
+    },
+    {
+      "name": "Lightning Storm",
+      "section": "LEGENDARY_ACTION",
+      "order": 1,
+      "cost": 2,
+      "description": "The kraken uses Lightning Storm.",
+      "attacks": []
+    },
+    {
+      "name": "Ink Cloud",
+      "section": "LEGENDARY_ACTION",
+      "order": 2,
+      "cost": 3,
+      "description": "While underwater, the kraken expels an ink cloud in a 60---foot radius. The cloud spreads around corners, and that area is heavily obscured to creatures other than the kraken. Each creature other than the kraken that ends its turn there must succeed on a DC 23 Constitution saving throw, taking 16 (3d10) poison damage on a failed save, or half as much damage on a successful one. A strong current disperses the cloud, which otherwise disappears at the end of the kraken’s next turn.",
+      "attacks": []
+    }
+  ],
+  "typeLine": "Gargantuan monstrosity (titan), chaotic evil",
+  "experiencePoints": 50000,
+  "sourcePages": [
+    324,
+    325
+  ],
+  "reviewStatus": "reviewed",
+  "reviewEvidence": {
+    "source": {
+      "book": "SRD 5.1",
+      "sha256": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+      "pages": [
+        324,
+        325
+      ],
+      "url": "https://media.wizards.com/2023/downloads/dnd/SRD_CC_v5.1.pdf"
+    },
+    "contentHash": "c6b85eddec27c86ca405e4da4038920fe2f840c3a6f0396b2b8406d0f66ba454",
+    "method": "Complete field-by-field and ordered digital source comparison; source-image review of substantive differences and variants.",
+    "checks": [
+      "Every source stat block located independently by printed heading and column order.",
+      "All ability scores and printed modifiers, AC, HP/dice, movement, saves, skills, defenses, senses, languages, CR and XP compared.",
+      "Complete feature wording and usage limits retained in source order with separate action, reaction, and legendary-action sections.",
+      "Printed discrepancies checked on source images: bear attacks, dragon movement, Solar death threshold, devil CR/immunities, swarm skills, NPC HP/skills, Kraken attacks, Purple Worm attacks, Assassin damage and Harpy/Werewolf wording.",
+      "Structured attack hit bonuses, reach, ranges, and primary damage synchronized with source text."
+    ]
+  }
+}

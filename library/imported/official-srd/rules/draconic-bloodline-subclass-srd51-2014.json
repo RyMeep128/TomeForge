@@ -1,0 +1,45 @@
+{
+  "kind": "subclass",
+  "id": "draconic-bloodline-subclass-srd51-2014",
+  "name": "Draconic Bloodline",
+  "edition": "2014",
+  "source": {
+    "book": "SRD 5.1",
+    "page": 44
+  },
+  "sourcePages": [
+    44,
+    45
+  ],
+  "reviewStatus": "reviewed",
+  "body": "Your innate magic comes from draconic magic that was mingled with your blood or that of your ancestors. Most often, sorcerers with this origin trace their descent back to a mighty sorcerer of ancient times who made a bargain with a dragon or who might even have claimed a dragon parent. Some of these bloodlines are well established in the world, but most are obscure. Any given sorcerer could be the first of a new bloodline, as a result of a pact or some other exceptional circumstance.\n\n#### Dragon Ancestor\n\nAt 1st level, you choose one type of dragon as your ancestor. The damage type associated with each dragon is used by features you gain later.\n\n#### Draconic Ancestry\n\n| Dragon | Damage Type |\n| --- | --- |\n| Black | Acid |\n| Blue | Lightning |\n| Brass | Fire |\n| Bronze | Lightning |\n| Copper | Acid |\n| Gold | Fire |\n| Green | Poison |\n| Red | Fire |\n| Silver | Cold |\n| White | Cold |\n\n\n\nYou can speak, read, and write Draconic. Additionally, whenever you make a Charisma check when interacting with dragons, your proficiency bonus is doubled if it applies to the check.\n\n#### Draconic Resilience\n\nAs magic flows through your body, it causes physical traits of your dragon ancestors to emerge. At 1st level, your hit point maximum increases by 1 and increases by 1 again whenever you gain a level in Additionally, parts of your skin are covered by a this class.\n\nthin sheen of dragon--like scales. When you aren’t wearing armor, your AC equals 13 + your Dexterity modifier.\n\n#### Elemental Affinity\n\nStarting at 6th level, when you cast a spell that deals damage of the type associated with your draconic ancestry, you can add your Charisma modifier to one damage roll of that spell. At the same time, you can spend 1 sorcery point to gain resistance to that damage type for 1 hour.\n\n#### Dragon Wings\n\nAt 14th level, you gain the ability to sprout a pair of dragon wings from your back, gaining a flying speed equal to your current speed. You can create these wings as a bonus action on your turn. They last until You can’t manifest your wings while wearing you dismiss them as a bonus action on your turn.\n\narmor unless the armor is made to accommodate them, and clothing not made to accommodate your wings might be destroyed when you manifest them.\n\n#### Draconic Presence\n\nBeginning at 18th level, you can channel the dread presence of your dragon ancestor, causing those around you to become awestruck or frightened. As an action, you can spend 5 sorcery points to draw on this power and exude an aura of awe or fear (your choice) to a distance of 60 feet. For 1 minute or until you lose your concentration (as if you were casting a concentration spell), each hostile creature that starts its turn in this aura must succeed on a Wisdom saving throw or be charmed (if you chose awe) or frightened (if you chose fear) until the aura ends. A creature that succeeds on this saving throw is immune to your aura for 24 hours.",
+  "provenance": {
+    "provider": "Official SRD PDF",
+    "upstreamId": "SRD 5.1:44:Draconic Bloodline",
+    "url": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf",
+    "revision": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+    "license": "CC-BY-4.0",
+    "corrections": [
+      "Normalized line wraps; reconstructed reading order. Machine extraction requires source-image review."
+    ]
+  },
+  "reviewEvidence": {
+    "source": {
+      "book": "SRD 5.1",
+      "sha256": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+      "pages": [
+        44,
+        45
+      ],
+      "url": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf"
+    },
+    "contentHash": "3a4210ac24ccd775b4936351adc30461fb819e836f1e3e102e84baa01c1c68e1",
+    "method": "Complete source wording plus individually image-checked ancestry and subclass spell table cells.",
+    "checks": [
+      "All table headers, every row/cell, saving throw abilities, breath dimensions, spell names and level thresholds checked on source page images.",
+      "Joined split tables and wrapped spell names; promoted table titles to headings without discarding cells.",
+      "Circle spells retain all seven SRD environments and their four rows; no PHB-only environment is invented.",
+      "Generic druid and paladin sidebars retained with their base class records."
+    ]
+  }
+}

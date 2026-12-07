@@ -1,0 +1,2861 @@
+{
+  "sourceHash": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+  "compared": 319,
+  "entries": [
+    {
+      "id": "acid-arrow-srd51-2014",
+      "name": "Acid Arrow",
+      "fields": [],
+      "pages": [
+        114
+      ]
+    },
+    {
+      "id": "acid-splash-srd51-2014",
+      "name": "Acid Splash",
+      "fields": [
+        "description",
+        "higherLevel"
+      ],
+      "pages": [
+        114
+      ]
+    },
+    {
+      "id": "aid-srd51-2014",
+      "name": "Aid",
+      "fields": [],
+      "pages": [
+        114
+      ]
+    },
+    {
+      "id": "alarm-srd51-2014",
+      "name": "Alarm",
+      "fields": [],
+      "pages": [
+        114
+      ]
+    },
+    {
+      "id": "alter-self-srd51-2014",
+      "name": "Alter Self",
+      "fields": [],
+      "pages": [
+        114,
+        115
+      ]
+    },
+    {
+      "id": "animal-friendship-srd51-2014",
+      "name": "Animal Friendship",
+      "fields": [],
+      "pages": [
+        115
+      ]
+    },
+    {
+      "id": "animal-messenger-srd51-2014",
+      "name": "Animal Messenger",
+      "fields": [],
+      "pages": [
+        115
+      ]
+    },
+    {
+      "id": "animal-shapes-srd51-2014",
+      "name": "Animal Shapes",
+      "fields": [],
+      "pages": [
+        115
+      ]
+    },
+    {
+      "id": "animate-dead-srd51-2014",
+      "name": "Animate Dead",
+      "fields": [
+        "description"
+      ],
+      "pages": [
+        115,
+        116
+      ]
+    },
+    {
+      "id": "animate-objects-srd51-2014",
+      "name": "Animate Objects",
+      "fields": [
+        "description"
+      ],
+      "pages": [
+        116
+      ]
+    },
+    {
+      "id": "antilife-shell-srd51-2014",
+      "name": "Antilife Shell",
+      "fields": [
+        "range"
+      ],
+      "pages": [
+        116,
+        117
+      ]
+    },
+    {
+      "id": "antimagic-field-srd51-2014",
+      "name": "Antimagic Field",
+      "fields": [
+        "range"
+      ],
+      "pages": [
+        117
+      ]
+    },
+    {
+      "id": "antipathysympathy-srd51-2014",
+      "name": "Antipathy/Sympathy",
+      "fields": [],
+      "pages": [
+        117,
+        118
+      ]
+    },
+    {
+      "id": "arcane-eye-srd51-2014",
+      "name": "Arcane Eye",
+      "fields": [],
+      "pages": [
+        118
+      ]
+    },
+    {
+      "id": "arcane-hand-srd51-2014",
+      "name": "Arcane Hand",
+      "fields": [],
+      "pages": [
+        118
+      ]
+    },
+    {
+      "id": "arcane-lock-srd51-2014",
+      "name": "Arcane Lock",
+      "fields": [],
+      "pages": [
+        118,
+        119
+      ]
+    },
+    {
+      "id": "arcane-sword-srd51-2014",
+      "name": "Arcane Sword",
+      "fields": [],
+      "pages": [
+        119
+      ]
+    },
+    {
+      "id": "arcanists-magic-aura-srd51-2014",
+      "name": "Arcanist's Magic Aura",
+      "fields": [],
+      "pages": [
+        119
+      ]
+    },
+    {
+      "id": "astral-projection-srd51-2014",
+      "name": "Astral Projection",
+      "fields": [],
+      "pages": [
+        119,
+        120
+      ]
+    },
+    {
+      "id": "augury-srd51-2014",
+      "name": "Augury",
+      "fields": [
+        "description"
+      ],
+      "pages": [
+        120
+      ]
+    },
+    {
+      "id": "awaken-srd51-2014",
+      "name": "Awaken",
+      "fields": [
+        "description"
+      ],
+      "pages": [
+        120
+      ]
+    },
+    {
+      "id": "bane-srd51-2014",
+      "name": "Bane",
+      "fields": [],
+      "pages": [
+        120
+      ]
+    },
+    {
+      "id": "banishment-srd51-2014",
+      "name": "Banishment",
+      "fields": [],
+      "pages": [
+        120,
+        121
+      ]
+    },
+    {
+      "id": "barkskin-srd51-2014",
+      "name": "Barkskin",
+      "fields": [],
+      "pages": [
+        121
+      ]
+    },
+    {
+      "id": "beacon-of-hope-srd51-2014",
+      "name": "Beacon of Hope",
+      "fields": [],
+      "pages": [
+        121
+      ]
+    },
+    {
+      "id": "bestow-curse-srd51-2014",
+      "name": "Bestow Curse",
+      "fields": [
+        "description"
+      ],
+      "pages": [
+        121
+      ]
+    },
+    {
+      "id": "black-tentacles-srd51-2014",
+      "name": "Black Tentacles",
+      "fields": [],
+      "pages": [
+        121
+      ]
+    },
+    {
+      "id": "blade-barrier-srd51-2014",
+      "name": "Blade Barrier",
+      "fields": [],
+      "pages": [
+        122
+      ]
+    },
+    {
+      "id": "bless-srd51-2014",
+      "name": "Bless",
+      "fields": [],
+      "pages": [
+        122
+      ]
+    },
+    {
+      "id": "blight-srd51-2014",
+      "name": "Blight",
+      "fields": [
+        "description",
+        "higherLevel"
+      ],
+      "pages": [
+        122
+      ]
+    },
+    {
+      "id": "blindnessdeafness-srd51-2014",
+      "name": "Blindness/Deafness",
+      "fields": [],
+      "pages": [
+        122
+      ]
+    },
+    {
+      "id": "blink-srd51-2014",
+      "name": "Blink",
+      "fields": [],
+      "pages": [
+        122,
+        123
+      ]
+    },
+    {
+      "id": "blur-srd51-2014",
+      "name": "Blur",
+      "fields": [],
+      "pages": [
+        123
+      ]
+    },
+    {
+      "id": "branding-smite-srd51-2014",
+      "name": "Branding Smite",
+      "fields": [],
+      "pages": [
+        123
+      ]
+    },
+    {
+      "id": "burning-hands-srd51-2014",
+      "name": "Burning Hands",
+      "fields": [
+        "range"
+      ],
+      "pages": [
+        123
+      ]
+    },
+    {
+      "id": "call-lightning-srd51-2014",
+      "name": "Call Lightning",
+      "fields": [],
+      "pages": [
+        123
+      ]
+    },
+    {
+      "id": "calm-emotions-srd51-2014",
+      "name": "Calm Emotions",
+      "fields": [
+        "description"
+      ],
+      "pages": [
+        123,
+        124
+      ]
+    },
+    {
+      "id": "chain-lightning-srd51-2014",
+      "name": "Chain Lightning",
+      "fields": [],
+      "pages": [
+        124
+      ]
+    },
+    {
+      "id": "charm-person-srd51-2014",
+      "name": "Charm Person",
+      "fields": [],
+      "pages": [
+        124
+      ]
+    },
+    {
+      "id": "chill-touch-srd51-2014",
+      "name": "Chill Touch",
+      "fields": [
+        "description",
+        "higherLevel"
+      ],
+      "pages": [
+        124
+      ]
+    },
+    {
+      "id": "circle-of-death-srd51-2014",
+      "name": "Circle of Death",
+      "fields": [],
+      "pages": [
+        124
+      ]
+    },
+    {
+      "id": "clairvoyance-srd51-2014",
+      "name": "Clairvoyance",
+      "fields": [],
+      "pages": [
+        124,
+        125
+      ]
+    },
+    {
+      "id": "clone-srd51-2014",
+      "name": "Clone",
+      "fields": [],
+      "pages": [
+        125
+      ]
+    },
+    {
+      "id": "cloudkill-srd51-2014",
+      "name": "Cloudkill",
+      "fields": [],
+      "pages": [
+        125
+      ]
+    },
+    {
+      "id": "color-spray-srd51-2014",
+      "name": "Color Spray",
+      "fields": [
+        "range"
+      ],
+      "pages": [
+        125
+      ]
+    },
+    {
+      "id": "command-srd51-2014",
+      "name": "Command",
+      "fields": [
+        "description"
+      ],
+      "pages": [
+        125,
+        126
+      ]
+    },
+    {
+      "id": "commune-srd51-2014",
+      "name": "Commune",
+      "fields": [
+        "description"
+      ],
+      "pages": [
+        126
+      ]
+    },
+    {
+      "id": "commune-with-nature-srd51-2014",
+      "name": "Commune with Nature",
+      "fields": [],
+      "pages": [
+        126
+      ]
+    },
+    {
+      "id": "comprehend-languages-srd51-2014",
+      "name": "Comprehend Languages",
+      "fields": [],
+      "pages": [
+        126
+      ]
+    },
+    {
+      "id": "compulsion-srd51-2014",
+      "name": "Compulsion",
+      "fields": [
+        "description"
+      ],
+      "pages": [
+        126,
+        127
+      ]
+    },
+    {
+      "id": "cone-of-cold-srd51-2014",
+      "name": "Cone of Cold",
+      "fields": [
+        "range"
+      ],
+      "pages": [
+        127
+      ]
+    },
+    {
+      "id": "confusion-srd51-2014",
+      "name": "Confusion",
+      "fields": [
+        "components"
+      ],
+      "pages": [
+        127
+      ]
+    },
+    {
+      "id": "conjure-animals-srd51-2014",
+      "name": "Conjure Animals",
+      "fields": [
+        "description",
+        "higherLevel"
+      ],
+      "pages": [
+        127
+      ]
+    },
+    {
+      "id": "conjure-celestial-srd51-2014",
+      "name": "Conjure Celestial",
+      "fields": [
+        "description"
+      ],
+      "pages": [
+        127,
+        128
+      ]
+    },
+    {
+      "id": "conjure-elemental-srd51-2014",
+      "name": "Conjure Elemental",
+      "fields": [
+        "description"
+      ],
+      "pages": [
+        128
+      ]
+    },
+    {
+      "id": "conjure-fey-srd51-2014",
+      "name": "Conjure Fey",
+      "fields": [
+        "description"
+      ],
+      "pages": [
+        128
+      ]
+    },
+    {
+      "id": "conjure-minor-elementals-srd51-2014",
+      "name": "Conjure Minor Elementals",
+      "fields": [
+        "description"
+      ],
+      "pages": [
+        128,
+        129
+      ]
+    },
+    {
+      "id": "conjure-woodland-beings-srd51-2014",
+      "name": "Conjure Woodland Beings",
+      "fields": [
+        "description"
+      ],
+      "pages": [
+        129
+      ]
+    },
+    {
+      "id": "contact-other-plane-srd51-2014",
+      "name": "Contact Other Plane",
+      "fields": [
+        "description"
+      ],
+      "pages": [
+        129
+      ]
+    },
+    {
+      "id": "contagion-srd51-2014",
+      "name": "Contagion",
+      "fields": [],
+      "pages": [
+        129,
+        130
+      ]
+    },
+    {
+      "id": "contingency-srd51-2014",
+      "name": "Contingency",
+      "fields": [],
+      "pages": [
+        130
+      ]
+    },
+    {
+      "id": "continual-flame-srd51-2014",
+      "name": "Continual Flame",
+      "fields": [],
+      "pages": [
+        130
+      ]
+    },
+    {
+      "id": "control-water-srd51-2014",
+      "name": "Control Water",
+      "fields": [
+        "description"
+      ],
+      "pages": [
+        130,
+        131
+      ]
+    },
+    {
+      "id": "control-weather-srd51-2014",
+      "name": "Control Weather",
+      "fields": [
+        "range",
+        "description"
+      ],
+      "pages": [
+        131
+      ]
+    },
+    {
+      "id": "counterspell-srd51-2014",
+      "name": "Counterspell",
+      "fields": [
+        "castingTime"
+      ],
+      "pages": [
+        131
+      ]
+    },
+    {
+      "id": "create-food-and-water-srd51-2014",
+      "name": "Create Food and Water",
+      "fields": [],
+      "pages": [
+        131
+      ]
+    },
+    {
+      "id": "create-or-destroy-water-srd51-2014",
+      "name": "Create or Destroy Water",
+      "fields": [
+        "description"
+      ],
+      "pages": [
+        132
+      ]
+    },
+    {
+      "id": "create-undead-srd51-2014",
+      "name": "Create Undead",
+      "fields": [
+        "description"
+      ],
+      "pages": [
+        132
+      ]
+    },
+    {
+      "id": "creation-srd51-2014",
+      "name": "Creation",
+      "fields": [
+        "description"
+      ],
+      "pages": [
+        132
+      ]
+    },
+    {
+      "id": "cure-wounds-srd51-2014",
+      "name": "Cure Wounds",
+      "fields": [],
+      "pages": [
+        132,
+        133
+      ]
+    },
+    {
+      "id": "dancing-lights-srd51-2014",
+      "name": "Dancing Lights",
+      "fields": [],
+      "pages": [
+        133
+      ]
+    },
+    {
+      "id": "darkness-srd51-2014",
+      "name": "Darkness",
+      "fields": [],
+      "pages": [
+        133
+      ]
+    },
+    {
+      "id": "darkvision-srd51-2014",
+      "name": "Darkvision",
+      "fields": [],
+      "pages": [
+        133
+      ]
+    },
+    {
+      "id": "daylight-srd51-2014",
+      "name": "Daylight",
+      "fields": [],
+      "pages": [
+        133
+      ]
+    },
+    {
+      "id": "death-ward-srd51-2014",
+      "name": "Death Ward",
+      "fields": [],
+      "pages": [
+        133
+      ]
+    },
+    {
+      "id": "delayed-blast-fireball-srd51-2014",
+      "name": "Delayed Blast Fireball",
+      "fields": [],
+      "pages": [
+        133,
+        134
+      ]
+    },
+    {
+      "id": "demiplane-srd51-2014",
+      "name": "Demiplane",
+      "fields": [],
+      "pages": [
+        134
+      ]
+    },
+    {
+      "id": "detect-evil-and-good-srd51-2014",
+      "name": "Detect Evil and Good",
+      "fields": [],
+      "pages": [
+        134
+      ]
+    },
+    {
+      "id": "detect-magic-srd51-2014",
+      "name": "Detect Magic",
+      "fields": [],
+      "pages": [
+        134
+      ]
+    },
+    {
+      "id": "detect-poison-and-disease-srd51-2014",
+      "name": "Detect Poison and Disease",
+      "fields": [],
+      "pages": [
+        134
+      ]
+    },
+    {
+      "id": "detect-thoughts-srd51-2014",
+      "name": "Detect Thoughts",
+      "fields": [
+        "components"
+      ],
+      "pages": [
+        135
+      ]
+    },
+    {
+      "id": "dimension-door-srd51-2014",
+      "name": "Dimension Door",
+      "fields": [],
+      "pages": [
+        135
+      ]
+    },
+    {
+      "id": "disguise-self-srd51-2014",
+      "name": "Disguise Self",
+      "fields": [
+        "description"
+      ],
+      "pages": [
+        135
+      ]
+    },
+    {
+      "id": "disintegrate-srd51-2014",
+      "name": "Disintegrate",
+      "fields": [],
+      "pages": [
+        135,
+        136
+      ]
+    },
+    {
+      "id": "dispel-evil-and-good-srd51-2014",
+      "name": "Dispel Evil and Good",
+      "fields": [],
+      "pages": [
+        136
+      ]
+    },
+    {
+      "id": "dispel-magic-srd51-2014",
+      "name": "Dispel Magic",
+      "fields": [],
+      "pages": [
+        136
+      ]
+    },
+    {
+      "id": "divination-srd51-2014",
+      "name": "Divination",
+      "fields": [
+        "description"
+      ],
+      "pages": [
+        136
+      ]
+    },
+    {
+      "id": "divine-favor-srd51-2014",
+      "name": "Divine Favor",
+      "fields": [],
+      "pages": [
+        136,
+        137
+      ]
+    },
+    {
+      "id": "divine-word-srd51-2014",
+      "name": "Divine Word",
+      "fields": [
+        "description"
+      ],
+      "pages": [
+        137
+      ]
+    },
+    {
+      "id": "dominate-beast-srd51-2014",
+      "name": "Dominate Beast",
+      "fields": [],
+      "pages": [
+        137
+      ]
+    },
+    {
+      "id": "dominate-monster-srd51-2014",
+      "name": "Dominate Monster",
+      "fields": [],
+      "pages": [
+        137,
+        138
+      ]
+    },
+    {
+      "id": "dominate-person-srd51-2014",
+      "name": "Dominate Person",
+      "fields": [],
+      "pages": [
+        138
+      ]
+    },
+    {
+      "id": "dream-srd51-2014",
+      "name": "Dream",
+      "fields": [],
+      "pages": [
+        138
+      ]
+    },
+    {
+      "id": "druidcraft-srd51-2014",
+      "name": "Druidcraft",
+      "fields": [],
+      "pages": [
+        138,
+        139
+      ]
+    },
+    {
+      "id": "earthquake-srd51-2014",
+      "name": "Earthquake",
+      "fields": [
+        "description"
+      ],
+      "pages": [
+        139
+      ]
+    },
+    {
+      "id": "eldritch-blast-srd51-2014",
+      "name": "Eldritch Blast",
+      "fields": [],
+      "pages": [
+        139
+      ]
+    },
+    {
+      "id": "enhance-ability-srd51-2014",
+      "name": "Enhance Ability",
+      "fields": [],
+      "pages": [
+        139
+      ]
+    },
+    {
+      "id": "enlargereduce-srd51-2014",
+      "name": "Enlarge/Reduce",
+      "fields": [
+        "components"
+      ],
+      "pages": [
+        140
+      ]
+    },
+    {
+      "id": "entangle-srd51-2014",
+      "name": "Entangle",
+      "fields": [
+        "description"
+      ],
+      "pages": [
+        140
+      ]
+    },
+    {
+      "id": "enthrall-srd51-2014",
+      "name": "Enthrall",
+      "fields": [],
+      "pages": [
+        140
+      ]
+    },
+    {
+      "id": "etherealness-srd51-2014",
+      "name": "Etherealness",
+      "fields": [
+        "duration"
+      ],
+      "pages": [
+        140,
+        141
+      ]
+    },
+    {
+      "id": "expeditious-retreat-srd51-2014",
+      "name": "Expeditious Retreat",
+      "fields": [],
+      "pages": [
+        141
+      ]
+    },
+    {
+      "id": "eyebite-srd51-2014",
+      "name": "Eyebite",
+      "fields": [],
+      "pages": [
+        141
+      ]
+    },
+    {
+      "id": "fabricate-srd51-2014",
+      "name": "Fabricate",
+      "fields": [],
+      "pages": [
+        141
+      ]
+    },
+    {
+      "id": "faerie-fire-srd51-2014",
+      "name": "Faerie Fire",
+      "fields": [],
+      "pages": [
+        141
+      ]
+    },
+    {
+      "id": "faithful-hound-srd51-2014",
+      "name": "Faithful Hound",
+      "fields": [],
+      "pages": [
+        142
+      ]
+    },
+    {
+      "id": "false-life-srd51-2014",
+      "name": "False Life",
+      "fields": [],
+      "pages": [
+        142
+      ]
+    },
+    {
+      "id": "fear-srd51-2014",
+      "name": "Fear",
+      "fields": [
+        "range"
+      ],
+      "pages": [
+        142
+      ]
+    },
+    {
+      "id": "feather-fall-srd51-2014",
+      "name": "Feather Fall",
+      "fields": [
+        "castingTime",
+        "components"
+      ],
+      "pages": [
+        142
+      ]
+    },
+    {
+      "id": "feeblemind-srd51-2014",
+      "name": "Feeblemind",
+      "fields": [],
+      "pages": [
+        142
+      ]
+    },
+    {
+      "id": "find-familiar-srd51-2014",
+      "name": "Find Familiar",
+      "fields": [],
+      "pages": [
+        143
+      ]
+    },
+    {
+      "id": "find-steed-srd51-2014",
+      "name": "Find Steed",
+      "fields": [
+        "description"
+      ],
+      "pages": [
+        143
+      ]
+    },
+    {
+      "id": "find-the-path-srd51-2014",
+      "name": "Find the Path",
+      "fields": [
+        "duration"
+      ],
+      "pages": [
+        143,
+        144
+      ]
+    },
+    {
+      "id": "find-traps-srd51-2014",
+      "name": "Find Traps",
+      "fields": [],
+      "pages": [
+        144
+      ]
+    },
+    {
+      "id": "finger-of-death-srd51-2014",
+      "name": "Finger of Death",
+      "fields": [],
+      "pages": [
+        144
+      ]
+    },
+    {
+      "id": "fireball-srd51-2014",
+      "name": "Fireball",
+      "fields": [],
+      "pages": [
+        144
+      ]
+    },
+    {
+      "id": "fire-bolt-srd51-2014",
+      "name": "Fire Bolt",
+      "fields": [
+        "description",
+        "higherLevel"
+      ],
+      "pages": [
+        144
+      ]
+    },
+    {
+      "id": "fire-shield-srd51-2014",
+      "name": "Fire Shield",
+      "fields": [
+        "components"
+      ],
+      "pages": [
+        144
+      ]
+    },
+    {
+      "id": "fire-storm-srd51-2014",
+      "name": "Fire Storm",
+      "fields": [],
+      "pages": [
+        145
+      ]
+    },
+    {
+      "id": "flame-blade-srd51-2014",
+      "name": "Flame Blade",
+      "fields": [],
+      "pages": [
+        145
+      ]
+    },
+    {
+      "id": "flame-strike-srd51-2014",
+      "name": "Flame Strike",
+      "fields": [],
+      "pages": [
+        145
+      ]
+    },
+    {
+      "id": "flaming-sphere-srd51-2014",
+      "name": "Flaming Sphere",
+      "fields": [],
+      "pages": [
+        145
+      ]
+    },
+    {
+      "id": "flesh-to-stone-srd51-2014",
+      "name": "Flesh to Stone",
+      "fields": [],
+      "pages": [
+        145,
+        146
+      ]
+    },
+    {
+      "id": "floating-disk-srd51-2014",
+      "name": "Floating Disk",
+      "fields": [
+        "description"
+      ],
+      "pages": [
+        146
+      ]
+    },
+    {
+      "id": "fly-srd51-2014",
+      "name": "Fly",
+      "fields": [],
+      "pages": [
+        146
+      ]
+    },
+    {
+      "id": "fog-cloud-srd51-2014",
+      "name": "Fog Cloud",
+      "fields": [],
+      "pages": [
+        146
+      ]
+    },
+    {
+      "id": "forbiddance-srd51-2014",
+      "name": "Forbiddance",
+      "fields": [
+        "duration"
+      ],
+      "pages": [
+        146
+      ]
+    },
+    {
+      "id": "forcecage-srd51-2014",
+      "name": "Forcecage",
+      "fields": [],
+      "pages": [
+        147
+      ]
+    },
+    {
+      "id": "foresight-srd51-2014",
+      "name": "Foresight",
+      "fields": [],
+      "pages": [
+        147
+      ]
+    },
+    {
+      "id": "freedom-of-movement-srd51-2014",
+      "name": "Freedom of Movement",
+      "fields": [],
+      "pages": [
+        147
+      ]
+    },
+    {
+      "id": "freezing-sphere-srd51-2014",
+      "name": "Freezing Sphere",
+      "fields": [],
+      "pages": [
+        147,
+        148
+      ]
+    },
+    {
+      "id": "gaseous-form-srd51-2014",
+      "name": "Gaseous Form",
+      "fields": [],
+      "pages": [
+        148
+      ]
+    },
+    {
+      "id": "gate-srd51-2014",
+      "name": "Gate",
+      "fields": [
+        "description"
+      ],
+      "pages": [
+        148
+      ]
+    },
+    {
+      "id": "geas-srd51-2014",
+      "name": "Geas",
+      "fields": [],
+      "pages": [
+        148
+      ]
+    },
+    {
+      "id": "gentle-repose-srd51-2014",
+      "name": "Gentle Repose",
+      "fields": [],
+      "pages": [
+        148,
+        149
+      ]
+    },
+    {
+      "id": "giant-insect-srd51-2014",
+      "name": "Giant Insect",
+      "fields": [
+        "description"
+      ],
+      "pages": [
+        149
+      ]
+    },
+    {
+      "id": "glibness-srd51-2014",
+      "name": "Glibness",
+      "fields": [],
+      "pages": [
+        149
+      ]
+    },
+    {
+      "id": "globe-of-invulnerability-srd51-2014",
+      "name": "Globe of Invulnerability",
+      "fields": [
+        "range"
+      ],
+      "pages": [
+        149
+      ]
+    },
+    {
+      "id": "glyph-of-warding-srd51-2014",
+      "name": "Glyph of Warding",
+      "fields": [],
+      "pages": [
+        149,
+        150
+      ]
+    },
+    {
+      "id": "goodberry-srd51-2014",
+      "name": "Goodberry",
+      "fields": [],
+      "pages": [
+        150
+      ]
+    },
+    {
+      "id": "grease-srd51-2014",
+      "name": "Grease",
+      "fields": [],
+      "pages": [
+        150
+      ]
+    },
+    {
+      "id": "greater-invisibility-srd51-2014",
+      "name": "Greater Invisibility",
+      "fields": [],
+      "pages": [
+        150
+      ]
+    },
+    {
+      "id": "greater-restoration-srd51-2014",
+      "name": "Greater Restoration",
+      "fields": [],
+      "pages": [
+        150
+      ]
+    },
+    {
+      "id": "guardian-of-faith-srd51-2014",
+      "name": "Guardian of Faith",
+      "fields": [],
+      "pages": [
+        150,
+        151
+      ]
+    },
+    {
+      "id": "guards-and-wards-srd51-2014",
+      "name": "Guards and Wards",
+      "fields": [],
+      "pages": [
+        151
+      ]
+    },
+    {
+      "id": "guidance-srd51-2014",
+      "name": "Guidance",
+      "fields": [],
+      "pages": [
+        151
+      ]
+    },
+    {
+      "id": "guiding-bolt-srd51-2014",
+      "name": "Guiding Bolt",
+      "fields": [],
+      "pages": [
+        151,
+        152
+      ]
+    },
+    {
+      "id": "gust-of-wind-srd51-2014",
+      "name": "Gust of Wind",
+      "fields": [
+        "range"
+      ],
+      "pages": [
+        152
+      ]
+    },
+    {
+      "id": "hallow-srd51-2014",
+      "name": "Hallow",
+      "fields": [
+        "description"
+      ],
+      "pages": [
+        152
+      ]
+    },
+    {
+      "id": "hallucinatory-terrain-srd51-2014",
+      "name": "Hallucinatory Terrain",
+      "fields": [],
+      "pages": [
+        152,
+        153
+      ]
+    },
+    {
+      "id": "harm-srd51-2014",
+      "name": "Harm",
+      "fields": [],
+      "pages": [
+        153
+      ]
+    },
+    {
+      "id": "haste-srd51-2014",
+      "name": "Haste",
+      "fields": [],
+      "pages": [
+        153
+      ]
+    },
+    {
+      "id": "heal-srd51-2014",
+      "name": "Heal",
+      "fields": [],
+      "pages": [
+        153
+      ]
+    },
+    {
+      "id": "healing-word-srd51-2014",
+      "name": "Healing Word",
+      "fields": [],
+      "pages": [
+        153
+      ]
+    },
+    {
+      "id": "heat-metal-srd51-2014",
+      "name": "Heat Metal",
+      "fields": [],
+      "pages": [
+        153,
+        154
+      ]
+    },
+    {
+      "id": "hellish-rebuke-srd51-2014",
+      "name": "Hellish Rebuke",
+      "fields": [
+        "castingTime"
+      ],
+      "pages": [
+        154
+      ]
+    },
+    {
+      "id": "heroes-feast-srd51-2014",
+      "name": "Heroes' Feast",
+      "fields": [],
+      "pages": [
+        154
+      ]
+    },
+    {
+      "id": "heroism-srd51-2014",
+      "name": "Heroism",
+      "fields": [],
+      "pages": [
+        154
+      ]
+    },
+    {
+      "id": "hideous-laughter-srd51-2014",
+      "name": "Hideous Laughter",
+      "fields": [
+        "description"
+      ],
+      "pages": [
+        154
+      ]
+    },
+    {
+      "id": "hold-monster-srd51-2014",
+      "name": "Hold Monster",
+      "fields": [
+        "components"
+      ],
+      "pages": [
+        154
+      ]
+    },
+    {
+      "id": "hold-person-srd51-2014",
+      "name": "Hold Person",
+      "fields": [],
+      "pages": [
+        154,
+        155
+      ]
+    },
+    {
+      "id": "holy-aura-srd51-2014",
+      "name": "Holy Aura",
+      "fields": [],
+      "pages": [
+        155
+      ]
+    },
+    {
+      "id": "hunters-mark-srd51-2014",
+      "name": "Hunter's Mark",
+      "fields": [],
+      "pages": [
+        155
+      ]
+    },
+    {
+      "id": "hypnotic-pattern-srd51-2014",
+      "name": "Hypnotic Pattern",
+      "fields": [],
+      "pages": [
+        155
+      ]
+    },
+    {
+      "id": "ice-storm-srd51-2014",
+      "name": "Ice Storm",
+      "fields": [],
+      "pages": [
+        155
+      ]
+    },
+    {
+      "id": "identify-srd51-2014",
+      "name": "Identify",
+      "fields": [],
+      "pages": [
+        155,
+        156
+      ]
+    },
+    {
+      "id": "illusory-script-srd51-2014",
+      "name": "Illusory Script",
+      "fields": [
+        "components"
+      ],
+      "pages": [
+        156
+      ]
+    },
+    {
+      "id": "imprisonment-srd51-2014",
+      "name": "Imprisonment",
+      "fields": [
+        "description"
+      ],
+      "pages": [
+        156,
+        157
+      ]
+    },
+    {
+      "id": "incendiary-cloud-srd51-2014",
+      "name": "Incendiary Cloud",
+      "fields": [],
+      "pages": [
+        157
+      ]
+    },
+    {
+      "id": "inflict-wounds-srd51-2014",
+      "name": "Inflict Wounds",
+      "fields": [],
+      "pages": [
+        157
+      ]
+    },
+    {
+      "id": "insect-plague-srd51-2014",
+      "name": "Insect Plague",
+      "fields": [],
+      "pages": [
+        157
+      ]
+    },
+    {
+      "id": "instant-summons-srd51-2014",
+      "name": "Instant Summons",
+      "fields": [],
+      "pages": [
+        157
+      ]
+    },
+    {
+      "id": "invisibility-srd51-2014",
+      "name": "Invisibility",
+      "fields": [],
+      "pages": [
+        157,
+        158
+      ]
+    },
+    {
+      "id": "irresistible-dance-srd51-2014",
+      "name": "Irresistible Dance",
+      "fields": [],
+      "pages": [
+        158
+      ]
+    },
+    {
+      "id": "jump-srd51-2014",
+      "name": "Jump",
+      "fields": [],
+      "pages": [
+        158
+      ]
+    },
+    {
+      "id": "knock-srd51-2014",
+      "name": "Knock",
+      "fields": [],
+      "pages": [
+        158
+      ]
+    },
+    {
+      "id": "legend-lore-srd51-2014",
+      "name": "Legend Lore",
+      "fields": [
+        "components"
+      ],
+      "pages": [
+        158
+      ]
+    },
+    {
+      "id": "lesser-restoration-srd51-2014",
+      "name": "Lesser Restoration",
+      "fields": [],
+      "pages": [
+        158
+      ]
+    },
+    {
+      "id": "levitate-srd51-2014",
+      "name": "Levitate",
+      "fields": [],
+      "pages": [
+        158,
+        159
+      ]
+    },
+    {
+      "id": "light-srd51-2014",
+      "name": "Light",
+      "fields": [],
+      "pages": [
+        159
+      ]
+    },
+    {
+      "id": "lightning-bolt-srd51-2014",
+      "name": "Lightning Bolt",
+      "fields": [
+        "range"
+      ],
+      "pages": [
+        159
+      ]
+    },
+    {
+      "id": "locate-animals-or-plants-srd51-2014",
+      "name": "Locate Animals or Plants",
+      "fields": [],
+      "pages": [
+        159
+      ]
+    },
+    {
+      "id": "locate-creature-srd51-2014",
+      "name": "Locate Creature",
+      "fields": [],
+      "pages": [
+        159
+      ]
+    },
+    {
+      "id": "locate-object-srd51-2014",
+      "name": "Locate Object",
+      "fields": [],
+      "pages": [
+        159,
+        160
+      ]
+    },
+    {
+      "id": "longstrider-srd51-2014",
+      "name": "Longstrider",
+      "fields": [
+        "higherLevel"
+      ],
+      "pages": [
+        160
+      ]
+    },
+    {
+      "id": "mage-armor-srd51-2014",
+      "name": "Mage Armor",
+      "fields": [],
+      "pages": [
+        160
+      ]
+    },
+    {
+      "id": "mage-hand-srd51-2014",
+      "name": "Mage Hand",
+      "fields": [],
+      "pages": [
+        160
+      ]
+    },
+    {
+      "id": "magic-circle-srd51-2014",
+      "name": "Magic Circle",
+      "fields": [],
+      "pages": [
+        160
+      ]
+    },
+    {
+      "id": "magic-jar-srd51-2014",
+      "name": "Magic Jar",
+      "fields": [],
+      "pages": [
+        160,
+        161
+      ]
+    },
+    {
+      "id": "magic-missile-srd51-2014",
+      "name": "Magic Missile",
+      "fields": [],
+      "pages": [
+        161
+      ]
+    },
+    {
+      "id": "magic-mouth-srd51-2014",
+      "name": "Magic Mouth",
+      "fields": [],
+      "pages": [
+        161
+      ]
+    },
+    {
+      "id": "magic-weapon-srd51-2014",
+      "name": "Magic Weapon",
+      "fields": [],
+      "pages": [
+        161,
+        162
+      ]
+    },
+    {
+      "id": "magnificent-mansion-srd51-2014",
+      "name": "Magnificent Mansion",
+      "fields": [],
+      "pages": [
+        162
+      ]
+    },
+    {
+      "id": "major-image-srd51-2014",
+      "name": "Major Image",
+      "fields": [],
+      "pages": [
+        162
+      ]
+    },
+    {
+      "id": "mass-cure-wounds-srd51-2014",
+      "name": "Mass Cure Wounds",
+      "fields": [
+        "school"
+      ],
+      "pages": [
+        162
+      ]
+    },
+    {
+      "id": "mass-heal-srd51-2014",
+      "name": "Mass Heal",
+      "fields": [
+        "school"
+      ],
+      "pages": [
+        163
+      ]
+    },
+    {
+      "id": "mass-healing-word-srd51-2014",
+      "name": "Mass Healing Word",
+      "fields": [],
+      "pages": [
+        163
+      ]
+    },
+    {
+      "id": "mass-suggestion-srd51-2014",
+      "name": "Mass Suggestion",
+      "fields": [],
+      "pages": [
+        163
+      ]
+    },
+    {
+      "id": "maze-srd51-2014",
+      "name": "Maze",
+      "fields": [],
+      "pages": [
+        163
+      ]
+    },
+    {
+      "id": "meld-into-stone-srd51-2014",
+      "name": "Meld into Stone",
+      "fields": [],
+      "pages": [
+        163,
+        164
+      ]
+    },
+    {
+      "id": "mending-srd51-2014",
+      "name": "Mending",
+      "fields": [
+        "description"
+      ],
+      "pages": [
+        164
+      ]
+    },
+    {
+      "id": "message-srd51-2014",
+      "name": "Message",
+      "fields": [],
+      "pages": [
+        164
+      ]
+    },
+    {
+      "id": "meteor-swarm-srd51-2014",
+      "name": "Meteor Swarm",
+      "fields": [],
+      "pages": [
+        164
+      ]
+    },
+    {
+      "id": "mind-blank-srd51-2014",
+      "name": "Mind Blank",
+      "fields": [],
+      "pages": [
+        164
+      ]
+    },
+    {
+      "id": "minor-illusion-srd51-2014",
+      "name": "Minor Illusion",
+      "fields": [],
+      "pages": [
+        164,
+        165
+      ]
+    },
+    {
+      "id": "mirage-arcane-srd51-2014",
+      "name": "Mirage Arcane",
+      "fields": [],
+      "pages": [
+        165
+      ]
+    },
+    {
+      "id": "mirror-image-srd51-2014",
+      "name": "Mirror Image",
+      "fields": [
+        "description"
+      ],
+      "pages": [
+        165
+      ]
+    },
+    {
+      "id": "mislead-srd51-2014",
+      "name": "Mislead",
+      "fields": [],
+      "pages": [
+        165
+      ]
+    },
+    {
+      "id": "misty-step-srd51-2014",
+      "name": "Misty Step",
+      "fields": [],
+      "pages": [
+        165,
+        166
+      ]
+    },
+    {
+      "id": "modify-memory-srd51-2014",
+      "name": "Modify Memory",
+      "fields": [
+        "description"
+      ],
+      "pages": [
+        166
+      ]
+    },
+    {
+      "id": "moonbeam-srd51-2014",
+      "name": "Moonbeam",
+      "fields": [],
+      "pages": [
+        166
+      ]
+    },
+    {
+      "id": "move-earth-srd51-2014",
+      "name": "Move Earth",
+      "fields": [],
+      "pages": [
+        166,
+        167
+      ]
+    },
+    {
+      "id": "nondetection-srd51-2014",
+      "name": "Nondetection",
+      "fields": [],
+      "pages": [
+        167
+      ]
+    },
+    {
+      "id": "pass-without-trace-srd51-2014",
+      "name": "Pass without Trace",
+      "fields": [],
+      "pages": [
+        167
+      ]
+    },
+    {
+      "id": "passwall-srd51-2014",
+      "name": "Passwall",
+      "fields": [],
+      "pages": [
+        167
+      ]
+    },
+    {
+      "id": "phantasmal-killer-srd51-2014",
+      "name": "Phantasmal Killer",
+      "fields": [
+        "description"
+      ],
+      "pages": [
+        167
+      ]
+    },
+    {
+      "id": "phantom-steed-srd51-2014",
+      "name": "Phantom Steed",
+      "fields": [],
+      "pages": [
+        167,
+        168
+      ]
+    },
+    {
+      "id": "planar-ally-srd51-2014",
+      "name": "Planar Ally",
+      "fields": [
+        "description"
+      ],
+      "pages": [
+        168
+      ]
+    },
+    {
+      "id": "planar-binding-srd51-2014",
+      "name": "Planar Binding",
+      "fields": [],
+      "pages": [
+        168
+      ]
+    },
+    {
+      "id": "plane-shift-srd51-2014",
+      "name": "Plane Shift",
+      "fields": [
+        "description"
+      ],
+      "pages": [
+        168,
+        169
+      ]
+    },
+    {
+      "id": "plant-growth-srd51-2014",
+      "name": "Plant Growth",
+      "fields": [
+        "castingTime"
+      ],
+      "pages": [
+        169
+      ]
+    },
+    {
+      "id": "poison-spray-srd51-2014",
+      "name": "Poison Spray",
+      "fields": [
+        "description",
+        "higherLevel"
+      ],
+      "pages": [
+        169
+      ]
+    },
+    {
+      "id": "polymorph-srd51-2014",
+      "name": "Polymorph",
+      "fields": [
+        "description"
+      ],
+      "pages": [
+        169
+      ]
+    },
+    {
+      "id": "power-word-kill-srd51-2014",
+      "name": "Power Word Kill",
+      "fields": [],
+      "pages": [
+        170
+      ]
+    },
+    {
+      "id": "power-word-stun-srd51-2014",
+      "name": "Power Word Stun",
+      "fields": [],
+      "pages": [
+        170
+      ]
+    },
+    {
+      "id": "prayer-of-healing-srd51-2014",
+      "name": "Prayer of Healing",
+      "fields": [],
+      "pages": [
+        170
+      ]
+    },
+    {
+      "id": "prestidigitation-srd51-2014",
+      "name": "Prestidigitation",
+      "fields": [
+        "duration"
+      ],
+      "pages": [
+        170
+      ]
+    },
+    {
+      "id": "prismatic-spray-srd51-2014",
+      "name": "Prismatic Spray",
+      "fields": [
+        "range",
+        "description"
+      ],
+      "pages": [
+        170,
+        171
+      ]
+    },
+    {
+      "id": "prismatic-wall-srd51-2014",
+      "name": "Prismatic Wall",
+      "fields": [
+        "description"
+      ],
+      "pages": [
+        171
+      ]
+    },
+    {
+      "id": "private-sanctum-srd51-2014",
+      "name": "Private Sanctum",
+      "fields": [],
+      "pages": [
+        171,
+        172
+      ]
+    },
+    {
+      "id": "produce-flame-srd51-2014",
+      "name": "Produce Flame",
+      "fields": [
+        "description",
+        "higherLevel"
+      ],
+      "pages": [
+        172
+      ]
+    },
+    {
+      "id": "programmed-illusion-srd51-2014",
+      "name": "Programmed Illusion",
+      "fields": [],
+      "pages": [
+        172
+      ]
+    },
+    {
+      "id": "project-image-srd51-2014",
+      "name": "Project Image",
+      "fields": [
+        "duration"
+      ],
+      "pages": [
+        172,
+        173
+      ]
+    },
+    {
+      "id": "protection-from-energy-srd51-2014",
+      "name": "Protection from Energy",
+      "fields": [],
+      "pages": [
+        173
+      ]
+    },
+    {
+      "id": "protection-from-evil-and-good-srd51-2014",
+      "name": "Protection from Evil and Good",
+      "fields": [],
+      "pages": [
+        173
+      ]
+    },
+    {
+      "id": "protection-from-poison-srd51-2014",
+      "name": "Protection from Poison",
+      "fields": [],
+      "pages": [
+        173
+      ]
+    },
+    {
+      "id": "purify-food-and-drink-srd51-2014",
+      "name": "Purify Food and Drink",
+      "fields": [],
+      "pages": [
+        173
+      ]
+    },
+    {
+      "id": "raise-dead-srd51-2014",
+      "name": "Raise Dead",
+      "fields": [],
+      "pages": [
+        173
+      ]
+    },
+    {
+      "id": "ray-of-enfeeblement-srd51-2014",
+      "name": "Ray of Enfeeblement",
+      "fields": [],
+      "pages": [
+        174
+      ]
+    },
+    {
+      "id": "ray-of-frost-srd51-2014",
+      "name": "Ray of Frost",
+      "fields": [
+        "description",
+        "higherLevel"
+      ],
+      "pages": [
+        174
+      ]
+    },
+    {
+      "id": "regenerate-srd51-2014",
+      "name": "Regenerate",
+      "fields": [],
+      "pages": [
+        174
+      ]
+    },
+    {
+      "id": "reincarnate-srd51-2014",
+      "name": "Reincarnate",
+      "fields": [
+        "description"
+      ],
+      "pages": [
+        174
+      ]
+    },
+    {
+      "id": "remove-curse-srd51-2014",
+      "name": "Remove Curse",
+      "fields": [],
+      "pages": [
+        174,
+        175
+      ]
+    },
+    {
+      "id": "resilient-sphere-srd51-2014",
+      "name": "Resilient Sphere",
+      "fields": [],
+      "pages": [
+        175
+      ]
+    },
+    {
+      "id": "resistance-srd51-2014",
+      "name": "Resistance",
+      "fields": [],
+      "pages": [
+        175
+      ]
+    },
+    {
+      "id": "resurrection-srd51-2014",
+      "name": "Resurrection",
+      "fields": [],
+      "pages": [
+        175
+      ]
+    },
+    {
+      "id": "reverse-gravity-srd51-2014",
+      "name": "Reverse Gravity",
+      "fields": [],
+      "pages": [
+        175
+      ]
+    },
+    {
+      "id": "revivify-srd51-2014",
+      "name": "Revivify",
+      "fields": [
+        "school"
+      ],
+      "pages": [
+        175,
+        176
+      ]
+    },
+    {
+      "id": "rope-trick-srd51-2014",
+      "name": "Rope Trick",
+      "fields": [
+        "description"
+      ],
+      "pages": [
+        176
+      ]
+    },
+    {
+      "id": "sacred-flame-srd51-2014",
+      "name": "Sacred Flame",
+      "fields": [
+        "description",
+        "higherLevel"
+      ],
+      "pages": [
+        176
+      ]
+    },
+    {
+      "id": "sanctuary-srd51-2014",
+      "name": "Sanctuary",
+      "fields": [],
+      "pages": [
+        176
+      ]
+    },
+    {
+      "id": "scorching-ray-srd51-2014",
+      "name": "Scorching Ray",
+      "fields": [],
+      "pages": [
+        176
+      ]
+    },
+    {
+      "id": "scrying-srd51-2014",
+      "name": "Scrying",
+      "fields": [],
+      "pages": [
+        176,
+        177
+      ]
+    },
+    {
+      "id": "secret-chest-srd51-2014",
+      "name": "Secret Chest",
+      "fields": [],
+      "pages": [
+        177
+      ]
+    },
+    {
+      "id": "see-invisibility-srd51-2014",
+      "name": "See Invisibility",
+      "fields": [
+        "description",
+        "components"
+      ],
+      "pages": [
+        177
+      ]
+    },
+    {
+      "id": "seeming-srd51-2014",
+      "name": "Seeming",
+      "fields": [],
+      "pages": [
+        177
+      ]
+    },
+    {
+      "id": "sending-srd51-2014",
+      "name": "Sending",
+      "fields": [],
+      "pages": [
+        177,
+        178
+      ]
+    },
+    {
+      "id": "sequester-srd51-2014",
+      "name": "Sequester",
+      "fields": [],
+      "pages": [
+        178
+      ]
+    },
+    {
+      "id": "shapechange-srd51-2014",
+      "name": "Shapechange",
+      "fields": [
+        "description"
+      ],
+      "pages": [
+        178
+      ]
+    },
+    {
+      "id": "shatter-srd51-2014",
+      "name": "Shatter",
+      "fields": [
+        "components"
+      ],
+      "pages": [
+        178,
+        179
+      ]
+    },
+    {
+      "id": "shield-srd51-2014",
+      "name": "Shield",
+      "fields": [
+        "castingTime"
+      ],
+      "pages": [
+        179
+      ]
+    },
+    {
+      "id": "shield-of-faith-srd51-2014",
+      "name": "Shield of Faith",
+      "fields": [],
+      "pages": [
+        179
+      ]
+    },
+    {
+      "id": "shillelagh-srd51-2014",
+      "name": "Shillelagh",
+      "fields": [],
+      "pages": [
+        179
+      ]
+    },
+    {
+      "id": "shocking-grasp-srd51-2014",
+      "name": "Shocking Grasp",
+      "fields": [
+        "description",
+        "higherLevel"
+      ],
+      "pages": [
+        179
+      ]
+    },
+    {
+      "id": "silence-srd51-2014",
+      "name": "Silence",
+      "fields": [],
+      "pages": [
+        179
+      ]
+    },
+    {
+      "id": "silent-image-srd51-2014",
+      "name": "Silent Image",
+      "fields": [],
+      "pages": [
+        179,
+        180
+      ]
+    },
+    {
+      "id": "simulacrum-srd51-2014",
+      "name": "Simulacrum",
+      "fields": [],
+      "pages": [
+        180
+      ]
+    },
+    {
+      "id": "sleep-srd51-2014",
+      "name": "Sleep",
+      "fields": [],
+      "pages": [
+        180
+      ]
+    },
+    {
+      "id": "sleet-storm-srd51-2014",
+      "name": "Sleet Storm",
+      "fields": [],
+      "pages": [
+        180
+      ]
+    },
+    {
+      "id": "slow-srd51-2014",
+      "name": "Slow",
+      "fields": [],
+      "pages": [
+        180,
+        181
+      ]
+    },
+    {
+      "id": "spare-the-dying-srd51-2014",
+      "name": "Spare the Dying",
+      "fields": [],
+      "pages": [
+        181
+      ]
+    },
+    {
+      "id": "speak-with-animals-srd51-2014",
+      "name": "Speak with Animals",
+      "fields": [
+        "description"
+      ],
+      "pages": [
+        181
+      ]
+    },
+    {
+      "id": "speak-with-dead-srd51-2014",
+      "name": "Speak with Dead",
+      "fields": [],
+      "pages": [
+        181
+      ]
+    },
+    {
+      "id": "speak-with-plants-srd51-2014",
+      "name": "Speak with Plants",
+      "fields": [
+        "range",
+        "description"
+      ],
+      "pages": [
+        181
+      ]
+    },
+    {
+      "id": "spider-climb-srd51-2014",
+      "name": "Spider Climb",
+      "fields": [],
+      "pages": [
+        182
+      ]
+    },
+    {
+      "id": "spike-growth-srd51-2014",
+      "name": "Spike Growth",
+      "fields": [
+        "description",
+        "components"
+      ],
+      "pages": [
+        182
+      ]
+    },
+    {
+      "id": "spirit-guardians-srd51-2014",
+      "name": "Spirit Guardians",
+      "fields": [
+        "range"
+      ],
+      "pages": [
+        182
+      ]
+    },
+    {
+      "id": "spiritual-weapon-srd51-2014",
+      "name": "Spiritual Weapon",
+      "fields": [
+        "higherLevel"
+      ],
+      "pages": [
+        182
+      ]
+    },
+    {
+      "id": "stinking-cloud-srd51-2014",
+      "name": "Stinking Cloud",
+      "fields": [],
+      "pages": [
+        182,
+        183
+      ]
+    },
+    {
+      "id": "stone-shape-srd51-2014",
+      "name": "Stone Shape",
+      "fields": [
+        "components"
+      ],
+      "pages": [
+        183
+      ]
+    },
+    {
+      "id": "stoneskin-srd51-2014",
+      "name": "Stoneskin",
+      "fields": [],
+      "pages": [
+        183
+      ]
+    },
+    {
+      "id": "storm-of-vengeance-srd51-2014",
+      "name": "Storm of Vengeance",
+      "fields": [],
+      "pages": [
+        183
+      ]
+    },
+    {
+      "id": "suggestion-srd51-2014",
+      "name": "Suggestion",
+      "fields": [],
+      "pages": [
+        183,
+        184
+      ]
+    },
+    {
+      "id": "sunbeam-srd51-2014",
+      "name": "Sunbeam",
+      "fields": [
+        "range"
+      ],
+      "pages": [
+        184
+      ]
+    },
+    {
+      "id": "sunburst-srd51-2014",
+      "name": "Sunburst",
+      "fields": [],
+      "pages": [
+        184
+      ]
+    },
+    {
+      "id": "symbol-srd51-2014",
+      "name": "Symbol",
+      "fields": [
+        "description"
+      ],
+      "pages": [
+        184,
+        185
+      ]
+    },
+    {
+      "id": "telekinesis-srd51-2014",
+      "name": "Telekinesis",
+      "fields": [],
+      "pages": [
+        185
+      ]
+    },
+    {
+      "id": "telepathic-bond-srd51-2014",
+      "name": "Telepathic Bond",
+      "fields": [],
+      "pages": [
+        185
+      ]
+    },
+    {
+      "id": "teleport-srd51-2014",
+      "name": "Teleport",
+      "fields": [
+        "description"
+      ],
+      "pages": [
+        185,
+        186
+      ]
+    },
+    {
+      "id": "teleportation-circle-srd51-2014",
+      "name": "Teleportation Circle",
+      "fields": [
+        "description"
+      ],
+      "pages": [
+        186,
+        187
+      ]
+    },
+    {
+      "id": "thaumaturgy-srd51-2014",
+      "name": "Thaumaturgy",
+      "fields": [
+        "duration"
+      ],
+      "pages": [
+        187
+      ]
+    },
+    {
+      "id": "thunderwave-srd51-2014",
+      "name": "Thunderwave",
+      "fields": [
+        "range"
+      ],
+      "pages": [
+        187
+      ]
+    },
+    {
+      "id": "time-stop-srd51-2014",
+      "name": "Time Stop",
+      "fields": [],
+      "pages": [
+        187
+      ]
+    },
+    {
+      "id": "tiny-hut-srd51-2014",
+      "name": "Tiny Hut",
+      "fields": [
+        "range"
+      ],
+      "pages": [
+        187
+      ]
+    },
+    {
+      "id": "tongues-srd51-2014",
+      "name": "Tongues",
+      "fields": [],
+      "pages": [
+        187,
+        188
+      ]
+    },
+    {
+      "id": "transport-via-plants-srd51-2014",
+      "name": "Transport via Plants",
+      "fields": [],
+      "pages": [
+        188
+      ]
+    },
+    {
+      "id": "tree-stride-srd51-2014",
+      "name": "Tree Stride",
+      "fields": [],
+      "pages": [
+        188
+      ]
+    },
+    {
+      "id": "true-polymorph-srd51-2014",
+      "name": "True Polymorph",
+      "fields": [
+        "description"
+      ],
+      "pages": [
+        188
+      ]
+    },
+    {
+      "id": "true-resurrection-srd51-2014",
+      "name": "True Resurrection",
+      "fields": [],
+      "pages": [
+        189
+      ]
+    },
+    {
+      "id": "true-seeing-srd51-2014",
+      "name": "True Seeing",
+      "fields": [],
+      "pages": [
+        189
+      ]
+    },
+    {
+      "id": "true-strike-srd51-2014",
+      "name": "True Strike",
+      "fields": [],
+      "pages": [
+        189
+      ]
+    },
+    {
+      "id": "unseen-servant-srd51-2014",
+      "name": "Unseen Servant",
+      "fields": [
+        "description"
+      ],
+      "pages": [
+        189
+      ]
+    },
+    {
+      "id": "vampiric-touch-srd51-2014",
+      "name": "Vampiric Touch",
+      "fields": [],
+      "pages": [
+        189
+      ]
+    },
+    {
+      "id": "vicious-mockery-srd51-2014",
+      "name": "Vicious Mockery",
+      "fields": [
+        "description",
+        "higherLevel"
+      ],
+      "pages": [
+        189,
+        190
+      ]
+    },
+    {
+      "id": "wall-of-fire-srd51-2014",
+      "name": "Wall of Fire",
+      "fields": [],
+      "pages": [
+        190
+      ]
+    },
+    {
+      "id": "wall-of-force-srd51-2014",
+      "name": "Wall of Force",
+      "fields": [
+        "description"
+      ],
+      "pages": [
+        190
+      ]
+    },
+    {
+      "id": "wall-of-ice-srd51-2014",
+      "name": "Wall of Ice",
+      "fields": [],
+      "pages": [
+        190
+      ]
+    },
+    {
+      "id": "wall-of-stone-srd51-2014",
+      "name": "Wall of Stone",
+      "fields": [
+        "description"
+      ],
+      "pages": [
+        190,
+        191
+      ]
+    },
+    {
+      "id": "wall-of-thorns-srd51-2014",
+      "name": "Wall of Thorns",
+      "fields": [],
+      "pages": [
+        191
+      ]
+    },
+    {
+      "id": "warding-bond-srd51-2014",
+      "name": "Warding Bond",
+      "fields": [],
+      "pages": [
+        191
+      ]
+    },
+    {
+      "id": "water-breathing-srd51-2014",
+      "name": "Water Breathing",
+      "fields": [
+        "components"
+      ],
+      "pages": [
+        191
+      ]
+    },
+    {
+      "id": "water-walk-srd51-2014",
+      "name": "Water Walk",
+      "fields": [
+        "components"
+      ],
+      "pages": [
+        191,
+        192
+      ]
+    },
+    {
+      "id": "web-srd51-2014",
+      "name": "Web",
+      "fields": [],
+      "pages": [
+        192
+      ]
+    },
+    {
+      "id": "weird-srd51-2014",
+      "name": "Weird",
+      "fields": [
+        "duration",
+        "description"
+      ],
+      "pages": [
+        192
+      ]
+    },
+    {
+      "id": "wind-walk-srd51-2014",
+      "name": "Wind Walk",
+      "fields": [],
+      "pages": [
+        192
+      ]
+    },
+    {
+      "id": "wind-wall-srd51-2014",
+      "name": "Wind Wall",
+      "fields": [],
+      "pages": [
+        192,
+        193
+      ]
+    },
+    {
+      "id": "wish-srd51-2014",
+      "name": "Wish",
+      "fields": [
+        "description"
+      ],
+      "pages": [
+        193
+      ]
+    },
+    {
+      "id": "word-of-recall-srd51-2014",
+      "name": "Word of Recall",
+      "fields": [],
+      "pages": [
+        193
+      ]
+    },
+    {
+      "id": "zone-of-truth-srd51-2014",
+      "name": "Zone of Truth",
+      "fields": [
+        "description"
+      ],
+      "pages": [
+        193,
+        194
+      ]
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "kind": "creature",
+  "id": "acolyte-srd51-2014",
+  "name": "Acolyte",
+  "edition": "2014",
+  "source": {
+    "book": "SRD 5.1",
+    "page": 395
+  },
+  "provenance": {
+    "provider": "Open5e",
+    "upstreamId": "srd_acolyte",
+    "url": "https://github.com/open5e/open5e-api/tree/7d21c969d9290259a04ab678addc6c758f4ffa03/data/v2/wizards-of-the-coast/srd-2014",
+    "revision": "7d21c969d9290259a04ab678addc6c758f4ffa03",
+    "license": "CC-BY-4.0",
+    "corrections": []
+  },
+  "size": "Medium",
+  "type": "Humanoid (any race)",
+  "alignment": "any alignment",
+  "cr": 0.25,
+  "armorClass": 10,
+  "armorDetail": "",
+  "hitPoints": 9,
+  "hitDice": "2d8",
+  "speed": {
+    "walk": 30
+  },
+  "hover": false,
+  "swarm": false,
+  "abilities": {
+    "strength": 10,
+    "dexterity": 10,
+    "constitution": 10,
+    "intelligence": 10,
+    "wisdom": 14,
+    "charisma": 11
+  },
+  "saves": {},
+  "skills": {
+    "Medicine": 4,
+    "Religion": 2
+  },
+  "defenses": [],
+  "senses": "passive Perception 12",
+  "languages": "any one language (usually Common)",
+  "description": "Acolytes are junior members of a clergy, usually answerable to a priest. They perform a variety of functions in a temple and are granted minor spellcasting power by their deities.",
+  "legendaryDescription": "",
+  "traits": [
+    {
+      "name": "Spellcasting",
+      "description": "The acolyte is a 1st---level spellcaster. Its spellcasting ability is Wisdom (spell save DC 12, +4 to hit with spell attacks). The acolyte has following cleric spells prepared: Cantrips (at will): light, sacred flame, thaumaturgy 1st level (3 slots): bless, cure wounds, sanctuary"
+    }
+  ],
+  "actions": [
+    {
+      "name": "Club",
+      "section": "ACTION",
+      "order": 0,
+      "description": "Melee Weapon Attack: +2 to hit, reach 5 ft., one target. Hit: 2 (1d4) bludgeoning damage.",
+      "attacks": [
+        {
+          "attack_type": "WEAPON",
+          "damage_bonus": 0,
+          "damage_die_count": 1,
+          "damage_die_type": "D4",
+          "damage_type": "bludgeoning",
+          "distance_unit": null,
+          "extra_damage_bonus": null,
+          "extra_damage_die_count": null,
+          "extra_damage_die_type": null,
+          "extra_damage_type": null,
+          "long_range": null,
+          "name": "Club attack",
+          "parent": "srd_acolyte_club",
+          "range": null,
+          "reach": 5,
+          "target_creature_only": false,
+          "to_hit_mod": 2
+        }
+      ]
+    }
+  ],
+  "typeLine": "Medium humanoid (any race), any alignment",
+  "experiencePoints": 50,
+  "sourcePages": [
+    395
+  ],
+  "reviewStatus": "reviewed",
+  "reviewEvidence": {
+    "source": {
+      "book": "SRD 5.1",
+      "sha256": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+      "pages": [
+        395
+      ],
+      "url": "https://media.wizards.com/2023/downloads/dnd/SRD_CC_v5.1.pdf"
+    },
+    "contentHash": "2751420b960d053080adb0952d16abcca896011be6f5fc9a1abc8d55df413cff",
+    "method": "Complete field-by-field and ordered digital source comparison; source-image review of substantive differences and variants.",
+    "checks": [
+      "Every source stat block located independently by printed heading and column order.",
+      "All ability scores and printed modifiers, AC, HP/dice, movement, saves, skills, defenses, senses, languages, CR and XP compared.",
+      "Complete feature wording and usage limits retained in source order with separate action, reaction, and legendary-action sections.",
+      "Printed discrepancies checked on source images: bear attacks, dragon movement, Solar death threshold, devil CR/immunities, swarm skills, NPC HP/skills, Kraken attacks, Purple Worm attacks, Assassin damage and Harpy/Werewolf wording.",
+      "Structured attack hit bonuses, reach, ranges, and primary damage synchronized with source text."
+    ]
+  }
+}

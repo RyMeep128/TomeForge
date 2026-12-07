@@ -1,4 +1,10 @@
-# Druid reference inventory and source packets
+> Current publication policy: source pages are never inserted. The sourcebook
+> edition now uses reusable SRD/PHB/Xanathar/Tasha records. Local PDF availability
+> alone cannot satisfy an audit expectation. See [rules-library.md](rules-library.md)
+> for extraction coverage and outstanding source-image review. The original guide
+> locators below remain useful as research history.
+
+# Druid reference inventory and reusable content
 
 The user-supplied **Druid Compendium Printing Guide — D&D 5e 2014 Rules** is
 retained under `private/reference/`. Its metadata seeds the public expected

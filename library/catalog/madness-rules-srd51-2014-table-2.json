@@ -1,0 +1,129 @@
+{
+  "id": "madness-rules-srd51-2014-table-2",
+  "name": "Madness: table 2",
+  "type": "table",
+  "subtype": null,
+  "ruleset": "2014",
+  "schemaVersion": 1,
+  "source": {
+    "book": "SRD 5.1",
+    "bookCode": "SRD51",
+    "pages": [
+      201,
+      202
+    ],
+    "publisher": "Wizards of the Coast",
+    "publicationYear": null
+  },
+  "origin": "official",
+  "author": null,
+  "license": {
+    "type": "CC-BY-4.0",
+    "redistributable": true
+  },
+  "tags": null,
+  "aliases": [],
+  "relationships": [
+    {
+      "type": "belongs_to",
+      "targetId": "madness-rules-srd51-2014",
+      "external": false,
+      "conditions": []
+    }
+  ],
+  "replaces": null,
+  "replacedBy": null,
+  "status": {
+    "transcribed": true,
+    "reviewed": true,
+    "verified": false
+  },
+  "unknowns": {
+    "content.caption": "not_extracted",
+    "source.publicationYear": "not_extracted",
+    "author": "not_extracted",
+    "subtype": "not_extracted",
+    "tags": "not_extracted",
+    "replaces": "not_extracted",
+    "replacedBy": "not_extracted"
+  },
+  "enrichment": {
+    "version": 1,
+    "inputHash": "93c9070e83be50374ceb924832bb066b6e0f4c935b65ce91d959a1cad77ec4b1",
+    "verifiedFields": [],
+    "evidence": []
+  },
+  "provenance": {
+    "provider": "Official SRD PDF",
+    "upstreamId": "SRD 5.1:201:Madness",
+    "url": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf",
+    "revision": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+    "license": "CC-BY-4.0",
+    "corrections": [
+      "Normalized line wraps; reconstructed reading order. Machine extraction requires source-image review."
+    ]
+  },
+  "transcription": null,
+  "sections": [],
+  "tables": [],
+  "content": {
+    "caption": null,
+    "columns": [
+      "d100",
+      "Effect (lasts 1d10 × 10 hours)"
+    ],
+    "rows": [
+      [
+        "01–10",
+        "The character feels compelled to repeat a specific activity over and over, such as washing hands, touching things, praying, or counting coins."
+      ],
+      [
+        "11–20",
+        "The character experiences vivid hallucinations and has disadvantage on ability checks."
+      ],
+      [
+        "21–30",
+        "The character suffers extreme paranoia. The character has disadvantage on Wisdom and Charisma checks."
+      ],
+      [
+        "31–40",
+        "The character regards something (usually the source of madness) with intense revulsion, as if affected by the antipathy effect of the antipathy/sympathy spell."
+      ],
+      [
+        "41–45",
+        "The character experiences a powerful delusion. Choose a potion. The character imagines that he or she is under its effects."
+      ],
+      [
+        "46–55",
+        "The character becomes attached to a “lucky charm,” such as a person or an object, and has disadvantage on attack rolls, ability checks, and saving throws while more than 30 feet from it."
+      ],
+      [
+        "56–65",
+        "The character is blinded (25%) or deafened (75%)."
+      ],
+      [
+        "66–75",
+        "The character experiences uncontrollable tremors or tics, which impose disadvantage on attack rolls, ability checks, and saving throws that involve Strength or Dexterity."
+      ],
+      [
+        "76–85",
+        "The character suffers from partial amnesia. The character knows who he or she is and retains racial traits and class features, but doesn’t recognize other people or remember anything that happened before the madness took effect."
+      ],
+      [
+        "86–90",
+        "Whenever the character takes damage, he or she must succeed on a DC 15 Wisdom saving throw or be affected as though he or she failed a saving throw against the confusion spell. The confusion effect lasts for 1 minute."
+      ],
+      [
+        "91–95",
+        "The character loses the ability to speak."
+      ],
+      [
+        "96–100",
+        "The character falls unconscious. No amount of jostling or damage can wake the character."
+      ]
+    ],
+    "markdown": "| d100 | Effect (lasts 1d10 × 10 hours) |\n| --- | --- |\n| 01–10 | The character feels compelled to repeat a specific activity over and over, such as washing hands, touching things, praying, or counting coins. |\n| 11–20 | The character experiences vivid hallucinations and has disadvantage on ability checks. |\n| 21–30 | The character suffers extreme paranoia. The character has disadvantage on Wisdom and Charisma checks. |\n| 31–40 | The character regards something (usually the source of madness) with intense revulsion, as if affected by the antipathy effect of the antipathy/sympathy spell. |\n| 41–45 | The character experiences a powerful delusion. Choose a potion. The character imagines that he or she is under its effects. |\n| 46–55 | The character becomes attached to a “lucky charm,” such as a person or an object, and has disadvantage on attack rolls, ability checks, and saving throws while more than 30 feet from it. |\n| 56–65 | The character is blinded (25%) or deafened (75%). |\n| 66–75 | The character experiences uncontrollable tremors or tics, which impose disadvantage on attack rolls, ability checks, and saving throws that involve Strength or Dexterity. |\n| 76–85 | The character suffers from partial amnesia. The character knows who he or she is and retains racial traits and class features, but doesn’t recognize other people or remember anything that happened before the madness took effect. |\n| 86–90 | Whenever the character takes damage, he or she must succeed on a DC 15 Wisdom saving throw or be affected as though he or she failed a saving throw against the confusion spell. The confusion effect lasts for 1 minute. |\n| 91–95 | The character loses the ability to speak. |\n| 96–100 | The character falls unconscious. No amount of jostling or damage can wake the character. |\n",
+    "parentSectionId": "madness-rules-srd51-2014",
+    "description": "| d100 | Effect (lasts 1d10 × 10 hours) |\n| --- | --- |\n| 01–10 | The character feels compelled to repeat a specific activity over and over, such as washing hands, touching things, praying, or counting coins. |\n| 11–20 | The character experiences vivid hallucinations and has disadvantage on ability checks. |\n| 21–30 | The character suffers extreme paranoia. The character has disadvantage on Wisdom and Charisma checks. |\n| 31–40 | The character regards something (usually the source of madness) with intense revulsion, as if affected by the antipathy effect of the antipathy/sympathy spell. |\n| 41–45 | The character experiences a powerful delusion. Choose a potion. The character imagines that he or she is under its effects. |\n| 46–55 | The character becomes attached to a “lucky charm,” such as a person or an object, and has disadvantage on attack rolls, ability checks, and saving throws while more than 30 feet from it. |\n| 56–65 | The character is blinded (25%) or deafened (75%). |\n| 66–75 | The character experiences uncontrollable tremors or tics, which impose disadvantage on attack rolls, ability checks, and saving throws that involve Strength or Dexterity. |\n| 76–85 | The character suffers from partial amnesia. The character knows who he or she is and retains racial traits and class features, but doesn’t recognize other people or remember anything that happened before the madness took effect. |\n| 86–90 | Whenever the character takes damage, he or she must succeed on a DC 15 Wisdom saving throw or be affected as though he or she failed a saving throw against the confusion spell. The confusion effect lasts for 1 minute. |\n| 91–95 | The character loses the ability to speak. |\n| 96–100 | The character falls unconscious. No amount of jostling or damage can wake the character. |\n"
+  }
+}

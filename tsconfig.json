@@ -11,5 +11,5 @@
     "types": ["node"],
     "lib": ["ES2023", "DOM", "DOM.Iterable"]
   },
-  "include": ["compiler/**/*.ts", "scripts/**/*.ts", "tests/**/*.ts"]
+  "include": ["compiler/**/*.ts", "scripts/**/*.ts", "tests/**/*.ts", "editor/**/*.ts"]
 }

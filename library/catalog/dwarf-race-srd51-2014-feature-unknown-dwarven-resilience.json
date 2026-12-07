@@ -1,0 +1,89 @@
+{
+  "id": "dwarf-race-srd51-2014-feature-unknown-dwarven-resilience",
+  "name": "Dwarven Resilience",
+  "type": "feature",
+  "subtype": null,
+  "ruleset": "2014",
+  "schemaVersion": 1,
+  "source": {
+    "book": "SRD 5.1",
+    "bookCode": "SRD51",
+    "pages": [
+      3,
+      4
+    ],
+    "publisher": "Wizards of the Coast",
+    "publicationYear": null
+  },
+  "origin": "official",
+  "author": null,
+  "license": {
+    "type": "CC-BY-4.0",
+    "redistributable": true
+  },
+  "tags": null,
+  "aliases": [],
+  "relationships": [
+    {
+      "type": "belongs_to",
+      "targetId": "dwarf-race-srd51-2014",
+      "conditions": [],
+      "external": false
+    }
+  ],
+  "replaces": null,
+  "replacedBy": null,
+  "status": {
+    "transcribed": true,
+    "reviewed": true,
+    "verified": false
+  },
+  "unknowns": {
+    "content.parentClassId": "not_extracted",
+    "content.parentSubclassId": "not_extracted",
+    "content.requiredLevel": "not_extracted",
+    "content.prerequisites": "not_extracted",
+    "content.grantedSpellIds": "not_extracted",
+    "content.relatedCreatureIds": "not_extracted",
+    "content.resource": "not_extracted",
+    "content.recharge": "not_extracted",
+    "content.activationType": "not_extracted",
+    "source.publicationYear": "not_extracted",
+    "author": "not_extracted",
+    "subtype": "not_extracted",
+    "tags": "not_extracted",
+    "replaces": "not_extracted",
+    "replacedBy": "not_extracted"
+  },
+  "enrichment": {
+    "version": 1,
+    "inputHash": "02d8c855d307a723159d892e90993c358c6e1e4d76e503d805e4e7e4d7dbab0a",
+    "verifiedFields": [],
+    "evidence": []
+  },
+  "provenance": {
+    "provider": "Official SRD PDF",
+    "upstreamId": "SRD 5.1:3:Dwarf",
+    "url": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf",
+    "revision": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+    "license": "CC-BY-4.0",
+    "corrections": [
+      "Normalized line wraps; reconstructed reading order. Machine extraction requires source-image review."
+    ]
+  },
+  "transcription": null,
+  "sections": [],
+  "tables": [],
+  "content": {
+    "parentClassId": null,
+    "parentSubclassId": null,
+    "requiredLevel": null,
+    "prerequisites": null,
+    "grantedSpellIds": null,
+    "relatedCreatureIds": null,
+    "resource": null,
+    "recharge": null,
+    "activationType": null,
+    "description": "You have advantage on saving throws against poison, and you have resistance against poison damage."
+  }
+}

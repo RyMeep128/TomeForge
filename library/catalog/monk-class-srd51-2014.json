@@ -1,0 +1,948 @@
+{
+  "id": "monk-class-srd51-2014",
+  "name": "Monk",
+  "type": "class",
+  "subtype": null,
+  "ruleset": "2014",
+  "schemaVersion": 1,
+  "source": {
+    "book": "SRD 5.1",
+    "bookCode": "SRD51",
+    "pages": [
+      26,
+      27,
+      28
+    ],
+    "publisher": "Wizards of the Coast",
+    "publicationYear": null
+  },
+  "origin": "official",
+  "author": null,
+  "license": {
+    "type": "CC-BY-4.0",
+    "redistributable": true
+  },
+  "tags": null,
+  "aliases": null,
+  "relationships": [
+    {
+      "type": "references",
+      "targetId": "multiclassing-rules-srd51-2014",
+      "conditions": [],
+      "external": false
+    },
+    {
+      "type": "grants",
+      "targetId": "monk-class-srd51-2014-feature-1-unarmored-defense",
+      "conditions": [],
+      "external": false
+    },
+    {
+      "type": "grants",
+      "targetId": "monk-class-srd51-2014-feature-1-martial-arts",
+      "conditions": [],
+      "external": false
+    },
+    {
+      "type": "grants",
+      "targetId": "monk-class-srd51-2014-feature-2-ki",
+      "conditions": [],
+      "external": false
+    },
+    {
+      "type": "grants",
+      "targetId": "monk-class-srd51-2014-feature-2-unarmored-movement",
+      "conditions": [],
+      "external": false
+    },
+    {
+      "type": "grants",
+      "targetId": "monk-class-srd51-2014-feature-3-monastic-tradition",
+      "conditions": [],
+      "external": false
+    },
+    {
+      "type": "grants",
+      "targetId": "monk-class-srd51-2014-feature-3-deflect-missiles",
+      "conditions": [],
+      "external": false
+    },
+    {
+      "type": "grants",
+      "targetId": "monk-class-srd51-2014-feature-4-ability-score-improvement",
+      "conditions": [],
+      "external": false
+    },
+    {
+      "type": "grants",
+      "targetId": "monk-class-srd51-2014-feature-8-ability-score-improvement",
+      "conditions": [],
+      "external": false
+    },
+    {
+      "type": "grants",
+      "targetId": "monk-class-srd51-2014-feature-12-ability-score-improvement",
+      "conditions": [],
+      "external": false
+    },
+    {
+      "type": "grants",
+      "targetId": "monk-class-srd51-2014-feature-16-ability-score-improvement",
+      "conditions": [],
+      "external": false
+    },
+    {
+      "type": "grants",
+      "targetId": "monk-class-srd51-2014-feature-19-ability-score-improvement",
+      "conditions": [],
+      "external": false
+    },
+    {
+      "type": "grants",
+      "targetId": "monk-class-srd51-2014-feature-4-slow-fall",
+      "conditions": [],
+      "external": false
+    },
+    {
+      "type": "grants",
+      "targetId": "monk-class-srd51-2014-feature-5-extra-attack",
+      "conditions": [],
+      "external": false
+    },
+    {
+      "type": "grants",
+      "targetId": "monk-class-srd51-2014-feature-5-stunning-strike",
+      "conditions": [],
+      "external": false
+    },
+    {
+      "type": "grants",
+      "targetId": "monk-class-srd51-2014-feature-6-ki-empowered-strikes",
+      "conditions": [],
+      "external": false
+    },
+    {
+      "type": "grants",
+      "targetId": "monk-class-srd51-2014-feature-7-evasion",
+      "conditions": [],
+      "external": false
+    },
+    {
+      "type": "grants",
+      "targetId": "monk-class-srd51-2014-feature-7-stillness-of-mind",
+      "conditions": [],
+      "external": false
+    },
+    {
+      "type": "grants",
+      "targetId": "monk-class-srd51-2014-feature-10-purity-of-body",
+      "conditions": [],
+      "external": false
+    },
+    {
+      "type": "grants",
+      "targetId": "monk-class-srd51-2014-feature-13-tongue-of-the-sun-and-moon",
+      "conditions": [],
+      "external": false
+    },
+    {
+      "type": "grants",
+      "targetId": "monk-class-srd51-2014-feature-14-diamond-soul",
+      "conditions": [],
+      "external": false
+    },
+    {
+      "type": "grants",
+      "targetId": "monk-class-srd51-2014-feature-15-timeless-body",
+      "conditions": [],
+      "external": false
+    },
+    {
+      "type": "grants",
+      "targetId": "monk-class-srd51-2014-feature-18-empty-body",
+      "conditions": [],
+      "external": false
+    },
+    {
+      "type": "grants",
+      "targetId": "monk-class-srd51-2014-feature-20-perfect-self",
+      "conditions": [],
+      "external": false
+    },
+    {
+      "type": "references",
+      "targetId": "monk-class-srd51-2014-table-1",
+      "conditions": [],
+      "external": false
+    }
+  ],
+  "replaces": null,
+  "replacedBy": null,
+  "status": {
+    "transcribed": true,
+    "reviewed": true,
+    "verified": false
+  },
+  "unknowns": {
+    "content.primaryAbilities": "not_extracted",
+    "content.spellcastingAbility": "not_extracted",
+    "content.spellcastingType": "not_extracted",
+    "source.publicationYear": "not_extracted",
+    "author": "not_extracted",
+    "subtype": "not_extracted",
+    "tags": "not_extracted",
+    "aliases": "not_extracted",
+    "replaces": "not_extracted",
+    "replacedBy": "not_extracted"
+  },
+  "enrichment": {
+    "version": 1,
+    "inputHash": "6f6485ebd21998e7c68928db5adeecec0a02878c5a3d257944e8c4748c1893ee",
+    "verifiedFields": [],
+    "evidence": []
+  },
+  "provenance": {
+    "provider": "Official SRD PDF",
+    "upstreamId": "SRD 5.1:26:Monk",
+    "url": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf",
+    "revision": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+    "license": "CC-BY-4.0",
+    "corrections": [
+      "Normalized line wraps; reconstructed reading order. Machine extraction requires source-image review."
+    ]
+  },
+  "transcription": {
+    "kind": "class",
+    "id": "monk-class-srd51-2014",
+    "name": "Monk",
+    "edition": "2014",
+    "source": {
+      "book": "SRD 5.1",
+      "page": 26
+    },
+    "sourcePages": [
+      26,
+      27,
+      28
+    ],
+    "reviewStatus": "reviewed",
+    "body": "#### Class Features\n\nAs a monk, you gain the following class features.\n\n#### Hit Points\n\n**Hit Dice:** 1d8 per monk level\n\n**Hit Points at 1st Level:** 8 + your Constitution modifier\n\n**Hit Points at Higher Levels:** 1d8 (or 5) + your Constitution modifier per monk level after 1st\n\n#### Proficiencies\n\n**Armor:** None\n\n**Weapons:** Simple weapons, shortswords\n\n**Tools:** Choose one type of artisan’s tools or one musical instrument\n\n**Saving Throws:** Strength, Dexterity\n\n**Skills:** Choose two from Acrobatics, Athletics, History, Insight, Religion, and Stealth\n\n#### Equipment\n\nYou start with the following equipment, in addition to the equipment granted by your background:\n\n- (a) a shortsword or (b) any simple weapon\n- (a) a dungeoneer’s pack or (b) an explorer’s pack\n- 10 darts\n\n| Level | Proficiency Bonus | Martial Arts | Ki Points | Unarmored Movement | Features |\n| --- | --- | --- | --- | --- | --- |\n| 1st | +2 | 1d4 | — | — | Unarmored Defense, Martial Arts |\n| 2nd | +2 | 1d4 | 2 | +10 ft. | Ki, Unarmored Movement |\n| 3rd | +2 | 1d4 | 3 | +10 ft. | Monastic Tradition, Deflect Missiles |\n| 4th | +2 | 1d4 | 4 | +10 ft. | Ability Score Improvement, Slow Fall |\n| 5th | +3 | 1d6 | 5 | +10 ft. | Extra Attack, Stunning Strike |\n| 6th | +3 | 1d6 | 6 | +15 ft. | Ki---Empowered Strikes, Monastic Tradition feature |\n| 7th | +3 | 1d6 | 7 | +15 ft. | Evasion, Stillness of Mind |\n| 8th | +3 | 1d6 | 8 | +15 ft. | Ability Score Improvement |\n| 9th | +4 | 1d6 | 9 | +15 ft. | Unarmored Movement improvement |\n| 10th | +4 | 1d6 | 10 | +20 ft. | Purity of Body |\n| 11th | +4 | 1d8 | 11 | +20 ft. | Monastic Tradition feature |\n| 12th | +4 | 1d8 | 12 | +20 ft. | Ability Score Improvement |\n| 13th | +5 | 1d8 | 13 | +20 ft. | Tongue of the Sun and Moon |\n| 14th | +5 | 1d8 | 14 | +25 ft. | Diamond Soul |\n| 15th | +5 | 1d8 | 15 | +25 ft. | Timeless Body |\n| 16th | +5 | 1d8 | 16 | +25 ft. | Ability Score Improvement |\n| 17th | +6 | 1d10 | 17 | +25 ft. | Monastic Tradition feature |\n| 18th | +6 | 1d10 | 18 | +30 ft. | Empty Body |\n| 19th | +6 | 1d10 | 19 | +30 ft. | Ability Score Improvement |\n| 20th | +6 | 1d10 | 20 | +30 ft. | Perfect Self |\n\n#### Unarmored Defense\n\nBeginning at 1st level, while you are wearing no armor and not wielding a shield, your AC equals 10 + your Dexterity modifier + your Wisdom modifier.\n\n#### Martial Arts\n\nAt 1st level, your practice of martial arts gives you mastery of combat styles that use unarmed strikes and monk weapons, which are shortswords and any simple melee weapons that don’t have the two-- handed or heavy property.\n\nYou gain the following benefits while you are unarmed or wielding only monk weapons and you aren’t wearing armor or wielding a shield:\n\n- You can use Dexterity instead of Strength for the\n\nattack and damage rolls of your unarmed strikes and monk weapons.\n\n- You can roll a d4 in place of the normal damage of\n\nyour unarmed strike or monk weapon. This die changes as you gain monk levels, as shown in the Martial Arts column of the Monk table.\n\n- When you use the Attack action with an unarmed\n\nstrike or a monk weapon on your turn, you can make one unarmed strike as a bonus action. For example, if you take the Attack action and attack with a quarterstaff, you can also make an unarmed strike as a bonus action, assuming you haven’t already taken a bonus action this turn. Certain monasteries use specialized forms of the monk weapons. For example, you might use a club that is two lengths of wood connected by a short chain (called a nunchaku) or a sickle with a shorter, straighter blade (called a kama). Whatever name you use for a monk weapon, you can use the game statistics provided for the weapon.\n\n#### Ki\n\nStarting at 2nd level, your training allows you to harness the mystic energy of ki. Your access to this energy is represented by a number of ki points. Your monk level determines the number of points you have, as shown in the Ki Points column of the Monk table. You can spend these points to fuel various ki features. You start knowing three such features: Flurry of Blows, Patient Defense, and Step of the Wind. You learn more ki features as you gain levels in this class. When you spend a ki point, it is unavailable until you finish a short or long rest, at the end of which you draw all of your expended ki back into yourself. You must spend at least 30 minutes of the rest meditating to regain your ki points. Some of your ki features require your target to make a saving throw to resist the feature’s effects. The saving throw DC is calculated as follows:\n\nKi save DC = 8 + your proficiency bonus + your Wisdom modifier\n\n#### Flurry of Blows\n\nImmediately after you take the Attack action on your turn, you can spend 1 ki point to make two unarmed strikes as a bonus action.\n\n#### Patient Defense\n\nYou can spend 1 ki point to take the Dodge action as a bonus action on your turn.\n\n#### Step of the Wind\n\nYou can spend 1 ki point to take the Disengage or Dash action as a bonus action on your turn, and your jump distance is doubled for the turn.\n\n#### Unarmored Movement\n\nStarting at 2nd level, your speed increases by 10 feet while you are not wearing armor or wielding a shield. This bonus increases when you reach certain monk levels, as shown in the Monk table. At 9th level, you gain the ability to move along vertical surfaces and across liquids on your turn without falling during the move.\n\n#### Monastic Tradition\n\nWhen you reach 3rd level, you commit yourself to a monastic tradition, such as the Way of the Open Hand. Your tradition grants you features at 3rd level and again at 6th, 11th, and 17th level.\n\n#### Deflect Missiles\n\nStarting at 3rd level, you can use your reaction to deflect or catch the missile when you are hit by a ranged weapon attack. When you do so, the damage you take from the attack is reduced by 1d10 + your Dexterity modifier + your monk level. If you reduce the damage to 0, you can catch the missile if it is small enough for you to hold in one hand and you have at least one hand free. If you catch a missile in this way, you can spend 1 ki point to make a ranged attack with the weapon or piece of ammunition you just caught, as part of the same reaction. You make this attack with proficiency, regardless of your weapon proficiencies, and the missile counts as a monk weapon for the attack, which has a normal range of 20 feet and a long range of 60 feet.\n\n#### Ability Score Improvement\n\nWhen you reach 4th level, and again at 8th, 12th, 16th, and 19th level, you can increase one ability score of your choice by 2, or you can increase two ability scores of your choice by 1. As normal, you can’t increase an ability score above 20 using this feature.\n\n#### Slow Fall\n\nBeginning at 4th level, you can use your reaction when you fall to reduce any falling damage you take by an amount equal to five times your monk level.\n\n#### Extra Attack\n\nBeginning at 5th level, you can attack twice, instead of once, whenever you take the Attack action on your turn.\n\n#### Stunning Strike\n\nStarting at 5th level, you can interfere with the flow of ki in an opponent’s body. When you hit another creature with a melee weapon attack, you can spend 1 ki point to attempt a stunning strike. The target must succeed on a Constitution saving throw or be stunned until the end of your next turn.\n\n#### Ki-Empowered Strikes\n\nStarting at 6th level, your unarmed strikes count as magical for the purpose of overcoming resistance and immunity to nonmagical attacks and damage.\n\n#### Evasion\n\nAt 7th level, your instinctive agility lets you dodge out of the way of certain area effects, such as a blue dragon’s lightning breath or a fireball spell. When you are subjected to an effect that allows you to make a Dexterity saving throw to take only half damage, you instead take no damage if you succeed on the saving throw, and only half damage if you fail.\n\n#### Stillness of Mind\n\nStarting at 7th level, you can use your action to end one effect on yourself that is causing you to be charmed or frightened.\n\n#### Purity of Body\n\nAt 10th level, your mastery of the ki flowing through you makes you immune to disease and poison.\n\n#### Tongue of the Sun and Moon\n\nStarting at 13th level, you learn to touch the ki of other minds so that you understand all spoken languages. Moreover, any creature that can understand a language can understand what you say.\n\n#### Diamond Soul\n\nBeginning at 14th level, your mastery of ki grants you proficiency in all saving throws. Additionally, whenever you make a saving throw and fail, you can spend 1 ki point to reroll it and take the second result.\n\n#### Timeless Body\n\nAt 15th level, your ki sustains you so that you suffer none of the frailty of old age, and you can’t be aged magically. You can still die of old age, however. In addition, you no longer need food or water.\n\n#### Empty Body\n\nBeginning at 18th level, you can use your action to spend 4 ki points to become invisible for 1 minute. During that time, you also have resistance to all damage but force damage. Additionally, you can spend 8 ki points to cast the astral projection spell, without needing material components. When you do so, you can’t take any other creatures with you.\n\n#### Perfect Self\n\nAt 20th level, when you roll for initiative and have no ki points remaining, you regain 4 ki points.\n\n#### Monastic Traditions\n\nThree traditions of monastic pursuit are common in the monasteries scattered across the multiverse. Most monasteries practice one tradition exclusively, but a few honor the three traditions and instruct each monk according to his or her aptitude and interest. All three traditions rely on the same basic techniques, diverging as the student grows more adept. Thus, a monk need choose a tradition only upon reaching 3rd level.",
+    "provenance": {
+      "provider": "Official SRD PDF",
+      "upstreamId": "SRD 5.1:26:Monk",
+      "url": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf",
+      "revision": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+      "license": "CC-BY-4.0",
+      "corrections": [
+        "Normalized line wraps; reconstructed reading order. Machine extraction requires source-image review."
+      ]
+    },
+    "reviewEvidence": {
+      "source": {
+        "book": "SRD 5.1",
+        "sha256": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+        "pages": [
+          26,
+          27,
+          28
+        ],
+        "url": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf"
+      },
+      "contentHash": "a540224a8b86f3dea54b85d8b3f72925d77333f58318c491852b2b0984be9104",
+      "method": "Full ordered source wording comparison and source-image checked class table cells. Class starting-feature reading order reconstructed across wide tables.",
+      "checks": [
+        "Complete ordered non-table wording compared separately against the official PDF.",
+        "All twenty level rows, feature cells, proficiency bonuses, caster slots, known spells/cantrips, class resources and usage limits checked on source page images.",
+        "Full-width Monk and Warlock columns reconstructed; no column contents may accumulate in level twenty.",
+        "Destroy Undead, Beast Shapes and Creating Spell Slots headers and wrapped cells checked separately on source images.",
+        "Generic Your Spellbook and Sacred Plants/Druids and the Gods sidebars retained with their base classes.",
+        "Reassembled complete hit point, proficiency, and equipment sections before later features; every moved source phrase matched exactly once and character-content conservation was checked."
+      ]
+    }
+  },
+  "sections": [
+    {
+      "heading": "Class Features",
+      "depth": 4,
+      "markdown": "As a monk, you gain the following class features."
+    },
+    {
+      "heading": "Hit Points",
+      "depth": 4,
+      "markdown": "**Hit Dice:** 1d8 per monk level\n\n**Hit Points at 1st Level:** 8 + your Constitution modifier\n\n**Hit Points at Higher Levels:** 1d8 (or 5) + your Constitution modifier per monk level after 1st"
+    },
+    {
+      "heading": "Proficiencies",
+      "depth": 4,
+      "markdown": "**Armor:** None\n\n**Weapons:** Simple weapons, shortswords\n\n**Tools:** Choose one type of artisan’s tools or one musical instrument\n\n**Saving Throws:** Strength, Dexterity\n\n**Skills:** Choose two from Acrobatics, Athletics, History, Insight, Religion, and Stealth"
+    },
+    {
+      "heading": "Equipment",
+      "depth": 4,
+      "markdown": "You start with the following equipment, in addition to the equipment granted by your background:\n\n- (a) a shortsword or (b) any simple weapon\n- (a) a dungeoneer’s pack or (b) an explorer’s pack\n- 10 darts\n\n| Level | Proficiency Bonus | Martial Arts | Ki Points | Unarmored Movement | Features |\n| --- | --- | --- | --- | --- | --- |\n| 1st | +2 | 1d4 | — | — | Unarmored Defense, Martial Arts |\n| 2nd | +2 | 1d4 | 2 | +10 ft. | Ki, Unarmored Movement |\n| 3rd | +2 | 1d4 | 3 | +10 ft. | Monastic Tradition, Deflect Missiles |\n| 4th | +2 | 1d4 | 4 | +10 ft. | Ability Score Improvement, Slow Fall |\n| 5th | +3 | 1d6 | 5 | +10 ft. | Extra Attack, Stunning Strike |\n| 6th | +3 | 1d6 | 6 | +15 ft. | Ki---Empowered Strikes, Monastic Tradition feature |\n| 7th | +3 | 1d6 | 7 | +15 ft. | Evasion, Stillness of Mind |\n| 8th | +3 | 1d6 | 8 | +15 ft. | Ability Score Improvement |\n| 9th | +4 | 1d6 | 9 | +15 ft. | Unarmored Movement improvement |\n| 10th | +4 | 1d6 | 10 | +20 ft. | Purity of Body |\n| 11th | +4 | 1d8 | 11 | +20 ft. | Monastic Tradition feature |\n| 12th | +4 | 1d8 | 12 | +20 ft. | Ability Score Improvement |\n| 13th | +5 | 1d8 | 13 | +20 ft. | Tongue of the Sun and Moon |\n| 14th | +5 | 1d8 | 14 | +25 ft. | Diamond Soul |\n| 15th | +5 | 1d8 | 15 | +25 ft. | Timeless Body |\n| 16th | +5 | 1d8 | 16 | +25 ft. | Ability Score Improvement |\n| 17th | +6 | 1d10 | 17 | +25 ft. | Monastic Tradition feature |\n| 18th | +6 | 1d10 | 18 | +30 ft. | Empty Body |\n| 19th | +6 | 1d10 | 19 | +30 ft. | Ability Score Improvement |\n| 20th | +6 | 1d10 | 20 | +30 ft. | Perfect Self |"
+    },
+    {
+      "heading": "Unarmored Defense",
+      "depth": 4,
+      "markdown": "Beginning at 1st level, while you are wearing no armor and not wielding a shield, your AC equals 10 + your Dexterity modifier + your Wisdom modifier."
+    },
+    {
+      "heading": "Martial Arts",
+      "depth": 4,
+      "markdown": "At 1st level, your practice of martial arts gives you mastery of combat styles that use unarmed strikes and monk weapons, which are shortswords and any simple melee weapons that don’t have the two-- handed or heavy property.\n\nYou gain the following benefits while you are unarmed or wielding only monk weapons and you aren’t wearing armor or wielding a shield:\n\n- You can use Dexterity instead of Strength for the\n\nattack and damage rolls of your unarmed strikes and monk weapons.\n\n- You can roll a d4 in place of the normal damage of\n\nyour unarmed strike or monk weapon. This die changes as you gain monk levels, as shown in the Martial Arts column of the Monk table.\n\n- When you use the Attack action with an unarmed\n\nstrike or a monk weapon on your turn, you can make one unarmed strike as a bonus action. For example, if you take the Attack action and attack with a quarterstaff, you can also make an unarmed strike as a bonus action, assuming you haven’t already taken a bonus action this turn. Certain monasteries use specialized forms of the monk weapons. For example, you might use a club that is two lengths of wood connected by a short chain (called a nunchaku) or a sickle with a shorter, straighter blade (called a kama). Whatever name you use for a monk weapon, you can use the game statistics provided for the weapon."
+    },
+    {
+      "heading": "Ki",
+      "depth": 4,
+      "markdown": "Starting at 2nd level, your training allows you to harness the mystic energy of ki. Your access to this energy is represented by a number of ki points. Your monk level determines the number of points you have, as shown in the Ki Points column of the Monk table. You can spend these points to fuel various ki features. You start knowing three such features: Flurry of Blows, Patient Defense, and Step of the Wind. You learn more ki features as you gain levels in this class. When you spend a ki point, it is unavailable until you finish a short or long rest, at the end of which you draw all of your expended ki back into yourself. You must spend at least 30 minutes of the rest meditating to regain your ki points. Some of your ki features require your target to make a saving throw to resist the feature’s effects. The saving throw DC is calculated as follows:\n\nKi save DC = 8 + your proficiency bonus + your Wisdom modifier"
+    },
+    {
+      "heading": "Flurry of Blows",
+      "depth": 4,
+      "markdown": "Immediately after you take the Attack action on your turn, you can spend 1 ki point to make two unarmed strikes as a bonus action."
+    },
+    {
+      "heading": "Patient Defense",
+      "depth": 4,
+      "markdown": "You can spend 1 ki point to take the Dodge action as a bonus action on your turn."
+    },
+    {
+      "heading": "Step of the Wind",
+      "depth": 4,
+      "markdown": "You can spend 1 ki point to take the Disengage or Dash action as a bonus action on your turn, and your jump distance is doubled for the turn."
+    },
+    {
+      "heading": "Unarmored Movement",
+      "depth": 4,
+      "markdown": "Starting at 2nd level, your speed increases by 10 feet while you are not wearing armor or wielding a shield. This bonus increases when you reach certain monk levels, as shown in the Monk table. At 9th level, you gain the ability to move along vertical surfaces and across liquids on your turn without falling during the move."
+    },
+    {
+      "heading": "Monastic Tradition",
+      "depth": 4,
+      "markdown": "When you reach 3rd level, you commit yourself to a monastic tradition, such as the Way of the Open Hand. Your tradition grants you features at 3rd level and again at 6th, 11th, and 17th level."
+    },
+    {
+      "heading": "Deflect Missiles",
+      "depth": 4,
+      "markdown": "Starting at 3rd level, you can use your reaction to deflect or catch the missile when you are hit by a ranged weapon attack. When you do so, the damage you take from the attack is reduced by 1d10 + your Dexterity modifier + your monk level. If you reduce the damage to 0, you can catch the missile if it is small enough for you to hold in one hand and you have at least one hand free. If you catch a missile in this way, you can spend 1 ki point to make a ranged attack with the weapon or piece of ammunition you just caught, as part of the same reaction. You make this attack with proficiency, regardless of your weapon proficiencies, and the missile counts as a monk weapon for the attack, which has a normal range of 20 feet and a long range of 60 feet."
+    },
+    {
+      "heading": "Ability Score Improvement",
+      "depth": 4,
+      "markdown": "When you reach 4th level, and again at 8th, 12th, 16th, and 19th level, you can increase one ability score of your choice by 2, or you can increase two ability scores of your choice by 1. As normal, you can’t increase an ability score above 20 using this feature."
+    },
+    {
+      "heading": "Slow Fall",
+      "depth": 4,
+      "markdown": "Beginning at 4th level, you can use your reaction when you fall to reduce any falling damage you take by an amount equal to five times your monk level."
+    },
+    {
+      "heading": "Extra Attack",
+      "depth": 4,
+      "markdown": "Beginning at 5th level, you can attack twice, instead of once, whenever you take the Attack action on your turn."
+    },
+    {
+      "heading": "Stunning Strike",
+      "depth": 4,
+      "markdown": "Starting at 5th level, you can interfere with the flow of ki in an opponent’s body. When you hit another creature with a melee weapon attack, you can spend 1 ki point to attempt a stunning strike. The target must succeed on a Constitution saving throw or be stunned until the end of your next turn."
+    },
+    {
+      "heading": "Ki-Empowered Strikes",
+      "depth": 4,
+      "markdown": "Starting at 6th level, your unarmed strikes count as magical for the purpose of overcoming resistance and immunity to nonmagical attacks and damage."
+    },
+    {
+      "heading": "Evasion",
+      "depth": 4,
+      "markdown": "At 7th level, your instinctive agility lets you dodge out of the way of certain area effects, such as a blue dragon’s lightning breath or a fireball spell. When you are subjected to an effect that allows you to make a Dexterity saving throw to take only half damage, you instead take no damage if you succeed on the saving throw, and only half damage if you fail."
+    },
+    {
+      "heading": "Stillness of Mind",
+      "depth": 4,
+      "markdown": "Starting at 7th level, you can use your action to end one effect on yourself that is causing you to be charmed or frightened."
+    },
+    {
+      "heading": "Purity of Body",
+      "depth": 4,
+      "markdown": "At 10th level, your mastery of the ki flowing through you makes you immune to disease and poison."
+    },
+    {
+      "heading": "Tongue of the Sun and Moon",
+      "depth": 4,
+      "markdown": "Starting at 13th level, you learn to touch the ki of other minds so that you understand all spoken languages. Moreover, any creature that can understand a language can understand what you say."
+    },
+    {
+      "heading": "Diamond Soul",
+      "depth": 4,
+      "markdown": "Beginning at 14th level, your mastery of ki grants you proficiency in all saving throws. Additionally, whenever you make a saving throw and fail, you can spend 1 ki point to reroll it and take the second result."
+    },
+    {
+      "heading": "Timeless Body",
+      "depth": 4,
+      "markdown": "At 15th level, your ki sustains you so that you suffer none of the frailty of old age, and you can’t be aged magically. You can still die of old age, however. In addition, you no longer need food or water."
+    },
+    {
+      "heading": "Empty Body",
+      "depth": 4,
+      "markdown": "Beginning at 18th level, you can use your action to spend 4 ki points to become invisible for 1 minute. During that time, you also have resistance to all damage but force damage. Additionally, you can spend 8 ki points to cast the astral projection spell, without needing material components. When you do so, you can’t take any other creatures with you."
+    },
+    {
+      "heading": "Perfect Self",
+      "depth": 4,
+      "markdown": "At 20th level, when you roll for initiative and have no ki points remaining, you regain 4 ki points."
+    },
+    {
+      "heading": "Monastic Traditions",
+      "depth": 4,
+      "markdown": "Three traditions of monastic pursuit are common in the monasteries scattered across the multiverse. Most monasteries practice one tradition exclusively, but a few honor the three traditions and instruct each monk according to his or her aptitude and interest. All three traditions rely on the same basic techniques, diverging as the student grows more adept. Thus, a monk need choose a tradition only upon reaching 3rd level."
+    }
+  ],
+  "tables": [
+    {
+      "caption": null,
+      "columns": [
+        "Level",
+        "Proficiency Bonus",
+        "Martial Arts",
+        "Ki Points",
+        "Unarmored Movement",
+        "Features"
+      ],
+      "rows": [
+        [
+          "1st",
+          "+2",
+          "1d4",
+          "—",
+          "—",
+          "Unarmored Defense, Martial Arts"
+        ],
+        [
+          "2nd",
+          "+2",
+          "1d4",
+          "2",
+          "+10 ft.",
+          "Ki, Unarmored Movement"
+        ],
+        [
+          "3rd",
+          "+2",
+          "1d4",
+          "3",
+          "+10 ft.",
+          "Monastic Tradition, Deflect Missiles"
+        ],
+        [
+          "4th",
+          "+2",
+          "1d4",
+          "4",
+          "+10 ft.",
+          "Ability Score Improvement, Slow Fall"
+        ],
+        [
+          "5th",
+          "+3",
+          "1d6",
+          "5",
+          "+10 ft.",
+          "Extra Attack, Stunning Strike"
+        ],
+        [
+          "6th",
+          "+3",
+          "1d6",
+          "6",
+          "+15 ft.",
+          "Ki---Empowered Strikes, Monastic Tradition feature"
+        ],
+        [
+          "7th",
+          "+3",
+          "1d6",
+          "7",
+          "+15 ft.",
+          "Evasion, Stillness of Mind"
+        ],
+        [
+          "8th",
+          "+3",
+          "1d6",
+          "8",
+          "+15 ft.",
+          "Ability Score Improvement"
+        ],
+        [
+          "9th",
+          "+4",
+          "1d6",
+          "9",
+          "+15 ft.",
+          "Unarmored Movement improvement"
+        ],
+        [
+          "10th",
+          "+4",
+          "1d6",
+          "10",
+          "+20 ft.",
+          "Purity of Body"
+        ],
+        [
+          "11th",
+          "+4",
+          "1d8",
+          "11",
+          "+20 ft.",
+          "Monastic Tradition feature"
+        ],
+        [
+          "12th",
+          "+4",
+          "1d8",
+          "12",
+          "+20 ft.",
+          "Ability Score Improvement"
+        ],
+        [
+          "13th",
+          "+5",
+          "1d8",
+          "13",
+          "+20 ft.",
+          "Tongue of the Sun and Moon"
+        ],
+        [
+          "14th",
+          "+5",
+          "1d8",
+          "14",
+          "+25 ft.",
+          "Diamond Soul"
+        ],
+        [
+          "15th",
+          "+5",
+          "1d8",
+          "15",
+          "+25 ft.",
+          "Timeless Body"
+        ],
+        [
+          "16th",
+          "+5",
+          "1d8",
+          "16",
+          "+25 ft.",
+          "Ability Score Improvement"
+        ],
+        [
+          "17th",
+          "+6",
+          "1d10",
+          "17",
+          "+25 ft.",
+          "Monastic Tradition feature"
+        ],
+        [
+          "18th",
+          "+6",
+          "1d10",
+          "18",
+          "+30 ft.",
+          "Empty Body"
+        ],
+        [
+          "19th",
+          "+6",
+          "1d10",
+          "19",
+          "+30 ft.",
+          "Ability Score Improvement"
+        ],
+        [
+          "20th",
+          "+6",
+          "1d10",
+          "20",
+          "+30 ft.",
+          "Perfect Self"
+        ]
+      ],
+      "markdown": "| Level | Proficiency Bonus | Martial Arts | Ki Points | Unarmored Movement | Features |\n| --- | --- | --- | --- | --- | --- |\n| 1st | +2 | 1d4 | — | — | Unarmored Defense, Martial Arts |\n| 2nd | +2 | 1d4 | 2 | +10 ft. | Ki, Unarmored Movement |\n| 3rd | +2 | 1d4 | 3 | +10 ft. | Monastic Tradition, Deflect Missiles |\n| 4th | +2 | 1d4 | 4 | +10 ft. | Ability Score Improvement, Slow Fall |\n| 5th | +3 | 1d6 | 5 | +10 ft. | Extra Attack, Stunning Strike |\n| 6th | +3 | 1d6 | 6 | +15 ft. | Ki---Empowered Strikes, Monastic Tradition feature |\n| 7th | +3 | 1d6 | 7 | +15 ft. | Evasion, Stillness of Mind |\n| 8th | +3 | 1d6 | 8 | +15 ft. | Ability Score Improvement |\n| 9th | +4 | 1d6 | 9 | +15 ft. | Unarmored Movement improvement |\n| 10th | +4 | 1d6 | 10 | +20 ft. | Purity of Body |\n| 11th | +4 | 1d8 | 11 | +20 ft. | Monastic Tradition feature |\n| 12th | +4 | 1d8 | 12 | +20 ft. | Ability Score Improvement |\n| 13th | +5 | 1d8 | 13 | +20 ft. | Tongue of the Sun and Moon |\n| 14th | +5 | 1d8 | 14 | +25 ft. | Diamond Soul |\n| 15th | +5 | 1d8 | 15 | +25 ft. | Timeless Body |\n| 16th | +5 | 1d8 | 16 | +25 ft. | Ability Score Improvement |\n| 17th | +6 | 1d10 | 17 | +25 ft. | Monastic Tradition feature |\n| 18th | +6 | 1d10 | 18 | +30 ft. | Empty Body |\n| 19th | +6 | 1d10 | 19 | +30 ft. | Ability Score Improvement |\n| 20th | +6 | 1d10 | 20 | +30 ft. | Perfect Self |\n"
+    }
+  ],
+  "content": {
+    "hitDie": 8,
+    "primaryAbilities": null,
+    "savingThrowProficiencies": [
+      "Strength",
+      "Dexterity"
+    ],
+    "armorProficiencies": [],
+    "weaponProficiencies": [
+      "Simple weapons",
+      "shortswords"
+    ],
+    "toolProficiencies": [
+      "Choose one type of artisan’s tools or one musical instrument"
+    ],
+    "skillProficiencies": {
+      "count": 2,
+      "options": [
+        "Acrobatics",
+        "Athletics",
+        "History",
+        "Insight",
+        "Religion",
+        "Stealth"
+      ],
+      "description": "Skills: Choose two from Acrobatics, Athletics, History, Insight, Religion, and Stealth"
+    },
+    "spellcastingAbility": null,
+    "spellcastingType": null,
+    "subclassSelectionLevel": 3,
+    "subclassIds": [
+      "way-of-the-open-hand-subclass-srd51-2014"
+    ],
+    "features": [
+      {
+        "level": 1,
+        "featureId": "monk-class-srd51-2014-feature-1-unarmored-defense"
+      },
+      {
+        "level": 1,
+        "featureId": "monk-class-srd51-2014-feature-1-martial-arts"
+      },
+      {
+        "level": 2,
+        "featureId": "monk-class-srd51-2014-feature-2-ki"
+      },
+      {
+        "level": 2,
+        "featureId": "monk-class-srd51-2014-feature-2-unarmored-movement"
+      },
+      {
+        "level": 3,
+        "featureId": "monk-class-srd51-2014-feature-3-monastic-tradition"
+      },
+      {
+        "level": 3,
+        "featureId": "monk-class-srd51-2014-feature-3-deflect-missiles"
+      },
+      {
+        "level": 4,
+        "featureId": "monk-class-srd51-2014-feature-4-ability-score-improvement"
+      },
+      {
+        "level": 8,
+        "featureId": "monk-class-srd51-2014-feature-8-ability-score-improvement"
+      },
+      {
+        "level": 12,
+        "featureId": "monk-class-srd51-2014-feature-12-ability-score-improvement"
+      },
+      {
+        "level": 16,
+        "featureId": "monk-class-srd51-2014-feature-16-ability-score-improvement"
+      },
+      {
+        "level": 19,
+        "featureId": "monk-class-srd51-2014-feature-19-ability-score-improvement"
+      },
+      {
+        "level": 4,
+        "featureId": "monk-class-srd51-2014-feature-4-slow-fall"
+      },
+      {
+        "level": 5,
+        "featureId": "monk-class-srd51-2014-feature-5-extra-attack"
+      },
+      {
+        "level": 5,
+        "featureId": "monk-class-srd51-2014-feature-5-stunning-strike"
+      },
+      {
+        "level": 6,
+        "featureId": "monk-class-srd51-2014-feature-6-ki-empowered-strikes"
+      },
+      {
+        "level": 7,
+        "featureId": "monk-class-srd51-2014-feature-7-evasion"
+      },
+      {
+        "level": 7,
+        "featureId": "monk-class-srd51-2014-feature-7-stillness-of-mind"
+      },
+      {
+        "level": 10,
+        "featureId": "monk-class-srd51-2014-feature-10-purity-of-body"
+      },
+      {
+        "level": 13,
+        "featureId": "monk-class-srd51-2014-feature-13-tongue-of-the-sun-and-moon"
+      },
+      {
+        "level": 14,
+        "featureId": "monk-class-srd51-2014-feature-14-diamond-soul"
+      },
+      {
+        "level": 15,
+        "featureId": "monk-class-srd51-2014-feature-15-timeless-body"
+      },
+      {
+        "level": 18,
+        "featureId": "monk-class-srd51-2014-feature-18-empty-body"
+      },
+      {
+        "level": 20,
+        "featureId": "monk-class-srd51-2014-feature-20-perfect-self"
+      }
+    ],
+    "startingEquipment": [
+      "You start with the following equipment, in addition to the equipment granted by your background:",
+      "- (a) a shortsword or (b) any simple weapon\n- (a) a dungeoneer’s pack or (b) an explorer’s pack\n- 10 darts"
+    ],
+    "multiclassRequirements": [
+      {
+        "op": "all",
+        "conditions": [
+          {
+            "op": "ability",
+            "ability": "dexterity",
+            "minimum": 13
+          },
+          {
+            "op": "ability",
+            "ability": "wisdom",
+            "minimum": 13
+          }
+        ]
+      }
+    ],
+    "progressionTable": [
+      {
+        "level": 1,
+        "cells": {
+          "Level": "1st",
+          "Proficiency Bonus": "+2",
+          "Martial Arts": "1d4",
+          "Ki Points": "—",
+          "Unarmored Movement": "—",
+          "Features": "Unarmored Defense, Martial Arts"
+        }
+      },
+      {
+        "level": 2,
+        "cells": {
+          "Level": "2nd",
+          "Proficiency Bonus": "+2",
+          "Martial Arts": "1d4",
+          "Ki Points": "2",
+          "Unarmored Movement": "+10 ft.",
+          "Features": "Ki, Unarmored Movement"
+        }
+      },
+      {
+        "level": 3,
+        "cells": {
+          "Level": "3rd",
+          "Proficiency Bonus": "+2",
+          "Martial Arts": "1d4",
+          "Ki Points": "3",
+          "Unarmored Movement": "+10 ft.",
+          "Features": "Monastic Tradition, Deflect Missiles"
+        }
+      },
+      {
+        "level": 4,
+        "cells": {
+          "Level": "4th",
+          "Proficiency Bonus": "+2",
+          "Martial Arts": "1d4",
+          "Ki Points": "4",
+          "Unarmored Movement": "+10 ft.",
+          "Features": "Ability Score Improvement, Slow Fall"
+        }
+      },
+      {
+        "level": 5,
+        "cells": {
+          "Level": "5th",
+          "Proficiency Bonus": "+3",
+          "Martial Arts": "1d6",
+          "Ki Points": "5",
+          "Unarmored Movement": "+10 ft.",
+          "Features": "Extra Attack, Stunning Strike"
+        }
+      },
+      {
+        "level": 6,
+        "cells": {
+          "Level": "6th",
+          "Proficiency Bonus": "+3",
+          "Martial Arts": "1d6",
+          "Ki Points": "6",
+          "Unarmored Movement": "+15 ft.",
+          "Features": "Ki---Empowered Strikes, Monastic Tradition feature"
+        }
+      },
+      {
+        "level": 7,
+        "cells": {
+          "Level": "7th",
+          "Proficiency Bonus": "+3",
+          "Martial Arts": "1d6",
+          "Ki Points": "7",
+          "Unarmored Movement": "+15 ft.",
+          "Features": "Evasion, Stillness of Mind"
+        }
+      },
+      {
+        "level": 8,
+        "cells": {
+          "Level": "8th",
+          "Proficiency Bonus": "+3",
+          "Martial Arts": "1d6",
+          "Ki Points": "8",
+          "Unarmored Movement": "+15 ft.",
+          "Features": "Ability Score Improvement"
+        }
+      },
+      {
+        "level": 9,
+        "cells": {
+          "Level": "9th",
+          "Proficiency Bonus": "+4",
+          "Martial Arts": "1d6",
+          "Ki Points": "9",
+          "Unarmored Movement": "+15 ft.",
+          "Features": "Unarmored Movement improvement"
+        }
+      },
+      {
+        "level": 10,
+        "cells": {
+          "Level": "10th",
+          "Proficiency Bonus": "+4",
+          "Martial Arts": "1d6",
+          "Ki Points": "10",
+          "Unarmored Movement": "+20 ft.",
+          "Features": "Purity of Body"
+        }
+      },
+      {
+        "level": 11,
+        "cells": {
+          "Level": "11th",
+          "Proficiency Bonus": "+4",
+          "Martial Arts": "1d8",
+          "Ki Points": "11",
+          "Unarmored Movement": "+20 ft.",
+          "Features": "Monastic Tradition feature"
+        }
+      },
+      {
+        "level": 12,
+        "cells": {
+          "Level": "12th",
+          "Proficiency Bonus": "+4",
+          "Martial Arts": "1d8",
+          "Ki Points": "12",
+          "Unarmored Movement": "+20 ft.",
+          "Features": "Ability Score Improvement"
+        }
+      },
+      {
+        "level": 13,
+        "cells": {
+          "Level": "13th",
+          "Proficiency Bonus": "+5",
+          "Martial Arts": "1d8",
+          "Ki Points": "13",
+          "Unarmored Movement": "+20 ft.",
+          "Features": "Tongue of the Sun and Moon"
+        }
+      },
+      {
+        "level": 14,
+        "cells": {
+          "Level": "14th",
+          "Proficiency Bonus": "+5",
+          "Martial Arts": "1d8",
+          "Ki Points": "14",
+          "Unarmored Movement": "+25 ft.",
+          "Features": "Diamond Soul"
+        }
+      },
+      {
+        "level": 15,
+        "cells": {
+          "Level": "15th",
+          "Proficiency Bonus": "+5",
+          "Martial Arts": "1d8",
+          "Ki Points": "15",
+          "Unarmored Movement": "+25 ft.",
+          "Features": "Timeless Body"
+        }
+      },
+      {
+        "level": 16,
+        "cells": {
+          "Level": "16th",
+          "Proficiency Bonus": "+5",
+          "Martial Arts": "1d8",
+          "Ki Points": "16",
+          "Unarmored Movement": "+25 ft.",
+          "Features": "Ability Score Improvement"
+        }
+      },
+      {
+        "level": 17,
+        "cells": {
+          "Level": "17th",
+          "Proficiency Bonus": "+6",
+          "Martial Arts": "1d10",
+          "Ki Points": "17",
+          "Unarmored Movement": "+25 ft.",
+          "Features": "Monastic Tradition feature"
+        }
+      },
+      {
+        "level": 18,
+        "cells": {
+          "Level": "18th",
+          "Proficiency Bonus": "+6",
+          "Martial Arts": "1d10",
+          "Ki Points": "18",
+          "Unarmored Movement": "+30 ft.",
+          "Features": "Empty Body"
+        }
+      },
+      {
+        "level": 19,
+        "cells": {
+          "Level": "19th",
+          "Proficiency Bonus": "+6",
+          "Martial Arts": "1d10",
+          "Ki Points": "19",
+          "Unarmored Movement": "+30 ft.",
+          "Features": "Ability Score Improvement"
+        }
+      },
+      {
+        "level": 20,
+        "cells": {
+          "Level": "20th",
+          "Proficiency Bonus": "+6",
+          "Martial Arts": "1d10",
+          "Ki Points": "20",
+          "Unarmored Movement": "+30 ft.",
+          "Features": "Perfect Self"
+        }
+      }
+    ],
+    "description": "#### Class Features\n\nAs a monk, you gain the following class features.\n\n#### Hit Points\n\n**Hit Dice:** 1d8 per monk level\n\n**Hit Points at 1st Level:** 8 + your Constitution modifier\n\n**Hit Points at Higher Levels:** 1d8 (or 5) + your Constitution modifier per monk level after 1st\n\n#### Proficiencies\n\n**Armor:** None\n\n**Weapons:** Simple weapons, shortswords\n\n**Tools:** Choose one type of artisan’s tools or one musical instrument\n\n**Saving Throws:** Strength, Dexterity\n\n**Skills:** Choose two from Acrobatics, Athletics, History, Insight, Religion, and Stealth\n\n#### Equipment\n\nYou start with the following equipment, in addition to the equipment granted by your background:\n\n- (a) a shortsword or (b) any simple weapon\n- (a) a dungeoneer’s pack or (b) an explorer’s pack\n- 10 darts\n\n| Level | Proficiency Bonus | Martial Arts | Ki Points | Unarmored Movement | Features |\n| --- | --- | --- | --- | --- | --- |\n| 1st | +2 | 1d4 | — | — | Unarmored Defense, Martial Arts |\n| 2nd | +2 | 1d4 | 2 | +10 ft. | Ki, Unarmored Movement |\n| 3rd | +2 | 1d4 | 3 | +10 ft. | Monastic Tradition, Deflect Missiles |\n| 4th | +2 | 1d4 | 4 | +10 ft. | Ability Score Improvement, Slow Fall |\n| 5th | +3 | 1d6 | 5 | +10 ft. | Extra Attack, Stunning Strike |\n| 6th | +3 | 1d6 | 6 | +15 ft. | Ki---Empowered Strikes, Monastic Tradition feature |\n| 7th | +3 | 1d6 | 7 | +15 ft. | Evasion, Stillness of Mind |\n| 8th | +3 | 1d6 | 8 | +15 ft. | Ability Score Improvement |\n| 9th | +4 | 1d6 | 9 | +15 ft. | Unarmored Movement improvement |\n| 10th | +4 | 1d6 | 10 | +20 ft. | Purity of Body |\n| 11th | +4 | 1d8 | 11 | +20 ft. | Monastic Tradition feature |\n| 12th | +4 | 1d8 | 12 | +20 ft. | Ability Score Improvement |\n| 13th | +5 | 1d8 | 13 | +20 ft. | Tongue of the Sun and Moon |\n| 14th | +5 | 1d8 | 14 | +25 ft. | Diamond Soul |\n| 15th | +5 | 1d8 | 15 | +25 ft. | Timeless Body |\n| 16th | +5 | 1d8 | 16 | +25 ft. | Ability Score Improvement |\n| 17th | +6 | 1d10 | 17 | +25 ft. | Monastic Tradition feature |\n| 18th | +6 | 1d10 | 18 | +30 ft. | Empty Body |\n| 19th | +6 | 1d10 | 19 | +30 ft. | Ability Score Improvement |\n| 20th | +6 | 1d10 | 20 | +30 ft. | Perfect Self |\n\n#### Unarmored Defense\n\nBeginning at 1st level, while you are wearing no armor and not wielding a shield, your AC equals 10 + your Dexterity modifier + your Wisdom modifier.\n\n#### Martial Arts\n\nAt 1st level, your practice of martial arts gives you mastery of combat styles that use unarmed strikes and monk weapons, which are shortswords and any simple melee weapons that don’t have the two-- handed or heavy property.\n\nYou gain the following benefits while you are unarmed or wielding only monk weapons and you aren’t wearing armor or wielding a shield:\n\n- You can use Dexterity instead of Strength for the\n\nattack and damage rolls of your unarmed strikes and monk weapons.\n\n- You can roll a d4 in place of the normal damage of\n\nyour unarmed strike or monk weapon. This die changes as you gain monk levels, as shown in the Martial Arts column of the Monk table.\n\n- When you use the Attack action with an unarmed\n\nstrike or a monk weapon on your turn, you can make one unarmed strike as a bonus action. For example, if you take the Attack action and attack with a quarterstaff, you can also make an unarmed strike as a bonus action, assuming you haven’t already taken a bonus action this turn. Certain monasteries use specialized forms of the monk weapons. For example, you might use a club that is two lengths of wood connected by a short chain (called a nunchaku) or a sickle with a shorter, straighter blade (called a kama). Whatever name you use for a monk weapon, you can use the game statistics provided for the weapon.\n\n#### Ki\n\nStarting at 2nd level, your training allows you to harness the mystic energy of ki. Your access to this energy is represented by a number of ki points. Your monk level determines the number of points you have, as shown in the Ki Points column of the Monk table. You can spend these points to fuel various ki features. You start knowing three such features: Flurry of Blows, Patient Defense, and Step of the Wind. You learn more ki features as you gain levels in this class. When you spend a ki point, it is unavailable until you finish a short or long rest, at the end of which you draw all of your expended ki back into yourself. You must spend at least 30 minutes of the rest meditating to regain your ki points. Some of your ki features require your target to make a saving throw to resist the feature’s effects. The saving throw DC is calculated as follows:\n\nKi save DC = 8 + your proficiency bonus + your Wisdom modifier\n\n#### Flurry of Blows\n\nImmediately after you take the Attack action on your turn, you can spend 1 ki point to make two unarmed strikes as a bonus action.\n\n#### Patient Defense\n\nYou can spend 1 ki point to take the Dodge action as a bonus action on your turn.\n\n#### Step of the Wind\n\nYou can spend 1 ki point to take the Disengage or Dash action as a bonus action on your turn, and your jump distance is doubled for the turn.\n\n#### Unarmored Movement\n\nStarting at 2nd level, your speed increases by 10 feet while you are not wearing armor or wielding a shield. This bonus increases when you reach certain monk levels, as shown in the Monk table. At 9th level, you gain the ability to move along vertical surfaces and across liquids on your turn without falling during the move.\n\n#### Monastic Tradition\n\nWhen you reach 3rd level, you commit yourself to a monastic tradition, such as the Way of the Open Hand. Your tradition grants you features at 3rd level and again at 6th, 11th, and 17th level.\n\n#### Deflect Missiles\n\nStarting at 3rd level, you can use your reaction to deflect or catch the missile when you are hit by a ranged weapon attack. When you do so, the damage you take from the attack is reduced by 1d10 + your Dexterity modifier + your monk level. If you reduce the damage to 0, you can catch the missile if it is small enough for you to hold in one hand and you have at least one hand free. If you catch a missile in this way, you can spend 1 ki point to make a ranged attack with the weapon or piece of ammunition you just caught, as part of the same reaction. You make this attack with proficiency, regardless of your weapon proficiencies, and the missile counts as a monk weapon for the attack, which has a normal range of 20 feet and a long range of 60 feet.\n\n#### Ability Score Improvement\n\nWhen you reach 4th level, and again at 8th, 12th, 16th, and 19th level, you can increase one ability score of your choice by 2, or you can increase two ability scores of your choice by 1. As normal, you can’t increase an ability score above 20 using this feature.\n\n#### Slow Fall\n\nBeginning at 4th level, you can use your reaction when you fall to reduce any falling damage you take by an amount equal to five times your monk level.\n\n#### Extra Attack\n\nBeginning at 5th level, you can attack twice, instead of once, whenever you take the Attack action on your turn.\n\n#### Stunning Strike\n\nStarting at 5th level, you can interfere with the flow of ki in an opponent’s body. When you hit another creature with a melee weapon attack, you can spend 1 ki point to attempt a stunning strike. The target must succeed on a Constitution saving throw or be stunned until the end of your next turn.\n\n#### Ki-Empowered Strikes\n\nStarting at 6th level, your unarmed strikes count as magical for the purpose of overcoming resistance and immunity to nonmagical attacks and damage.\n\n#### Evasion\n\nAt 7th level, your instinctive agility lets you dodge out of the way of certain area effects, such as a blue dragon’s lightning breath or a fireball spell. When you are subjected to an effect that allows you to make a Dexterity saving throw to take only half damage, you instead take no damage if you succeed on the saving throw, and only half damage if you fail.\n\n#### Stillness of Mind\n\nStarting at 7th level, you can use your action to end one effect on yourself that is causing you to be charmed or frightened.\n\n#### Purity of Body\n\nAt 10th level, your mastery of the ki flowing through you makes you immune to disease and poison.\n\n#### Tongue of the Sun and Moon\n\nStarting at 13th level, you learn to touch the ki of other minds so that you understand all spoken languages. Moreover, any creature that can understand a language can understand what you say.\n\n#### Diamond Soul\n\nBeginning at 14th level, your mastery of ki grants you proficiency in all saving throws. Additionally, whenever you make a saving throw and fail, you can spend 1 ki point to reroll it and take the second result.\n\n#### Timeless Body\n\nAt 15th level, your ki sustains you so that you suffer none of the frailty of old age, and you can’t be aged magically. You can still die of old age, however. In addition, you no longer need food or water.\n\n#### Empty Body\n\nBeginning at 18th level, you can use your action to spend 4 ki points to become invisible for 1 minute. During that time, you also have resistance to all damage but force damage. Additionally, you can spend 8 ki points to cast the astral projection spell, without needing material components. When you do so, you can’t take any other creatures with you.\n\n#### Perfect Self\n\nAt 20th level, when you roll for initiative and have no ki points remaining, you regain 4 ki points.\n\n#### Monastic Traditions\n\nThree traditions of monastic pursuit are common in the monasteries scattered across the multiverse. Most monasteries practice one tradition exclusively, but a few honor the three traditions and instruct each monk according to his or her aptitude and interest. All three traditions rely on the same basic techniques, diverging as the student grows more adept. Thus, a monk need choose a tradition only upon reaching 3rd level."
+  }
+}

@@ -7,22 +7,34 @@
     "node": ">=24 <25"
   },
   "scripts": {
-    "import:sample": "tsx scripts/import-sample.ts",
+    "gui:build": "tsc -p editor/tsconfig.json",
+    "gui": "npm run gui:build && tsx editor/server.ts",
+    "import:sample": "tsx scripts/import-and-catalog.ts sample",
     "compile": "tsx compiler/cli.ts compile",
     "build": "tsx compiler/cli.ts build",
     "test": "tsx --test tests/*.test.ts",
     "typecheck": "tsc --noEmit",
     "setup:browser": "playwright install chromium",
-    "import:srd": "tsx scripts/import-srd.ts",
+    "import:srd": "tsx scripts/import-and-catalog.ts srd",
+    "import:rules": "tsx scripts/import-and-catalog.ts rules",
+    "audit:content": "tsx scripts/audit-content.ts",
+    "build:handbooks": "tsx scripts/build-handbooks.ts",
     "audit": "tsx compiler/cli.ts audit",
     "research:sites": "tsx scripts/check-content-sites.ts",
-    "import:magic-items": "python scripts/import-magic-items.py",
-    "import:magic-item-rules": "python scripts/import-magic-item-rules.py",
+    "import:magic-items": "tsx scripts/import-and-catalog.ts magic-items",
+    "import:magic-item-rules": "tsx scripts/import-and-catalog.ts magic-item-rules",
     "research:magic-items": "python scripts/research-magic-items.py",
     "audit:magic-items": "tsx scripts/audit-magic-items.ts",
-    "build:magic-items": "tsx scripts/build-magic-items.ts"
+    "build:magic-items": "tsx scripts/build-magic-items.ts",
+    "schema:generate": "tsx scripts/generate-catalog-schema.ts",
+    "schema:check": "tsx scripts/generate-catalog-schema.ts --check",
+    "metadata:migrate": "tsx scripts/migrate-metadata.ts",
+    "metadata:subclasses": "python scripts/seed-subclass-metadata.py",
+    "metadata:feature-identities": "tsx scripts/seed-feature-identities.ts",
+    "audit:metadata": "tsx scripts/audit-metadata.ts"
   },
   "dependencies": {
+    "ajv": "8.20.0",
     "less": "4.9.1",
     "marked-hbfm": "1.0.3",
     "pdf-lib": "1.17.1",
@@ -31,6 +43,7 @@
   "devDependencies": {
     "@types/less": "3.0.8",
     "@types/node": "24.19.4",
+    "json-schema-to-typescript": "16.0.0",
     "pdfjs-dist": "6.5.438",
     "tsx": "4.23.15",
     "typescript": "6.0.3"

@@ -1,0 +1,43 @@
+{
+  "kind": "rules",
+  "id": "diseased-giant-rat-variant-rules-srd51-2014",
+  "name": "Diseased Giant Rat Variant",
+  "edition": "2014",
+  "source": {
+    "book": "SRD 5.1",
+    "page": 378
+  },
+  "sourcePages": [
+    378
+  ],
+  "reviewStatus": "reviewed",
+  "body": "Some giant rats carry vile diseases that they spread with their bites. A diseased giant rat has a challenge rating of 1/8 (25 XP) and the following action instead of its normal bite attack.\n\n**Bite.** Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 4 (1d4 + 2) piercing damage. If the target is a creature, it must succeed on a DC 10 Constitution saving throw or contract a disease. Until the disease is cured, the target can’t regain hit points except by magical means, and the target’s hit point maximum decreases by 3 (1d6) every 24 hours. If the target’s hit point maximum drops to 0 as a result of this disease, the target dies.",
+  "provenance": {
+    "provider": "Official SRD PDF",
+    "upstreamId": "SRD 5.1:378:Diseased Giant Rat Variant",
+    "url": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf",
+    "revision": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+    "license": "CC-BY-4.0",
+    "corrections": [
+      "Normalized line wraps; reconstructed reading order. Machine extraction requires source-image review."
+    ]
+  },
+  "reviewEvidence": {
+    "source": {
+      "book": "SRD 5.1",
+      "sha256": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+      "pages": [
+        378
+      ],
+      "url": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf"
+    },
+    "contentHash": "313803ef02d0be67db9d0a5e3bc5c8a8cd1fa962a3b075dbc4fdf741da321d3a",
+    "method": "Independent monster-chapter coverage audit plus complete ordered wording and source-image checked template/variant tables.",
+    "checks": [
+      "Source rows outside all 317 base stat blocks audited; five omitted reusable sections identified and retained.",
+      "Half-Dragon resistance colors, breath forms, challenge thresholds, senses and complete template prose checked on p.320–321 images.",
+      "Complete Diseased Giant Rat and Insect Swarm variant boxes checked on p.378 and p.391 images.",
+      "Complete miscellaneous-creature introduction and NPC customization guidance checked on p.366 and p.395 images."
+    ]
+  }
+}

@@ -1,0 +1,272 @@
+{
+  "id": "gray-ooze-srd51-2014",
+  "name": "Gray Ooze",
+  "type": "creature",
+  "subtype": null,
+  "ruleset": "2014",
+  "schemaVersion": 1,
+  "source": {
+    "book": "SRD 5.1",
+    "bookCode": "SRD51",
+    "pages": [
+      338
+    ],
+    "publisher": "Wizards of the Coast",
+    "publicationYear": null
+  },
+  "origin": "official",
+  "author": null,
+  "license": {
+    "type": "CC-BY-4.0",
+    "redistributable": true
+  },
+  "tags": null,
+  "aliases": null,
+  "relationships": [],
+  "replaces": null,
+  "replacedBy": null,
+  "status": {
+    "transcribed": true,
+    "reviewed": true,
+    "verified": false
+  },
+  "unknowns": {
+    "content.proficiencyBonus": "not_extracted",
+    "content.habitats": "not_extracted",
+    "source.publicationYear": "not_extracted",
+    "author": "not_extracted",
+    "subtype": "not_extracted",
+    "tags": "not_extracted",
+    "aliases": "not_extracted",
+    "replaces": "not_extracted",
+    "replacedBy": "not_extracted"
+  },
+  "enrichment": {
+    "version": 1,
+    "inputHash": "761714be7797f64e1ab2106d8d66fdab6457ca1b61589c2b40b470e7598d203b",
+    "verifiedFields": [],
+    "evidence": []
+  },
+  "provenance": {
+    "provider": "Open5e",
+    "upstreamId": "srd_gray-ooze",
+    "url": "https://github.com/open5e/open5e-api/tree/7d21c969d9290259a04ab678addc6c758f4ffa03/data/v2/wizards-of-the-coast/srd-2014",
+    "revision": "7d21c969d9290259a04ab678addc6c758f4ffa03",
+    "license": "CC-BY-4.0",
+    "corrections": []
+  },
+  "transcription": {
+    "kind": "creature",
+    "id": "gray-ooze-srd51-2014",
+    "name": "Gray Ooze",
+    "edition": "2014",
+    "source": {
+      "book": "SRD 5.1",
+      "page": 338
+    },
+    "provenance": {
+      "provider": "Open5e",
+      "upstreamId": "srd_gray-ooze",
+      "url": "https://github.com/open5e/open5e-api/tree/7d21c969d9290259a04ab678addc6c758f4ffa03/data/v2/wizards-of-the-coast/srd-2014",
+      "revision": "7d21c969d9290259a04ab678addc6c758f4ffa03",
+      "license": "CC-BY-4.0",
+      "corrections": []
+    },
+    "size": "Medium",
+    "type": "Ooze",
+    "alignment": "unaligned",
+    "cr": 0.5,
+    "armorClass": 8,
+    "armorDetail": "",
+    "hitPoints": 22,
+    "hitDice": "3d8+9",
+    "speed": {
+      "walk": 10,
+      "climb": 10
+    },
+    "hover": false,
+    "swarm": false,
+    "abilities": {
+      "strength": 12,
+      "dexterity": 6,
+      "constitution": 16,
+      "intelligence": 1,
+      "wisdom": 6,
+      "charisma": 2
+    },
+    "saves": {},
+    "skills": {
+      "Stealth": 2
+    },
+    "defenses": [
+      {
+        "label": "Damage Resistances",
+        "text": "acid, cold, fire"
+      },
+      {
+        "label": "Condition Immunities",
+        "text": "blinded, charmed, deafened, exhaustion, frightened, prone"
+      }
+    ],
+    "senses": "blindsight 60 ft. (blind beyond this radius), passive Perception 8",
+    "languages": "—",
+    "description": "",
+    "legendaryDescription": "",
+    "traits": [
+      {
+        "name": "Amorphous",
+        "description": "The ooze can move through a space as narrow as 1 inch wide without squeezing."
+      },
+      {
+        "name": "Corrode Metal",
+        "description": "Any nonmagical weapon made of metal that hits the ooze corrodes. After dealing damage, the weapon takes a permanent and cumulative -1 penalty to damage rolls. If its penalty drops to -5, the weapon is destroyed. Nonmagical ammunition made of metal that hits the ooze is destroyed after dealing damage. The ooze can eat through 2---inch---thick, nonmagical metal in 1 round."
+      },
+      {
+        "name": "False Appearance",
+        "description": "While the ooze remains motionless, it is indistinguishable from an oily pool or wet rock."
+      }
+    ],
+    "actions": [
+      {
+        "name": "Pseudopod",
+        "section": "ACTION",
+        "order": 0,
+        "description": "Melee Weapon Attack: +3 to hit, reach 5 ft., one target. Hit: 4 (1d6 + 1) bludgeoning damage plus 7 (2d6) acid damage, and if the target is wearing nonmagical metal armor, its armor is partly corroded and takes a permanent and cumulative -1 penalty to the AC it offers. The armor is destroyed if the penalty reduces its AC to 10.",
+        "attacks": [
+          {
+            "attack_type": "WEAPON",
+            "damage_bonus": 1,
+            "damage_die_count": 1,
+            "damage_die_type": "D6",
+            "damage_type": "bludgeoning",
+            "distance_unit": null,
+            "extra_damage_bonus": null,
+            "extra_damage_die_count": null,
+            "extra_damage_die_type": null,
+            "extra_damage_type": "acid",
+            "long_range": null,
+            "name": "Pseudopod attack",
+            "parent": "srd_gray-ooze_pseudopod",
+            "range": null,
+            "reach": 5,
+            "target_creature_only": false,
+            "to_hit_mod": 3
+          }
+        ]
+      }
+    ],
+    "typeLine": "Medium ooze, unaligned",
+    "experiencePoints": 100,
+    "sourcePages": [
+      338
+    ],
+    "reviewStatus": "reviewed",
+    "reviewEvidence": {
+      "source": {
+        "book": "SRD 5.1",
+        "sha256": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+        "pages": [
+          338
+        ],
+        "url": "https://media.wizards.com/2023/downloads/dnd/SRD_CC_v5.1.pdf"
+      },
+      "contentHash": "43d47a1411b9e0ae87d63b2ebc8fc65b2c4904d0606e8b651db7cc84f5bab3fe",
+      "method": "Complete field-by-field and ordered digital source comparison; source-image review of substantive differences and variants.",
+      "checks": [
+        "Every source stat block located independently by printed heading and column order.",
+        "All ability scores and printed modifiers, AC, HP/dice, movement, saves, skills, defenses, senses, languages, CR and XP compared.",
+        "Complete feature wording and usage limits retained in source order with separate action, reaction, and legendary-action sections.",
+        "Printed discrepancies checked on source images: bear attacks, dragon movement, Solar death threshold, devil CR/immunities, swarm skills, NPC HP/skills, Kraken attacks, Purple Worm attacks, Assassin damage and Harpy/Werewolf wording.",
+        "Structured attack hit bonuses, reach, ranges, and primary damage synchronized with source text."
+      ]
+    }
+  },
+  "sections": [],
+  "tables": [],
+  "content": {
+    "size": "Medium",
+    "creatureType": "Ooze",
+    "creatureSubtypes": [],
+    "alignment": "unaligned",
+    "challengeRating": 0.5,
+    "experiencePoints": 100,
+    "proficiencyBonus": null,
+    "armorClass": {
+      "value": 8,
+      "description": ""
+    },
+    "hitPoints": {
+      "average": 22,
+      "dice": "3d8+9",
+      "description": "22 (3d8+9)"
+    },
+    "speed": {
+      "walk": 10,
+      "fly": 0,
+      "swim": 0,
+      "burrow": 0,
+      "climb": 10
+    },
+    "hover": false,
+    "swarm": false,
+    "abilityScores": {
+      "strength": 12,
+      "dexterity": 6,
+      "constitution": 16,
+      "intelligence": 1,
+      "wisdom": 6,
+      "charisma": 2
+    },
+    "savingThrows": {},
+    "skills": {
+      "Stealth": 2
+    },
+    "damageImmunities": [],
+    "damageResistances": [
+      "acid",
+      "cold",
+      "fire"
+    ],
+    "damageVulnerabilities": [],
+    "conditionImmunities": [
+      "blinded",
+      "charmed",
+      "deafened",
+      "exhaustion",
+      "frightened",
+      "prone"
+    ],
+    "senses": {
+      "description": "blindsight 60 ft. (blind beyond this radius), passive Perception 8"
+    },
+    "languages": [],
+    "habitats": null,
+    "traits": [
+      {
+        "name": "Amorphous",
+        "description": "The ooze can move through a space as narrow as 1 inch wide without squeezing."
+      },
+      {
+        "name": "Corrode Metal",
+        "description": "Any nonmagical weapon made of metal that hits the ooze corrodes. After dealing damage, the weapon takes a permanent and cumulative -1 penalty to damage rolls. If its penalty drops to -5, the weapon is destroyed. Nonmagical ammunition made of metal that hits the ooze is destroyed after dealing damage. The ooze can eat through 2---inch---thick, nonmagical metal in 1 round."
+      },
+      {
+        "name": "False Appearance",
+        "description": "While the ooze remains motionless, it is indistinguishable from an oily pool or wet rock."
+      }
+    ],
+    "actions": [
+      {
+        "name": "Pseudopod",
+        "description": "Melee Weapon Attack: +3 to hit, reach 5 ft., one target. Hit: 4 (1d6 + 1) bludgeoning damage plus 7 (2d6) acid damage, and if the target is wearing nonmagical metal armor, its armor is partly corroded and takes a permanent and cumulative -1 penalty to the AC it offers. The armor is destroyed if the penalty reduces its AC to 10."
+      }
+    ],
+    "bonusActions": [],
+    "reactions": [],
+    "legendaryActions": [],
+    "mythicActions": [],
+    "lairActions": [],
+    "spellcasting": [],
+    "description": ""
+  }
+}

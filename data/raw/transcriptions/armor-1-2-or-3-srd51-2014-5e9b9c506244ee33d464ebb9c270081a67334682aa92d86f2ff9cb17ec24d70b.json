@@ -1,0 +1,60 @@
+{
+  "kind": "magic-item",
+  "id": "armor-1-2-or-3-srd51-2014",
+  "name": "Armor, +1, +2, or +3",
+  "edition": "2014",
+  "source": {
+    "book": "SRD 5.1",
+    "page": 208
+  },
+  "category": "Armor (light, medium, or heavy)",
+  "rarity": "rare (+1), very rare (+2), or legendary (+3)",
+  "rarityOptions": [
+    "rare",
+    "very rare",
+    "legendary"
+  ],
+  "attunement": {
+    "required": false,
+    "requirement": ""
+  },
+  "body": "You have a bonus to AC while wearing this armor. The bonus is determined by its rarity.",
+  "aliases": [],
+  "reprints": [],
+  "srd51Status": "SRD/SKIP",
+  "reviewStatus": "reviewed",
+  "provenance": {
+    "provider": "Official SRD PDF",
+    "upstreamId": "Armor, +1, +2, or +3",
+    "url": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf",
+    "revision": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+    "license": "CC-BY-4.0",
+    "corrections": [
+      "Filled a missing Open5e family from the official SRD; compared complete entry and rarity bonuses."
+    ]
+  },
+  "sourceComparison": {
+    "url": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf",
+    "page": 208,
+    "method": "Official metadata and normalized full-entry token comparison; documented corrections applied."
+  },
+  "sourcePages": [
+    208
+  ],
+  "reviewEvidence": {
+    "source": {
+      "book": "SRD 5.1",
+      "sha256": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+      "pages": [
+        208
+      ],
+      "url": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf"
+    },
+    "contentHash": "d39870fd5b0d06c5eb20cebd1b585f8d598dcac6e0e6a05efc3396ca95f2e4f5",
+    "method": "Whole-entry source comparison with separate image review of non-linear tables and stat panels.",
+    "checks": [
+      "Category, rarity, and attunement compared to complete official metadata.",
+      "Complete ordered source wording, quantities, dice, and signs compared."
+    ]
+  }
+}

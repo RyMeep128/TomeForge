@@ -94,106 +94,21 @@ test('pagination uses full-width fallback, continued stat blocks, and table head
   } finally { await rm(outDir, { recursive: true, force: true }); }
 });
 
-test('official PDF assembly maximizes originals, blends edges, and preserves numbering/navigation', { timeout: 60000 }, async () => {
-  const outDir = await mkdtemp(path.join(ROOT, 'tmp/pdfs', 'assembly-test-'));
+test('source-page insertions fail before publication and preserve the last valid PDF', { timeout: 60000 }, async () => {
+  const outDir = await mkdtemp(path.join(ROOT, 'tmp/pdfs', 'generated-only-'));
   try {
-    const source = await PDFDocument.create(); const font = await source.embedFont(StandardFonts.Helvetica);
-    source.addPage([400, 600]).drawText('WRONG COVER PAGE', { x: 40, y: 500, font, size: 14 });
-    const portrait = source.addPage([400, 600]);
-    portrait.drawRectangle({ x: 0, y: 0, width: 400, height: 600, color: rgb(0.9, 0.1, 0.1) });
-    portrait.drawText('PRINTED BOOK PAGE TEN', { x: 40, y: 500, font, size: 14 });
-    portrait.drawText('10', { x: 20, y: 8, font, size: 9 });
-    const landscape = source.addPage([800, 600]);
-    landscape.drawRectangle({ x: 0, y: 0, width: 800, height: 600, color: rgb(0.1, 0.2, 0.9) });
-    landscape.drawText('PRINTED BOOK PAGE ELEVEN', { x: 40, y: 500, font, size: 14 });
-    const rotated = source.addPage([600, 800]); rotated.setCropBox(20, 40, 400, 600); rotated.setRotation(degrees(90));
-    rotated.drawText('PRINTED BOOK PAGE TWELVE', { x: 60, y: 550, font, size: 14 });
-    await writeFile(path.join(outDir, 'original.pdf'), await source.save());
-    const registryFile = path.join(outDir, 'registry.json');
-    const sourceConfig = { file: 'original.pdf', edition: '2014', paperColor: '#dbc9a7', folioBottom: 36, pageMap: [{ printedStart: 10, printedEnd: 12, pdfStart: 2 }] };
-    const centerConfig = { ...sourceConfig, folioBottom: 16, folioAlignment: 'center' };
-    const registry = (testConfig: object) => JSON.stringify({ TEST: testConfig, CENTER: centerConfig });
-    await writeFile(registryFile, registry(sourceConfig));
-    const input = path.join(outDir, 'assembled.brew');
-    await writeFile(input.replace('.brew', '.book.json'), JSON.stringify({ sourceRegistry: path.relative(ROOT, path.join(outDir, 'registry.json')) }));
-    await writeFile(input, '<TableOfContents />\n# Original Chapter\n<OfficialPDF source="TEST" pages="10-11" />\n<OfficialPDF source="CENTER" pages="12" />\n# A Spell\n<Spell id="guidance-srd51-2014" />\n<Index type="spells" />');
+    const input = path.join(outDir, 'book.brew');
+    await writeFile(input, '<Spell id="guidance-srd51-2014" />');
     const result = await build(input, { outDir });
-    const final = path.join(outDir, 'assembled.pdf'); const data = await extract(final);
-    const official = result.manifest.pageMap.pages.filter(p => p.kind === 'official'); assert.equal(official.length, 3);
-    assert.equal(result.manifest.official[0]!.paperColor, '#DBC9A7');
-    assert.equal(result.manifest.official[0]!.folioBottom, 36);
-    assert(data.pages[official[0]!.number - 1]!.includes('PRINTED BOOK PAGE TEN'));
-    assert(data.pages[official[1]!.number - 1]!.includes('PRINTED BOOK PAGE ELEVEN'));
-    assert(data.pages[official[2]!.number - 1]!.includes('PRINTED BOOK PAGE TWELVE'));
-    assert(!data.pages.join(' ').includes('WRONG COVER PAGE'));
-    for (const [index, p] of official.entries()) {
-      const items = data.items[p.number - 1]!;
-      const badge = items.find(i => i.str === `Tomeforge ${p.number}`)!;
-      assert(badge, 'missing physical Tomeforge folio');
-      assert.equal(badge.height, 8); assert.equal(badge.transform[5], index === 2 ? 19 : 39);
-      if (index === 2) assert(Math.abs(badge.transform[4]! + font.widthOfTextAtSize(badge.str, 8) / 2 - 306) < 0.01, 'centered folio must be centered on the sheet');
-      else assert(p.number % 2 ? badge.transform[4]! > 500 : badge.transform[4] === 16, 'outer folio must follow handbook parity');
-    }
-    const enlarged = data.items[official[0]!.number - 1]!.find(i => i.str === 'PRINTED BOOK PAGE TEN')!;
-    assert(Math.abs(enlarged.height - 14 * 1.32) < 0.01, 'portrait must fill Letter height without footer/binder shrink');
-    assert(Math.abs(enlarged.transform[4]! - 94.8) < 0.01);
-    const wide = data.items[official[1]!.number - 1]!.find(i => i.str === 'PRINTED BOOK PAGE ELEVEN')!;
-    assert(Math.abs(wide.height - 14 * 0.765) < 0.01, 'landscape must fit proportionally to full Letter width');
-    assert(Math.abs(wide.transform[4]! - 30.6) < 0.01);
-    const rotatedText = data.items[official[2]!.number - 1]!.find(i => i.str === 'PRINTED BOOK PAGE TWELVE')!;
-    assert(Math.abs(rotatedText.height - 14 * 1.02) < 0.01, 'CropBox and rotation must determine the fit');
-    assert(data.items[official[0]!.number - 1]!.some(i => i.str === '10'), 'keep the source printed folio');
-
-    // Raster probes verify the actual PDF background and full-height artwork,
-    // independently of the geometry calculations and source manifest.
-    const rasterTask = getDocument({ data: new Uint8Array(await readFile(final)),
-      standardFontDataUrl: path.join(ROOT, 'node_modules/pdfjs-dist/standard_fonts').replaceAll('\\', '/') + '/' });
-    const rasterDoc = await rasterTask.promise;
-    const factory = rasterDoc.canvasFactory as { create(w: number, h: number): { canvas: HTMLCanvasElement; context: CanvasRenderingContext2D }; destroy(c: { canvas: HTMLCanvasElement; context: CanvasRenderingContext2D }): void };
-    try {
-      for (let i = 0; i < 2; i++) {
-        const page = await rasterDoc.getPage(official[i]!.number), canvas = factory.create(612, 792);
-        try {
-          await page.render({ canvas: canvas.canvas, viewport: page.getViewport({ scale: 1 }) }).promise;
-          const pixel = (x: number, y: number) => Array.from(canvas.context.getImageData(x, y, 1, 1).data).slice(0, 3);
-          const close = (actual: number[], expected: number[]) => assert(actual.every((v, channel) => Math.abs(v - expected[channel]!) <= 2), `pixel ${actual} differs from ${expected}`);
-          close(pixel(5, 5), [219, 201, 167]);
-          if (!i) close(pixel(306, 790), [230, 26, 26]);
-          else close(pixel(2, 396), [26, 51, 230]);
-        } finally { factory.destroy(canvas); }
-      }
-    } finally { await rasterTask.destroy(); }
-    const pdf = await PDFDocument.load(await readFile(final)); assert(pdf.catalog.has(PDFName.of('Outlines')));
-    const pageRefs = new Set(pdf.getPages().map(p => p.ref.toString()));
-    for (const page of pdf.getPages()) for (const ref of page.node.Annots()?.asArray() ?? []) {
-      const a = pdf.context.lookup(ref); if (!(a instanceof PDFDict)) continue;
-      const action = a.lookup(PDFName.of('A'));
-      const d = a.lookup(PDFName.of('Dest')) ?? (action instanceof PDFDict ? action.lookup(PDFName.of('D')) : undefined);
-      if (d instanceof PDFArray) assert(pageRefs.has(d.get(0).toString()), 'dangling PDF destination');
-    }
-    const compiled = await compileFile(input);
-    const { paperColor: _color, folioBottom: _offset, ...withoutColor } = sourceConfig;
-    await writeFile(registryFile, registry(withoutColor));
-    assert.equal((await resolveOfficial(compiled, registryFile)).requests[0]!.paperColor, '#EEE5CE');
-    assert.equal((await resolveOfficial(compiled, registryFile)).requests[0]!.folioBottom, 24);
-    assert.equal((await resolveOfficial(compiled, registryFile)).requests[0]!.folioAlignment, 'outer');
-    const validHash = sha256(await readFile(final));
-    for (const invalid of ['white', '#fff', '#12345Z', 42, null]) {
-      await writeFile(registryFile, registry({ ...sourceConfig, paperColor: invalid }));
-      await assert.rejects(build(input, { outDir }), /paperColor must be a #RRGGBB/);
-    }
-    assert.equal(sha256(await readFile(final)), validHash, 'invalid colors must not replace a valid output');
-    for (const invalid of [-1, 779, '36', null]) {
-      await writeFile(registryFile, registry({ ...sourceConfig, folioBottom: invalid }));
-      await assert.rejects(build(input, { outDir }), /folioBottom must be a number/);
-    }
-    await writeFile(registryFile, registry({ ...sourceConfig, folioAlignment: 'left' }));
-    await assert.rejects(build(input, { outDir }), /folioAlignment must be outer or center/);
-    await writeFile(registryFile, registry(sourceConfig));
-    await writeFile(input, '<OfficialPDF source="TEST" pages="99" />');
-    await assert.rejects(build(input, { outDir }), /no.*mapping/);
-    await writeFile(input, '<OfficialPDF source="MISSING" pages="1" />');
-    await assert.rejects(build(input, { outDir }), /source is not configured/);
+    assert.equal(result.manifest.official.length, 0);
+    const previous = sha256(await readFile(path.join(outDir, 'book.pdf')));
+    await writeFile(input, '<OfficialPDF source="PHB-2014" pages="94-98" />');
+    await writeFile(input.replace('.brew', '.book.json'), JSON.stringify({ allowOriginalPDF: true }));
+    await assert.rejects(build(input, { outDir }), /book.brew:1: original PDF insertions are disabled/);
+    assert.equal(sha256(await readFile(path.join(outDir, 'book.pdf'))), previous);
+    await writeFile(input, '<Include file="child.brew" />');
+    await writeFile(path.join(outDir, 'child.brew'), '# Nested\n<OfficialPDF source="OTHER" pages="1" />');
+    await assert.rejects(build(input, { outDir }), /child.brew:2: original PDF insertions are disabled/);
   } finally { await rm(outDir, { recursive: true, force: true }); }
 });
 
@@ -220,7 +135,7 @@ test('Druid book preserves every selected spell description and creature action 
     const content = await extract(path.join(outDir, 'druid.pdf'));
     // Ignore repeated running folios/continued titles while checking paragraph text.
     const text = normalize(content.pages.join(' '));
-    const library = await loadContent();
+    const library = await loadContent(ROOT, [path.join(ROOT, 'private/content')]);
     for (const id of new Set(result.manifest.references.map(r => r.id))) {
       const record = library.get(id)!;
       if (isSpell(record)) {

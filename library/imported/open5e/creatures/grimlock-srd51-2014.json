@@ -4,7 +4,8 @@
   "name": "Grimlock",
   "edition": "2014",
   "source": {
-    "book": "SRD 5.1"
+    "book": "SRD 5.1",
+    "page": 318
   },
   "provenance": {
     "provider": "Open5e",
@@ -15,7 +16,7 @@
     "corrections": []
   },
   "size": "Medium",
-  "type": "Humanoid",
+  "type": "Humanoid (grimlock)",
   "alignment": "neutral evil",
   "cr": 0.25,
   "armorClass": 11,
@@ -47,14 +48,14 @@
       "text": "blinded"
     }
   ],
-  "senses": "blindsight 3010 ft., passive Perception 13",
+  "senses": "blindsight 30 ft. or 10 ft. while deafened (blind beyond this radius), passive Perception 13",
   "languages": "Undercommon",
   "description": "",
   "legendaryDescription": "",
   "traits": [
     {
       "name": "Blind Senses",
-      "description": "The grimlock can't use its blindsight while deafened and unable to smell."
+      "description": "The grimlock can’t use its blindsight while deafened and unable to smell."
     },
     {
       "name": "Keen Hearing and Smell",
@@ -68,13 +69,13 @@
   "actions": [
     {
       "name": "Spiked Bone Club",
-      "description": "Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 5 (1d4 + 3) bludgeoning damage plus 2 (1d4) piercing damage.",
       "section": "ACTION",
       "order": 0,
+      "description": "Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 5 (1d4 + 3) bludgeoning damage plus 2 (1d4) piercing damage.",
       "attacks": [
         {
           "attack_type": "WEAPON",
-          "damage_bonus": null,
+          "damage_bonus": 3,
           "damage_die_count": 1,
           "damage_die_type": "D4",
           "damage_type": "bludgeoning",
@@ -93,5 +94,32 @@
         }
       ]
     }
-  ]
+  ],
+  "typeLine": "Medium humanoid (grimlock), neutral evil",
+  "experiencePoints": 50,
+  "sourcePages": [
+    318,
+    319
+  ],
+  "reviewStatus": "reviewed",
+  "reviewEvidence": {
+    "source": {
+      "book": "SRD 5.1",
+      "sha256": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+      "pages": [
+        318,
+        319
+      ],
+      "url": "https://media.wizards.com/2023/downloads/dnd/SRD_CC_v5.1.pdf"
+    },
+    "contentHash": "43c0e0fc321362ad40361ced4a03b84c7d6fcafdcc3de88f1d9a8c2007ea3652",
+    "method": "Complete field-by-field and ordered digital source comparison; source-image review of substantive differences and variants.",
+    "checks": [
+      "Every source stat block located independently by printed heading and column order.",
+      "All ability scores and printed modifiers, AC, HP/dice, movement, saves, skills, defenses, senses, languages, CR and XP compared.",
+      "Complete feature wording and usage limits retained in source order with separate action, reaction, and legendary-action sections.",
+      "Printed discrepancies checked on source images: bear attacks, dragon movement, Solar death threshold, devil CR/immunities, swarm skills, NPC HP/skills, Kraken attacks, Purple Worm attacks, Assassin damage and Harpy/Werewolf wording.",
+      "Structured attack hit bonuses, reach, ranges, and primary damage synchronized with source text."
+    ]
+  }
 }

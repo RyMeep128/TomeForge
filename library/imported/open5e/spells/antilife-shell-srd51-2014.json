@@ -8,7 +8,7 @@
     "Druid"
   ],
   "castingTime": "1 action",
-  "range": "Self",
+  "range": "Self (10--foot radius)",
   "components": {
     "verbal": true,
     "somatic": true,
@@ -21,7 +21,8 @@
   "description": "A shimmering barrier extends out from you in a 10-foot radius and moves with you, remaining centered on you and hedging out creatures other than undead and constructs. The barrier lasts for the duration. The barrier prevents an affected creature from passing or reaching through. An affected creature can cast spells or make attacks with ranged or reach weapons through the barrier. If you move so that an affected creature is forced to pass through the barrier, the spell ends.",
   "higherLevel": "",
   "source": {
-    "book": "SRD 5.1"
+    "book": "SRD 5.1",
+    "page": 116
   },
   "provenance": {
     "provider": "Open5e",
@@ -37,5 +38,27 @@
       "class": "Druid",
       "kind": "base"
     }
-  ]
+  ],
+  "sourcePages": [
+    116,
+    117
+  ],
+  "reviewStatus": "reviewed",
+  "reviewEvidence": {
+    "source": {
+      "book": "SRD 5.1",
+      "sha256": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+      "pages": [
+        116,
+        117
+      ],
+      "url": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf"
+    },
+    "contentHash": "3b91c33fc8bb27545ef0b21e1fafdfec0532f54d77a8af1ecc3111510e54e79a",
+    "method": "Full official digital-source comparison; source images inspected for discrepancies and tables.",
+    "checks": [
+      "Every casting field compared to the official entry; formatting-only punctuation/case ignored.",
+      "Full description and scaling compared in source order, not a word-presence count."
+    ]
+  }
 }

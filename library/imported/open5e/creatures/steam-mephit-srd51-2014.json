@@ -4,7 +4,8 @@
   "name": "Steam Mephit",
   "edition": "2014",
   "source": {
-    "book": "SRD 5.1"
+    "book": "SRD 5.1",
+    "page": 331
   },
   "provenance": {
     "provider": "Open5e",
@@ -15,7 +16,7 @@
     "corrections": []
   },
   "size": "Small",
-  "type": "Elemental (Mephits)",
+  "type": "Elemental",
   "alignment": "neutral evil",
   "cr": 0.25,
   "armorClass": 10,
@@ -55,25 +56,25 @@
   "traits": [
     {
       "name": "Death Burst",
-      "description": "When the mephit dies, it explodes in a cloud of steam. Each creature within 5 ft. of the mephit must succeed on a DC 10 Dexterity saving throw or take 4 (1d8) fire damage."
+      "description": "When the mephit dies, it explodes in a cloud of steam. Each creature within 5 feet of the mephit must succeed on a DC 10 Dexterity saving throw or take 4 (1d8) fire damage."
     },
     {
       "name": "Innate Spellcasting (1/Day)",
-      "description": "The mephit can innately cast _blur_, requiring no material components. Its innate spellcasting ability is Charisma."
+      "description": "The mephit can innately cast blur, requiring no material components. Its innate spellcasting ability is Charisma."
     }
   ],
   "actions": [
     {
       "name": "Claws",
-      "description": "Melee Weapon Attack: +2 to hit, reach 5 ft., one creature. Hit: 2 (1d4) slashing damage plus 2 (1d4) fire damage.",
       "section": "ACTION",
       "order": 0,
+      "description": "Melee Weapon Attack: +2 to hit, reach 5 ft., one creature. Hit: 2 (1d4) slashing damage plus 2 (1d4) fire damage.",
       "attacks": [
         {
           "attack_type": "WEAPON",
-          "damage_bonus": null,
-          "damage_die_count": null,
-          "damage_die_type": null,
+          "damage_bonus": 0,
+          "damage_die_count": 1,
+          "damage_die_type": "D4",
           "damage_type": "slashing",
           "distance_unit": null,
           "extra_damage_bonus": null,
@@ -91,11 +92,38 @@
       ]
     },
     {
-      "name": "Steam Breath",
-      "description": "The mephit exhales a 15-foot cone of scalding steam. Each creature in that area must succeed on a DC 10 Dexterity saving throw, taking 4 (1d8) fire damage on a failed save, or half as much damage on a successful one.",
+      "name": "Steam Breath (Recharge 6)",
       "section": "ACTION",
       "order": 1,
+      "description": "The mephit exhales a 15--- foot cone of scalding steam. Each creature in that area must succeed on a DC 10 Dexterity saving throw, taking 4 (1d8) fire damage on a failed save, or half as much damage on a successful one.",
       "attacks": []
     }
-  ]
+  ],
+  "typeLine": "Small elemental, neutral evil",
+  "experiencePoints": 50,
+  "sourcePages": [
+    331,
+    332
+  ],
+  "reviewStatus": "reviewed",
+  "reviewEvidence": {
+    "source": {
+      "book": "SRD 5.1",
+      "sha256": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+      "pages": [
+        331,
+        332
+      ],
+      "url": "https://media.wizards.com/2023/downloads/dnd/SRD_CC_v5.1.pdf"
+    },
+    "contentHash": "331632000a933ca205c28c3cc564ae8e04d0df19ba348003639f1d0400e87ea8",
+    "method": "Complete field-by-field and ordered digital source comparison; source-image review of substantive differences and variants.",
+    "checks": [
+      "Every source stat block located independently by printed heading and column order.",
+      "All ability scores and printed modifiers, AC, HP/dice, movement, saves, skills, defenses, senses, languages, CR and XP compared.",
+      "Complete feature wording and usage limits retained in source order with separate action, reaction, and legendary-action sections.",
+      "Printed discrepancies checked on source images: bear attacks, dragon movement, Solar death threshold, devil CR/immunities, swarm skills, NPC HP/skills, Kraken attacks, Purple Worm attacks, Assassin damage and Harpy/Werewolf wording.",
+      "Structured attack hit bonuses, reach, ranges, and primary damage synchronized with source text."
+    ]
+  }
 }

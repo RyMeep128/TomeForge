@@ -4,7 +4,8 @@
   "name": "Wight",
   "edition": "2014",
   "source": {
-    "book": "SRD 5.1"
+    "book": "SRD 5.1",
+    "page": 354
   },
   "provenance": {
     "provider": "Open5e",
@@ -42,12 +43,16 @@
   },
   "defenses": [
     {
+      "label": "Damage Resistances",
+      "text": "necrotic; bludgeoning, piercing, and slashing from nonmagical attacks that aren’t silvered"
+    },
+    {
       "label": "Damage Immunities",
-      "text": "necrotic; bludgeoning, piercing, and slashing from nonmagical attacks not made with silvered weapons"
+      "text": "poison"
     },
     {
       "label": "Condition Immunities",
-      "text": "poisoned"
+      "text": "exhaustion, poisoned"
     }
   ],
   "senses": "darkvision 60 ft., passive Perception 13",
@@ -63,20 +68,20 @@
   "actions": [
     {
       "name": "Multiattack",
-      "description": "The wight makes two longsword attacks or two longbow attacks. It can use its Life Drain in place of one longsword attack.",
       "section": "ACTION",
       "order": 0,
+      "description": "The wight makes two longsword attacks or two longbow attacks. It can use its Life Drain in place of one longsword attack.",
       "attacks": []
     },
     {
       "name": "Life Drain",
-      "description": "Melee Weapon Attack: +4 to hit, reach 5 ft., one creature. Hit: 5 (1d6 + 2) necrotic damage. The target must succeed on a DC 13 Constitution saving throw or its hit point maximum is reduced by an amount equal to the damage taken. This reduction lasts until the target finishes a long rest. The target dies if this effect reduces its hit point maximum to 0.\nA humanoid slain by this attack rises 24 hours later as a zombie under the wight's control, unless the humanoid is restored to life or its body is destroyed. The wight can have no more than twelve zombies under its control at one time.",
       "section": "ACTION",
       "order": 1,
+      "description": "Melee Weapon Attack: +4 to hit, reach 5 ft., one creature. Hit: 5 (1d6 + 2) necrotic damage. The target must succeed on a DC 13 Constitution saving throw or its hit point maximum is reduced by an amount equal to the damage taken. This reduction lasts until the target finishes a long rest. The target dies if this effect reduces its hit point maximum to 0. A humanoid slain by this attack rises 24 hours later as a zombie under the wight’s control, unless the humanoid is restored to life or its body is destroyed. The wight can have no more than twelve zombies under its control at one time.",
       "attacks": [
         {
           "attack_type": "WEAPON",
-          "damage_bonus": null,
+          "damage_bonus": 2,
           "damage_die_count": 1,
           "damage_die_type": "D6",
           "damage_type": "necrotic",
@@ -97,15 +102,15 @@
     },
     {
       "name": "Longsword",
-      "description": "Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 6 (1d8 + 2) slashing damage, or 7 (1d10 + 2) slashing damage if used with two hands.",
       "section": "ACTION",
       "order": 2,
+      "description": "Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 6 (1d8 + 2) slashing damage, or 7 (1d10 + 2) slashing damage if used with two hands.",
       "attacks": [
         {
           "attack_type": "WEAPON",
-          "damage_bonus": null,
+          "damage_bonus": 2,
           "damage_die_count": 1,
-          "damage_die_type": "D10",
+          "damage_die_type": "D8",
           "damage_type": "slashing",
           "distance_unit": null,
           "extra_damage_bonus": null,
@@ -124,13 +129,13 @@
     },
     {
       "name": "Longbow",
-      "description": "Ranged Weapon Attack: +4 to hit, range 150/600 ft., one target. Hit: 6 (1d8 + 2) piercing damage.",
       "section": "ACTION",
       "order": 3,
+      "description": "Ranged Weapon Attack: +4 to hit, range 150/600 ft., one target. Hit: 6 (1d8 + 2) piercing damage.",
       "attacks": [
         {
           "attack_type": "WEAPON",
-          "damage_bonus": null,
+          "damage_bonus": 2,
           "damage_die_count": 1,
           "damage_die_type": "D8",
           "damage_type": "piercing",
@@ -149,5 +154,32 @@
         }
       ]
     }
-  ]
+  ],
+  "typeLine": "Medium undead, neutral evil",
+  "experiencePoints": 700,
+  "sourcePages": [
+    354,
+    355
+  ],
+  "reviewStatus": "reviewed",
+  "reviewEvidence": {
+    "source": {
+      "book": "SRD 5.1",
+      "sha256": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+      "pages": [
+        354,
+        355
+      ],
+      "url": "https://media.wizards.com/2023/downloads/dnd/SRD_CC_v5.1.pdf"
+    },
+    "contentHash": "2580271120f9eff4d13e2ffeffbcde12330c3d97e34ce042d2ced9f3b5640f2c",
+    "method": "Complete field-by-field and ordered digital source comparison; source-image review of substantive differences and variants.",
+    "checks": [
+      "Every source stat block located independently by printed heading and column order.",
+      "All ability scores and printed modifiers, AC, HP/dice, movement, saves, skills, defenses, senses, languages, CR and XP compared.",
+      "Complete feature wording and usage limits retained in source order with separate action, reaction, and legendary-action sections.",
+      "Printed discrepancies checked on source images: bear attacks, dragon movement, Solar death threshold, devil CR/immunities, swarm skills, NPC HP/skills, Kraken attacks, Purple Worm attacks, Assassin damage and Harpy/Werewolf wording.",
+      "Structured attack hit bonuses, reach, ranges, and primary damage synchronized with source text."
+    ]
+  }
 }

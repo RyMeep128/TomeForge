@@ -1,0 +1,259 @@
+{
+  "id": "blue-dragon-wyrmling-srd51-2014",
+  "name": "Blue Dragon Wyrmling",
+  "type": "creature",
+  "subtype": null,
+  "ruleset": "2014",
+  "schemaVersion": 1,
+  "source": {
+    "book": "SRD 5.1",
+    "bookCode": "SRD51",
+    "pages": [
+      284
+    ],
+    "publisher": "Wizards of the Coast",
+    "publicationYear": null
+  },
+  "origin": "official",
+  "author": null,
+  "license": {
+    "type": "CC-BY-4.0",
+    "redistributable": true
+  },
+  "tags": null,
+  "aliases": null,
+  "relationships": [],
+  "replaces": null,
+  "replacedBy": null,
+  "status": {
+    "transcribed": true,
+    "reviewed": true,
+    "verified": false
+  },
+  "unknowns": {
+    "content.proficiencyBonus": "not_extracted",
+    "content.habitats": "not_extracted",
+    "source.publicationYear": "not_extracted",
+    "author": "not_extracted",
+    "subtype": "not_extracted",
+    "tags": "not_extracted",
+    "aliases": "not_extracted",
+    "replaces": "not_extracted",
+    "replacedBy": "not_extracted"
+  },
+  "enrichment": {
+    "version": 1,
+    "inputHash": "4b03dd87a43ce24e9c14b3ac7c437984cd05428b106369f9f6a41ae9b681ca35",
+    "verifiedFields": [],
+    "evidence": []
+  },
+  "provenance": {
+    "provider": "Open5e",
+    "upstreamId": "srd_blue-dragon-wyrmling",
+    "url": "https://github.com/open5e/open5e-api/tree/7d21c969d9290259a04ab678addc6c758f4ffa03/data/v2/wizards-of-the-coast/srd-2014",
+    "revision": "7d21c969d9290259a04ab678addc6c758f4ffa03",
+    "license": "CC-BY-4.0",
+    "corrections": []
+  },
+  "transcription": {
+    "kind": "creature",
+    "id": "blue-dragon-wyrmling-srd51-2014",
+    "name": "Blue Dragon Wyrmling",
+    "edition": "2014",
+    "source": {
+      "book": "SRD 5.1",
+      "page": 284
+    },
+    "provenance": {
+      "provider": "Open5e",
+      "upstreamId": "srd_blue-dragon-wyrmling",
+      "url": "https://github.com/open5e/open5e-api/tree/7d21c969d9290259a04ab678addc6c758f4ffa03/data/v2/wizards-of-the-coast/srd-2014",
+      "revision": "7d21c969d9290259a04ab678addc6c758f4ffa03",
+      "license": "CC-BY-4.0",
+      "corrections": []
+    },
+    "size": "Medium",
+    "type": "Dragon",
+    "alignment": "lawful evil",
+    "cr": 3,
+    "armorClass": 17,
+    "armorDetail": "natural armor",
+    "hitPoints": 52,
+    "hitDice": "8d8+16",
+    "speed": {
+      "walk": 30,
+      "burrow": 15,
+      "fly": 60
+    },
+    "hover": false,
+    "swarm": false,
+    "abilities": {
+      "strength": 17,
+      "dexterity": 10,
+      "constitution": 15,
+      "intelligence": 12,
+      "wisdom": 11,
+      "charisma": 15
+    },
+    "saves": {
+      "Dexterity": 2,
+      "Constitution": 4,
+      "Wisdom": 2,
+      "Charisma": 4
+    },
+    "skills": {
+      "Perception": 4,
+      "Stealth": 2
+    },
+    "defenses": [
+      {
+        "label": "Damage Immunities",
+        "text": "lightning"
+      }
+    ],
+    "senses": "blindsight 10 ft., darkvision 60 ft., passive Perception 14",
+    "languages": "Draconic",
+    "description": "",
+    "legendaryDescription": "",
+    "traits": [],
+    "actions": [
+      {
+        "name": "Bite",
+        "section": "ACTION",
+        "order": 0,
+        "description": "Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 8 (1d10 + 3) piercing damage plus 3 (1d6) lightning damage.",
+        "attacks": [
+          {
+            "attack_type": "WEAPON",
+            "damage_bonus": 3,
+            "damage_die_count": 1,
+            "damage_die_type": "D10",
+            "damage_type": "piercing",
+            "distance_unit": null,
+            "extra_damage_bonus": null,
+            "extra_damage_die_count": null,
+            "extra_damage_die_type": null,
+            "extra_damage_type": "lightning",
+            "long_range": null,
+            "name": "Bite attack",
+            "parent": "srd_blue-dragon-wyrmling_bite",
+            "range": null,
+            "reach": 5,
+            "target_creature_only": false,
+            "to_hit_mod": 5
+          }
+        ]
+      },
+      {
+        "name": "Lightning Breath (Recharge 5–6)",
+        "section": "ACTION",
+        "order": 1,
+        "description": "The dragon exhales lightning in a 30---foot line that is 5 feet wide. Each creature in that line must make a DC 12 Dexterity saving throw, taking 22 (4d10) lightning damage on a failed save, or half as much damage on a successful one. Green Dragon",
+        "attacks": []
+      }
+    ],
+    "typeLine": "Medium dragon, lawful evil",
+    "experiencePoints": 700,
+    "sourcePages": [
+      284
+    ],
+    "reviewStatus": "reviewed",
+    "reviewEvidence": {
+      "source": {
+        "book": "SRD 5.1",
+        "sha256": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+        "pages": [
+          284
+        ],
+        "url": "https://media.wizards.com/2023/downloads/dnd/SRD_CC_v5.1.pdf"
+      },
+      "contentHash": "2bf82a3f8ea2e5fd063cfde6debd50652339d52b5e53f9dcb47272f996b316e9",
+      "method": "Complete field-by-field and ordered digital source comparison; source-image review of substantive differences and variants.",
+      "checks": [
+        "Every source stat block located independently by printed heading and column order.",
+        "All ability scores and printed modifiers, AC, HP/dice, movement, saves, skills, defenses, senses, languages, CR and XP compared.",
+        "Complete feature wording and usage limits retained in source order with separate action, reaction, and legendary-action sections.",
+        "Printed discrepancies checked on source images: bear attacks, dragon movement, Solar death threshold, devil CR/immunities, swarm skills, NPC HP/skills, Kraken attacks, Purple Worm attacks, Assassin damage and Harpy/Werewolf wording.",
+        "Structured attack hit bonuses, reach, ranges, and primary damage synchronized with source text."
+      ]
+    }
+  },
+  "sections": [],
+  "tables": [],
+  "content": {
+    "size": "Medium",
+    "creatureType": "Dragon",
+    "creatureSubtypes": [],
+    "alignment": "lawful evil",
+    "challengeRating": 3,
+    "experiencePoints": 700,
+    "proficiencyBonus": null,
+    "armorClass": {
+      "value": 17,
+      "description": "natural armor"
+    },
+    "hitPoints": {
+      "average": 52,
+      "dice": "8d8+16",
+      "description": "52 (8d8+16)"
+    },
+    "speed": {
+      "walk": 30,
+      "fly": 60,
+      "swim": 0,
+      "burrow": 15,
+      "climb": 0
+    },
+    "hover": false,
+    "swarm": false,
+    "abilityScores": {
+      "strength": 17,
+      "dexterity": 10,
+      "constitution": 15,
+      "intelligence": 12,
+      "wisdom": 11,
+      "charisma": 15
+    },
+    "savingThrows": {
+      "Dexterity": 2,
+      "Constitution": 4,
+      "Wisdom": 2,
+      "Charisma": 4
+    },
+    "skills": {
+      "Perception": 4,
+      "Stealth": 2
+    },
+    "damageImmunities": [
+      "lightning"
+    ],
+    "damageResistances": [],
+    "damageVulnerabilities": [],
+    "conditionImmunities": [],
+    "senses": {
+      "description": "blindsight 10 ft., darkvision 60 ft., passive Perception 14"
+    },
+    "languages": [
+      "Draconic"
+    ],
+    "habitats": null,
+    "traits": [],
+    "actions": [
+      {
+        "name": "Bite",
+        "description": "Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 8 (1d10 + 3) piercing damage plus 3 (1d6) lightning damage."
+      },
+      {
+        "name": "Lightning Breath (Recharge 5–6)",
+        "description": "The dragon exhales lightning in a 30---foot line that is 5 feet wide. Each creature in that line must make a DC 12 Dexterity saving throw, taking 22 (4d10) lightning damage on a failed save, or half as much damage on a successful one. Green Dragon"
+      }
+    ],
+    "bonusActions": [],
+    "reactions": [],
+    "legendaryActions": [],
+    "mythicActions": [],
+    "lairActions": [],
+    "spellcasting": [],
+    "description": ""
+  }
+}

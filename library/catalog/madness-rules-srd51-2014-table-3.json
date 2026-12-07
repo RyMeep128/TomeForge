@@ -1,0 +1,129 @@
+{
+  "id": "madness-rules-srd51-2014-table-3",
+  "name": "Madness: table 3",
+  "type": "table",
+  "subtype": null,
+  "ruleset": "2014",
+  "schemaVersion": 1,
+  "source": {
+    "book": "SRD 5.1",
+    "bookCode": "SRD51",
+    "pages": [
+      201,
+      202
+    ],
+    "publisher": "Wizards of the Coast",
+    "publicationYear": null
+  },
+  "origin": "official",
+  "author": null,
+  "license": {
+    "type": "CC-BY-4.0",
+    "redistributable": true
+  },
+  "tags": null,
+  "aliases": [],
+  "relationships": [
+    {
+      "type": "belongs_to",
+      "targetId": "madness-rules-srd51-2014",
+      "external": false,
+      "conditions": []
+    }
+  ],
+  "replaces": null,
+  "replacedBy": null,
+  "status": {
+    "transcribed": true,
+    "reviewed": true,
+    "verified": false
+  },
+  "unknowns": {
+    "content.caption": "not_extracted",
+    "source.publicationYear": "not_extracted",
+    "author": "not_extracted",
+    "subtype": "not_extracted",
+    "tags": "not_extracted",
+    "replaces": "not_extracted",
+    "replacedBy": "not_extracted"
+  },
+  "enrichment": {
+    "version": 1,
+    "inputHash": "93c9070e83be50374ceb924832bb066b6e0f4c935b65ce91d959a1cad77ec4b1",
+    "verifiedFields": [],
+    "evidence": []
+  },
+  "provenance": {
+    "provider": "Official SRD PDF",
+    "upstreamId": "SRD 5.1:201:Madness",
+    "url": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf",
+    "revision": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+    "license": "CC-BY-4.0",
+    "corrections": [
+      "Normalized line wraps; reconstructed reading order. Machine extraction requires source-image review."
+    ]
+  },
+  "transcription": null,
+  "sections": [],
+  "tables": [],
+  "content": {
+    "caption": null,
+    "columns": [
+      "d100",
+      "Flaw (lasts until cured)"
+    ],
+    "rows": [
+      [
+        "01–15",
+        "“Being drunk keeps me sane.”"
+      ],
+      [
+        "16–25",
+        "“I keep whatever I find.”"
+      ],
+      [
+        "26–30",
+        "“I try to become more like someone else I know—adopting his or her style of dress, mannerisms, and name.”"
+      ],
+      [
+        "31–35",
+        "“I must bend the truth, exaggerate, or outright lie to be interesting to other people.”"
+      ],
+      [
+        "36–45",
+        "“Achieving my goal is the only thing of interest to me, and I’ll ignore everything else to pursue it.”"
+      ],
+      [
+        "46–50",
+        "“I find it hard to care about anything that goes on around me.”"
+      ],
+      [
+        "51–55",
+        "“I don’t like the way people judge me all the time.”"
+      ],
+      [
+        "56–70",
+        "“I am the smartest, wisest, strongest, fastest, and most beautiful person I know.”"
+      ],
+      [
+        "71–80",
+        "“I am convinced that powerful enemies are hunting me, and their agents are everywhere I go. I am sure they’re watching me all the time.”"
+      ],
+      [
+        "81–85",
+        "“There’s only one person I can trust. And only I can see this special friend.”"
+      ],
+      [
+        "86–95",
+        "“I can’t take anything seriously. The more serious the situation, the funnier I find it.”"
+      ],
+      [
+        "96–100",
+        "“I’ve discovered that I really like killing people.”"
+      ]
+    ],
+    "markdown": "| d100 | Flaw (lasts until cured) |\n| --- | --- |\n| 01–15 | “Being drunk keeps me sane.” |\n| 16–25 | “I keep whatever I find.” |\n| 26–30 | “I try to become more like someone else I know—adopting his or her style of dress, mannerisms, and name.” |\n| 31–35 | “I must bend the truth, exaggerate, or outright lie to be interesting to other people.” |\n| 36–45 | “Achieving my goal is the only thing of interest to me, and I’ll ignore everything else to pursue it.” |\n| 46–50 | “I find it hard to care about anything that goes on around me.” |\n| 51–55 | “I don’t like the way people judge me all the time.” |\n| 56–70 | “I am the smartest, wisest, strongest, fastest, and most beautiful person I know.” |\n| 71–80 | “I am convinced that powerful enemies are hunting me, and their agents are everywhere I go. I am sure they’re watching me all the time.” |\n| 81–85 | “There’s only one person I can trust. And only I can see this special friend.” |\n| 86–95 | “I can’t take anything seriously. The more serious the situation, the funnier I find it.” |\n| 96–100 | “I’ve discovered that I really like killing people.” |\n",
+    "parentSectionId": "madness-rules-srd51-2014",
+    "description": "| d100 | Flaw (lasts until cured) |\n| --- | --- |\n| 01–15 | “Being drunk keeps me sane.” |\n| 16–25 | “I keep whatever I find.” |\n| 26–30 | “I try to become more like someone else I know—adopting his or her style of dress, mannerisms, and name.” |\n| 31–35 | “I must bend the truth, exaggerate, or outright lie to be interesting to other people.” |\n| 36–45 | “Achieving my goal is the only thing of interest to me, and I’ll ignore everything else to pursue it.” |\n| 46–50 | “I find it hard to care about anything that goes on around me.” |\n| 51–55 | “I don’t like the way people judge me all the time.” |\n| 56–70 | “I am the smartest, wisest, strongest, fastest, and most beautiful person I know.” |\n| 71–80 | “I am convinced that powerful enemies are hunting me, and their agents are everywhere I go. I am sure they’re watching me all the time.” |\n| 81–85 | “There’s only one person I can trust. And only I can see this special friend.” |\n| 86–95 | “I can’t take anything seriously. The more serious the situation, the funnier I find it.” |\n| 96–100 | “I’ve discovered that I really like killing people.” |\n"
+  }
+}

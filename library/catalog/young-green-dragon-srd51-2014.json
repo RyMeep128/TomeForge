@@ -1,0 +1,323 @@
+{
+  "id": "young-green-dragon-srd51-2014",
+  "name": "Young Green Dragon",
+  "type": "creature",
+  "subtype": null,
+  "ruleset": "2014",
+  "schemaVersion": 1,
+  "source": {
+    "book": "SRD 5.1",
+    "bookCode": "SRD51",
+    "pages": [
+      285,
+      286
+    ],
+    "publisher": "Wizards of the Coast",
+    "publicationYear": null
+  },
+  "origin": "official",
+  "author": null,
+  "license": {
+    "type": "CC-BY-4.0",
+    "redistributable": true
+  },
+  "tags": null,
+  "aliases": null,
+  "relationships": [],
+  "replaces": null,
+  "replacedBy": null,
+  "status": {
+    "transcribed": true,
+    "reviewed": true,
+    "verified": false
+  },
+  "unknowns": {
+    "content.proficiencyBonus": "not_extracted",
+    "content.habitats": "not_extracted",
+    "source.publicationYear": "not_extracted",
+    "author": "not_extracted",
+    "subtype": "not_extracted",
+    "tags": "not_extracted",
+    "aliases": "not_extracted",
+    "replaces": "not_extracted",
+    "replacedBy": "not_extracted"
+  },
+  "enrichment": {
+    "version": 1,
+    "inputHash": "1ea75072c7576c82a24244b0cdb12293946f0d69055d6833a6a3b341a31c70d8",
+    "verifiedFields": [],
+    "evidence": []
+  },
+  "provenance": {
+    "provider": "Open5e",
+    "upstreamId": "srd_young-green-dragon",
+    "url": "https://github.com/open5e/open5e-api/tree/7d21c969d9290259a04ab678addc6c758f4ffa03/data/v2/wizards-of-the-coast/srd-2014",
+    "revision": "7d21c969d9290259a04ab678addc6c758f4ffa03",
+    "license": "CC-BY-4.0",
+    "corrections": []
+  },
+  "transcription": {
+    "kind": "creature",
+    "id": "young-green-dragon-srd51-2014",
+    "name": "Young Green Dragon",
+    "edition": "2014",
+    "source": {
+      "book": "SRD 5.1",
+      "page": 285
+    },
+    "provenance": {
+      "provider": "Open5e",
+      "upstreamId": "srd_young-green-dragon",
+      "url": "https://github.com/open5e/open5e-api/tree/7d21c969d9290259a04ab678addc6c758f4ffa03/data/v2/wizards-of-the-coast/srd-2014",
+      "revision": "7d21c969d9290259a04ab678addc6c758f4ffa03",
+      "license": "CC-BY-4.0",
+      "corrections": []
+    },
+    "size": "Large",
+    "type": "Dragon",
+    "alignment": "lawful evil",
+    "cr": 8,
+    "armorClass": 18,
+    "armorDetail": "natural armor",
+    "hitPoints": 136,
+    "hitDice": "16d10+48",
+    "speed": {
+      "walk": 40,
+      "fly": 80,
+      "swim": 40
+    },
+    "hover": false,
+    "swarm": false,
+    "abilities": {
+      "strength": 19,
+      "dexterity": 12,
+      "constitution": 17,
+      "intelligence": 16,
+      "wisdom": 13,
+      "charisma": 15
+    },
+    "saves": {
+      "Dexterity": 4,
+      "Constitution": 6,
+      "Wisdom": 4,
+      "Charisma": 5
+    },
+    "skills": {
+      "Deception": 5,
+      "Perception": 7,
+      "Stealth": 4
+    },
+    "defenses": [
+      {
+        "label": "Damage Immunities",
+        "text": "poison"
+      },
+      {
+        "label": "Condition Immunities",
+        "text": "poisoned"
+      }
+    ],
+    "senses": "blindsight 30 ft., darkvision 120 ft., passive Perception 17",
+    "languages": "Common, Draconic",
+    "description": "",
+    "legendaryDescription": "",
+    "traits": [
+      {
+        "name": "Amphibious",
+        "description": "The dragon can breathe air and water."
+      }
+    ],
+    "actions": [
+      {
+        "name": "Multiattack",
+        "section": "ACTION",
+        "order": 0,
+        "description": "The dragon makes three attacks: one with its bite and two with its claws.",
+        "attacks": []
+      },
+      {
+        "name": "Bite",
+        "section": "ACTION",
+        "order": 1,
+        "description": "Melee Weapon Attack: +7 to hit, reach 10 ft., one target. Hit: 15 (2d10 + 4) piercing damage plus 7 (2d6) poison damage.",
+        "attacks": [
+          {
+            "attack_type": "WEAPON",
+            "damage_bonus": 4,
+            "damage_die_count": 2,
+            "damage_die_type": "D10",
+            "damage_type": "piercing",
+            "distance_unit": null,
+            "extra_damage_bonus": null,
+            "extra_damage_die_count": null,
+            "extra_damage_die_type": null,
+            "extra_damage_type": "poison",
+            "long_range": null,
+            "name": "Bite attack",
+            "parent": "srd_young-green-dragon_bite",
+            "range": null,
+            "reach": 10,
+            "target_creature_only": false,
+            "to_hit_mod": 7
+          }
+        ]
+      },
+      {
+        "name": "Claw",
+        "section": "ACTION",
+        "order": 2,
+        "description": "Melee Weapon Attack: +7 to hit, reach 5 ft., one target. Hit: 11 (2d6 + 4) slashing damage.",
+        "attacks": [
+          {
+            "attack_type": "WEAPON",
+            "damage_bonus": 4,
+            "damage_die_count": 2,
+            "damage_die_type": "D6",
+            "damage_type": "slashing",
+            "distance_unit": null,
+            "extra_damage_bonus": null,
+            "extra_damage_die_count": null,
+            "extra_damage_die_type": null,
+            "extra_damage_type": null,
+            "long_range": null,
+            "name": "Claw attack",
+            "parent": "srd_young-green-dragon_claw",
+            "range": null,
+            "reach": 5,
+            "target_creature_only": false,
+            "to_hit_mod": 7
+          }
+        ]
+      },
+      {
+        "name": "Poison Breath (Recharge 5–6)",
+        "section": "ACTION",
+        "order": 3,
+        "description": "The dragon exhales poisonous gas in a 30---foot cone. Each creature in that area must make a DC 14 Constitution saving throw, taking 42 (12d6) poison damage on a failed save, or half as much damage on a successful one.",
+        "attacks": []
+      }
+    ],
+    "typeLine": "Large dragon, lawful evil",
+    "experiencePoints": 3900,
+    "sourcePages": [
+      285,
+      286
+    ],
+    "reviewStatus": "reviewed",
+    "reviewEvidence": {
+      "source": {
+        "book": "SRD 5.1",
+        "sha256": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+        "pages": [
+          285,
+          286
+        ],
+        "url": "https://media.wizards.com/2023/downloads/dnd/SRD_CC_v5.1.pdf"
+      },
+      "contentHash": "a4275e384e9fb03a20ea3cf016afd16dcdb1cfed39c3b2dd7fee75a86e8a9b52",
+      "method": "Complete field-by-field and ordered digital source comparison; source-image review of substantive differences and variants.",
+      "checks": [
+        "Every source stat block located independently by printed heading and column order.",
+        "All ability scores and printed modifiers, AC, HP/dice, movement, saves, skills, defenses, senses, languages, CR and XP compared.",
+        "Complete feature wording and usage limits retained in source order with separate action, reaction, and legendary-action sections.",
+        "Printed discrepancies checked on source images: bear attacks, dragon movement, Solar death threshold, devil CR/immunities, swarm skills, NPC HP/skills, Kraken attacks, Purple Worm attacks, Assassin damage and Harpy/Werewolf wording.",
+        "Structured attack hit bonuses, reach, ranges, and primary damage synchronized with source text."
+      ]
+    }
+  },
+  "sections": [],
+  "tables": [],
+  "content": {
+    "size": "Large",
+    "creatureType": "Dragon",
+    "creatureSubtypes": [],
+    "alignment": "lawful evil",
+    "challengeRating": 8,
+    "experiencePoints": 3900,
+    "proficiencyBonus": null,
+    "armorClass": {
+      "value": 18,
+      "description": "natural armor"
+    },
+    "hitPoints": {
+      "average": 136,
+      "dice": "16d10+48",
+      "description": "136 (16d10+48)"
+    },
+    "speed": {
+      "walk": 40,
+      "fly": 80,
+      "swim": 40,
+      "burrow": 0,
+      "climb": 0
+    },
+    "hover": false,
+    "swarm": false,
+    "abilityScores": {
+      "strength": 19,
+      "dexterity": 12,
+      "constitution": 17,
+      "intelligence": 16,
+      "wisdom": 13,
+      "charisma": 15
+    },
+    "savingThrows": {
+      "Dexterity": 4,
+      "Constitution": 6,
+      "Wisdom": 4,
+      "Charisma": 5
+    },
+    "skills": {
+      "Deception": 5,
+      "Perception": 7,
+      "Stealth": 4
+    },
+    "damageImmunities": [
+      "poison"
+    ],
+    "damageResistances": [],
+    "damageVulnerabilities": [],
+    "conditionImmunities": [
+      "poisoned"
+    ],
+    "senses": {
+      "description": "blindsight 30 ft., darkvision 120 ft., passive Perception 17"
+    },
+    "languages": [
+      "Common",
+      "Draconic"
+    ],
+    "habitats": null,
+    "traits": [
+      {
+        "name": "Amphibious",
+        "description": "The dragon can breathe air and water."
+      }
+    ],
+    "actions": [
+      {
+        "name": "Multiattack",
+        "description": "The dragon makes three attacks: one with its bite and two with its claws."
+      },
+      {
+        "name": "Bite",
+        "description": "Melee Weapon Attack: +7 to hit, reach 10 ft., one target. Hit: 15 (2d10 + 4) piercing damage plus 7 (2d6) poison damage."
+      },
+      {
+        "name": "Claw",
+        "description": "Melee Weapon Attack: +7 to hit, reach 5 ft., one target. Hit: 11 (2d6 + 4) slashing damage."
+      },
+      {
+        "name": "Poison Breath (Recharge 5–6)",
+        "description": "The dragon exhales poisonous gas in a 30---foot cone. Each creature in that area must make a DC 14 Constitution saving throw, taking 42 (12d6) poison damage on a failed save, or half as much damage on a successful one."
+      }
+    ],
+    "bonusActions": [],
+    "reactions": [],
+    "legendaryActions": [],
+    "mythicActions": [],
+    "lairActions": [],
+    "spellcasting": [],
+    "description": ""
+  }
+}

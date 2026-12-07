@@ -15,7 +15,7 @@
     "verbal": true,
     "somatic": true,
     "material": true,
-    "description": "Soft clay, to be crudely worked into the desired shape for the stone object."
+    "description": "soft clay, which must be worked into roughly the desired shape of the stone object"
   },
   "duration": "Instantaneous",
   "concentration": false,
@@ -23,7 +23,8 @@
   "description": "You touch a stone object of Medium size or smaller or a section of stone no more than 5 feet in any dimension and form it into any shape that suits your purpose. So, for example, you could shape a large rock into a weapon, idol, or coffer, or make a small passage through a wall, as long as the wall is less than 5 feet thick. You could also shape a stone door or its frame to seal the door shut. The object you create can have up to two hinges and a latch, but finer mechanical detail isn't possible.",
   "higherLevel": "",
   "source": {
-    "book": "SRD 5.1"
+    "book": "SRD 5.1",
+    "page": 183
   },
   "provenance": {
     "provider": "Open5e",
@@ -57,5 +58,25 @@
       "kind": "subclass",
       "grant": "Circle of the Land: Underdark"
     }
-  ]
+  ],
+  "sourcePages": [
+    183
+  ],
+  "reviewStatus": "reviewed",
+  "reviewEvidence": {
+    "source": {
+      "book": "SRD 5.1",
+      "sha256": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+      "pages": [
+        183
+      ],
+      "url": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf"
+    },
+    "contentHash": "afcf682180a91795a633fd33da6e03a0f72499264b150de1271e5b3b65229f74",
+    "method": "Full official digital-source comparison; source images inspected for discrepancies and tables.",
+    "checks": [
+      "Every casting field compared to the official entry; formatting-only punctuation/case ignored.",
+      "Full description and scaling compared in source order, not a word-presence count."
+    ]
+  }
 }

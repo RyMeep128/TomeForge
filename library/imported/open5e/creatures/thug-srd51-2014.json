@@ -4,7 +4,8 @@
   "name": "Thug",
   "edition": "2014",
   "source": {
-    "book": "SRD 5.1"
+    "book": "SRD 5.1",
+    "page": 402
   },
   "provenance": {
     "provider": "Open5e",
@@ -15,7 +16,7 @@
     "corrections": []
   },
   "size": "Medium",
-  "type": "Humanoid",
+  "type": "Humanoid (any race)",
   "alignment": "any non-good alignment",
   "cr": 0.5,
   "armorClass": 11,
@@ -42,31 +43,31 @@
   "defenses": [],
   "senses": "passive Perception 10",
   "languages": "any one language (usually Common)",
-  "description": "**Thugs** are ruthless enforcers skilled at intimidation and violence. They work for money and have few scruples.",
+  "description": "Thugs are ruthless enforcers skilled at intimidation and violence. They work for money and have few scruples.",
   "legendaryDescription": "",
   "traits": [
     {
       "name": "Pack Tactics",
-      "description": "The thug has advantage on an attack roll against a creature if at least one of the thug's allies is within 5 ft. of the creature and the ally isn't incapacitated."
+      "description": "The thug has advantage on an attack roll against a creature if at least one of the thug’s allies is within 5 feet of the creature and the ally isn’t incapacitated."
     }
   ],
   "actions": [
     {
       "name": "Multiattack",
-      "description": "The thug makes two melee attacks.",
       "section": "ACTION",
       "order": 0,
+      "description": "The thug makes two melee attacks.",
       "attacks": []
     },
     {
       "name": "Mace",
-      "description": "Melee Weapon Attack: +4 to hit, reach 5 ft., one creature. Hit: 5 (1d6 + 2) bludgeoning damage.",
       "section": "ACTION",
       "order": 1,
+      "description": "Melee Weapon Attack: +4 to hit, reach 5 ft., one creature. Hit: 5 (1d6 + 2) bludgeoning damage.",
       "attacks": [
         {
           "attack_type": "WEAPON",
-          "damage_bonus": null,
+          "damage_bonus": 2,
           "damage_die_count": 1,
           "damage_die_type": "D6",
           "damage_type": "bludgeoning",
@@ -87,15 +88,15 @@
     },
     {
       "name": "Heavy Crossbow",
-      "description": "Ranged Weapon Attack: +2 to hit, range 100/400 ft., one target. Hit: 5 (1d10) piercing damage.",
       "section": "ACTION",
       "order": 2,
+      "description": "Ranged Weapon Attack: +2 to hit, range 100/400 ft., one target. Hit: 5 (1d10) piercing damage.",
       "attacks": [
         {
           "attack_type": "WEAPON",
-          "damage_bonus": null,
-          "damage_die_count": null,
-          "damage_die_type": null,
+          "damage_bonus": 0,
+          "damage_die_count": 1,
+          "damage_die_type": "D10",
           "damage_type": "piercing",
           "distance_unit": null,
           "extra_damage_bonus": null,
@@ -112,5 +113,30 @@
         }
       ]
     }
-  ]
+  ],
+  "typeLine": "Medium humanoid (any race), any non-good alignment",
+  "experiencePoints": 100,
+  "sourcePages": [
+    402
+  ],
+  "reviewStatus": "reviewed",
+  "reviewEvidence": {
+    "source": {
+      "book": "SRD 5.1",
+      "sha256": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+      "pages": [
+        402
+      ],
+      "url": "https://media.wizards.com/2023/downloads/dnd/SRD_CC_v5.1.pdf"
+    },
+    "contentHash": "e4abbfce1d53cbd3ec92b39597f3b985c642bd529314134c9067bfbec55dd5f8",
+    "method": "Complete field-by-field and ordered digital source comparison; source-image review of substantive differences and variants.",
+    "checks": [
+      "Every source stat block located independently by printed heading and column order.",
+      "All ability scores and printed modifiers, AC, HP/dice, movement, saves, skills, defenses, senses, languages, CR and XP compared.",
+      "Complete feature wording and usage limits retained in source order with separate action, reaction, and legendary-action sections.",
+      "Printed discrepancies checked on source images: bear attacks, dragon movement, Solar death threshold, devil CR/immunities, swarm skills, NPC HP/skills, Kraken attacks, Purple Worm attacks, Assassin damage and Harpy/Werewolf wording.",
+      "Structured attack hit bonuses, reach, ranges, and primary damage synchronized with source text."
+    ]
+  }
 }

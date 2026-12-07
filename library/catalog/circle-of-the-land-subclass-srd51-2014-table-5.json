@@ -1,0 +1,99 @@
+{
+  "id": "circle-of-the-land-subclass-srd51-2014-table-5",
+  "name": "Circle of the Land: table 5",
+  "type": "table",
+  "subtype": null,
+  "ruleset": "2014",
+  "schemaVersion": 1,
+  "source": {
+    "book": "SRD 5.1",
+    "bookCode": "SRD51",
+    "pages": [
+      21,
+      22,
+      23
+    ],
+    "publisher": "Wizards of the Coast",
+    "publicationYear": null
+  },
+  "origin": "official",
+  "author": null,
+  "license": {
+    "type": "CC-BY-4.0",
+    "redistributable": true
+  },
+  "tags": null,
+  "aliases": [],
+  "relationships": [
+    {
+      "type": "belongs_to",
+      "targetId": "circle-of-the-land-subclass-srd51-2014",
+      "external": false,
+      "conditions": []
+    }
+  ],
+  "replaces": null,
+  "replacedBy": null,
+  "status": {
+    "transcribed": true,
+    "reviewed": true,
+    "verified": false
+  },
+  "unknowns": {
+    "content.caption": "not_extracted",
+    "source.publicationYear": "not_extracted",
+    "author": "not_extracted",
+    "subtype": "not_extracted",
+    "tags": "not_extracted",
+    "replaces": "not_extracted",
+    "replacedBy": "not_extracted"
+  },
+  "enrichment": {
+    "version": 1,
+    "inputHash": "65c8fdfa2fe5f9abb19060d17776bfc839b0ab61420470eefa1f908309a4119a",
+    "verifiedFields": [],
+    "evidence": []
+  },
+  "provenance": {
+    "provider": "Official SRD PDF",
+    "upstreamId": "SRD 5.1:21:Circle of the Land",
+    "url": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf",
+    "revision": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+    "license": "CC-BY-4.0",
+    "corrections": [
+      "Normalized line wraps; reconstructed reading order. Machine extraction requires source-image review.",
+      "Applied source-hash-bound editorial override: body"
+    ]
+  },
+  "transcription": null,
+  "sections": [],
+  "tables": [],
+  "content": {
+    "caption": null,
+    "columns": [
+      "Druid Level",
+      "Circle Spells"
+    ],
+    "rows": [
+      [
+        "3rd",
+        "invisibility, pass without trace"
+      ],
+      [
+        "5th",
+        "daylight, haste"
+      ],
+      [
+        "7th",
+        "divination, freedom of movement"
+      ],
+      [
+        "9th",
+        "dream, insect plague"
+      ]
+    ],
+    "markdown": "| Druid Level | Circle Spells |\n| --- | --- |\n| 3rd | invisibility, pass without trace |\n| 5th | daylight, haste |\n| 7th | divination, freedom of movement |\n| 9th | dream, insect plague |\n",
+    "parentSectionId": "circle-of-the-land-subclass-srd51-2014",
+    "description": "| Druid Level | Circle Spells |\n| --- | --- |\n| 3rd | invisibility, pass without trace |\n| 5th | daylight, haste |\n| 7th | divination, freedom of movement |\n| 9th | dream, insect plague |\n"
+  }
+}

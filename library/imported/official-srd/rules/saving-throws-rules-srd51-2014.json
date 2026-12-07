@@ -1,0 +1,42 @@
+{
+  "kind": "rules",
+  "id": "saving-throws-rules-srd51-2014",
+  "name": "Saving Throws",
+  "edition": "2014",
+  "source": {
+    "book": "SRD 5.1",
+    "page": 83
+  },
+  "sourcePages": [
+    83
+  ],
+  "reviewStatus": "reviewed",
+  "body": "A saving throw—also called a save—represents an attempt to resist a spell, a trap, a poison, a disease, or a similar threat. You don’t normally decide to make a saving throw; you are forced to make one To make a saving throw, roll a d20 and add the because your character or monster is at risk of harm.\n\nappropriate ability modifier. For example, you use A saving throw can be modified by a situational your Dexterity modifier for a Dexterity saving throw.\n\nbonus or penalty and can be affected by advantage Each class gives proficiency in at least two saving and disadvantage, as determined by the GM.\n\nthrows. The wizard, for example, is proficient in Intelligence saves. As with skill proficiencies, proficiency in a saving throw lets a character add his or her proficiency bonus to saving throws made using a particular ability score. Some monsters have saving The Difficulty Class for a saving throw is throw proficiencies as well.\n\ndetermined by the effect that causes it. For example, the DC for a saving throw allowed by a spell is determined by the caster’s spellcasting ability and The result of a successful or failed saving throw is proficiency bonus.\n\nalso detailed in the effect that allows the save. Usually, a successful save means that a creature suffers no harm, or reduced harm, from an effect.",
+  "provenance": {
+    "provider": "Official SRD PDF",
+    "upstreamId": "SRD 5.1:83:Saving Throws",
+    "url": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf",
+    "revision": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+    "license": "CC-BY-4.0",
+    "corrections": [
+      "Normalized line wraps; reconstructed reading order. Machine extraction requires source-image review."
+    ]
+  },
+  "reviewEvidence": {
+    "source": {
+      "book": "SRD 5.1",
+      "sha256": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+      "pages": [
+        83
+      ],
+      "url": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf"
+    },
+    "contentHash": "32a457a6968716c67a461630e34646ebbc8faf43399b08ac7c85e6a5666111dc",
+    "method": "Complete ordered digital source comparison for an entry without non-linear tables.",
+    "checks": [
+      "Full source heading and exact section boundaries checked.",
+      "Complete ordered wording, numbers, dice, and arithmetic signs match the official source.",
+      "No table cells are inferred or excluded from this entry."
+    ]
+  }
+}

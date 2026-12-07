@@ -4,7 +4,8 @@
   "name": "Cult Fanatic",
   "edition": "2014",
   "source": {
-    "book": "SRD 5.1"
+    "book": "SRD 5.1",
+    "page": 398
   },
   "provenance": {
     "provider": "Open5e",
@@ -15,12 +16,12 @@
     "corrections": []
   },
   "size": "Medium",
-  "type": "Humanoid",
+  "type": "Humanoid (any race)",
   "alignment": "any non-good alignment",
   "cr": 2,
   "armorClass": 13,
   "armorDetail": "leather armor",
-  "hitPoints": 22,
+  "hitPoints": 33,
   "hitDice": "6d8+6",
   "speed": {
     "walk": 30
@@ -44,7 +45,7 @@
   "defenses": [],
   "senses": "passive Perception 11",
   "languages": "any one language (usually Common)",
-  "description": "**Fanatics** are often part of a cult's leadership, using their charisma and dogma to influence and prey on those of weak will. Most are interested in personal power above all else.",
+  "description": "Fanatics are often part of a cult’s leadership, using their charisma and dogma to influence and prey on those of weak will. Most are interested in personal power above all else.",
   "legendaryDescription": "",
   "traits": [
     {
@@ -53,26 +54,26 @@
     },
     {
       "name": "Spellcasting",
-      "description": "The fanatic is a 4th-level spellcaster. Its spell casting ability is Wisdom (spell save DC 11, +3 to hit with spell attacks). The fanatic has the following cleric spells prepared:\n\nCantrips (at will): light, sacred flame, thaumaturgy\n* 1st level (4 slots): command, inflict wounds, shield of faith\n* 2nd level (3 slots): hold person, spiritual weapon"
+      "description": "The fanatic is a 4th---level spellcaster. Its spellcasting ability is Wisdom (spell save DC 11, +3 to hit with spell attacks). The fanatic has the following cleric spells prepared: Cantrips (at will): light, sacred flame, thaumaturgy 1st level (4 slots): command, inflict wounds, shield of faith 2nd level (3 slots): hold person, spiritual weapon"
     }
   ],
   "actions": [
     {
       "name": "Multiattack",
-      "description": "The fanatic makes two melee attacks.",
       "section": "ACTION",
       "order": 0,
+      "description": "The fanatic makes two melee attacks.",
       "attacks": []
     },
     {
       "name": "Dagger",
-      "description": "Melee or Ranged Weapon Attack: +4 to hit, reach 5 ft. or range 20/60 ft., one creature. Hit: 4 (1d4 + 2) piercing damage.",
       "section": "ACTION",
       "order": 1,
+      "description": "Melee or Ranged Weapon Attack: +4 to hit, reach 5 ft. or range 20/60 ft., one creature. Hit: 4 (1d4 + 2) piercing damage.",
       "attacks": [
         {
           "attack_type": "WEAPON",
-          "damage_bonus": null,
+          "damage_bonus": 2,
           "damage_die_count": 1,
           "damage_die_type": "D4",
           "damage_type": "piercing",
@@ -91,7 +92,7 @@
         },
         {
           "attack_type": "WEAPON",
-          "damage_bonus": null,
+          "damage_bonus": 2,
           "damage_die_count": 1,
           "damage_die_type": "D4",
           "damage_type": "piercing",
@@ -104,11 +105,36 @@
           "name": "Dagger Ranged attack",
           "parent": "srd_cult-fanatic_dagger",
           "range": 20,
-          "reach": null,
+          "reach": 5,
           "target_creature_only": true,
           "to_hit_mod": 4
         }
       ]
     }
-  ]
+  ],
+  "typeLine": "Medium humanoid (any race), any non-good alignment",
+  "experiencePoints": 450,
+  "sourcePages": [
+    398
+  ],
+  "reviewStatus": "reviewed",
+  "reviewEvidence": {
+    "source": {
+      "book": "SRD 5.1",
+      "sha256": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+      "pages": [
+        398
+      ],
+      "url": "https://media.wizards.com/2023/downloads/dnd/SRD_CC_v5.1.pdf"
+    },
+    "contentHash": "bcd06494a6a7f568b82b2fe1fc4aa257fc3c831bec456c7b6728b0c1bc8f9123",
+    "method": "Complete field-by-field and ordered digital source comparison; source-image review of substantive differences and variants.",
+    "checks": [
+      "Every source stat block located independently by printed heading and column order.",
+      "All ability scores and printed modifiers, AC, HP/dice, movement, saves, skills, defenses, senses, languages, CR and XP compared.",
+      "Complete feature wording and usage limits retained in source order with separate action, reaction, and legendary-action sections.",
+      "Printed discrepancies checked on source images: bear attacks, dragon movement, Solar death threshold, devil CR/immunities, swarm skills, NPC HP/skills, Kraken attacks, Purple Worm attacks, Assassin damage and Harpy/Werewolf wording.",
+      "Structured attack hit bonuses, reach, ranges, and primary damage synchronized with source text."
+    ]
+  }
 }

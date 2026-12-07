@@ -4,7 +4,8 @@
   "name": "Cloud Giant",
   "edition": "2014",
   "source": {
-    "book": "SRD 5.1"
+    "book": "SRD 5.1",
+    "page": 312
   },
   "provenance": {
     "provider": "Open5e",
@@ -15,7 +16,7 @@
     "corrections": []
   },
   "size": "Huge",
-  "type": "Giant (Giants)",
+  "type": "Giant",
   "alignment": "neutral good (50%) or neutral evil (50%)",
   "cr": 9,
   "armorClass": 14,
@@ -51,31 +52,31 @@
   "legendaryDescription": "",
   "traits": [
     {
-      "name": "Innate Spellcasting",
-      "description": "The giant's innate spellcasting ability is Charisma. It can innately cast the following spells, requiring no material components:\n\nAt will: detect magic, fog cloud, light\n3/day each: feather fall, fly, misty step, telekinesis\n1/day each: control weather, gaseous form"
-    },
-    {
       "name": "Keen Smell",
       "description": "The giant has advantage on Wisdom (Perception) checks that rely on smell."
+    },
+    {
+      "name": "Innate Spellcasting",
+      "description": "The giant’s innate spellcasting ability is Charisma. It can innately cast the following spells, requiring no material components: At will: detect magic, fog cloud, light 3/day each: feather fall, fly, misty step, telekinesis 1/day each: control weather, gaseous form"
     }
   ],
   "actions": [
     {
       "name": "Multiattack",
-      "description": "The giant makes two morningstar attacks.",
       "section": "ACTION",
       "order": 0,
+      "description": "The giant makes two morningstar attacks.",
       "attacks": []
     },
     {
       "name": "Morningstar",
-      "description": "Melee Weapon Attack: +12 to hit, reach 10 ft., one target. Hit: 21 (3d8 + 8) piercing damage.",
       "section": "ACTION",
       "order": 1,
+      "description": "Melee Weapon Attack: +12 to hit, reach 10 ft., one target. Hit: 21 (3d8 + 8) piercing damage.",
       "attacks": [
         {
           "attack_type": "WEAPON",
-          "damage_bonus": null,
+          "damage_bonus": 8,
           "damage_die_count": 3,
           "damage_die_type": "D8",
           "damage_type": "piercing",
@@ -96,13 +97,13 @@
     },
     {
       "name": "Rock",
-      "description": "Ranged Weapon Attack: +12 to hit, range 60/240 ft., one target. Hit: 30 (4d10 + 8) bludgeoning damage.",
       "section": "ACTION",
       "order": 2,
+      "description": "Ranged Weapon Attack: +12 to hit, range 60/240 ft., one target. Hit: 30 (4d10 + 8) bludgeoning damage.",
       "attacks": [
         {
           "attack_type": "WEAPON",
-          "damage_bonus": null,
+          "damage_bonus": 8,
           "damage_die_count": 4,
           "damage_die_type": "D10",
           "damage_type": "bludgeoning",
@@ -121,5 +122,30 @@
         }
       ]
     }
-  ]
+  ],
+  "typeLine": "Huge giant, neutral good (50%) or neutral evil (50%)",
+  "experiencePoints": 5000,
+  "sourcePages": [
+    312
+  ],
+  "reviewStatus": "reviewed",
+  "reviewEvidence": {
+    "source": {
+      "book": "SRD 5.1",
+      "sha256": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+      "pages": [
+        312
+      ],
+      "url": "https://media.wizards.com/2023/downloads/dnd/SRD_CC_v5.1.pdf"
+    },
+    "contentHash": "6665796bad9b90a3cba82f86b47b66f4d478d2dcdf197b2a68e486f177a99155",
+    "method": "Complete field-by-field and ordered digital source comparison; source-image review of substantive differences and variants.",
+    "checks": [
+      "Every source stat block located independently by printed heading and column order.",
+      "All ability scores and printed modifiers, AC, HP/dice, movement, saves, skills, defenses, senses, languages, CR and XP compared.",
+      "Complete feature wording and usage limits retained in source order with separate action, reaction, and legendary-action sections.",
+      "Printed discrepancies checked on source images: bear attacks, dragon movement, Solar death threshold, devil CR/immunities, swarm skills, NPC HP/skills, Kraken attacks, Purple Worm attacks, Assassin damage and Harpy/Werewolf wording.",
+      "Structured attack hit bonuses, reach, ranges, and primary damage synchronized with source text."
+    ]
+  }
 }

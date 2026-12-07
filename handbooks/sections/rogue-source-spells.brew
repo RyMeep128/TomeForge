@@ -1,20 +1,93 @@
 <SectionBreak />
-# PHB-2014 Supplemental Spell Pages
+# PHB-2014 Supplemental Spell Entries
 
-Whole original pages preserve the spell text and adjacent material. Use the selector to determine Wizard eligibility and school restrictions. Higher-level or non-Wizard neighbors are not extra choices.
+These reusable spell entries supplement the SRD entries above. Use the selector to determine Wizard eligibility and school restrictions.
 
-<OfficialPDF source="PHB-2014" pages="218,219,221,222,229,240,244,264,271,289" />
+<Spell id="blade-ward-spell-phb-2014" />
+<Spell id="chromatic-orb-spell-phb-2014" />
+<Spell id="cloud-of-daggers-spell-phb-2014" />
+<Spell id="crown-of-madness-spell-phb-2014" />
+<Spell id="feign-death-spell-phb-2014" />
+<Spell id="friends-spell-phb-2014" />
+<Spell id="phantasmal-force-spell-phb-2014" />
+<Spell id="ray-of-sickness-spell-phb-2014" />
+<Spell id="witch-bolt-spell-phb-2014" />
 
 <SectionBreak />
-# XGtE Supplemental Spell Pages
+# XGtE Supplemental Spell Entries
 
-Whole original pages preserve the spell text and adjacent material. Use the selector to determine Wizard eligibility and school restrictions. Higher-level or non-Wizard neighbors are not extra choices.
+These reusable spell entries supplement the SRD entries above. Use the selector to determine Wizard eligibility and school restrictions.
 
-<OfficialPDF source="XGtE" pages="150,151,152,153,154,155,156,157,158,159,160,161,162,163,164,165,166,167,168,169,170,171" />
+<Spell id="absorb-elements-spell-xgte-2014" />
+<Spell id="aganazzar-s-scorcher-spell-xgte-2014" />
+<Spell id="catapult-spell-xgte-2014" />
+<Spell id="catnap-spell-xgte-2014" />
+<Spell id="cause-fear-spell-xgte-2014" />
+<Spell id="charm-monster-spell-xgte-2014" />
+<Spell id="control-flames-spell-xgte-2014" />
+<Spell id="create-bonfire-spell-xgte-2014" />
+<Spell id="dragon-s-breath-spell-xgte-2014" />
+<Spell id="dust-devil-spell-xgte-2014" />
+<Spell id="earth-tremor-spell-xgte-2014" />
+<Spell id="earthbind-spell-xgte-2014" />
+<Spell id="elemental-bane-spell-xgte-2014" />
+<Spell id="enemies-abound-spell-xgte-2014" />
+<Spell id="erupting-earth-spell-xgte-2014" />
+<Spell id="flame-arrows-spell-xgte-2014" />
+<Spell id="frostbite-spell-xgte-2014" />
+<Spell id="gust-spell-xgte-2014" />
+<Spell id="ice-knife-spell-xgte-2014" />
+<Spell id="infestation-spell-xgte-2014" />
+<Spell id="life-transference-spell-xgte-2014" />
+<Spell id="maximilian-s-earthen-grasp-spell-xgte-2014" />
+<Spell id="melf-s-minute-meteors-spell-xgte-2014" />
+<Spell id="mind-spike-spell-xgte-2014" />
+<Spell id="mold-earth-spell-xgte-2014" />
+<Spell id="pyrotechnics-spell-xgte-2014" />
+<Spell id="shadow-blade-spell-xgte-2014" />
+<Spell id="shape-water-spell-xgte-2014" />
+<Spell id="sickening-radiance-spell-xgte-2014" />
+<Spell id="skywrite-spell-xgte-2014" />
+<Spell id="snare-spell-xgte-2014" />
+<Spell id="snilloc-s-snowball-swarm-spell-xgte-2014" />
+<Spell id="storm-sphere-spell-xgte-2014" />
+<Spell id="summon-greater-demon-spell-xgte-2014" />
+<Spell id="summon-lesser-demons-spell-xgte-2014" />
+<Spell id="thunder-step-spell-xgte-2014" />
+<Spell id="thunderclap-spell-xgte-2014" />
+<Spell id="tidal-wave-spell-xgte-2014" />
+<Spell id="tiny-servant-spell-xgte-2014" />
+<Rules id="tiny-servant-rules-xgte-2014" />
+<Spell id="toll-the-dead-spell-xgte-2014" />
+<Spell id="vitriolic-sphere-spell-xgte-2014" />
+<Spell id="wall-of-sand-spell-xgte-2014" />
+<Spell id="wall-of-water-spell-xgte-2014" />
+<Spell id="warding-wind-spell-xgte-2014" />
+<Spell id="watery-sphere-spell-xgte-2014" />
 
 <SectionBreak />
-# TCoE Supplemental Spell Pages
+# TCoE Supplemental Spell Entries
 
-Whole original pages preserve the spell text and adjacent material. Use the selector to determine Wizard eligibility and school restrictions. Higher-level or non-Wizard neighbors are not extra choices.
+These reusable spell entries supplement the SRD entries above. Use the selector to determine Wizard eligibility and school restrictions.
 
-<OfficialPDF source="TCoE" pages="106,107,108,109,111,112,113,114,115" />
+<Spell id="booming-blade-spell-tcoe-2014" />
+<Spell id="green-flame-blade-spell-tcoe-2014" />
+<Spell id="intellect-fortress-spell-tcoe-2014" />
+<Spell id="lightning-lure-spell-tcoe-2014" />
+<Spell id="mind-sliver-spell-tcoe-2014" />
+<Spell id="spirit-shroud-spell-tcoe-2014" />
+<Spell id="summon-aberration-spell-tcoe-2014" />
+<Spell id="summon-construct-spell-tcoe-2014" />
+<Spell id="summon-elemental-spell-tcoe-2014" />
+<Spell id="summon-fey-spell-tcoe-2014" />
+<Spell id="summon-shadowspawn-spell-tcoe-2014" />
+<Spell id="summon-undead-spell-tcoe-2014" />
+<Spell id="sword-burst-spell-tcoe-2014" />
+<Spell id="tasha-s-caustic-brew-spell-tcoe-2014" />
+<Spell id="tasha-s-mind-whip-spell-tcoe-2014" />
+<Rules id="aberrant-spirit-rules-tcoe-2014" />
+<Rules id="construct-spirit-rules-tcoe-2014" />
+<Rules id="elemental-spirit-rules-tcoe-2014" />
+<Rules id="fey-spirit-rules-tcoe-2014" />
+<Rules id="shadow-spirit-rules-tcoe-2014" />
+<Rules id="undead-spirit-rules-tcoe-2014" />

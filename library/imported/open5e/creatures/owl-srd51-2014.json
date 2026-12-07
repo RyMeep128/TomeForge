@@ -4,7 +4,8 @@
   "name": "Owl",
   "edition": "2014",
   "source": {
-    "book": "SRD 5.1"
+    "book": "SRD 5.1",
+    "page": 385
   },
   "provenance": {
     "provider": "Open5e",
@@ -21,7 +22,7 @@
   "armorClass": 11,
   "armorDetail": "",
   "hitPoints": 1,
-  "hitDice": "1d4-1",
+  "hitDice": "1d4−1",
   "speed": {
     "walk": 5,
     "fly": 60
@@ -49,7 +50,7 @@
   "traits": [
     {
       "name": "Flyby",
-      "description": "The owl doesn't provoke opportunity attacks when it flies out of an enemy's reach."
+      "description": "The owl doesn’t provoke opportunity attacks when it flies out of an enemy’s reach."
     },
     {
       "name": "Keen Hearing and Sight",
@@ -84,5 +85,30 @@
         }
       ]
     }
-  ]
+  ],
+  "typeLine": "Tiny beast, unaligned",
+  "experiencePoints": 10,
+  "sourcePages": [
+    385
+  ],
+  "reviewStatus": "reviewed",
+  "reviewEvidence": {
+    "source": {
+      "book": "SRD 5.1",
+      "sha256": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+      "pages": [
+        385
+      ],
+      "url": "https://media.wizards.com/2023/downloads/dnd/SRD_CC_v5.1.pdf"
+    },
+    "contentHash": "ad211ce8b9e6cd82e90b4960faff6a3a0ab05e807f79d89f25107d882ad703aa",
+    "method": "Complete field-by-field and ordered digital source comparison; source-image review of substantive differences and variants.",
+    "checks": [
+      "Every source stat block located independently by printed heading and column order.",
+      "All ability scores and printed modifiers, AC, HP/dice, movement, saves, skills, defenses, senses, languages, CR and XP compared.",
+      "Complete feature wording and usage limits retained in source order with separate action, reaction, and legendary-action sections.",
+      "Printed discrepancies checked on source images: bear attacks, dragon movement, Solar death threshold, devil CR/immunities, swarm skills, NPC HP/skills, Kraken attacks, Purple Worm attacks, Assassin damage and Harpy/Werewolf wording.",
+      "Structured attack hit bonuses, reach, ranges, and primary damage synchronized with source text."
+    ]
+  }
 }

@@ -1,0 +1,5306 @@
+{
+  "acolyte-background-phb-2014": {
+    "feature-shelter-of-the-faithful": [
+      {
+        "id": "acolyte-background-phb-2014-feature-unknown-feature-shelter-of-the-faithful",
+        "level": null
+      }
+    ]
+  },
+  "acolyte-background-srd51-2014": {
+    "feature-shelter-of-the-faithful": [
+      {
+        "id": "acolyte-background-srd51-2014-feature-unknown-feature-shelter-of-the-faithful",
+        "level": null
+      }
+    ]
+  },
+  "actor-feat-phb-2014": {
+    "actor": [
+      {
+        "id": "actor-feat-phb-2014-feature-unknown-actor",
+        "level": null
+      }
+    ]
+  },
+  "alert-feat-phb-2014": {
+    "alert": [
+      {
+        "id": "alert-feat-phb-2014-feature-unknown-alert",
+        "level": null
+      }
+    ]
+  },
+  "arcane-trickster-subclass-phb-2014": {
+    "mage-hand-legerdemain": [
+      {
+        "id": "arcane-trickster-subclass-phb-2014-feature-3-mage-hand-legerdemain",
+        "level": 3
+      }
+    ],
+    "magical-ambush": [
+      {
+        "id": "arcane-trickster-subclass-phb-2014-feature-9-magical-ambush",
+        "level": 9
+      }
+    ],
+    "spell-thief": [
+      {
+        "id": "arcane-trickster-subclass-phb-2014-feature-17-spell-thief",
+        "level": 17
+      }
+    ],
+    "spellcasting": [
+      {
+        "id": "arcane-trickster-subclass-phb-2014-feature-3-spellcasting",
+        "level": 3
+      }
+    ],
+    "versatile-trickster": [
+      {
+        "id": "arcane-trickster-subclass-phb-2014-feature-13-versatile-trickster",
+        "level": 13
+      }
+    ]
+  },
+  "artificer-initiate-feat-tcoe-2014": {
+    "artificer-initiate": [
+      {
+        "id": "artificer-initiate-feat-tcoe-2014-feature-unknown-artificer-initiate",
+        "level": null
+      }
+    ]
+  },
+  "assassin-subclass-phb-2014": {
+    "assassinate": [
+      {
+        "id": "assassin-subclass-phb-2014-feature-3-assassinate",
+        "level": 3
+      }
+    ],
+    "bonus-proficiencies": [
+      {
+        "id": "assassin-subclass-phb-2014-feature-3-bonus-proficiencies",
+        "level": 3
+      }
+    ],
+    "death-strike": [
+      {
+        "id": "assassin-subclass-phb-2014-feature-17-death-strike",
+        "level": 17
+      }
+    ],
+    "impostor": [
+      {
+        "id": "assassin-subclass-phb-2014-feature-13-impostor",
+        "level": 13
+      }
+    ],
+    "infiltration-expertise": [
+      {
+        "id": "assassin-subclass-phb-2014-feature-9-infiltration-expertise",
+        "level": 9
+      }
+    ]
+  },
+  "athlete-feat-phb-2014": {
+    "athlete": [
+      {
+        "id": "athlete-feat-phb-2014-feature-unknown-athlete",
+        "level": null
+      }
+    ]
+  },
+  "barbarian-class-phb-2014": {
+    "ability-score-improvement": [
+      {
+        "id": "barbarian-class-phb-2014-feature-12-ability-score-improvement",
+        "level": 12
+      },
+      {
+        "id": "barbarian-class-phb-2014-feature-16-ability-score-improvement",
+        "level": 16
+      },
+      {
+        "id": "barbarian-class-phb-2014-feature-19-ability-score-improvement",
+        "level": 19
+      },
+      {
+        "id": "barbarian-class-phb-2014-feature-4-ability-score-improvement",
+        "level": 4
+      },
+      {
+        "id": "barbarian-class-phb-2014-feature-8-ability-score-improvement",
+        "level": 8
+      }
+    ],
+    "brutal-critical": [
+      {
+        "id": "barbarian-class-phb-2014-feature-13-brutal-critical",
+        "level": 13
+      },
+      {
+        "id": "barbarian-class-phb-2014-feature-17-brutal-critical",
+        "level": 17
+      },
+      {
+        "id": "barbarian-class-phb-2014-feature-9-brutal-critical",
+        "level": 9
+      }
+    ],
+    "danger-sense": [
+      {
+        "id": "barbarian-class-phb-2014-feature-2-danger-sense",
+        "level": 2
+      }
+    ],
+    "extra-attack": [
+      {
+        "id": "barbarian-class-phb-2014-feature-5-extra-attack",
+        "level": 5
+      }
+    ],
+    "fast-movement": [
+      {
+        "id": "barbarian-class-phb-2014-feature-5-fast-movement",
+        "level": 5
+      }
+    ],
+    "feral-instinct": [
+      {
+        "id": "barbarian-class-phb-2014-feature-7-feral-instinct",
+        "level": 7
+      }
+    ],
+    "indomitable-might": [
+      {
+        "id": "barbarian-class-phb-2014-feature-18-indomitable-might",
+        "level": 18
+      }
+    ],
+    "persistent-rage": [
+      {
+        "id": "barbarian-class-phb-2014-feature-15-persistent-rage",
+        "level": 15
+      }
+    ],
+    "primal-champion": [
+      {
+        "id": "barbarian-class-phb-2014-feature-20-primal-champion",
+        "level": 20
+      }
+    ],
+    "primal-path": [
+      {
+        "id": "barbarian-class-phb-2014-feature-3-primal-path",
+        "level": 3
+      }
+    ],
+    "rage": [
+      {
+        "id": "barbarian-class-phb-2014-feature-1-rage",
+        "level": 1
+      }
+    ],
+    "reckless-attack": [
+      {
+        "id": "barbarian-class-phb-2014-feature-2-reckless-attack",
+        "level": 2
+      }
+    ],
+    "relentless-rage": [
+      {
+        "id": "barbarian-class-phb-2014-feature-11-relentless-rage",
+        "level": 11
+      }
+    ],
+    "unarmored-defense": [
+      {
+        "id": "barbarian-class-phb-2014-feature-1-unarmored-defense",
+        "level": 1
+      }
+    ]
+  },
+  "barbarian-class-srd51-2014": {
+    "ability-score-improvement": [
+      {
+        "id": "barbarian-class-srd51-2014-feature-12-ability-score-improvement",
+        "level": 12
+      },
+      {
+        "id": "barbarian-class-srd51-2014-feature-16-ability-score-improvement",
+        "level": 16
+      },
+      {
+        "id": "barbarian-class-srd51-2014-feature-19-ability-score-improvement",
+        "level": 19
+      },
+      {
+        "id": "barbarian-class-srd51-2014-feature-4-ability-score-improvement",
+        "level": 4
+      },
+      {
+        "id": "barbarian-class-srd51-2014-feature-8-ability-score-improvement",
+        "level": 8
+      }
+    ],
+    "brutal-critical": [
+      {
+        "id": "barbarian-class-srd51-2014-feature-13-brutal-critical",
+        "level": 13
+      },
+      {
+        "id": "barbarian-class-srd51-2014-feature-17-brutal-critical",
+        "level": 17
+      },
+      {
+        "id": "barbarian-class-srd51-2014-feature-9-brutal-critical",
+        "level": 9
+      }
+    ],
+    "danger-sense": [
+      {
+        "id": "barbarian-class-srd51-2014-feature-2-danger-sense",
+        "level": 2
+      }
+    ],
+    "extra-attack": [
+      {
+        "id": "barbarian-class-srd51-2014-feature-5-extra-attack",
+        "level": 5
+      }
+    ],
+    "fast-movement": [
+      {
+        "id": "barbarian-class-srd51-2014-feature-5-fast-movement",
+        "level": 5
+      }
+    ],
+    "feral-instinct": [
+      {
+        "id": "barbarian-class-srd51-2014-feature-7-feral-instinct",
+        "level": 7
+      }
+    ],
+    "indomitable-might": [
+      {
+        "id": "barbarian-class-srd51-2014-feature-18-indomitable-might",
+        "level": 18
+      }
+    ],
+    "persistent-rage": [
+      {
+        "id": "barbarian-class-srd51-2014-feature-15-persistent-rage",
+        "level": 15
+      }
+    ],
+    "primal-champion": [
+      {
+        "id": "barbarian-class-srd51-2014-feature-20-primal-champion",
+        "level": 20
+      }
+    ],
+    "primal-path": [
+      {
+        "id": "barbarian-class-srd51-2014-feature-3-primal-path",
+        "level": 3
+      }
+    ],
+    "rage": [
+      {
+        "id": "barbarian-class-srd51-2014-feature-1-rage",
+        "level": 1
+      }
+    ],
+    "reckless-attack": [
+      {
+        "id": "barbarian-class-srd51-2014-feature-2-reckless-attack",
+        "level": 2
+      }
+    ],
+    "relentless-rage": [
+      {
+        "id": "barbarian-class-srd51-2014-feature-11-relentless-rage",
+        "level": 11
+      }
+    ],
+    "unarmored-defense": [
+      {
+        "id": "barbarian-class-srd51-2014-feature-1-unarmored-defense",
+        "level": 1
+      }
+    ]
+  },
+  "bard-class-phb-2014": {
+    "ability-score-improvement": [
+      {
+        "id": "bard-class-phb-2014-feature-12-ability-score-improvement",
+        "level": 12
+      },
+      {
+        "id": "bard-class-phb-2014-feature-16-ability-score-improvement",
+        "level": 16
+      },
+      {
+        "id": "bard-class-phb-2014-feature-19-ability-score-improvement",
+        "level": 19
+      },
+      {
+        "id": "bard-class-phb-2014-feature-4-ability-score-improvement",
+        "level": 4
+      },
+      {
+        "id": "bard-class-phb-2014-feature-8-ability-score-improvement",
+        "level": 8
+      }
+    ],
+    "bard-college": [
+      {
+        "id": "bard-class-phb-2014-feature-3-bard-college",
+        "level": 3
+      }
+    ],
+    "bardic-inspiration": [
+      {
+        "id": "bard-class-phb-2014-feature-1-bardic-inspiration",
+        "level": 1
+      },
+      {
+        "id": "bard-class-phb-2014-feature-10-bardic-inspiration",
+        "level": 10
+      },
+      {
+        "id": "bard-class-phb-2014-feature-15-bardic-inspiration",
+        "level": 15
+      },
+      {
+        "id": "bard-class-phb-2014-feature-5-bardic-inspiration",
+        "level": 5
+      }
+    ],
+    "countercharm": [
+      {
+        "id": "bard-class-phb-2014-feature-6-countercharm",
+        "level": 6
+      }
+    ],
+    "expertise": [
+      {
+        "id": "bard-class-phb-2014-feature-10-expertise",
+        "level": 10
+      },
+      {
+        "id": "bard-class-phb-2014-feature-3-expertise",
+        "level": 3
+      }
+    ],
+    "font-of-inspiration": [
+      {
+        "id": "bard-class-phb-2014-feature-5-font-of-inspiration",
+        "level": 5
+      }
+    ],
+    "jack-of-all-trades": [
+      {
+        "id": "bard-class-phb-2014-feature-2-jack-of-all-trades",
+        "level": 2
+      }
+    ],
+    "magical-secrets": [
+      {
+        "id": "bard-class-phb-2014-feature-10-magical-secrets",
+        "level": 10
+      },
+      {
+        "id": "bard-class-phb-2014-feature-14-magical-secrets",
+        "level": 14
+      },
+      {
+        "id": "bard-class-phb-2014-feature-18-magical-secrets",
+        "level": 18
+      }
+    ],
+    "song-of-rest": [
+      {
+        "id": "bard-class-phb-2014-feature-13-song-of-rest",
+        "level": 13
+      },
+      {
+        "id": "bard-class-phb-2014-feature-17-song-of-rest",
+        "level": 17
+      },
+      {
+        "id": "bard-class-phb-2014-feature-2-song-of-rest",
+        "level": 2
+      },
+      {
+        "id": "bard-class-phb-2014-feature-9-song-of-rest",
+        "level": 9
+      }
+    ],
+    "spellcasting": [
+      {
+        "id": "bard-class-phb-2014-feature-1-spellcasting",
+        "level": 1
+      }
+    ],
+    "superior-inspiration": [
+      {
+        "id": "bard-class-phb-2014-feature-20-superior-inspiration",
+        "level": 20
+      }
+    ]
+  },
+  "bard-class-srd51-2014": {
+    "ability-score-improvement": [
+      {
+        "id": "bard-class-srd51-2014-feature-12-ability-score-improvement",
+        "level": 12
+      },
+      {
+        "id": "bard-class-srd51-2014-feature-16-ability-score-improvement",
+        "level": 16
+      },
+      {
+        "id": "bard-class-srd51-2014-feature-19-ability-score-improvement",
+        "level": 19
+      },
+      {
+        "id": "bard-class-srd51-2014-feature-4-ability-score-improvement",
+        "level": 4
+      },
+      {
+        "id": "bard-class-srd51-2014-feature-8-ability-score-improvement",
+        "level": 8
+      }
+    ],
+    "bard-college": [
+      {
+        "id": "bard-class-srd51-2014-feature-3-bard-college",
+        "level": 3
+      }
+    ],
+    "bardic-inspiration": [
+      {
+        "id": "bard-class-srd51-2014-feature-1-bardic-inspiration",
+        "level": 1
+      },
+      {
+        "id": "bard-class-srd51-2014-feature-10-bardic-inspiration",
+        "level": 10
+      },
+      {
+        "id": "bard-class-srd51-2014-feature-15-bardic-inspiration",
+        "level": 15
+      },
+      {
+        "id": "bard-class-srd51-2014-feature-5-bardic-inspiration",
+        "level": 5
+      }
+    ],
+    "countercharm": [
+      {
+        "id": "bard-class-srd51-2014-feature-6-countercharm",
+        "level": 6
+      }
+    ],
+    "expertise": [
+      {
+        "id": "bard-class-srd51-2014-feature-10-expertise",
+        "level": 10
+      },
+      {
+        "id": "bard-class-srd51-2014-feature-3-expertise",
+        "level": 3
+      }
+    ],
+    "font-of-inspiration": [
+      {
+        "id": "bard-class-srd51-2014-feature-5-font-of-inspiration",
+        "level": 5
+      }
+    ],
+    "jack-of-all-trades": [
+      {
+        "id": "bard-class-srd51-2014-feature-2-jack-of-all-trades",
+        "level": 2
+      }
+    ],
+    "magical-secrets": [
+      {
+        "id": "bard-class-srd51-2014-feature-10-magical-secrets",
+        "level": 10
+      },
+      {
+        "id": "bard-class-srd51-2014-feature-14-magical-secrets",
+        "level": 14
+      },
+      {
+        "id": "bard-class-srd51-2014-feature-18-magical-secrets",
+        "level": 18
+      }
+    ],
+    "song-of-rest": [
+      {
+        "id": "bard-class-srd51-2014-feature-13-song-of-rest",
+        "level": 13
+      },
+      {
+        "id": "bard-class-srd51-2014-feature-17-song-of-rest",
+        "level": 17
+      },
+      {
+        "id": "bard-class-srd51-2014-feature-2-song-of-rest",
+        "level": 2
+      },
+      {
+        "id": "bard-class-srd51-2014-feature-9-song-of-rest",
+        "level": 9
+      }
+    ],
+    "spellcasting": [
+      {
+        "id": "bard-class-srd51-2014-feature-1-spellcasting",
+        "level": 1
+      }
+    ],
+    "superior-inspiration": [
+      {
+        "id": "bard-class-srd51-2014-feature-20-superior-inspiration",
+        "level": 20
+      }
+    ]
+  },
+  "battle-master-subclass-phb-2014": {
+    "combat-superiority": [
+      {
+        "id": "battle-master-subclass-phb-2014-feature-3-combat-superiority",
+        "level": 3
+      }
+    ],
+    "improved-combat-superiority": [
+      {
+        "id": "battle-master-subclass-phb-2014-feature-10-improved-combat-superiority",
+        "level": 10
+      }
+    ],
+    "know-your-enemy": [
+      {
+        "id": "battle-master-subclass-phb-2014-feature-7-know-your-enemy",
+        "level": 7
+      }
+    ],
+    "maneuvers": [
+      {
+        "id": "battle-master-subclass-phb-2014-feature-unknown-maneuvers",
+        "level": null
+      }
+    ],
+    "relentless": [
+      {
+        "id": "battle-master-subclass-phb-2014-feature-15-relentless",
+        "level": 15
+      }
+    ],
+    "student-of-war": [
+      {
+        "id": "battle-master-subclass-phb-2014-feature-3-student-of-war",
+        "level": 3
+      }
+    ]
+  },
+  "beast-master-subclass-phb-2014": {
+    "bestial-fury": [
+      {
+        "id": "beast-master-subclass-phb-2014-feature-11-bestial-fury",
+        "level": 11
+      }
+    ],
+    "exceptional-training": [
+      {
+        "id": "beast-master-subclass-phb-2014-feature-7-exceptional-training",
+        "level": 7
+      }
+    ],
+    "ranger-s-companion": [
+      {
+        "id": "beast-master-subclass-phb-2014-feature-3-ranger-s-companion",
+        "level": 3
+      }
+    ],
+    "share-spells": [
+      {
+        "id": "beast-master-subclass-phb-2014-feature-15-share-spells",
+        "level": 15
+      }
+    ]
+  },
+  "champion-subclass-phb-2014": {
+    "additional-fighting-style": [
+      {
+        "id": "champion-subclass-phb-2014-feature-10-additional-fighting-style",
+        "level": 10
+      }
+    ],
+    "improved-critica-l": [
+      {
+        "id": "champion-subclass-phb-2014-feature-3-improved-critica-l",
+        "level": 3
+      }
+    ],
+    "remarkable-athlete": [
+      {
+        "id": "champion-subclass-phb-2014-feature-7-remarkable-athlete",
+        "level": 7
+      }
+    ],
+    "superior-critical": [
+      {
+        "id": "champion-subclass-phb-2014-feature-15-superior-critical",
+        "level": 15
+      }
+    ],
+    "survivor": [
+      {
+        "id": "champion-subclass-phb-2014-feature-18-survivor",
+        "level": 18
+      }
+    ]
+  },
+  "champion-subclass-srd51-2014": {
+    "additional-fighting-style": [
+      {
+        "id": "champion-subclass-srd51-2014-feature-10-additional-fighting-style",
+        "level": 10
+      }
+    ],
+    "improved-critical": [
+      {
+        "id": "champion-subclass-srd51-2014-feature-3-improved-critical",
+        "level": 3
+      }
+    ],
+    "remarkable-athlete": [
+      {
+        "id": "champion-subclass-srd51-2014-feature-7-remarkable-athlete",
+        "level": 7
+      }
+    ],
+    "superior-critical": [
+      {
+        "id": "champion-subclass-srd51-2014-feature-15-superior-critical",
+        "level": 15
+      }
+    ],
+    "survivor": [
+      {
+        "id": "champion-subclass-srd51-2014-feature-18-survivor",
+        "level": 18
+      }
+    ]
+  },
+  "charger-feat-phb-2014": {
+    "charger": [
+      {
+        "id": "charger-feat-phb-2014-feature-unknown-charger",
+        "level": null
+      }
+    ]
+  },
+  "charlatan-background-phb-2014": {
+    "feature-false-identity": [
+      {
+        "id": "charlatan-background-phb-2014-feature-unknown-feature-false-identity",
+        "level": null
+      }
+    ]
+  },
+  "chef-feat-tcoe-2014": {
+    "chef": [
+      {
+        "id": "chef-feat-tcoe-2014-feature-unknown-chef",
+        "level": null
+      }
+    ]
+  },
+  "circle-o-f-the-shepherd-subclass-xgte-2014": {
+    "faithful-summons": [
+      {
+        "id": "circle-o-f-the-shepherd-subclass-xgte-2014-feature-14-faithful-summons",
+        "level": 14
+      }
+    ],
+    "guardian-spirit": [
+      {
+        "id": "circle-o-f-the-shepherd-subclass-xgte-2014-feature-10-guardian-spirit",
+        "level": 10
+      }
+    ],
+    "mighty-summoner": [
+      {
+        "id": "circle-o-f-the-shepherd-subclass-xgte-2014-feature-6-mighty-summoner",
+        "level": 6
+      }
+    ],
+    "speech-of-the-woods": [
+      {
+        "id": "circle-o-f-the-shepherd-subclass-xgte-2014-feature-2-speech-of-the-woods",
+        "level": 2
+      }
+    ],
+    "spirit-totem": [
+      {
+        "id": "circle-o-f-the-shepherd-subclass-xgte-2014-feature-2-spirit-totem",
+        "level": 2
+      }
+    ]
+  },
+  "circle-of-dreams-subclass-xgte-2014": {
+    "balm-of-the-summer-court": [
+      {
+        "id": "circle-of-dreams-subclass-xgte-2014-feature-2-balm-of-the-summer-court",
+        "level": 2
+      }
+    ],
+    "hearth-of-moonlight-and-shadow": [
+      {
+        "id": "circle-of-dreams-subclass-xgte-2014-feature-6-hearth-of-moonlight-and-shadow",
+        "level": 6
+      }
+    ],
+    "hidden-paths": [
+      {
+        "id": "circle-of-dreams-subclass-xgte-2014-feature-10-hidden-paths",
+        "level": 10
+      }
+    ],
+    "walker-in-dreams": [
+      {
+        "id": "circle-of-dreams-subclass-xgte-2014-feature-14-walker-in-dreams",
+        "level": 14
+      }
+    ]
+  },
+  "circle-of-spores-subclass-tcoe-2014": {
+    "circle-spells": [
+      {
+        "id": "circle-of-spores-subclass-tcoe-2014-feature-2-circle-spells",
+        "level": 2
+      }
+    ],
+    "fungal-body": [
+      {
+        "id": "circle-of-spores-subclass-tcoe-2014-feature-unknown-fungal-body",
+        "level": null
+      }
+    ],
+    "fungal-infestation": [
+      {
+        "id": "circle-of-spores-subclass-tcoe-2014-feature-unknown-fungal-infestation",
+        "level": null
+      }
+    ],
+    "halo-of-spores": [
+      {
+        "id": "circle-of-spores-subclass-tcoe-2014-feature-6-halo-of-spores",
+        "level": 6
+      }
+    ],
+    "spreading-spores": [
+      {
+        "id": "circle-of-spores-subclass-tcoe-2014-feature-unknown-spreading-spores",
+        "level": null
+      }
+    ],
+    "symbiotic-entity": [
+      {
+        "id": "circle-of-spores-subclass-tcoe-2014-feature-unknown-symbiotic-entity",
+        "level": null
+      }
+    ]
+  },
+  "circle-of-stars-subclass-tcoe-2014": {
+    "cosmic-omen": [
+      {
+        "id": "circle-of-stars-subclass-tcoe-2014-feature-unknown-cosmic-omen",
+        "level": null
+      }
+    ],
+    "full-of-stars": [
+      {
+        "id": "circle-of-stars-subclass-tcoe-2014-feature-unknown-full-of-stars",
+        "level": null
+      }
+    ],
+    "star-map": [
+      {
+        "id": "circle-of-stars-subclass-tcoe-2014-feature-unknown-star-map",
+        "level": null
+      }
+    ],
+    "starry-form": [
+      {
+        "id": "circle-of-stars-subclass-tcoe-2014-feature-unknown-starry-form",
+        "level": null
+      }
+    ],
+    "twinkling-constellations": [
+      {
+        "id": "circle-of-stars-subclass-tcoe-2014-feature-unknown-twinkling-constellations",
+        "level": null
+      }
+    ]
+  },
+  "circle-of-the-land-subclass-phb-2014": {
+    "bonus-cantrip": [
+      {
+        "id": "circle-of-the-land-subclass-phb-2014-feature-2-bonus-cantrip",
+        "level": 2
+      }
+    ],
+    "circle-spells": [
+      {
+        "id": "circle-of-the-land-subclass-phb-2014-feature-3-circle-spells",
+        "level": 3
+      }
+    ],
+    "land-s-stride": [
+      {
+        "id": "circle-of-the-land-subclass-phb-2014-feature-6-land-s-stride",
+        "level": 6
+      }
+    ],
+    "natural-recovery": [
+      {
+        "id": "circle-of-the-land-subclass-phb-2014-feature-2-natural-recovery",
+        "level": 2
+      }
+    ],
+    "nature-s-sanctuary": [
+      {
+        "id": "circle-of-the-land-subclass-phb-2014-feature-14-nature-s-sanctuary",
+        "level": 14
+      }
+    ],
+    "nature-s-ward": [
+      {
+        "id": "circle-of-the-land-subclass-phb-2014-feature-10-nature-s-ward",
+        "level": 10
+      }
+    ]
+  },
+  "circle-of-the-land-subclass-srd51-2014": {
+    "bonus-cantrip": [
+      {
+        "id": "circle-of-the-land-subclass-srd51-2014-feature-2-bonus-cantrip",
+        "level": 2
+      }
+    ],
+    "circle-spells": [
+      {
+        "id": "circle-of-the-land-subclass-srd51-2014-feature-3-circle-spells",
+        "level": 3
+      }
+    ],
+    "land-s-stride": [
+      {
+        "id": "circle-of-the-land-subclass-srd51-2014-feature-6-land-s-stride",
+        "level": 6
+      }
+    ],
+    "natural-recovery": [
+      {
+        "id": "circle-of-the-land-subclass-srd51-2014-feature-2-natural-recovery",
+        "level": 2
+      }
+    ],
+    "nature-s-sanctuary": [
+      {
+        "id": "circle-of-the-land-subclass-srd51-2014-feature-14-nature-s-sanctuary",
+        "level": 14
+      }
+    ],
+    "nature-s-ward": [
+      {
+        "id": "circle-of-the-land-subclass-srd51-2014-feature-10-nature-s-ward",
+        "level": 10
+      }
+    ]
+  },
+  "circle-of-the-moon-subclass-phb-2014": {
+    "circle-forms": [
+      {
+        "id": "circle-of-the-moon-subclass-phb-2014-feature-2-circle-forms",
+        "level": 2
+      }
+    ],
+    "combat-wild-shape": [
+      {
+        "id": "circle-of-the-moon-subclass-phb-2014-feature-2-combat-wild-shape",
+        "level": 2
+      }
+    ],
+    "druids-and-the-gods": [
+      {
+        "id": "circle-of-the-moon-subclass-phb-2014-feature-unknown-druids-and-the-gods",
+        "level": null
+      }
+    ],
+    "elemental-wild-shape": [
+      {
+        "id": "circle-of-the-moon-subclass-phb-2014-feature-10-elemental-wild-shape",
+        "level": 10
+      }
+    ],
+    "primal-strike": [
+      {
+        "id": "circle-of-the-moon-subclass-phb-2014-feature-6-primal-strike",
+        "level": 6
+      }
+    ],
+    "thousand-forms": [
+      {
+        "id": "circle-of-the-moon-subclass-phb-2014-feature-unknown-thousand-forms",
+        "level": null
+      }
+    ]
+  },
+  "circle-of-wildfire-subclass-tcoe-2014": {
+    "actions": [
+      {
+        "id": "circle-of-wildfire-subclass-tcoe-2014-feature-unknown-actions",
+        "level": null
+      }
+    ],
+    "blazing-revival": [
+      {
+        "id": "circle-of-wildfire-subclass-tcoe-2014-feature-unknown-blazing-revival",
+        "level": null
+      }
+    ],
+    "cauterizing-flames": [
+      {
+        "id": "circle-of-wildfire-subclass-tcoe-2014-feature-unknown-cauterizing-flames",
+        "level": null
+      }
+    ],
+    "circle-spells": [
+      {
+        "id": "circle-of-wildfire-subclass-tcoe-2014-feature-unknown-circle-spells",
+        "level": null
+      }
+    ],
+    "enhanced-bond": [
+      {
+        "id": "circle-of-wildfire-subclass-tcoe-2014-feature-unknown-enhanced-bond",
+        "level": null
+      }
+    ],
+    "summon-wildfire-spirit": [
+      {
+        "id": "circle-of-wildfire-subclass-tcoe-2014-feature-unknown-summon-wildfire-spirit",
+        "level": null
+      }
+    ],
+    "wildfire-spirit": [
+      {
+        "id": "circle-of-wildfire-subclass-tcoe-2014-feature-unknown-wildfire-spirit",
+        "level": null
+      }
+    ]
+  },
+  "cleric-class-phb-2014": {
+    "ability-score-improvement": [
+      {
+        "id": "cleric-class-phb-2014-feature-12-ability-score-improvement",
+        "level": 12
+      },
+      {
+        "id": "cleric-class-phb-2014-feature-16-ability-score-improvement",
+        "level": 16
+      },
+      {
+        "id": "cleric-class-phb-2014-feature-19-ability-score-improvement",
+        "level": 19
+      },
+      {
+        "id": "cleric-class-phb-2014-feature-4-ability-score-improvement",
+        "level": 4
+      },
+      {
+        "id": "cleric-class-phb-2014-feature-8-ability-score-improvement",
+        "level": 8
+      }
+    ],
+    "channel-divinity": [
+      {
+        "id": "cleric-class-phb-2014-feature-18-channel-divinity",
+        "level": 18
+      },
+      {
+        "id": "cleric-class-phb-2014-feature-2-channel-divinity",
+        "level": 2
+      },
+      {
+        "id": "cleric-class-phb-2014-feature-6-channel-divinity",
+        "level": 6
+      }
+    ],
+    "destroy-undead": [
+      {
+        "id": "cleric-class-phb-2014-feature-11-destroy-undead",
+        "level": 11
+      },
+      {
+        "id": "cleric-class-phb-2014-feature-14-destroy-undead",
+        "level": 14
+      },
+      {
+        "id": "cleric-class-phb-2014-feature-17-destroy-undead",
+        "level": 17
+      },
+      {
+        "id": "cleric-class-phb-2014-feature-5-destroy-undead",
+        "level": 5
+      },
+      {
+        "id": "cleric-class-phb-2014-feature-8-destroy-undead",
+        "level": 8
+      }
+    ],
+    "divine-domain": [
+      {
+        "id": "cleric-class-phb-2014-feature-1-divine-domain",
+        "level": 1
+      }
+    ],
+    "divine-intervention": [
+      {
+        "id": "cleric-class-phb-2014-feature-10-divine-intervention",
+        "level": 10
+      }
+    ],
+    "spellcasting": [
+      {
+        "id": "cleric-class-phb-2014-feature-1-spellcasting",
+        "level": 1
+      }
+    ]
+  },
+  "cleric-class-srd51-2014": {
+    "ability-score-improvement": [
+      {
+        "id": "cleric-class-srd51-2014-feature-12-ability-score-improvement",
+        "level": 12
+      },
+      {
+        "id": "cleric-class-srd51-2014-feature-16-ability-score-improvement",
+        "level": 16
+      },
+      {
+        "id": "cleric-class-srd51-2014-feature-19-ability-score-improvement",
+        "level": 19
+      },
+      {
+        "id": "cleric-class-srd51-2014-feature-4-ability-score-improvement",
+        "level": 4
+      },
+      {
+        "id": "cleric-class-srd51-2014-feature-8-ability-score-improvement",
+        "level": 8
+      }
+    ],
+    "channel-divinity": [
+      {
+        "id": "cleric-class-srd51-2014-feature-18-channel-divinity",
+        "level": 18
+      },
+      {
+        "id": "cleric-class-srd51-2014-feature-2-channel-divinity",
+        "level": 2
+      },
+      {
+        "id": "cleric-class-srd51-2014-feature-6-channel-divinity",
+        "level": 6
+      }
+    ],
+    "destroy-undead": [
+      {
+        "id": "cleric-class-srd51-2014-feature-11-destroy-undead",
+        "level": 11
+      },
+      {
+        "id": "cleric-class-srd51-2014-feature-14-destroy-undead",
+        "level": 14
+      },
+      {
+        "id": "cleric-class-srd51-2014-feature-17-destroy-undead",
+        "level": 17
+      },
+      {
+        "id": "cleric-class-srd51-2014-feature-5-destroy-undead",
+        "level": 5
+      },
+      {
+        "id": "cleric-class-srd51-2014-feature-8-destroy-undead",
+        "level": 8
+      }
+    ],
+    "divine-domain": [
+      {
+        "id": "cleric-class-srd51-2014-feature-1-divine-domain",
+        "level": 1
+      }
+    ],
+    "divine-intervention": [
+      {
+        "id": "cleric-class-srd51-2014-feature-10-divine-intervention",
+        "level": 10
+      }
+    ],
+    "spellcasting": [
+      {
+        "id": "cleric-class-srd51-2014-feature-1-spellcasting",
+        "level": 1
+      }
+    ]
+  },
+  "college-of-lore-subclass-phb-2014": {
+    "additional-magical-secrets": [
+      {
+        "id": "college-of-lore-subclass-phb-2014-feature-6-additional-magical-secrets",
+        "level": 6
+      }
+    ],
+    "bonus-proficiencies": [
+      {
+        "id": "college-of-lore-subclass-phb-2014-feature-3-bonus-proficiencies",
+        "level": 3
+      }
+    ],
+    "cutting-words": [
+      {
+        "id": "college-of-lore-subclass-phb-2014-feature-3-cutting-words",
+        "level": 3
+      }
+    ],
+    "peerless-skill": [
+      {
+        "id": "college-of-lore-subclass-phb-2014-feature-14-peerless-skill",
+        "level": 14
+      }
+    ]
+  },
+  "college-of-lore-subclass-srd51-2014": {
+    "additional-magical-secrets": [
+      {
+        "id": "college-of-lore-subclass-srd51-2014-feature-6-additional-magical-secrets",
+        "level": 6
+      }
+    ],
+    "bonus-proficiencies": [
+      {
+        "id": "college-of-lore-subclass-srd51-2014-feature-3-bonus-proficiencies",
+        "level": 3
+      }
+    ],
+    "cutting-words": [
+      {
+        "id": "college-of-lore-subclass-srd51-2014-feature-3-cutting-words",
+        "level": 3
+      }
+    ],
+    "peerless-skill": [
+      {
+        "id": "college-of-lore-subclass-srd51-2014-feature-14-peerless-skill",
+        "level": 14
+      }
+    ]
+  },
+  "college-of-valor-subclass-phb-2014": {
+    "battle-magic": [
+      {
+        "id": "college-of-valor-subclass-phb-2014-feature-14-battle-magic",
+        "level": 14
+      }
+    ],
+    "bonus-proficiencies": [
+      {
+        "id": "college-of-valor-subclass-phb-2014-feature-3-bonus-proficiencies",
+        "level": 3
+      }
+    ],
+    "combat-inspiration": [
+      {
+        "id": "college-of-valor-subclass-phb-2014-feature-3-combat-inspiration",
+        "level": 3
+      }
+    ],
+    "extra-attack": [
+      {
+        "id": "college-of-valor-subclass-phb-2014-feature-6-extra-attack",
+        "level": 6
+      }
+    ]
+  },
+  "criminal-background-phb-2014": {
+    "feature-criminal-contact": [
+      {
+        "id": "criminal-background-phb-2014-feature-unknown-feature-criminal-contact",
+        "level": null
+      }
+    ]
+  },
+  "crossbow-expert-feat-phb-2014": {
+    "crossbow-expert": [
+      {
+        "id": "crossbow-expert-feat-phb-2014-feature-unknown-crossbow-expert",
+        "level": null
+      }
+    ]
+  },
+  "crusher-feat-tcoe-2014": {
+    "crusher": [
+      {
+        "id": "crusher-feat-tcoe-2014-feature-unknown-crusher",
+        "level": null
+      }
+    ]
+  },
+  "defensive-duelist-feat-phb-2014": {
+    "defensive-duelist": [
+      {
+        "id": "defensive-duelist-feat-phb-2014-feature-unknown-defensive-duelist",
+        "level": null
+      }
+    ]
+  },
+  "draconic-bloodline-subclass-phb-2014": {
+    "draconic-presence": [
+      {
+        "id": "draconic-bloodline-subclass-phb-2014-feature-18-draconic-presence",
+        "level": 18
+      }
+    ],
+    "draconic-resilience": [
+      {
+        "id": "draconic-bloodline-subclass-phb-2014-feature-1-draconic-resilience",
+        "level": 1
+      }
+    ],
+    "dragon-ancestor": [
+      {
+        "id": "draconic-bloodline-subclass-phb-2014-feature-1-dragon-ancestor",
+        "level": 1
+      }
+    ],
+    "dragon-wings": [
+      {
+        "id": "draconic-bloodline-subclass-phb-2014-feature-14-dragon-wings",
+        "level": 14
+      }
+    ],
+    "elem-ental-affin-ity": [
+      {
+        "id": "draconic-bloodline-subclass-phb-2014-feature-6-elem-ental-affin-ity",
+        "level": 6
+      }
+    ]
+  },
+  "draconic-bloodline-subclass-srd51-2014": {
+    "draconic-presence": [
+      {
+        "id": "draconic-bloodline-subclass-srd51-2014-feature-18-draconic-presence",
+        "level": 18
+      }
+    ],
+    "draconic-resilience": [
+      {
+        "id": "draconic-bloodline-subclass-srd51-2014-feature-1-draconic-resilience",
+        "level": 1
+      }
+    ],
+    "dragon-ancestor": [
+      {
+        "id": "draconic-bloodline-subclass-srd51-2014-feature-1-dragon-ancestor",
+        "level": 1
+      }
+    ],
+    "dragon-wings": [
+      {
+        "id": "draconic-bloodline-subclass-srd51-2014-feature-14-dragon-wings",
+        "level": 14
+      }
+    ],
+    "elemental-affinity": [
+      {
+        "id": "draconic-bloodline-subclass-srd51-2014-feature-6-elemental-affinity",
+        "level": 6
+      }
+    ]
+  },
+  "dragonborn-race-phb-2014": {
+    "breath-weapon": [
+      {
+        "id": "dragonborn-race-phb-2014-feature-6-breath-weapon",
+        "level": 6
+      }
+    ],
+    "damage-resistance": [
+      {
+        "id": "dragonborn-race-phb-2014-feature-unknown-damage-resistance",
+        "level": null
+      }
+    ],
+    "draconic-ancestry": [
+      {
+        "id": "dragonborn-race-phb-2014-feature-unknown-draconic-ancestry",
+        "level": null
+      }
+    ]
+  },
+  "dragonborn-race-srd51-2014": {
+    "breath-weapon": [
+      {
+        "id": "dragonborn-race-srd51-2014-feature-6-breath-weapon",
+        "level": 6
+      }
+    ],
+    "damage-resistance": [
+      {
+        "id": "dragonborn-race-srd51-2014-feature-unknown-damage-resistance",
+        "level": null
+      }
+    ],
+    "draconic-ancestry": [
+      {
+        "id": "dragonborn-race-srd51-2014-feature-unknown-draconic-ancestry",
+        "level": null
+      }
+    ]
+  },
+  "druid-class-phb-2014": {
+    "ability-score-improvement": [
+      {
+        "id": "druid-class-phb-2014-feature-12-ability-score-improvement",
+        "level": 12
+      },
+      {
+        "id": "druid-class-phb-2014-feature-16-ability-score-improvement",
+        "level": 16
+      },
+      {
+        "id": "druid-class-phb-2014-feature-19-ability-score-improvement",
+        "level": 19
+      },
+      {
+        "id": "druid-class-phb-2014-feature-4-ability-score-improvement",
+        "level": 4
+      },
+      {
+        "id": "druid-class-phb-2014-feature-8-ability-score-improvement",
+        "level": 8
+      }
+    ],
+    "archdruid": [
+      {
+        "id": "druid-class-phb-2014-feature-20-archdruid",
+        "level": 20
+      }
+    ],
+    "beast-spells": [
+      {
+        "id": "druid-class-phb-2014-feature-18-beast-spells",
+        "level": 18
+      }
+    ],
+    "druid-circle": [
+      {
+        "id": "druid-class-phb-2014-feature-2-druid-circle",
+        "level": 2
+      }
+    ],
+    "druidic": [
+      {
+        "id": "druid-class-phb-2014-feature-1-druidic",
+        "level": 1
+      }
+    ],
+    "spellcasting": [
+      {
+        "id": "druid-class-phb-2014-feature-1-spellcasting",
+        "level": 1
+      }
+    ],
+    "timeless-body": [
+      {
+        "id": "druid-class-phb-2014-feature-18-timeless-body",
+        "level": 18
+      }
+    ],
+    "wild-shape": [
+      {
+        "id": "druid-class-phb-2014-feature-2-wild-shape",
+        "level": 2
+      }
+    ]
+  },
+  "druid-class-srd51-2014": {
+    "ability-score-improvement": [
+      {
+        "id": "druid-class-srd51-2014-feature-12-ability-score-improvement",
+        "level": 12
+      },
+      {
+        "id": "druid-class-srd51-2014-feature-16-ability-score-improvement",
+        "level": 16
+      },
+      {
+        "id": "druid-class-srd51-2014-feature-19-ability-score-improvement",
+        "level": 19
+      },
+      {
+        "id": "druid-class-srd51-2014-feature-4-ability-score-improvement",
+        "level": 4
+      },
+      {
+        "id": "druid-class-srd51-2014-feature-8-ability-score-improvement",
+        "level": 8
+      }
+    ],
+    "archdruid": [
+      {
+        "id": "druid-class-srd51-2014-feature-20-archdruid",
+        "level": 20
+      }
+    ],
+    "beast-spells": [
+      {
+        "id": "druid-class-srd51-2014-feature-18-beast-spells",
+        "level": 18
+      }
+    ],
+    "druid-circle": [
+      {
+        "id": "druid-class-srd51-2014-feature-2-druid-circle",
+        "level": 2
+      }
+    ],
+    "druidic": [
+      {
+        "id": "druid-class-srd51-2014-feature-1-druidic",
+        "level": 1
+      }
+    ],
+    "spellcasting": [
+      {
+        "id": "druid-class-srd51-2014-feature-1-spellcasting",
+        "level": 1
+      }
+    ],
+    "timeless-body": [
+      {
+        "id": "druid-class-srd51-2014-feature-18-timeless-body",
+        "level": 18
+      }
+    ],
+    "wild-shape": [
+      {
+        "id": "druid-class-srd51-2014-feature-2-wild-shape",
+        "level": 2
+      }
+    ]
+  },
+  "dual-wielder-feat-phb-2014": {
+    "dual-wielder": [
+      {
+        "id": "dual-wielder-feat-phb-2014-feature-unknown-dual-wielder",
+        "level": null
+      }
+    ]
+  },
+  "dungeon-delver-feat-phb-2014": {
+    "dungeon-delver": [
+      {
+        "id": "dungeon-delver-feat-phb-2014-feature-unknown-dungeon-delver",
+        "level": null
+      }
+    ]
+  },
+  "durable-feat-phb-2014": {
+    "durable": [
+      {
+        "id": "durable-feat-phb-2014-feature-unknown-durable",
+        "level": null
+      }
+    ]
+  },
+  "dwarf-race-phb-2014": {
+    "darkvision": [
+      {
+        "id": "dwarf-race-phb-2014-feature-unknown-darkvision",
+        "level": null
+      }
+    ],
+    "dwarven-combat-training": [
+      {
+        "id": "dwarf-race-phb-2014-feature-unknown-dwarven-combat-training",
+        "level": null
+      }
+    ],
+    "dwarven-resilience": [
+      {
+        "id": "dwarf-race-phb-2014-feature-unknown-dwarven-resilience",
+        "level": null
+      }
+    ],
+    "stonecunning": [
+      {
+        "id": "dwarf-race-phb-2014-feature-unknown-stonecunning",
+        "level": null
+      }
+    ],
+    "subrace": [
+      {
+        "id": "dwarf-race-phb-2014-feature-unknown-subrace",
+        "level": null
+      }
+    ],
+    "tool-proficiency": [
+      {
+        "id": "dwarf-race-phb-2014-feature-unknown-tool-proficiency",
+        "level": null
+      }
+    ]
+  },
+  "dwarf-race-phb-2014-subrace-hill-dwarf": {
+    "dwarven-toughness": [
+      {
+        "id": "dwarf-race-phb-2014-subrace-hill-dwarf-feature-unknown-dwarven-toughness",
+        "level": null
+      }
+    ]
+  },
+  "dwarf-race-phb-2014-subrace-mountain-dwarf": {
+    "dwarven-armor-training": [
+      {
+        "id": "dwarf-race-phb-2014-subrace-mountain-dwarf-feature-unknown-dwarven-armor-training",
+        "level": null
+      }
+    ]
+  },
+  "dwarf-race-srd51-2014": {
+    "darkvision": [
+      {
+        "id": "dwarf-race-srd51-2014-feature-unknown-darkvision",
+        "level": null
+      }
+    ],
+    "dwarven-combat-training": [
+      {
+        "id": "dwarf-race-srd51-2014-feature-unknown-dwarven-combat-training",
+        "level": null
+      }
+    ],
+    "dwarven-resilience": [
+      {
+        "id": "dwarf-race-srd51-2014-feature-unknown-dwarven-resilience",
+        "level": null
+      }
+    ],
+    "stonecunning": [
+      {
+        "id": "dwarf-race-srd51-2014-feature-unknown-stonecunning",
+        "level": null
+      }
+    ],
+    "tool-proficiency": [
+      {
+        "id": "dwarf-race-srd51-2014-feature-unknown-tool-proficiency",
+        "level": null
+      }
+    ]
+  },
+  "dwarf-race-srd51-2014-subrace-hill-dwarf": {
+    "dwarven-toughness": [
+      {
+        "id": "dwarf-race-srd51-2014-subrace-hill-dwarf-feature-unknown-dwarven-toughness",
+        "level": null
+      }
+    ]
+  },
+  "eldritch-adept-feat-tcoe-2014": {
+    "eldritch-adept": [
+      {
+        "id": "eldritch-adept-feat-tcoe-2014-feature-unknown-eldritch-adept",
+        "level": null
+      }
+    ]
+  },
+  "eldritch-knight-subclass-phb-2014": {
+    "arcane-charge": [
+      {
+        "id": "eldritch-knight-subclass-phb-2014-feature-15-arcane-charge",
+        "level": 15
+      }
+    ],
+    "eldritch-strike": [
+      {
+        "id": "eldritch-knight-subclass-phb-2014-feature-10-eldritch-strike",
+        "level": 10
+      }
+    ],
+    "improved-war-magic": [
+      {
+        "id": "eldritch-knight-subclass-phb-2014-feature-18-improved-war-magic",
+        "level": 18
+      }
+    ],
+    "spellcasting": [
+      {
+        "id": "eldritch-knight-subclass-phb-2014-feature-3-spellcasting",
+        "level": 3
+      }
+    ],
+    "war-magic": [
+      {
+        "id": "eldritch-knight-subclass-phb-2014-feature-7-war-magic",
+        "level": 7
+      }
+    ],
+    "weapon-bond": [
+      {
+        "id": "eldritch-knight-subclass-phb-2014-feature-3-weapon-bond",
+        "level": 3
+      }
+    ]
+  },
+  "elemental-adept-feat-phb-2014": {
+    "elemental-adept": [
+      {
+        "id": "elemental-adept-feat-phb-2014-feature-unknown-elemental-adept",
+        "level": null
+      }
+    ]
+  },
+  "elf-race-phb-2014": {
+    "darkvision": [
+      {
+        "id": "elf-race-phb-2014-feature-unknown-darkvision",
+        "level": null
+      }
+    ],
+    "fey-ancestry": [
+      {
+        "id": "elf-race-phb-2014-feature-unknown-fey-ancestry",
+        "level": null
+      }
+    ],
+    "keen-senses": [
+      {
+        "id": "elf-race-phb-2014-feature-unknown-keen-senses",
+        "level": null
+      }
+    ],
+    "subrace": [
+      {
+        "id": "elf-race-phb-2014-feature-unknown-subrace",
+        "level": null
+      }
+    ],
+    "trance": [
+      {
+        "id": "elf-race-phb-2014-feature-unknown-trance",
+        "level": null
+      }
+    ]
+  },
+  "elf-race-phb-2014-subrace-dark-elf-drow": {
+    "darkvision": [
+      {
+        "id": "elf-race-phb-2014-subrace-dark-elf-drow-feature-unknown-darkvision",
+        "level": null
+      }
+    ],
+    "drow-magic": [
+      {
+        "id": "elf-race-phb-2014-subrace-dark-elf-drow-feature-3-drow-magic",
+        "level": 3
+      }
+    ],
+    "drow-weapon-training": [
+      {
+        "id": "elf-race-phb-2014-subrace-dark-elf-drow-feature-unknown-drow-weapon-training",
+        "level": null
+      }
+    ],
+    "sunlight-sensitivity": [
+      {
+        "id": "elf-race-phb-2014-subrace-dark-elf-drow-feature-unknown-sunlight-sensitivity",
+        "level": null
+      }
+    ]
+  },
+  "elf-race-phb-2014-subrace-high-elf": {
+    "cantrip": [
+      {
+        "id": "elf-race-phb-2014-subrace-high-elf-feature-unknown-cantrip",
+        "level": null
+      }
+    ],
+    "elf-weapon-training": [
+      {
+        "id": "elf-race-phb-2014-subrace-high-elf-feature-unknown-elf-weapon-training",
+        "level": null
+      }
+    ],
+    "extra-language": [
+      {
+        "id": "elf-race-phb-2014-subrace-high-elf-feature-unknown-extra-language",
+        "level": null
+      }
+    ]
+  },
+  "elf-race-phb-2014-subrace-wood-elf": {
+    "elf-weapon-training": [
+      {
+        "id": "elf-race-phb-2014-subrace-wood-elf-feature-unknown-elf-weapon-training",
+        "level": null
+      }
+    ],
+    "fleet-of-foot": [
+      {
+        "id": "elf-race-phb-2014-subrace-wood-elf-feature-unknown-fleet-of-foot",
+        "level": null
+      }
+    ],
+    "mask-of-the-wild": [
+      {
+        "id": "elf-race-phb-2014-subrace-wood-elf-feature-unknown-mask-of-the-wild",
+        "level": null
+      }
+    ]
+  },
+  "elf-race-srd51-2014": {
+    "darkvision": [
+      {
+        "id": "elf-race-srd51-2014-feature-unknown-darkvision",
+        "level": null
+      }
+    ],
+    "fey-ancestry": [
+      {
+        "id": "elf-race-srd51-2014-feature-unknown-fey-ancestry",
+        "level": null
+      }
+    ],
+    "keen-senses": [
+      {
+        "id": "elf-race-srd51-2014-feature-unknown-keen-senses",
+        "level": null
+      }
+    ],
+    "trance": [
+      {
+        "id": "elf-race-srd51-2014-feature-unknown-trance",
+        "level": null
+      }
+    ]
+  },
+  "elf-race-srd51-2014-subrace-high-elf": {
+    "cantrip": [
+      {
+        "id": "elf-race-srd51-2014-subrace-high-elf-feature-unknown-cantrip",
+        "level": null
+      }
+    ],
+    "elf-weapon-training": [
+      {
+        "id": "elf-race-srd51-2014-subrace-high-elf-feature-unknown-elf-weapon-training",
+        "level": null
+      }
+    ],
+    "extra-language": [
+      {
+        "id": "elf-race-srd51-2014-subrace-high-elf-feature-unknown-extra-language",
+        "level": null
+      }
+    ]
+  },
+  "entertainer-background-phb-2014": {
+    "feature-by-popular-demand": [
+      {
+        "id": "entertainer-background-phb-2014-feature-unknown-feature-by-popular-demand",
+        "level": null
+      }
+    ]
+  },
+  "fey-touched-feat-tcoe-2014": {
+    "fey-touched": [
+      {
+        "id": "fey-touched-feat-tcoe-2014-feature-unknown-fey-touched",
+        "level": null
+      }
+    ]
+  },
+  "fighter-class-phb-2014": {
+    "ability-score-improvement": [
+      {
+        "id": "fighter-class-phb-2014-feature-12-ability-score-improvement",
+        "level": 12
+      },
+      {
+        "id": "fighter-class-phb-2014-feature-14-ability-score-improvement",
+        "level": 14
+      },
+      {
+        "id": "fighter-class-phb-2014-feature-16-ability-score-improvement",
+        "level": 16
+      },
+      {
+        "id": "fighter-class-phb-2014-feature-19-ability-score-improvement",
+        "level": 19
+      },
+      {
+        "id": "fighter-class-phb-2014-feature-4-ability-score-improvement",
+        "level": 4
+      },
+      {
+        "id": "fighter-class-phb-2014-feature-6-ability-score-improvement",
+        "level": 6
+      },
+      {
+        "id": "fighter-class-phb-2014-feature-8-ability-score-improvement",
+        "level": 8
+      }
+    ],
+    "action-surge": [
+      {
+        "id": "fighter-class-phb-2014-feature-17-action-surge",
+        "level": 17
+      },
+      {
+        "id": "fighter-class-phb-2014-feature-2-action-surge",
+        "level": 2
+      }
+    ],
+    "extra-attack": [
+      {
+        "id": "fighter-class-phb-2014-feature-11-extra-attack",
+        "level": 11
+      },
+      {
+        "id": "fighter-class-phb-2014-feature-20-extra-attack",
+        "level": 20
+      },
+      {
+        "id": "fighter-class-phb-2014-feature-5-extra-attack",
+        "level": 5
+      }
+    ],
+    "fighting-style": [
+      {
+        "id": "fighter-class-phb-2014-feature-1-fighting-style",
+        "level": 1
+      }
+    ],
+    "indomitable": [
+      {
+        "id": "fighter-class-phb-2014-feature-13-indomitable",
+        "level": 13
+      },
+      {
+        "id": "fighter-class-phb-2014-feature-17-indomitable",
+        "level": 17
+      },
+      {
+        "id": "fighter-class-phb-2014-feature-9-indomitable",
+        "level": 9
+      }
+    ],
+    "martial-archetype": [
+      {
+        "id": "fighter-class-phb-2014-feature-3-martial-archetype",
+        "level": 3
+      }
+    ],
+    "second-wind": [
+      {
+        "id": "fighter-class-phb-2014-feature-1-second-wind",
+        "level": 1
+      }
+    ]
+  },
+  "fighter-class-srd51-2014": {
+    "ability-score-improvement": [
+      {
+        "id": "fighter-class-srd51-2014-feature-12-ability-score-improvement",
+        "level": 12
+      },
+      {
+        "id": "fighter-class-srd51-2014-feature-14-ability-score-improvement",
+        "level": 14
+      },
+      {
+        "id": "fighter-class-srd51-2014-feature-16-ability-score-improvement",
+        "level": 16
+      },
+      {
+        "id": "fighter-class-srd51-2014-feature-19-ability-score-improvement",
+        "level": 19
+      },
+      {
+        "id": "fighter-class-srd51-2014-feature-4-ability-score-improvement",
+        "level": 4
+      },
+      {
+        "id": "fighter-class-srd51-2014-feature-6-ability-score-improvement",
+        "level": 6
+      },
+      {
+        "id": "fighter-class-srd51-2014-feature-8-ability-score-improvement",
+        "level": 8
+      }
+    ],
+    "action-surge": [
+      {
+        "id": "fighter-class-srd51-2014-feature-17-action-surge",
+        "level": 17
+      },
+      {
+        "id": "fighter-class-srd51-2014-feature-2-action-surge",
+        "level": 2
+      }
+    ],
+    "extra-attack": [
+      {
+        "id": "fighter-class-srd51-2014-feature-11-extra-attack",
+        "level": 11
+      },
+      {
+        "id": "fighter-class-srd51-2014-feature-20-extra-attack",
+        "level": 20
+      },
+      {
+        "id": "fighter-class-srd51-2014-feature-5-extra-attack",
+        "level": 5
+      }
+    ],
+    "fighting-style": [
+      {
+        "id": "fighter-class-srd51-2014-feature-1-fighting-style",
+        "level": 1
+      }
+    ],
+    "indomitable": [
+      {
+        "id": "fighter-class-srd51-2014-feature-13-indomitable",
+        "level": 13
+      },
+      {
+        "id": "fighter-class-srd51-2014-feature-17-indomitable",
+        "level": 17
+      },
+      {
+        "id": "fighter-class-srd51-2014-feature-9-indomitable",
+        "level": 9
+      }
+    ],
+    "martial-archetype": [
+      {
+        "id": "fighter-class-srd51-2014-feature-3-martial-archetype",
+        "level": 3
+      }
+    ],
+    "second-wind": [
+      {
+        "id": "fighter-class-srd51-2014-feature-1-second-wind",
+        "level": 1
+      }
+    ]
+  },
+  "fighting-initiate-feat-tcoe-2014": {
+    "fighting-initiate": [
+      {
+        "id": "fighting-initiate-feat-tcoe-2014-feature-unknown-fighting-initiate",
+        "level": null
+      }
+    ]
+  },
+  "folk-hero-background-phb-2014": {
+    "feature-rustic-hospitality": [
+      {
+        "id": "folk-hero-background-phb-2014-feature-unknown-feature-rustic-hospitality",
+        "level": null
+      }
+    ]
+  },
+  "gnome-race-phb-2014": {
+    "darkvision": [
+      {
+        "id": "gnome-race-phb-2014-feature-unknown-darkvision",
+        "level": null
+      }
+    ],
+    "gnome-cunning": [
+      {
+        "id": "gnome-race-phb-2014-feature-unknown-gnome-cunning",
+        "level": null
+      }
+    ],
+    "subrace": [
+      {
+        "id": "gnome-race-phb-2014-feature-unknown-subrace",
+        "level": null
+      }
+    ]
+  },
+  "gnome-race-phb-2014-subrace-forest-gnome": {
+    "natural-illusionist": [
+      {
+        "id": "gnome-race-phb-2014-subrace-forest-gnome-feature-unknown-natural-illusionist",
+        "level": null
+      }
+    ],
+    "speak-with-small-beasts": [
+      {
+        "id": "gnome-race-phb-2014-subrace-forest-gnome-feature-unknown-speak-with-small-beasts",
+        "level": null
+      }
+    ]
+  },
+  "gnome-race-phb-2014-subrace-rock-gnome": {
+    "clockwork-toy": [
+      {
+        "id": "gnome-race-phb-2014-subrace-rock-gnome-feature-unknown-clockwork-toy",
+        "level": null
+      }
+    ],
+    "fire-starter": [
+      {
+        "id": "gnome-race-phb-2014-subrace-rock-gnome-feature-unknown-fire-starter",
+        "level": null
+      }
+    ],
+    "music-box": [
+      {
+        "id": "gnome-race-phb-2014-subrace-rock-gnome-feature-unknown-music-box",
+        "level": null
+      }
+    ],
+    "tinker": [
+      {
+        "id": "gnome-race-phb-2014-subrace-rock-gnome-feature-unknown-tinker",
+        "level": null
+      }
+    ]
+  },
+  "gnome-race-srd51-2014": {
+    "darkvision": [
+      {
+        "id": "gnome-race-srd51-2014-feature-unknown-darkvision",
+        "level": null
+      }
+    ],
+    "gnome-cunning": [
+      {
+        "id": "gnome-race-srd51-2014-feature-unknown-gnome-cunning",
+        "level": null
+      }
+    ]
+  },
+  "gnome-race-srd51-2014-subrace-rock-gnome": {
+    "artificer-s-lore": [
+      {
+        "id": "gnome-race-srd51-2014-subrace-rock-gnome-feature-unknown-artificer-s-lore",
+        "level": null
+      }
+    ],
+    "tinker": [
+      {
+        "id": "gnome-race-srd51-2014-subrace-rock-gnome-feature-unknown-tinker",
+        "level": null
+      }
+    ]
+  },
+  "grappler-feat-phb-2014": {
+    "grappler": [
+      {
+        "id": "grappler-feat-phb-2014-feature-unknown-grappler",
+        "level": null
+      }
+    ]
+  },
+  "grappler-feat-srd51-2014": {
+    "grappler": [
+      {
+        "id": "grappler-feat-srd51-2014-feature-unknown-grappler",
+        "level": null
+      }
+    ]
+  },
+  "great-weapon-master-feat-phb-2014": {
+    "great-weapon-master": [
+      {
+        "id": "great-weapon-master-feat-phb-2014-feature-unknown-great-weapon-master",
+        "level": null
+      }
+    ]
+  },
+  "guild-artisan-background-phb-2014": {
+    "feature-guild-membership": [
+      {
+        "id": "guild-artisan-background-phb-2014-feature-unknown-feature-guild-membership",
+        "level": null
+      }
+    ]
+  },
+  "gunner-feat-tcoe-2014": {
+    "gunner": [
+      {
+        "id": "gunner-feat-tcoe-2014-feature-unknown-gunner",
+        "level": null
+      }
+    ]
+  },
+  "half-elf-race-phb-2014": {
+    "darkvision": [
+      {
+        "id": "half-elf-race-phb-2014-feature-unknown-darkvision",
+        "level": null
+      }
+    ],
+    "fey-ancestry": [
+      {
+        "id": "half-elf-race-phb-2014-feature-unknown-fey-ancestry",
+        "level": null
+      }
+    ],
+    "skill-versatility": [
+      {
+        "id": "half-elf-race-phb-2014-feature-unknown-skill-versatility",
+        "level": null
+      }
+    ]
+  },
+  "half-elf-race-srd51-2014": {
+    "darkvision": [
+      {
+        "id": "half-elf-race-srd51-2014-feature-unknown-darkvision",
+        "level": null
+      }
+    ],
+    "fey-ancestry": [
+      {
+        "id": "half-elf-race-srd51-2014-feature-unknown-fey-ancestry",
+        "level": null
+      }
+    ],
+    "skill-versatility": [
+      {
+        "id": "half-elf-race-srd51-2014-feature-unknown-skill-versatility",
+        "level": null
+      }
+    ]
+  },
+  "half-orc-race-phb-2014": {
+    "darkvision": [
+      {
+        "id": "half-orc-race-phb-2014-feature-unknown-darkvision",
+        "level": null
+      }
+    ],
+    "menacing": [
+      {
+        "id": "half-orc-race-phb-2014-feature-unknown-menacing",
+        "level": null
+      }
+    ],
+    "relentless-endurance": [
+      {
+        "id": "half-orc-race-phb-2014-feature-unknown-relentless-endurance",
+        "level": null
+      }
+    ],
+    "savage-attacks": [
+      {
+        "id": "half-orc-race-phb-2014-feature-unknown-savage-attacks",
+        "level": null
+      }
+    ]
+  },
+  "half-orc-race-srd51-2014": {
+    "darkvision": [
+      {
+        "id": "half-orc-race-srd51-2014-feature-unknown-darkvision",
+        "level": null
+      }
+    ],
+    "menacing": [
+      {
+        "id": "half-orc-race-srd51-2014-feature-unknown-menacing",
+        "level": null
+      }
+    ],
+    "relentless-endurance": [
+      {
+        "id": "half-orc-race-srd51-2014-feature-unknown-relentless-endurance",
+        "level": null
+      }
+    ],
+    "savage-attacks": [
+      {
+        "id": "half-orc-race-srd51-2014-feature-unknown-savage-attacks",
+        "level": null
+      }
+    ]
+  },
+  "halfling-race-phb-2014": {
+    "brave": [
+      {
+        "id": "halfling-race-phb-2014-feature-unknown-brave",
+        "level": null
+      }
+    ],
+    "halfling-nimbleness": [
+      {
+        "id": "halfling-race-phb-2014-feature-unknown-halfling-nimbleness",
+        "level": null
+      }
+    ],
+    "lucky": [
+      {
+        "id": "halfling-race-phb-2014-feature-unknown-lucky",
+        "level": null
+      }
+    ],
+    "subrace": [
+      {
+        "id": "halfling-race-phb-2014-feature-unknown-subrace",
+        "level": null
+      }
+    ]
+  },
+  "halfling-race-phb-2014-subrace-lightfoot": {
+    "naturally-stealthy": [
+      {
+        "id": "halfling-race-phb-2014-subrace-lightfoot-feature-unknown-naturally-stealthy",
+        "level": null
+      }
+    ]
+  },
+  "halfling-race-phb-2014-subrace-stout": {
+    "stout-resilience": [
+      {
+        "id": "halfling-race-phb-2014-subrace-stout-feature-unknown-stout-resilience",
+        "level": null
+      }
+    ]
+  },
+  "halfling-race-srd51-2014": {
+    "brave": [
+      {
+        "id": "halfling-race-srd51-2014-feature-unknown-brave",
+        "level": null
+      }
+    ],
+    "halfling-nimbleness": [
+      {
+        "id": "halfling-race-srd51-2014-feature-unknown-halfling-nimbleness",
+        "level": null
+      }
+    ],
+    "lucky": [
+      {
+        "id": "halfling-race-srd51-2014-feature-unknown-lucky",
+        "level": null
+      }
+    ]
+  },
+  "halfling-race-srd51-2014-subrace-lightfoot": {
+    "naturally-stealthy": [
+      {
+        "id": "halfling-race-srd51-2014-subrace-lightfoot-feature-unknown-naturally-stealthy",
+        "level": null
+      }
+    ]
+  },
+  "healer-feat-phb-2014": {
+    "healer": [
+      {
+        "id": "healer-feat-phb-2014-feature-unknown-healer",
+        "level": null
+      }
+    ]
+  },
+  "heavily-armored-feat-phb-2014": {
+    "heavily-armored": [
+      {
+        "id": "heavily-armored-feat-phb-2014-feature-unknown-heavily-armored",
+        "level": null
+      }
+    ]
+  },
+  "heavy-armor-master-feat-phb-2014": {
+    "heavy-armor-master": [
+      {
+        "id": "heavy-armor-master-feat-phb-2014-feature-unknown-heavy-armor-master",
+        "level": null
+      }
+    ]
+  },
+  "hermit-background-phb-2014": {
+    "feature-discovery": [
+      {
+        "id": "hermit-background-phb-2014-feature-unknown-feature-discovery",
+        "level": null
+      }
+    ]
+  },
+  "hunter-subclass-phb-2014": {
+    "defensive-tactics": [
+      {
+        "id": "hunter-subclass-phb-2014-feature-7-defensive-tactics",
+        "level": 7
+      }
+    ],
+    "hunter-s-prey": [
+      {
+        "id": "hunter-subclass-phb-2014-feature-3-hunter-s-prey",
+        "level": 3
+      }
+    ],
+    "multiattack": [
+      {
+        "id": "hunter-subclass-phb-2014-feature-11-multiattack",
+        "level": 11
+      }
+    ],
+    "superior-hunter-s-defense": [
+      {
+        "id": "hunter-subclass-phb-2014-feature-15-superior-hunter-s-defense",
+        "level": 15
+      }
+    ]
+  },
+  "hunter-subclass-srd51-2014": {
+    "defensive-tactics": [
+      {
+        "id": "hunter-subclass-srd51-2014-feature-7-defensive-tactics",
+        "level": 7
+      }
+    ],
+    "hunter-s-prey": [
+      {
+        "id": "hunter-subclass-srd51-2014-feature-3-hunter-s-prey",
+        "level": 3
+      }
+    ],
+    "multiattack": [
+      {
+        "id": "hunter-subclass-srd51-2014-feature-11-multiattack",
+        "level": 11
+      }
+    ],
+    "superior-hunter-s-defense": [
+      {
+        "id": "hunter-subclass-srd51-2014-feature-15-superior-hunter-s-defense",
+        "level": 15
+      }
+    ]
+  },
+  "inquisitive-subclass-xgte-2014": {
+    "ear-for-deceit": [
+      {
+        "id": "inquisitive-subclass-xgte-2014-feature-3-ear-for-deceit",
+        "level": 3
+      }
+    ],
+    "eye-for-detail": [
+      {
+        "id": "inquisitive-subclass-xgte-2014-feature-3-eye-for-detail",
+        "level": 3
+      }
+    ],
+    "eye-for-weakness": [
+      {
+        "id": "inquisitive-subclass-xgte-2014-feature-17-eye-for-weakness",
+        "level": 17
+      }
+    ],
+    "insightful-fighting": [
+      {
+        "id": "inquisitive-subclass-xgte-2014-feature-3-insightful-fighting",
+        "level": 3
+      }
+    ],
+    "steady-eye": [
+      {
+        "id": "inquisitive-subclass-xgte-2014-feature-9-steady-eye",
+        "level": 9
+      }
+    ],
+    "unerring-eye": [
+      {
+        "id": "inquisitive-subclass-xgte-2014-feature-13-unerring-eye",
+        "level": 13
+      }
+    ]
+  },
+  "inspiring-leader-feat-phb-2014": {
+    "inspiring-leader": [
+      {
+        "id": "inspiring-leader-feat-phb-2014-feature-unknown-inspiring-leader",
+        "level": null
+      }
+    ]
+  },
+  "keen-mind-feat-phb-2014": {
+    "keen-mind": [
+      {
+        "id": "keen-mind-feat-phb-2014-feature-unknown-keen-mind",
+        "level": null
+      }
+    ]
+  },
+  "knowledge-domain-subclass-phb-2014": {
+    "blessings-of-knowledge": [
+      {
+        "id": "knowledge-domain-subclass-phb-2014-feature-1-blessings-of-knowledge",
+        "level": 1
+      }
+    ],
+    "channel-divinity": [
+      {
+        "id": "knowledge-domain-subclass-phb-2014-feature-unknown-channel-divinity",
+        "level": null
+      }
+    ],
+    "channel-divinity-read-thoughts": [
+      {
+        "id": "knowledge-domain-subclass-phb-2014-feature-6-channel-divinity-read-thoughts",
+        "level": 6
+      }
+    ],
+    "knowledge-of-the-ages": [
+      {
+        "id": "knowledge-domain-subclass-phb-2014-feature-2-knowledge-of-the-ages",
+        "level": 2
+      }
+    ],
+    "potent-spellcasting": [
+      {
+        "id": "knowledge-domain-subclass-phb-2014-feature-8-potent-spellcasting",
+        "level": 8
+      }
+    ],
+    "visions-of-the-past": [
+      {
+        "id": "knowledge-domain-subclass-phb-2014-feature-17-visions-of-the-past",
+        "level": 17
+      }
+    ]
+  },
+  "life-domain-subclass-phb-2014": {
+    "blessed-healer": [
+      {
+        "id": "life-domain-subclass-phb-2014-feature-6-blessed-healer",
+        "level": 6
+      }
+    ],
+    "bonus-proficiency": [
+      {
+        "id": "life-domain-subclass-phb-2014-feature-1-bonus-proficiency",
+        "level": 1
+      }
+    ],
+    "channel-divinity-preserve-life": [
+      {
+        "id": "life-domain-subclass-phb-2014-feature-2-channel-divinity-preserve-life",
+        "level": 2
+      }
+    ],
+    "disciple-of-life": [
+      {
+        "id": "life-domain-subclass-phb-2014-feature-1-disciple-of-life",
+        "level": 1
+      }
+    ],
+    "divine-strike": [
+      {
+        "id": "life-domain-subclass-phb-2014-feature-8-divine-strike",
+        "level": 8
+      }
+    ],
+    "suprem-e-healing": [
+      {
+        "id": "life-domain-subclass-phb-2014-feature-17-suprem-e-healing",
+        "level": 17
+      }
+    ]
+  },
+  "life-domain-subclass-srd51-2014": {
+    "blessed-healer": [
+      {
+        "id": "life-domain-subclass-srd51-2014-feature-6-blessed-healer",
+        "level": 6
+      }
+    ],
+    "bonus-proficiency": [
+      {
+        "id": "life-domain-subclass-srd51-2014-feature-1-bonus-proficiency",
+        "level": 1
+      }
+    ],
+    "channel-divinity-preserve-life": [
+      {
+        "id": "life-domain-subclass-srd51-2014-feature-2-channel-divinity-preserve-life",
+        "level": 2
+      }
+    ],
+    "disciple-of-life": [
+      {
+        "id": "life-domain-subclass-srd51-2014-feature-1-disciple-of-life",
+        "level": 1
+      }
+    ],
+    "divine-strike": [
+      {
+        "id": "life-domain-subclass-srd51-2014-feature-8-divine-strike",
+        "level": 8
+      }
+    ],
+    "supreme-healing": [
+      {
+        "id": "life-domain-subclass-srd51-2014-feature-17-supreme-healing",
+        "level": 17
+      }
+    ]
+  },
+  "light-domain-subclass-phb-2014": {
+    "bonus-cantrip": [
+      {
+        "id": "light-domain-subclass-phb-2014-feature-1-bonus-cantrip",
+        "level": 1
+      }
+    ],
+    "channel-divinity-radiance-of-the-dawn": [
+      {
+        "id": "light-domain-subclass-phb-2014-feature-2-channel-divinity-radiance-of-the-dawn",
+        "level": 2
+      }
+    ],
+    "corona-of-light": [
+      {
+        "id": "light-domain-subclass-phb-2014-feature-17-corona-of-light",
+        "level": 17
+      }
+    ],
+    "improved-flare": [
+      {
+        "id": "light-domain-subclass-phb-2014-feature-6-improved-flare",
+        "level": 6
+      }
+    ],
+    "potent-spellcasting": [
+      {
+        "id": "light-domain-subclass-phb-2014-feature-8-potent-spellcasting",
+        "level": 8
+      }
+    ],
+    "warding-flare": [
+      {
+        "id": "light-domain-subclass-phb-2014-feature-1-warding-flare",
+        "level": 1
+      }
+    ]
+  },
+  "lightly-armored-feat-phb-2014": {
+    "lightly-armored": [
+      {
+        "id": "lightly-armored-feat-phb-2014-feature-unknown-lightly-armored",
+        "level": null
+      }
+    ]
+  },
+  "linguist-feat-phb-2014": {
+    "linguist": [
+      {
+        "id": "linguist-feat-phb-2014-feature-unknown-linguist",
+        "level": null
+      }
+    ]
+  },
+  "lucky-feat-phb-2014": {
+    "lucky": [
+      {
+        "id": "lucky-feat-phb-2014-feature-unknown-lucky",
+        "level": null
+      }
+    ]
+  },
+  "mage-slayer-feat-phb-2014": {
+    "mage-slayer": [
+      {
+        "id": "mage-slayer-feat-phb-2014-feature-unknown-mage-slayer",
+        "level": null
+      }
+    ]
+  },
+  "magic-initiate-feat-phb-2014": {
+    "magic-initiate": [
+      {
+        "id": "magic-initiate-feat-phb-2014-feature-unknown-magic-initiate",
+        "level": null
+      }
+    ]
+  },
+  "martial-adept-feat-phb-2014": {
+    "martial-adept": [
+      {
+        "id": "martial-adept-feat-phb-2014-feature-unknown-martial-adept",
+        "level": null
+      }
+    ]
+  },
+  "mastermind-subclass-xgte-2014": {
+    "insightful-manipulator": [
+      {
+        "id": "mastermind-subclass-xgte-2014-feature-9-insightful-manipulator",
+        "level": 9
+      }
+    ],
+    "master-of-intrigue": [
+      {
+        "id": "mastermind-subclass-xgte-2014-feature-3-master-of-intrigue",
+        "level": 3
+      }
+    ],
+    "master-of-tactics": [
+      {
+        "id": "mastermind-subclass-xgte-2014-feature-3-master-of-tactics",
+        "level": 3
+      }
+    ],
+    "misdirection": [
+      {
+        "id": "mastermind-subclass-xgte-2014-feature-13-misdirection",
+        "level": 13
+      }
+    ],
+    "soul-of-deceit": [
+      {
+        "id": "mastermind-subclass-xgte-2014-feature-17-soul-of-deceit",
+        "level": 17
+      }
+    ]
+  },
+  "medium-armor-master-feat-phb-2014": {
+    "medium-armor-master": [
+      {
+        "id": "medium-armor-master-feat-phb-2014-feature-unknown-medium-armor-master",
+        "level": null
+      }
+    ]
+  },
+  "metamagic-adept-feat-tcoe-2014": {
+    "metamagic-adept": [
+      {
+        "id": "metamagic-adept-feat-tcoe-2014-feature-unknown-metamagic-adept",
+        "level": null
+      }
+    ]
+  },
+  "mobile-feat-phb-2014": {
+    "mobile": [
+      {
+        "id": "mobile-feat-phb-2014-feature-unknown-mobile",
+        "level": null
+      }
+    ]
+  },
+  "moderately-armored-feat-phb-2014": {
+    "moderately-armored": [
+      {
+        "id": "moderately-armored-feat-phb-2014-feature-unknown-moderately-armored",
+        "level": null
+      }
+    ]
+  },
+  "monk-class-phb-2014": {
+    "ability-score-improvement": [
+      {
+        "id": "monk-class-phb-2014-feature-12-ability-score-improvement",
+        "level": 12
+      },
+      {
+        "id": "monk-class-phb-2014-feature-16-ability-score-improvement",
+        "level": 16
+      },
+      {
+        "id": "monk-class-phb-2014-feature-19-ability-score-improvement",
+        "level": 19
+      },
+      {
+        "id": "monk-class-phb-2014-feature-4-ability-score-improvement",
+        "level": 4
+      },
+      {
+        "id": "monk-class-phb-2014-feature-8-ability-score-improvement",
+        "level": 8
+      }
+    ],
+    "deflect-missiles": [
+      {
+        "id": "monk-class-phb-2014-feature-3-deflect-missiles",
+        "level": 3
+      }
+    ],
+    "diamond-soul": [
+      {
+        "id": "monk-class-phb-2014-feature-14-diamond-soul",
+        "level": 14
+      }
+    ],
+    "empty-body": [
+      {
+        "id": "monk-class-phb-2014-feature-18-empty-body",
+        "level": 18
+      }
+    ],
+    "evasion": [
+      {
+        "id": "monk-class-phb-2014-feature-7-evasion",
+        "level": 7
+      }
+    ],
+    "extra-attack": [
+      {
+        "id": "monk-class-phb-2014-feature-5-extra-attack",
+        "level": 5
+      }
+    ],
+    "ki-empowered-strikes": [
+      {
+        "id": "monk-class-phb-2014-feature-6-ki-empowered-strikes",
+        "level": 6
+      }
+    ],
+    "martial-arts": [
+      {
+        "id": "monk-class-phb-2014-feature-1-martial-arts",
+        "level": 1
+      }
+    ],
+    "monastic-tradition": [
+      {
+        "id": "monk-class-phb-2014-feature-3-monastic-tradition",
+        "level": 3
+      }
+    ],
+    "perfect-self": [
+      {
+        "id": "monk-class-phb-2014-feature-20-perfect-self",
+        "level": 20
+      }
+    ],
+    "purity-of-body": [
+      {
+        "id": "monk-class-phb-2014-feature-10-purity-of-body",
+        "level": 10
+      }
+    ],
+    "slow-fall": [
+      {
+        "id": "monk-class-phb-2014-feature-4-slow-fall",
+        "level": 4
+      }
+    ],
+    "stillness-of-mind": [
+      {
+        "id": "monk-class-phb-2014-feature-7-stillness-of-mind",
+        "level": 7
+      }
+    ],
+    "stunning-strike": [
+      {
+        "id": "monk-class-phb-2014-feature-5-stunning-strike",
+        "level": 5
+      }
+    ],
+    "timeless-body": [
+      {
+        "id": "monk-class-phb-2014-feature-15-timeless-body",
+        "level": 15
+      }
+    ],
+    "tongue-of-the-sun-and-moon": [
+      {
+        "id": "monk-class-phb-2014-feature-13-tongue-of-the-sun-and-moon",
+        "level": 13
+      }
+    ],
+    "unarmored-defense": [
+      {
+        "id": "monk-class-phb-2014-feature-1-unarmored-defense",
+        "level": 1
+      }
+    ],
+    "unarmored-movement": [
+      {
+        "id": "monk-class-phb-2014-feature-2-unarmored-movement",
+        "level": 2
+      }
+    ]
+  },
+  "monk-class-srd51-2014": {
+    "ability-score-improvement": [
+      {
+        "id": "monk-class-srd51-2014-feature-12-ability-score-improvement",
+        "level": 12
+      },
+      {
+        "id": "monk-class-srd51-2014-feature-16-ability-score-improvement",
+        "level": 16
+      },
+      {
+        "id": "monk-class-srd51-2014-feature-19-ability-score-improvement",
+        "level": 19
+      },
+      {
+        "id": "monk-class-srd51-2014-feature-4-ability-score-improvement",
+        "level": 4
+      },
+      {
+        "id": "monk-class-srd51-2014-feature-8-ability-score-improvement",
+        "level": 8
+      }
+    ],
+    "deflect-missiles": [
+      {
+        "id": "monk-class-srd51-2014-feature-3-deflect-missiles",
+        "level": 3
+      }
+    ],
+    "diamond-soul": [
+      {
+        "id": "monk-class-srd51-2014-feature-14-diamond-soul",
+        "level": 14
+      }
+    ],
+    "empty-body": [
+      {
+        "id": "monk-class-srd51-2014-feature-18-empty-body",
+        "level": 18
+      }
+    ],
+    "evasion": [
+      {
+        "id": "monk-class-srd51-2014-feature-7-evasion",
+        "level": 7
+      }
+    ],
+    "extra-attack": [
+      {
+        "id": "monk-class-srd51-2014-feature-5-extra-attack",
+        "level": 5
+      }
+    ],
+    "ki": [
+      {
+        "id": "monk-class-srd51-2014-feature-2-ki",
+        "level": 2
+      }
+    ],
+    "ki-empowered-strikes": [
+      {
+        "id": "monk-class-srd51-2014-feature-6-ki-empowered-strikes",
+        "level": 6
+      }
+    ],
+    "martial-arts": [
+      {
+        "id": "monk-class-srd51-2014-feature-1-martial-arts",
+        "level": 1
+      }
+    ],
+    "monastic-tradition": [
+      {
+        "id": "monk-class-srd51-2014-feature-3-monastic-tradition",
+        "level": 3
+      }
+    ],
+    "perfect-self": [
+      {
+        "id": "monk-class-srd51-2014-feature-20-perfect-self",
+        "level": 20
+      }
+    ],
+    "purity-of-body": [
+      {
+        "id": "monk-class-srd51-2014-feature-10-purity-of-body",
+        "level": 10
+      }
+    ],
+    "slow-fall": [
+      {
+        "id": "monk-class-srd51-2014-feature-4-slow-fall",
+        "level": 4
+      }
+    ],
+    "stillness-of-mind": [
+      {
+        "id": "monk-class-srd51-2014-feature-7-stillness-of-mind",
+        "level": 7
+      }
+    ],
+    "stunning-strike": [
+      {
+        "id": "monk-class-srd51-2014-feature-5-stunning-strike",
+        "level": 5
+      }
+    ],
+    "timeless-body": [
+      {
+        "id": "monk-class-srd51-2014-feature-15-timeless-body",
+        "level": 15
+      }
+    ],
+    "tongue-of-the-sun-and-moon": [
+      {
+        "id": "monk-class-srd51-2014-feature-13-tongue-of-the-sun-and-moon",
+        "level": 13
+      }
+    ],
+    "unarmored-defense": [
+      {
+        "id": "monk-class-srd51-2014-feature-1-unarmored-defense",
+        "level": 1
+      }
+    ],
+    "unarmored-movement": [
+      {
+        "id": "monk-class-srd51-2014-feature-2-unarmored-movement",
+        "level": 2
+      }
+    ]
+  },
+  "mounted-combat-feat-phb-2014": {
+    "mounted-combatant": [
+      {
+        "id": "mounted-combat-feat-phb-2014-feature-unknown-mounted-combatant",
+        "level": null
+      }
+    ]
+  },
+  "nature-domain-subclass-phb-2014": {
+    "acolyte-of-nature": [
+      {
+        "id": "nature-domain-subclass-phb-2014-feature-1-acolyte-of-nature",
+        "level": 1
+      }
+    ],
+    "and-plants": [
+      {
+        "id": "nature-domain-subclass-phb-2014-feature-2-and-plants",
+        "level": 2
+      }
+    ],
+    "bonus-proficiency": [
+      {
+        "id": "nature-domain-subclass-phb-2014-feature-1-bonus-proficiency",
+        "level": 1
+      }
+    ],
+    "channel-divinity-charm-animals": [
+      {
+        "id": "nature-domain-subclass-phb-2014-feature-unknown-channel-divinity-charm-animals",
+        "level": null
+      }
+    ],
+    "dampen-elements": [
+      {
+        "id": "nature-domain-subclass-phb-2014-feature-6-dampen-elements",
+        "level": 6
+      }
+    ],
+    "divine-strike": [
+      {
+        "id": "nature-domain-subclass-phb-2014-feature-8-divine-strike",
+        "level": 8
+      }
+    ],
+    "master-of-nature": [
+      {
+        "id": "nature-domain-subclass-phb-2014-feature-17-master-of-nature",
+        "level": 17
+      }
+    ]
+  },
+  "noble-background-phb-2014": {
+    "feature-position-of-privilege": [
+      {
+        "id": "noble-background-phb-2014-feature-unknown-feature-position-of-privilege",
+        "level": null
+      }
+    ]
+  },
+  "oath-of-ancients-subclass-phb-2014": {
+    "aura-of-warding": [
+      {
+        "id": "oath-of-ancients-subclass-phb-2014-feature-7-aura-of-warding",
+        "level": 7
+      }
+    ],
+    "channel-divinity": [
+      {
+        "id": "oath-of-ancients-subclass-phb-2014-feature-3-channel-divinity",
+        "level": 3
+      }
+    ],
+    "elder-champion": [
+      {
+        "id": "oath-of-ancients-subclass-phb-2014-feature-20-elder-champion",
+        "level": 20
+      }
+    ],
+    "oath-spells": [
+      {
+        "id": "oath-of-ancients-subclass-phb-2014-feature-unknown-oath-spells",
+        "level": null
+      }
+    ],
+    "tenets-of-the-ancients": [
+      {
+        "id": "oath-of-ancients-subclass-phb-2014-feature-unknown-tenets-of-the-ancients",
+        "level": null
+      }
+    ],
+    "undying-sentinel": [
+      {
+        "id": "oath-of-ancients-subclass-phb-2014-feature-15-undying-sentinel",
+        "level": 15
+      }
+    ]
+  },
+  "oath-of-devotion-subclass-phb-2014": {
+    "aura-of-devotion": [
+      {
+        "id": "oath-of-devotion-subclass-phb-2014-feature-7-aura-of-devotion",
+        "level": 7
+      }
+    ],
+    "channel-divinity": [
+      {
+        "id": "oath-of-devotion-subclass-phb-2014-feature-3-channel-divinity",
+        "level": 3
+      }
+    ],
+    "holy-nimbus": [
+      {
+        "id": "oath-of-devotion-subclass-phb-2014-feature-20-holy-nimbus",
+        "level": 20
+      }
+    ],
+    "oath-spells": [
+      {
+        "id": "oath-of-devotion-subclass-phb-2014-feature-unknown-oath-spells",
+        "level": null
+      }
+    ],
+    "purity-of-spirit": [
+      {
+        "id": "oath-of-devotion-subclass-phb-2014-feature-15-purity-of-spirit",
+        "level": 15
+      }
+    ],
+    "tenets-of-devotion": [
+      {
+        "id": "oath-of-devotion-subclass-phb-2014-feature-unknown-tenets-of-devotion",
+        "level": null
+      }
+    ]
+  },
+  "oath-of-devotion-subclass-srd51-2014": {
+    "aura-of-devotion": [
+      {
+        "id": "oath-of-devotion-subclass-srd51-2014-feature-7-aura-of-devotion",
+        "level": 7
+      }
+    ],
+    "channel-divinity": [
+      {
+        "id": "oath-of-devotion-subclass-srd51-2014-feature-3-channel-divinity",
+        "level": 3
+      }
+    ],
+    "holy-nimbus": [
+      {
+        "id": "oath-of-devotion-subclass-srd51-2014-feature-20-holy-nimbus",
+        "level": 20
+      }
+    ],
+    "oath-spells": [
+      {
+        "id": "oath-of-devotion-subclass-srd51-2014-feature-unknown-oath-spells",
+        "level": null
+      }
+    ],
+    "purity-of-spirit": [
+      {
+        "id": "oath-of-devotion-subclass-srd51-2014-feature-15-purity-of-spirit",
+        "level": 15
+      }
+    ],
+    "tenets-of-devotion": [
+      {
+        "id": "oath-of-devotion-subclass-srd51-2014-feature-unknown-tenets-of-devotion",
+        "level": null
+      }
+    ]
+  },
+  "oath-of-vengeance-subclass-phb-2014": {
+    "avenging-angel": [
+      {
+        "id": "oath-of-vengeance-subclass-phb-2014-feature-20-avenging-angel",
+        "level": 20
+      }
+    ],
+    "channel-divinity": [
+      {
+        "id": "oath-of-vengeance-subclass-phb-2014-feature-3-channel-divinity",
+        "level": 3
+      }
+    ],
+    "oath-spells": [
+      {
+        "id": "oath-of-vengeance-subclass-phb-2014-feature-unknown-oath-spells",
+        "level": null
+      }
+    ],
+    "relentless-avenger": [
+      {
+        "id": "oath-of-vengeance-subclass-phb-2014-feature-unknown-relentless-avenger",
+        "level": null
+      }
+    ],
+    "soul-of-vengeance": [
+      {
+        "id": "oath-of-vengeance-subclass-phb-2014-feature-15-soul-of-vengeance",
+        "level": 15
+      }
+    ],
+    "tenets-of-vengeance": [
+      {
+        "id": "oath-of-vengeance-subclass-phb-2014-feature-unknown-tenets-of-vengeance",
+        "level": null
+      }
+    ]
+  },
+  "observant-feat-phb-2014": {
+    "observant": [
+      {
+        "id": "observant-feat-phb-2014-feature-unknown-observant",
+        "level": null
+      }
+    ]
+  },
+  "outlander-background-phb-2014": {
+    "feature-wanderer": [
+      {
+        "id": "outlander-background-phb-2014-feature-unknown-feature-wanderer",
+        "level": null
+      }
+    ]
+  },
+  "paladin-class-phb-2014": {
+    "ability-score-improvement": [
+      {
+        "id": "paladin-class-phb-2014-feature-12-ability-score-improvement",
+        "level": 12
+      },
+      {
+        "id": "paladin-class-phb-2014-feature-16-ability-score-improvement",
+        "level": 16
+      },
+      {
+        "id": "paladin-class-phb-2014-feature-19-ability-score-improvement",
+        "level": 19
+      },
+      {
+        "id": "paladin-class-phb-2014-feature-4-ability-score-improvement",
+        "level": 4
+      },
+      {
+        "id": "paladin-class-phb-2014-feature-8-ability-score-improvement",
+        "level": 8
+      }
+    ],
+    "aura-of-courage": [
+      {
+        "id": "paladin-class-phb-2014-feature-10-aura-of-courage",
+        "level": 10
+      }
+    ],
+    "aura-of-protection": [
+      {
+        "id": "paladin-class-phb-2014-feature-6-aura-of-protection",
+        "level": 6
+      }
+    ],
+    "cleansing-touch": [
+      {
+        "id": "paladin-class-phb-2014-feature-14-cleansing-touch",
+        "level": 14
+      }
+    ],
+    "divine-health": [
+      {
+        "id": "paladin-class-phb-2014-feature-3-divine-health",
+        "level": 3
+      }
+    ],
+    "divine-sense": [
+      {
+        "id": "paladin-class-phb-2014-feature-1-divine-sense",
+        "level": 1
+      }
+    ],
+    "divine-smite": [
+      {
+        "id": "paladin-class-phb-2014-feature-2-divine-smite",
+        "level": 2
+      }
+    ],
+    "extra-attack": [
+      {
+        "id": "paladin-class-phb-2014-feature-5-extra-attack",
+        "level": 5
+      }
+    ],
+    "fighting-style": [
+      {
+        "id": "paladin-class-phb-2014-feature-2-fighting-style",
+        "level": 2
+      }
+    ],
+    "improved-divine-smite": [
+      {
+        "id": "paladin-class-phb-2014-feature-11-improved-divine-smite",
+        "level": 11
+      }
+    ],
+    "lay-on-hands": [
+      {
+        "id": "paladin-class-phb-2014-feature-1-lay-on-hands",
+        "level": 1
+      }
+    ],
+    "sacred-oath": [
+      {
+        "id": "paladin-class-phb-2014-feature-3-sacred-oath",
+        "level": 3
+      }
+    ],
+    "spellcasting": [
+      {
+        "id": "paladin-class-phb-2014-feature-2-spellcasting",
+        "level": 2
+      }
+    ]
+  },
+  "paladin-class-srd51-2014": {
+    "ability-score-improvement": [
+      {
+        "id": "paladin-class-srd51-2014-feature-12-ability-score-improvement",
+        "level": 12
+      },
+      {
+        "id": "paladin-class-srd51-2014-feature-16-ability-score-improvement",
+        "level": 16
+      },
+      {
+        "id": "paladin-class-srd51-2014-feature-19-ability-score-improvement",
+        "level": 19
+      },
+      {
+        "id": "paladin-class-srd51-2014-feature-4-ability-score-improvement",
+        "level": 4
+      },
+      {
+        "id": "paladin-class-srd51-2014-feature-8-ability-score-improvement",
+        "level": 8
+      }
+    ],
+    "aura-of-courage": [
+      {
+        "id": "paladin-class-srd51-2014-feature-10-aura-of-courage",
+        "level": 10
+      }
+    ],
+    "aura-of-protection": [
+      {
+        "id": "paladin-class-srd51-2014-feature-6-aura-of-protection",
+        "level": 6
+      }
+    ],
+    "cleansing-touch": [
+      {
+        "id": "paladin-class-srd51-2014-feature-14-cleansing-touch",
+        "level": 14
+      }
+    ],
+    "divine-health": [
+      {
+        "id": "paladin-class-srd51-2014-feature-3-divine-health",
+        "level": 3
+      }
+    ],
+    "divine-sense": [
+      {
+        "id": "paladin-class-srd51-2014-feature-1-divine-sense",
+        "level": 1
+      }
+    ],
+    "divine-smite": [
+      {
+        "id": "paladin-class-srd51-2014-feature-2-divine-smite",
+        "level": 2
+      }
+    ],
+    "extra-attack": [
+      {
+        "id": "paladin-class-srd51-2014-feature-5-extra-attack",
+        "level": 5
+      }
+    ],
+    "fighting-style": [
+      {
+        "id": "paladin-class-srd51-2014-feature-2-fighting-style",
+        "level": 2
+      }
+    ],
+    "improved-divine-smite": [
+      {
+        "id": "paladin-class-srd51-2014-feature-11-improved-divine-smite",
+        "level": 11
+      }
+    ],
+    "lay-on-hands": [
+      {
+        "id": "paladin-class-srd51-2014-feature-1-lay-on-hands",
+        "level": 1
+      }
+    ],
+    "sacred-oath": [
+      {
+        "id": "paladin-class-srd51-2014-feature-3-sacred-oath",
+        "level": 3
+      }
+    ],
+    "spellcasting": [
+      {
+        "id": "paladin-class-srd51-2014-feature-2-spellcasting",
+        "level": 2
+      }
+    ]
+  },
+  "path-of-the-berserker-subclass-phb-2014": {
+    "frenzy": [
+      {
+        "id": "path-of-the-berserker-subclass-phb-2014-feature-3-frenzy",
+        "level": 3
+      }
+    ],
+    "intimidating-presence": [
+      {
+        "id": "path-of-the-berserker-subclass-phb-2014-feature-10-intimidating-presence",
+        "level": 10
+      }
+    ],
+    "mindless-rage": [
+      {
+        "id": "path-of-the-berserker-subclass-phb-2014-feature-6-mindless-rage",
+        "level": 6
+      }
+    ],
+    "retaliation": [
+      {
+        "id": "path-of-the-berserker-subclass-phb-2014-feature-14-retaliation",
+        "level": 14
+      }
+    ]
+  },
+  "path-of-the-berserker-subclass-srd51-2014": {
+    "frenzy": [
+      {
+        "id": "path-of-the-berserker-subclass-srd51-2014-feature-3-frenzy",
+        "level": 3
+      }
+    ],
+    "intimidating-presence": [
+      {
+        "id": "path-of-the-berserker-subclass-srd51-2014-feature-10-intimidating-presence",
+        "level": 10
+      }
+    ],
+    "mindless-rage": [
+      {
+        "id": "path-of-the-berserker-subclass-srd51-2014-feature-6-mindless-rage",
+        "level": 6
+      }
+    ],
+    "retaliation": [
+      {
+        "id": "path-of-the-berserker-subclass-srd51-2014-feature-14-retaliation",
+        "level": 14
+      }
+    ]
+  },
+  "path-of-the-totem-warrior-subclass-phb-2014": {
+    "aspect-of-the-beast": [
+      {
+        "id": "path-of-the-totem-warrior-subclass-phb-2014-feature-6-aspect-of-the-beast",
+        "level": 6
+      }
+    ],
+    "spirit-seeker": [
+      {
+        "id": "path-of-the-totem-warrior-subclass-phb-2014-feature-3-spirit-seeker",
+        "level": 3
+      }
+    ],
+    "spirit-walker": [
+      {
+        "id": "path-of-the-totem-warrior-subclass-phb-2014-feature-10-spirit-walker",
+        "level": 10
+      }
+    ],
+    "totem-spirit": [
+      {
+        "id": "path-of-the-totem-warrior-subclass-phb-2014-feature-3-totem-spirit",
+        "level": 3
+      }
+    ],
+    "totemic-attunement": [
+      {
+        "id": "path-of-the-totem-warrior-subclass-phb-2014-feature-14-totemic-attunement",
+        "level": 14
+      }
+    ]
+  },
+  "phantom-subclass-tcoe-2014": {
+    "death-s-friend": [
+      {
+        "id": "phantom-subclass-tcoe-2014-feature-unknown-death-s-friend",
+        "level": null
+      }
+    ],
+    "ghost-walk": [
+      {
+        "id": "phantom-subclass-tcoe-2014-feature-unknown-ghost-walk",
+        "level": null
+      }
+    ],
+    "tokens-of-the-departed": [
+      {
+        "id": "phantom-subclass-tcoe-2014-feature-unknown-tokens-of-the-departed",
+        "level": null
+      }
+    ],
+    "wails-from-the-grave": [
+      {
+        "id": "phantom-subclass-tcoe-2014-feature-unknown-wails-from-the-grave",
+        "level": null
+      }
+    ],
+    "whispers-of-the-dead": [
+      {
+        "id": "phantom-subclass-tcoe-2014-feature-unknown-whispers-of-the-dead",
+        "level": null
+      }
+    ]
+  },
+  "piercer-feat-tcoe-2014": {
+    "piercer": [
+      {
+        "id": "piercer-feat-tcoe-2014-feature-unknown-piercer",
+        "level": null
+      }
+    ]
+  },
+  "poisoner-feat-tcoe-2014": {
+    "poisoner": [
+      {
+        "id": "poisoner-feat-tcoe-2014-feature-unknown-poisoner",
+        "level": null
+      }
+    ]
+  },
+  "polearm-master-feat-phb-2014": {
+    "polearm-master": [
+      {
+        "id": "polearm-master-feat-phb-2014-feature-unknown-polearm-master",
+        "level": null
+      }
+    ]
+  },
+  "ranger-class-phb-2014": {
+    "ability-score-improvement": [
+      {
+        "id": "ranger-class-phb-2014-feature-12-ability-score-improvement",
+        "level": 12
+      },
+      {
+        "id": "ranger-class-phb-2014-feature-16-ability-score-improvement",
+        "level": 16
+      },
+      {
+        "id": "ranger-class-phb-2014-feature-19-ability-score-improvement",
+        "level": 19
+      },
+      {
+        "id": "ranger-class-phb-2014-feature-4-ability-score-improvement",
+        "level": 4
+      },
+      {
+        "id": "ranger-class-phb-2014-feature-8-ability-score-improvement",
+        "level": 8
+      }
+    ],
+    "extra-attack": [
+      {
+        "id": "ranger-class-phb-2014-feature-5-extra-attack",
+        "level": 5
+      }
+    ],
+    "favored-enemy": [
+      {
+        "id": "ranger-class-phb-2014-feature-1-favored-enemy",
+        "level": 1
+      }
+    ],
+    "feral-senses": [
+      {
+        "id": "ranger-class-phb-2014-feature-18-feral-senses",
+        "level": 18
+      }
+    ],
+    "fighting-style": [
+      {
+        "id": "ranger-class-phb-2014-feature-2-fighting-style",
+        "level": 2
+      }
+    ],
+    "foe-slayer": [
+      {
+        "id": "ranger-class-phb-2014-feature-20-foe-slayer",
+        "level": 20
+      }
+    ],
+    "hide-in-plain-sight": [
+      {
+        "id": "ranger-class-phb-2014-feature-10-hide-in-plain-sight",
+        "level": 10
+      }
+    ],
+    "land-s-stride": [
+      {
+        "id": "ranger-class-phb-2014-feature-8-land-s-stride",
+        "level": 8
+      }
+    ],
+    "natural-explorer": [
+      {
+        "id": "ranger-class-phb-2014-feature-1-natural-explorer",
+        "level": 1
+      }
+    ],
+    "primeval-awareness": [
+      {
+        "id": "ranger-class-phb-2014-feature-3-primeval-awareness",
+        "level": 3
+      }
+    ],
+    "ranger-archetype": [
+      {
+        "id": "ranger-class-phb-2014-feature-3-ranger-archetype",
+        "level": 3
+      }
+    ],
+    "spellcasting": [
+      {
+        "id": "ranger-class-phb-2014-feature-2-spellcasting",
+        "level": 2
+      }
+    ],
+    "vanish": [
+      {
+        "id": "ranger-class-phb-2014-feature-14-vanish",
+        "level": 14
+      }
+    ]
+  },
+  "ranger-class-srd51-2014": {
+    "ability-score-improvement": [
+      {
+        "id": "ranger-class-srd51-2014-feature-12-ability-score-improvement",
+        "level": 12
+      },
+      {
+        "id": "ranger-class-srd51-2014-feature-16-ability-score-improvement",
+        "level": 16
+      },
+      {
+        "id": "ranger-class-srd51-2014-feature-19-ability-score-improvement",
+        "level": 19
+      },
+      {
+        "id": "ranger-class-srd51-2014-feature-4-ability-score-improvement",
+        "level": 4
+      },
+      {
+        "id": "ranger-class-srd51-2014-feature-8-ability-score-improvement",
+        "level": 8
+      }
+    ],
+    "extra-attack": [
+      {
+        "id": "ranger-class-srd51-2014-feature-5-extra-attack",
+        "level": 5
+      }
+    ],
+    "favored-enemy": [
+      {
+        "id": "ranger-class-srd51-2014-feature-1-favored-enemy",
+        "level": 1
+      }
+    ],
+    "feral-senses": [
+      {
+        "id": "ranger-class-srd51-2014-feature-18-feral-senses",
+        "level": 18
+      }
+    ],
+    "fighting-style": [
+      {
+        "id": "ranger-class-srd51-2014-feature-2-fighting-style",
+        "level": 2
+      }
+    ],
+    "foe-slayer": [
+      {
+        "id": "ranger-class-srd51-2014-feature-20-foe-slayer",
+        "level": 20
+      }
+    ],
+    "hide-in-plain-sight": [
+      {
+        "id": "ranger-class-srd51-2014-feature-10-hide-in-plain-sight",
+        "level": 10
+      }
+    ],
+    "land-s-stride": [
+      {
+        "id": "ranger-class-srd51-2014-feature-8-land-s-stride",
+        "level": 8
+      }
+    ],
+    "natural-explorer": [
+      {
+        "id": "ranger-class-srd51-2014-feature-1-natural-explorer",
+        "level": 1
+      }
+    ],
+    "primeval-awareness": [
+      {
+        "id": "ranger-class-srd51-2014-feature-3-primeval-awareness",
+        "level": 3
+      }
+    ],
+    "ranger-archetype": [
+      {
+        "id": "ranger-class-srd51-2014-feature-3-ranger-archetype",
+        "level": 3
+      }
+    ],
+    "spellcasting": [
+      {
+        "id": "ranger-class-srd51-2014-feature-2-spellcasting",
+        "level": 2
+      }
+    ],
+    "vanish": [
+      {
+        "id": "ranger-class-srd51-2014-feature-14-vanish",
+        "level": 14
+      }
+    ]
+  },
+  "resilient-feat-phb-2014": {
+    "resilient": [
+      {
+        "id": "resilient-feat-phb-2014-feature-unknown-resilient",
+        "level": null
+      }
+    ]
+  },
+  "ritual-caster-feat-phb-2014": {
+    "ritual-caster": [
+      {
+        "id": "ritual-caster-feat-phb-2014-feature-unknown-ritual-caster",
+        "level": null
+      }
+    ]
+  },
+  "rogue-class-phb-2014": {
+    "ability-score-improvement": [
+      {
+        "id": "rogue-class-phb-2014-feature-10-ability-score-improvement",
+        "level": 10
+      },
+      {
+        "id": "rogue-class-phb-2014-feature-12-ability-score-improvement",
+        "level": 12
+      },
+      {
+        "id": "rogue-class-phb-2014-feature-16-ability-score-improvement",
+        "level": 16
+      },
+      {
+        "id": "rogue-class-phb-2014-feature-19-ability-score-improvement",
+        "level": 19
+      },
+      {
+        "id": "rogue-class-phb-2014-feature-4-ability-score-improvement",
+        "level": 4
+      },
+      {
+        "id": "rogue-class-phb-2014-feature-8-ability-score-improvement",
+        "level": 8
+      }
+    ],
+    "blindsense": [
+      {
+        "id": "rogue-class-phb-2014-feature-14-blindsense",
+        "level": 14
+      }
+    ],
+    "cunning-action": [
+      {
+        "id": "rogue-class-phb-2014-feature-2-cunning-action",
+        "level": 2
+      }
+    ],
+    "elusive": [
+      {
+        "id": "rogue-class-phb-2014-feature-18-elusive",
+        "level": 18
+      }
+    ],
+    "evasion": [
+      {
+        "id": "rogue-class-phb-2014-feature-7-evasion",
+        "level": 7
+      }
+    ],
+    "expertise": [
+      {
+        "id": "rogue-class-phb-2014-feature-1-expertise",
+        "level": 1
+      },
+      {
+        "id": "rogue-class-phb-2014-feature-6-expertise",
+        "level": 6
+      }
+    ],
+    "reliable-talent": [
+      {
+        "id": "rogue-class-phb-2014-feature-11-reliable-talent",
+        "level": 11
+      }
+    ],
+    "roguish-archetype": [
+      {
+        "id": "rogue-class-phb-2014-feature-3-roguish-archetype",
+        "level": 3
+      }
+    ],
+    "slippery-mind": [
+      {
+        "id": "rogue-class-phb-2014-feature-15-slippery-mind",
+        "level": 15
+      }
+    ],
+    "sneak-attack": [
+      {
+        "id": "rogue-class-phb-2014-feature-1-sneak-attack",
+        "level": 1
+      }
+    ],
+    "stroke-of-luck": [
+      {
+        "id": "rogue-class-phb-2014-feature-20-stroke-of-luck",
+        "level": 20
+      }
+    ],
+    "thieves-cant": [
+      {
+        "id": "rogue-class-phb-2014-feature-1-thieves-cant",
+        "level": 1
+      }
+    ],
+    "uncanny-dodge": [
+      {
+        "id": "rogue-class-phb-2014-feature-5-uncanny-dodge",
+        "level": 5
+      }
+    ]
+  },
+  "rogue-class-srd51-2014": {
+    "ability-score-improvement": [
+      {
+        "id": "rogue-class-srd51-2014-feature-10-ability-score-improvement",
+        "level": 10
+      },
+      {
+        "id": "rogue-class-srd51-2014-feature-12-ability-score-improvement",
+        "level": 12
+      },
+      {
+        "id": "rogue-class-srd51-2014-feature-16-ability-score-improvement",
+        "level": 16
+      },
+      {
+        "id": "rogue-class-srd51-2014-feature-19-ability-score-improvement",
+        "level": 19
+      },
+      {
+        "id": "rogue-class-srd51-2014-feature-4-ability-score-improvement",
+        "level": 4
+      },
+      {
+        "id": "rogue-class-srd51-2014-feature-8-ability-score-improvement",
+        "level": 8
+      }
+    ],
+    "blindsense": [
+      {
+        "id": "rogue-class-srd51-2014-feature-14-blindsense",
+        "level": 14
+      }
+    ],
+    "cunning-action": [
+      {
+        "id": "rogue-class-srd51-2014-feature-2-cunning-action",
+        "level": 2
+      }
+    ],
+    "elusive": [
+      {
+        "id": "rogue-class-srd51-2014-feature-18-elusive",
+        "level": 18
+      }
+    ],
+    "evasion": [
+      {
+        "id": "rogue-class-srd51-2014-feature-7-evasion",
+        "level": 7
+      }
+    ],
+    "expertise": [
+      {
+        "id": "rogue-class-srd51-2014-feature-1-expertise",
+        "level": 1
+      },
+      {
+        "id": "rogue-class-srd51-2014-feature-6-expertise",
+        "level": 6
+      }
+    ],
+    "reliable-talent": [
+      {
+        "id": "rogue-class-srd51-2014-feature-11-reliable-talent",
+        "level": 11
+      }
+    ],
+    "roguish-archetype": [
+      {
+        "id": "rogue-class-srd51-2014-feature-3-roguish-archetype",
+        "level": 3
+      }
+    ],
+    "slippery-mind": [
+      {
+        "id": "rogue-class-srd51-2014-feature-15-slippery-mind",
+        "level": 15
+      }
+    ],
+    "sneak-attack": [
+      {
+        "id": "rogue-class-srd51-2014-feature-1-sneak-attack",
+        "level": 1
+      }
+    ],
+    "stroke-of-luck": [
+      {
+        "id": "rogue-class-srd51-2014-feature-20-stroke-of-luck",
+        "level": 20
+      }
+    ],
+    "thieves-cant": [
+      {
+        "id": "rogue-class-srd51-2014-feature-1-thieves-cant",
+        "level": 1
+      }
+    ],
+    "uncanny-dodge": [
+      {
+        "id": "rogue-class-srd51-2014-feature-5-uncanny-dodge",
+        "level": 5
+      }
+    ]
+  },
+  "sage-background-phb-2014": {
+    "feature-researcher": [
+      {
+        "id": "sage-background-phb-2014-feature-unknown-feature-researcher",
+        "level": null
+      }
+    ]
+  },
+  "sailor-background-phb-2014": {
+    "feature-ship-s-passage": [
+      {
+        "id": "sailor-background-phb-2014-feature-unknown-feature-ship-s-passage",
+        "level": null
+      }
+    ]
+  },
+  "savage-attacker-feat-phb-2014": {
+    "savage-attacker": [
+      {
+        "id": "savage-attacker-feat-phb-2014-feature-unknown-savage-attacker",
+        "level": null
+      }
+    ]
+  },
+  "school-of-abjuration-subclass-phb-2014": {
+    "abjuration-savant": [
+      {
+        "id": "school-of-abjuration-subclass-phb-2014-feature-2-abjuration-savant",
+        "level": 2
+      }
+    ],
+    "arcane-ward": [
+      {
+        "id": "school-of-abjuration-subclass-phb-2014-feature-2-arcane-ward",
+        "level": 2
+      }
+    ],
+    "improved-abjuration": [
+      {
+        "id": "school-of-abjuration-subclass-phb-2014-feature-10-improved-abjuration",
+        "level": 10
+      }
+    ],
+    "projected-ward": [
+      {
+        "id": "school-of-abjuration-subclass-phb-2014-feature-6-projected-ward",
+        "level": 6
+      }
+    ],
+    "spell-resistance": [
+      {
+        "id": "school-of-abjuration-subclass-phb-2014-feature-14-spell-resistance",
+        "level": 14
+      }
+    ]
+  },
+  "school-of-conjuration-subclass-phb-2014": {
+    "benign-transposition": [
+      {
+        "id": "school-of-conjuration-subclass-phb-2014-feature-6-benign-transposition",
+        "level": 6
+      }
+    ],
+    "conjuration-savant": [
+      {
+        "id": "school-of-conjuration-subclass-phb-2014-feature-2-conjuration-savant",
+        "level": 2
+      }
+    ],
+    "durable-summons": [
+      {
+        "id": "school-of-conjuration-subclass-phb-2014-feature-14-durable-summons",
+        "level": 14
+      }
+    ],
+    "focused-conjuration": [
+      {
+        "id": "school-of-conjuration-subclass-phb-2014-feature-10-focused-conjuration",
+        "level": 10
+      }
+    ],
+    "minor-conjuration": [
+      {
+        "id": "school-of-conjuration-subclass-phb-2014-feature-2-minor-conjuration",
+        "level": 2
+      }
+    ]
+  },
+  "school-of-divination-subclass-phb-2014": {
+    "divination-savant": [
+      {
+        "id": "school-of-divination-subclass-phb-2014-feature-2-divination-savant",
+        "level": 2
+      }
+    ],
+    "expert-divination": [
+      {
+        "id": "school-of-divination-subclass-phb-2014-feature-6-expert-divination",
+        "level": 6
+      }
+    ],
+    "greater-portent": [
+      {
+        "id": "school-of-divination-subclass-phb-2014-feature-14-greater-portent",
+        "level": 14
+      }
+    ],
+    "portent": [
+      {
+        "id": "school-of-divination-subclass-phb-2014-feature-2-portent",
+        "level": 2
+      }
+    ],
+    "the-third-eye": [
+      {
+        "id": "school-of-divination-subclass-phb-2014-feature-10-the-third-eye",
+        "level": 10
+      }
+    ]
+  },
+  "school-of-enchantment-subclass-phb-2014": {
+    "alter-memories": [
+      {
+        "id": "school-of-enchantment-subclass-phb-2014-feature-14-alter-memories",
+        "level": 14
+      }
+    ],
+    "enchantment-savant": [
+      {
+        "id": "school-of-enchantment-subclass-phb-2014-feature-2-enchantment-savant",
+        "level": 2
+      }
+    ],
+    "hypnotic-gaze": [
+      {
+        "id": "school-of-enchantment-subclass-phb-2014-feature-2-hypnotic-gaze",
+        "level": 2
+      }
+    ],
+    "instinctive-charm": [
+      {
+        "id": "school-of-enchantment-subclass-phb-2014-feature-6-instinctive-charm",
+        "level": 6
+      }
+    ],
+    "split-enchantment": [
+      {
+        "id": "school-of-enchantment-subclass-phb-2014-feature-10-split-enchantment",
+        "level": 10
+      }
+    ]
+  },
+  "school-of-evocation-subclass-phb-2014": {
+    "empowered-evocation": [
+      {
+        "id": "school-of-evocation-subclass-phb-2014-feature-10-empowered-evocation",
+        "level": 10
+      }
+    ],
+    "evocation-savant": [
+      {
+        "id": "school-of-evocation-subclass-phb-2014-feature-2-evocation-savant",
+        "level": 2
+      }
+    ],
+    "overchannel": [
+      {
+        "id": "school-of-evocation-subclass-phb-2014-feature-14-overchannel",
+        "level": 14
+      }
+    ],
+    "potent-cantrip": [
+      {
+        "id": "school-of-evocation-subclass-phb-2014-feature-6-potent-cantrip",
+        "level": 6
+      }
+    ],
+    "sculpt-spells": [
+      {
+        "id": "school-of-evocation-subclass-phb-2014-feature-2-sculpt-spells",
+        "level": 2
+      }
+    ]
+  },
+  "school-of-evocation-subclass-srd51-2014": {
+    "empowered-evocation": [
+      {
+        "id": "school-of-evocation-subclass-srd51-2014-feature-10-empowered-evocation",
+        "level": 10
+      }
+    ],
+    "evocation-savant": [
+      {
+        "id": "school-of-evocation-subclass-srd51-2014-feature-2-evocation-savant",
+        "level": 2
+      }
+    ],
+    "overchannel": [
+      {
+        "id": "school-of-evocation-subclass-srd51-2014-feature-14-overchannel",
+        "level": 14
+      }
+    ],
+    "potent-cantrip": [
+      {
+        "id": "school-of-evocation-subclass-srd51-2014-feature-6-potent-cantrip",
+        "level": 6
+      }
+    ],
+    "sculpt-spells": [
+      {
+        "id": "school-of-evocation-subclass-srd51-2014-feature-2-sculpt-spells",
+        "level": 2
+      }
+    ]
+  },
+  "school-of-illusion-subclass-phb-2014": {
+    "illusion-savant": [
+      {
+        "id": "school-of-illusion-subclass-phb-2014-feature-2-illusion-savant",
+        "level": 2
+      }
+    ],
+    "illusory-reality": [
+      {
+        "id": "school-of-illusion-subclass-phb-2014-feature-unknown-illusory-reality",
+        "level": null
+      }
+    ],
+    "illusory-self": [
+      {
+        "id": "school-of-illusion-subclass-phb-2014-feature-10-illusory-self",
+        "level": 10
+      }
+    ],
+    "improved-minor-illusion": [
+      {
+        "id": "school-of-illusion-subclass-phb-2014-feature-2-improved-minor-illusion",
+        "level": 2
+      }
+    ],
+    "malleable-illusions": [
+      {
+        "id": "school-of-illusion-subclass-phb-2014-feature-6-malleable-illusions",
+        "level": 6
+      }
+    ]
+  },
+  "school-of-necromancy-subclass-phb-2014": {
+    "command-undead": [
+      {
+        "id": "school-of-necromancy-subclass-phb-2014-feature-14-command-undead",
+        "level": 14
+      }
+    ],
+    "grim-harvest": [
+      {
+        "id": "school-of-necromancy-subclass-phb-2014-feature-2-grim-harvest",
+        "level": 2
+      }
+    ],
+    "inured-to-undeath": [
+      {
+        "id": "school-of-necromancy-subclass-phb-2014-feature-10-inured-to-undeath",
+        "level": 10
+      }
+    ],
+    "necromancy-savant": [
+      {
+        "id": "school-of-necromancy-subclass-phb-2014-feature-2-necromancy-savant",
+        "level": 2
+      }
+    ],
+    "undead-thralls": [
+      {
+        "id": "school-of-necromancy-subclass-phb-2014-feature-6-undead-thralls",
+        "level": 6
+      }
+    ]
+  },
+  "school-of-transmutation-subclass-phb-2014": {
+    "master-transmuter": [
+      {
+        "id": "school-of-transmutation-subclass-phb-2014-feature-14-master-transmuter",
+        "level": 14
+      }
+    ],
+    "minor-alchemy": [
+      {
+        "id": "school-of-transmutation-subclass-phb-2014-feature-2-minor-alchemy",
+        "level": 2
+      }
+    ],
+    "shapechanger": [
+      {
+        "id": "school-of-transmutation-subclass-phb-2014-feature-10-shapechanger",
+        "level": 10
+      }
+    ],
+    "transmutation-savant": [
+      {
+        "id": "school-of-transmutation-subclass-phb-2014-feature-2-transmutation-savant",
+        "level": 2
+      }
+    ],
+    "transmuter-s-stone": [
+      {
+        "id": "school-of-transmutation-subclass-phb-2014-feature-6-transmuter-s-stone",
+        "level": 6
+      }
+    ]
+  },
+  "scout-subclass-xgte-2014": {
+    "ambush-master": [
+      {
+        "id": "scout-subclass-xgte-2014-feature-13-ambush-master",
+        "level": 13
+      }
+    ],
+    "skirmisher": [
+      {
+        "id": "scout-subclass-xgte-2014-feature-3-skirmisher",
+        "level": 3
+      }
+    ],
+    "sudden-strike": [
+      {
+        "id": "scout-subclass-xgte-2014-feature-17-sudden-strike",
+        "level": 17
+      }
+    ],
+    "superior-mobility": [
+      {
+        "id": "scout-subclass-xgte-2014-feature-9-superior-mobility",
+        "level": 9
+      }
+    ],
+    "survivalist": [
+      {
+        "id": "scout-subclass-xgte-2014-feature-3-survivalist",
+        "level": 3
+      }
+    ]
+  },
+  "sentinel-feat-phb-2014": {
+    "sentinel": [
+      {
+        "id": "sentinel-feat-phb-2014-feature-unknown-sentinel",
+        "level": null
+      }
+    ]
+  },
+  "shadow-touched-feat-tcoe-2014": {
+    "shadow-touched": [
+      {
+        "id": "shadow-touched-feat-tcoe-2014-feature-unknown-shadow-touched",
+        "level": null
+      }
+    ]
+  },
+  "sharpshooter-feat-phb-2014": {
+    "sharpshooter": [
+      {
+        "id": "sharpshooter-feat-phb-2014-feature-unknown-sharpshooter",
+        "level": null
+      }
+    ]
+  },
+  "shield-master-feat-phb-2014": {
+    "shield-master": [
+      {
+        "id": "shield-master-feat-phb-2014-feature-unknown-shield-master",
+        "level": null
+      }
+    ]
+  },
+  "skill-expert-feat-tcoe-2014": {
+    "skill-expert": [
+      {
+        "id": "skill-expert-feat-tcoe-2014-feature-unknown-skill-expert",
+        "level": null
+      }
+    ]
+  },
+  "skilled-feat-phb-2014": {
+    "skilled": [
+      {
+        "id": "skilled-feat-phb-2014-feature-unknown-skilled",
+        "level": null
+      }
+    ]
+  },
+  "skulker-feat-phb-2014": {
+    "skulker": [
+      {
+        "id": "skulker-feat-phb-2014-feature-unknown-skulker",
+        "level": null
+      }
+    ]
+  },
+  "slasher-feat-tcoe-2014": {
+    "slasher": [
+      {
+        "id": "slasher-feat-tcoe-2014-feature-unknown-slasher",
+        "level": null
+      }
+    ]
+  },
+  "soldier-background-phb-2014": {
+    "feature-military-rank": [
+      {
+        "id": "soldier-background-phb-2014-feature-unknown-feature-military-rank",
+        "level": null
+      }
+    ]
+  },
+  "sorcerer-class-phb-2014": {
+    "ability-score-improvement": [
+      {
+        "id": "sorcerer-class-phb-2014-feature-12-ability-score-improvement",
+        "level": 12
+      },
+      {
+        "id": "sorcerer-class-phb-2014-feature-16-ability-score-improvement",
+        "level": 16
+      },
+      {
+        "id": "sorcerer-class-phb-2014-feature-19-ability-score-improvement",
+        "level": 19
+      },
+      {
+        "id": "sorcerer-class-phb-2014-feature-4-ability-score-improvement",
+        "level": 4
+      },
+      {
+        "id": "sorcerer-class-phb-2014-feature-8-ability-score-improvement",
+        "level": 8
+      }
+    ],
+    "font-of-magic": [
+      {
+        "id": "sorcerer-class-phb-2014-feature-2-font-of-magic",
+        "level": 2
+      }
+    ],
+    "metamagic": [
+      {
+        "id": "sorcerer-class-phb-2014-feature-10-metamagic",
+        "level": 10
+      },
+      {
+        "id": "sorcerer-class-phb-2014-feature-17-metamagic",
+        "level": 17
+      },
+      {
+        "id": "sorcerer-class-phb-2014-feature-3-metamagic",
+        "level": 3
+      }
+    ],
+    "sorcerous-origin": [
+      {
+        "id": "sorcerer-class-phb-2014-feature-1-sorcerous-origin",
+        "level": 1
+      }
+    ],
+    "sorcerous-restoration": [
+      {
+        "id": "sorcerer-class-phb-2014-feature-20-sorcerous-restoration",
+        "level": 20
+      }
+    ],
+    "spellcasting": [
+      {
+        "id": "sorcerer-class-phb-2014-feature-1-spellcasting",
+        "level": 1
+      }
+    ]
+  },
+  "sorcerer-class-srd51-2014": {
+    "ability-score-improvement": [
+      {
+        "id": "sorcerer-class-srd51-2014-feature-12-ability-score-improvement",
+        "level": 12
+      },
+      {
+        "id": "sorcerer-class-srd51-2014-feature-16-ability-score-improvement",
+        "level": 16
+      },
+      {
+        "id": "sorcerer-class-srd51-2014-feature-19-ability-score-improvement",
+        "level": 19
+      },
+      {
+        "id": "sorcerer-class-srd51-2014-feature-4-ability-score-improvement",
+        "level": 4
+      },
+      {
+        "id": "sorcerer-class-srd51-2014-feature-8-ability-score-improvement",
+        "level": 8
+      }
+    ],
+    "font-of-magic": [
+      {
+        "id": "sorcerer-class-srd51-2014-feature-2-font-of-magic",
+        "level": 2
+      }
+    ],
+    "metamagic": [
+      {
+        "id": "sorcerer-class-srd51-2014-feature-10-metamagic",
+        "level": 10
+      },
+      {
+        "id": "sorcerer-class-srd51-2014-feature-17-metamagic",
+        "level": 17
+      },
+      {
+        "id": "sorcerer-class-srd51-2014-feature-3-metamagic",
+        "level": 3
+      }
+    ],
+    "sorcerous-origin": [
+      {
+        "id": "sorcerer-class-srd51-2014-feature-1-sorcerous-origin",
+        "level": 1
+      }
+    ],
+    "sorcerous-restoration": [
+      {
+        "id": "sorcerer-class-srd51-2014-feature-20-sorcerous-restoration",
+        "level": 20
+      }
+    ],
+    "spellcasting": [
+      {
+        "id": "sorcerer-class-srd51-2014-feature-1-spellcasting",
+        "level": 1
+      }
+    ]
+  },
+  "soulknife-subclass-tcoe-2014": {
+    "psionic-power": [
+      {
+        "id": "soulknife-subclass-tcoe-2014-feature-5-psionic-power",
+        "level": 5
+      }
+    ],
+    "psychic-blades": [
+      {
+        "id": "soulknife-subclass-tcoe-2014-feature-unknown-psychic-blades",
+        "level": null
+      }
+    ],
+    "psychic-veil": [
+      {
+        "id": "soulknife-subclass-tcoe-2014-feature-unknown-psychic-veil",
+        "level": null
+      }
+    ],
+    "rend-mind": [
+      {
+        "id": "soulknife-subclass-tcoe-2014-feature-unknown-rend-mind",
+        "level": null
+      }
+    ],
+    "soul-blades": [
+      {
+        "id": "soulknife-subclass-tcoe-2014-feature-unknown-soul-blades",
+        "level": null
+      }
+    ]
+  },
+  "spell-sniper-feat-phb-2014": {
+    "spell-sniper": [
+      {
+        "id": "spell-sniper-feat-phb-2014-feature-unknown-spell-sniper",
+        "level": null
+      }
+    ]
+  },
+  "swashbuckler-subclass-xgte-2014": {
+    "elegant-maneuver": [
+      {
+        "id": "swashbuckler-subclass-xgte-2014-feature-13-elegant-maneuver",
+        "level": 13
+      }
+    ],
+    "fancy-footwork": [
+      {
+        "id": "swashbuckler-subclass-xgte-2014-feature-3-fancy-footwork",
+        "level": 3
+      }
+    ],
+    "master-duelist": [
+      {
+        "id": "swashbuckler-subclass-xgte-2014-feature-17-master-duelist",
+        "level": 17
+      }
+    ],
+    "panache": [
+      {
+        "id": "swashbuckler-subclass-xgte-2014-feature-9-panache",
+        "level": 9
+      }
+    ],
+    "rakish-audacity": [
+      {
+        "id": "swashbuckler-subclass-xgte-2014-feature-3-rakish-audacity",
+        "level": 3
+      }
+    ]
+  },
+  "tavern-brawler-feat-phb-2014": {
+    "tavern-brawler": [
+      {
+        "id": "tavern-brawler-feat-phb-2014-feature-unknown-tavern-brawler",
+        "level": null
+      }
+    ]
+  },
+  "telekinetic-feat-tcoe-2014": {
+    "telekinetic": [
+      {
+        "id": "telekinetic-feat-tcoe-2014-feature-unknown-telekinetic",
+        "level": null
+      }
+    ]
+  },
+  "telepathic-feat-tcoe-2014": {
+    "telepathic": [
+      {
+        "id": "telepathic-feat-tcoe-2014-feature-unknown-telepathic",
+        "level": null
+      }
+    ]
+  },
+  "tempest-domain-subclass-phb-2014": {
+    "bonus-proficiencies": [
+      {
+        "id": "tempest-domain-subclass-phb-2014-feature-1-bonus-proficiencies",
+        "level": 1
+      }
+    ],
+    "channel-divinity-destructive-wrath": [
+      {
+        "id": "tempest-domain-subclass-phb-2014-feature-2-channel-divinity-destructive-wrath",
+        "level": 2
+      }
+    ],
+    "divine-strike": [
+      {
+        "id": "tempest-domain-subclass-phb-2014-feature-8-divine-strike",
+        "level": 8
+      }
+    ],
+    "stormborn": [
+      {
+        "id": "tempest-domain-subclass-phb-2014-feature-17-stormborn",
+        "level": 17
+      }
+    ],
+    "thunderbolt-strike": [
+      {
+        "id": "tempest-domain-subclass-phb-2014-feature-6-thunderbolt-strike",
+        "level": 6
+      }
+    ],
+    "wrath-of-the-storm": [
+      {
+        "id": "tempest-domain-subclass-phb-2014-feature-1-wrath-of-the-storm",
+        "level": 1
+      }
+    ]
+  },
+  "the-archfey-subclass-phb-2014": {
+    "beguiling-defenses": [
+      {
+        "id": "the-archfey-subclass-phb-2014-feature-10-beguiling-defenses",
+        "level": 10
+      }
+    ],
+    "dark-delirium": [
+      {
+        "id": "the-archfey-subclass-phb-2014-feature-14-dark-delirium",
+        "level": 14
+      }
+    ],
+    "fey-presence": [
+      {
+        "id": "the-archfey-subclass-phb-2014-feature-1-fey-presence",
+        "level": 1
+      }
+    ],
+    "misty-escape": [
+      {
+        "id": "the-archfey-subclass-phb-2014-feature-6-misty-escape",
+        "level": 6
+      }
+    ]
+  },
+  "the-fiend-subclass-phb-2014": {
+    "dark-one-s-own-luck": [
+      {
+        "id": "the-fiend-subclass-phb-2014-feature-6-dark-one-s-own-luck",
+        "level": 6
+      }
+    ],
+    "fiendish-resilience": [
+      {
+        "id": "the-fiend-subclass-phb-2014-feature-10-fiendish-resilience",
+        "level": 10
+      }
+    ],
+    "hurl-through-hell": [
+      {
+        "id": "the-fiend-subclass-phb-2014-feature-14-hurl-through-hell",
+        "level": 14
+      }
+    ]
+  },
+  "the-fiend-subclass-srd51-2014": {
+    "dark-one-s-blessing": [
+      {
+        "id": "the-fiend-subclass-srd51-2014-feature-1-dark-one-s-blessing",
+        "level": 1
+      }
+    ],
+    "dark-one-s-own-luck": [
+      {
+        "id": "the-fiend-subclass-srd51-2014-feature-6-dark-one-s-own-luck",
+        "level": 6
+      }
+    ],
+    "fiendish-resilience": [
+      {
+        "id": "the-fiend-subclass-srd51-2014-feature-10-fiendish-resilience",
+        "level": 10
+      }
+    ],
+    "hurl-through-hell": [
+      {
+        "id": "the-fiend-subclass-srd51-2014-feature-14-hurl-through-hell",
+        "level": 14
+      }
+    ],
+    "your-pact-boon": [
+      {
+        "id": "the-fiend-subclass-srd51-2014-feature-unknown-your-pact-boon",
+        "level": null
+      }
+    ]
+  },
+  "the-great-old-one-subclass-phb-2014": {
+    "awakened-mind": [
+      {
+        "id": "the-great-old-one-subclass-phb-2014-feature-1-awakened-mind",
+        "level": 1
+      }
+    ],
+    "create-thrall": [
+      {
+        "id": "the-great-old-one-subclass-phb-2014-feature-14-create-thrall",
+        "level": 14
+      }
+    ],
+    "entropic-ward": [
+      {
+        "id": "the-great-old-one-subclass-phb-2014-feature-6-entropic-ward",
+        "level": 6
+      }
+    ],
+    "thought-shield": [
+      {
+        "id": "the-great-old-one-subclass-phb-2014-feature-10-thought-shield",
+        "level": 10
+      }
+    ]
+  },
+  "thief-subclass-phb-2014": {
+    "fast-hands": [
+      {
+        "id": "thief-subclass-phb-2014-feature-3-fast-hands",
+        "level": 3
+      }
+    ],
+    "second-story-work": [
+      {
+        "id": "thief-subclass-phb-2014-feature-3-second-story-work",
+        "level": 3
+      }
+    ],
+    "supreme-sneak": [
+      {
+        "id": "thief-subclass-phb-2014-feature-9-supreme-sneak",
+        "level": 9
+      }
+    ],
+    "thief-s-reflexes": [
+      {
+        "id": "thief-subclass-phb-2014-feature-17-thief-s-reflexes",
+        "level": 17
+      }
+    ],
+    "use-magic-device": [
+      {
+        "id": "thief-subclass-phb-2014-feature-unknown-use-magic-device",
+        "level": null
+      }
+    ]
+  },
+  "thief-subclass-srd51-2014": {
+    "fast-hands": [
+      {
+        "id": "thief-subclass-srd51-2014-feature-3-fast-hands",
+        "level": 3
+      }
+    ],
+    "second-story-work": [
+      {
+        "id": "thief-subclass-srd51-2014-feature-3-second-story-work",
+        "level": 3
+      }
+    ],
+    "supreme-sneak": [
+      {
+        "id": "thief-subclass-srd51-2014-feature-9-supreme-sneak",
+        "level": 9
+      }
+    ],
+    "thief-s-reflexes": [
+      {
+        "id": "thief-subclass-srd51-2014-feature-17-thief-s-reflexes",
+        "level": 17
+      }
+    ],
+    "use-magic-device": [
+      {
+        "id": "thief-subclass-srd51-2014-feature-unknown-use-magic-device",
+        "level": null
+      }
+    ]
+  },
+  "tiefling-race-phb-2014": {
+    "darkvision": [
+      {
+        "id": "tiefling-race-phb-2014-feature-unknown-darkvision",
+        "level": null
+      }
+    ],
+    "hellish-resistance": [
+      {
+        "id": "tiefling-race-phb-2014-feature-unknown-hellish-resistance",
+        "level": null
+      }
+    ],
+    "infernal-legacy": [
+      {
+        "id": "tiefling-race-phb-2014-feature-3-infernal-legacy",
+        "level": 3
+      }
+    ]
+  },
+  "tiefling-race-srd51-2014": {
+    "darkvision": [
+      {
+        "id": "tiefling-race-srd51-2014-feature-unknown-darkvision",
+        "level": null
+      }
+    ],
+    "hellish-resistance": [
+      {
+        "id": "tiefling-race-srd51-2014-feature-unknown-hellish-resistance",
+        "level": null
+      }
+    ],
+    "infernal-legacy": [
+      {
+        "id": "tiefling-race-srd51-2014-feature-3-infernal-legacy",
+        "level": 3
+      }
+    ]
+  },
+  "tough-feat-phb-2014": {
+    "tough": [
+      {
+        "id": "tough-feat-phb-2014-feature-unknown-tough",
+        "level": null
+      }
+    ]
+  },
+  "trickery-domain-subclass-phb-2014": {
+    "blessing-of-the-trickster": [
+      {
+        "id": "trickery-domain-subclass-phb-2014-feature-1-blessing-of-the-trickster",
+        "level": 1
+      }
+    ],
+    "channel-divinity-cloak-of-shadows": [
+      {
+        "id": "trickery-domain-subclass-phb-2014-feature-6-channel-divinity-cloak-of-shadows",
+        "level": 6
+      }
+    ],
+    "channeldivinity-invoke-duplicity": [
+      {
+        "id": "trickery-domain-subclass-phb-2014-feature-2-channeldivinity-invoke-duplicity",
+        "level": 2
+      }
+    ],
+    "divine-strike": [
+      {
+        "id": "trickery-domain-subclass-phb-2014-feature-8-divine-strike",
+        "level": 8
+      }
+    ],
+    "improved-duplicity": [
+      {
+        "id": "trickery-domain-subclass-phb-2014-feature-17-improved-duplicity",
+        "level": 17
+      }
+    ]
+  },
+  "urchin-background-phb-2014": {
+    "feature-city-secrets": [
+      {
+        "id": "urchin-background-phb-2014-feature-unknown-feature-city-secrets",
+        "level": null
+      }
+    ]
+  },
+  "war-caster-feat-phb-2014": {
+    "war-caster": [
+      {
+        "id": "war-caster-feat-phb-2014-feature-unknown-war-caster",
+        "level": null
+      }
+    ]
+  },
+  "war-domain-subclass-phb-2014": {
+    "avatar-of-battle": [
+      {
+        "id": "war-domain-subclass-phb-2014-feature-17-avatar-of-battle",
+        "level": 17
+      }
+    ],
+    "bonus-proficiencies": [
+      {
+        "id": "war-domain-subclass-phb-2014-feature-1-bonus-proficiencies",
+        "level": 1
+      }
+    ],
+    "channel-divinity-guided-strike": [
+      {
+        "id": "war-domain-subclass-phb-2014-feature-2-channel-divinity-guided-strike",
+        "level": 2
+      }
+    ],
+    "divine-strike": [
+      {
+        "id": "war-domain-subclass-phb-2014-feature-8-divine-strike",
+        "level": 8
+      }
+    ],
+    "war-priest": [
+      {
+        "id": "war-domain-subclass-phb-2014-feature-unknown-war-priest",
+        "level": null
+      }
+    ]
+  },
+  "warlock-class-phb-2014": {
+    "ability-score-improvement": [
+      {
+        "id": "warlock-class-phb-2014-feature-12-ability-score-improvement",
+        "level": 12
+      },
+      {
+        "id": "warlock-class-phb-2014-feature-16-ability-score-improvement",
+        "level": 16
+      },
+      {
+        "id": "warlock-class-phb-2014-feature-19-ability-score-improvement",
+        "level": 19
+      },
+      {
+        "id": "warlock-class-phb-2014-feature-4-ability-score-improvement",
+        "level": 4
+      },
+      {
+        "id": "warlock-class-phb-2014-feature-8-ability-score-improvement",
+        "level": 8
+      }
+    ],
+    "eldritch-invocations": [
+      {
+        "id": "warlock-class-phb-2014-feature-2-eldritch-invocations",
+        "level": 2
+      }
+    ],
+    "eldritch-master": [
+      {
+        "id": "warlock-class-phb-2014-feature-20-eldritch-master",
+        "level": 20
+      }
+    ],
+    "mystic-arcanum": [
+      {
+        "id": "warlock-class-phb-2014-feature-11-mystic-arcanum",
+        "level": 11
+      },
+      {
+        "id": "warlock-class-phb-2014-feature-13-mystic-arcanum",
+        "level": 13
+      },
+      {
+        "id": "warlock-class-phb-2014-feature-15-mystic-arcanum",
+        "level": 15
+      },
+      {
+        "id": "warlock-class-phb-2014-feature-17-mystic-arcanum",
+        "level": 17
+      }
+    ],
+    "otherworldly-patron": [
+      {
+        "id": "warlock-class-phb-2014-feature-1-otherworldly-patron",
+        "level": 1
+      }
+    ],
+    "pact-boon": [
+      {
+        "id": "warlock-class-phb-2014-feature-3-pact-boon",
+        "level": 3
+      }
+    ],
+    "pact-magic": [
+      {
+        "id": "warlock-class-phb-2014-feature-1-pact-magic",
+        "level": 1
+      }
+    ]
+  },
+  "warlock-class-srd51-2014": {
+    "ability-score-improvement": [
+      {
+        "id": "warlock-class-srd51-2014-feature-12-ability-score-improvement",
+        "level": 12
+      },
+      {
+        "id": "warlock-class-srd51-2014-feature-16-ability-score-improvement",
+        "level": 16
+      },
+      {
+        "id": "warlock-class-srd51-2014-feature-19-ability-score-improvement",
+        "level": 19
+      },
+      {
+        "id": "warlock-class-srd51-2014-feature-4-ability-score-improvement",
+        "level": 4
+      },
+      {
+        "id": "warlock-class-srd51-2014-feature-8-ability-score-improvement",
+        "level": 8
+      }
+    ],
+    "eldritch-invocations": [
+      {
+        "id": "warlock-class-srd51-2014-feature-2-eldritch-invocations",
+        "level": 2
+      }
+    ],
+    "eldritch-master": [
+      {
+        "id": "warlock-class-srd51-2014-feature-20-eldritch-master",
+        "level": 20
+      }
+    ],
+    "mystic-arcanum": [
+      {
+        "id": "warlock-class-srd51-2014-feature-11-mystic-arcanum",
+        "level": 11
+      },
+      {
+        "id": "warlock-class-srd51-2014-feature-13-mystic-arcanum",
+        "level": 13
+      },
+      {
+        "id": "warlock-class-srd51-2014-feature-15-mystic-arcanum",
+        "level": 15
+      },
+      {
+        "id": "warlock-class-srd51-2014-feature-17-mystic-arcanum",
+        "level": 17
+      }
+    ],
+    "otherworldly-patron": [
+      {
+        "id": "warlock-class-srd51-2014-feature-1-otherworldly-patron",
+        "level": 1
+      }
+    ],
+    "pact-boon": [
+      {
+        "id": "warlock-class-srd51-2014-feature-3-pact-boon",
+        "level": 3
+      }
+    ],
+    "pact-magic": [
+      {
+        "id": "warlock-class-srd51-2014-feature-1-pact-magic",
+        "level": 1
+      }
+    ]
+  },
+  "way-of-shadow-subclass-phb-2014": {
+    "cloak-of-shadows": [
+      {
+        "id": "way-of-shadow-subclass-phb-2014-feature-unknown-cloak-of-shadows",
+        "level": null
+      }
+    ],
+    "opportunist": [
+      {
+        "id": "way-of-shadow-subclass-phb-2014-feature-17-opportunist",
+        "level": 17
+      }
+    ],
+    "shadow-arts": [
+      {
+        "id": "way-of-shadow-subclass-phb-2014-feature-3-shadow-arts",
+        "level": 3
+      }
+    ],
+    "shadow-step": [
+      {
+        "id": "way-of-shadow-subclass-phb-2014-feature-6-shadow-step",
+        "level": 6
+      }
+    ]
+  },
+  "way-of-the-four-elements-subclass-phb-2014": {
+    "disciple-of-the-elements": [
+      {
+        "id": "way-of-the-four-elements-subclass-phb-2014-feature-3-disciple-of-the-elements",
+        "level": 3
+      }
+    ],
+    "elemental-disciplines": [
+      {
+        "id": "way-of-the-four-elements-subclass-phb-2014-feature-unknown-elemental-disciplines",
+        "level": null
+      }
+    ]
+  },
+  "way-of-the-open-hand-subclass-phb-2014": {
+    "open-hand-technique": [
+      {
+        "id": "way-of-the-open-hand-subclass-phb-2014-feature-3-open-hand-technique",
+        "level": 3
+      }
+    ],
+    "quivering-palm": [
+      {
+        "id": "way-of-the-open-hand-subclass-phb-2014-feature-17-quivering-palm",
+        "level": 17
+      }
+    ],
+    "tranquility": [
+      {
+        "id": "way-of-the-open-hand-subclass-phb-2014-feature-11-tranquility",
+        "level": 11
+      }
+    ],
+    "wholeness-of-body": [
+      {
+        "id": "way-of-the-open-hand-subclass-phb-2014-feature-6-wholeness-of-body",
+        "level": 6
+      }
+    ]
+  },
+  "way-of-the-open-hand-subclass-srd51-2014": {
+    "open-hand-technique": [
+      {
+        "id": "way-of-the-open-hand-subclass-srd51-2014-feature-3-open-hand-technique",
+        "level": 3
+      }
+    ],
+    "quivering-palm": [
+      {
+        "id": "way-of-the-open-hand-subclass-srd51-2014-feature-17-quivering-palm",
+        "level": 17
+      }
+    ],
+    "tranquility": [
+      {
+        "id": "way-of-the-open-hand-subclass-srd51-2014-feature-11-tranquility",
+        "level": 11
+      }
+    ],
+    "wholeness-of-body": [
+      {
+        "id": "way-of-the-open-hand-subclass-srd51-2014-feature-6-wholeness-of-body",
+        "level": 6
+      }
+    ]
+  },
+  "weapon-master-feat-phb-2014": {
+    "weapon-master": [
+      {
+        "id": "weapon-master-feat-phb-2014-feature-unknown-weapon-master",
+        "level": null
+      }
+    ]
+  },
+  "wild-magic-subclass-phb-2014": {
+    "bend-luck": [
+      {
+        "id": "wild-magic-subclass-phb-2014-feature-6-bend-luck",
+        "level": 6
+      }
+    ],
+    "controlled-chaos": [
+      {
+        "id": "wild-magic-subclass-phb-2014-feature-14-controlled-chaos",
+        "level": 14
+      }
+    ],
+    "spell-bombardment": [
+      {
+        "id": "wild-magic-subclass-phb-2014-feature-18-spell-bombardment",
+        "level": 18
+      }
+    ],
+    "tides-of-chaos": [
+      {
+        "id": "wild-magic-subclass-phb-2014-feature-1-tides-of-chaos",
+        "level": 1
+      }
+    ],
+    "wild-magic-surge": [
+      {
+        "id": "wild-magic-subclass-phb-2014-feature-1-wild-magic-surge",
+        "level": 1
+      }
+    ]
+  },
+  "wizard-class-phb-2014": {
+    "ability-score-improvement": [
+      {
+        "id": "wizard-class-phb-2014-feature-12-ability-score-improvement",
+        "level": 12
+      },
+      {
+        "id": "wizard-class-phb-2014-feature-16-ability-score-improvement",
+        "level": 16
+      },
+      {
+        "id": "wizard-class-phb-2014-feature-19-ability-score-improvement",
+        "level": 19
+      },
+      {
+        "id": "wizard-class-phb-2014-feature-4-ability-score-improvement",
+        "level": 4
+      },
+      {
+        "id": "wizard-class-phb-2014-feature-8-ability-score-improvement",
+        "level": 8
+      }
+    ],
+    "arcane-recovery": [
+      {
+        "id": "wizard-class-phb-2014-feature-1-arcane-recovery",
+        "level": 1
+      }
+    ],
+    "arcane-tradition": [
+      {
+        "id": "wizard-class-phb-2014-feature-2-arcane-tradition",
+        "level": 2
+      }
+    ],
+    "spell-mastery": [
+      {
+        "id": "wizard-class-phb-2014-feature-18-spell-mastery",
+        "level": 18
+      }
+    ],
+    "spellcasting": [
+      {
+        "id": "wizard-class-phb-2014-feature-1-spellcasting",
+        "level": 1
+      }
+    ]
+  },
+  "wizard-class-srd51-2014": {
+    "ability-score-improvement": [
+      {
+        "id": "wizard-class-srd51-2014-feature-12-ability-score-improvement",
+        "level": 12
+      },
+      {
+        "id": "wizard-class-srd51-2014-feature-16-ability-score-improvement",
+        "level": 16
+      },
+      {
+        "id": "wizard-class-srd51-2014-feature-19-ability-score-improvement",
+        "level": 19
+      },
+      {
+        "id": "wizard-class-srd51-2014-feature-4-ability-score-improvement",
+        "level": 4
+      },
+      {
+        "id": "wizard-class-srd51-2014-feature-8-ability-score-improvement",
+        "level": 8
+      }
+    ],
+    "arcane-recovery": [
+      {
+        "id": "wizard-class-srd51-2014-feature-1-arcane-recovery",
+        "level": 1
+      }
+    ],
+    "arcane-tradition": [
+      {
+        "id": "wizard-class-srd51-2014-feature-2-arcane-tradition",
+        "level": 2
+      }
+    ],
+    "spell-mastery": [
+      {
+        "id": "wizard-class-srd51-2014-feature-18-spell-mastery",
+        "level": 18
+      }
+    ],
+    "spellcasting": [
+      {
+        "id": "wizard-class-srd51-2014-feature-1-spellcasting",
+        "level": 1
+      }
+    ]
+  }
+}

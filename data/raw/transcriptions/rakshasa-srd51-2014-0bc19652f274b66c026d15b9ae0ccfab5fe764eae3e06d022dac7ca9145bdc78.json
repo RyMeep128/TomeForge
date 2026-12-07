@@ -1,0 +1,129 @@
+{
+  "kind": "creature",
+  "id": "rakshasa-srd51-2014",
+  "name": "Rakshasa",
+  "edition": "2014",
+  "source": {
+    "book": "SRD 5.1",
+    "page": 341
+  },
+  "provenance": {
+    "provider": "Open5e",
+    "upstreamId": "srd_rakshasa",
+    "url": "https://github.com/open5e/open5e-api/tree/7d21c969d9290259a04ab678addc6c758f4ffa03/data/v2/wizards-of-the-coast/srd-2014",
+    "revision": "7d21c969d9290259a04ab678addc6c758f4ffa03",
+    "license": "CC-BY-4.0",
+    "corrections": []
+  },
+  "size": "Medium",
+  "type": "Fiend",
+  "alignment": "lawful evil",
+  "cr": 13,
+  "armorClass": 16,
+  "armorDetail": "natural armor",
+  "hitPoints": 110,
+  "hitDice": "13d8+52",
+  "speed": {
+    "walk": 40
+  },
+  "hover": false,
+  "swarm": false,
+  "abilities": {
+    "strength": 14,
+    "dexterity": 17,
+    "constitution": 18,
+    "intelligence": 13,
+    "wisdom": 16,
+    "charisma": 20
+  },
+  "saves": {},
+  "skills": {
+    "Deception": 10,
+    "Insight": 8
+  },
+  "defenses": [
+    {
+      "label": "Damage Vulnerabilities",
+      "text": "piercing from magic weapons wielded by good creatures"
+    },
+    {
+      "label": "Damage Immunities",
+      "text": "bludgeoning, piercing, and slashing from nonmagical attacks"
+    }
+  ],
+  "senses": "darkvision 60 ft., passive Perception 13",
+  "languages": "Common, Infernal",
+  "description": "",
+  "legendaryDescription": "",
+  "traits": [
+    {
+      "name": "Limited Magic Immunity",
+      "description": "The rakshasa can’t be affected or detected by spells of 6th level or lower unless it wishes to be. It has advantage on saving throws against all other spells and magical effects."
+    },
+    {
+      "name": "Innate Spellcasting",
+      "description": "The rakshasa’s innate spellcasting ability is Charisma (spell save DC 18, +10 to hit with spell attacks). The rakshasa can innately cast the following spells, requiring no material components: At will: detect thoughts, disguise self, mage hand, minor illusion 3/day each: charm person, detect magic, invisibility, major image, suggestion 1/day each: dominate person, fly, plane shift, true seeing"
+    }
+  ],
+  "actions": [
+    {
+      "name": "Multiattack",
+      "section": "ACTION",
+      "order": 0,
+      "description": "The rakshasa makes two claw attacks.",
+      "attacks": []
+    },
+    {
+      "name": "Claw",
+      "section": "ACTION",
+      "order": 1,
+      "description": "Melee Weapon Attack: +7 to hit, reach 5 ft., one target. Hit: 9 (2d6 + 2) slashing damage, and the target is cursed if it is a creature. The magical curse takes effect whenever the target takes a short or long rest, filling the target’s thoughts with horrible images and dreams. The cursed target gains no benefit from finishing a short or long rest. The curse lasts until it is lifted by a remove curse spell or similar magic.",
+      "attacks": [
+        {
+          "attack_type": "WEAPON",
+          "damage_bonus": 2,
+          "damage_die_count": 2,
+          "damage_die_type": "D6",
+          "damage_type": "slashing",
+          "distance_unit": null,
+          "extra_damage_bonus": null,
+          "extra_damage_die_count": null,
+          "extra_damage_die_type": null,
+          "extra_damage_type": null,
+          "long_range": null,
+          "name": "Claw attack",
+          "parent": "srd_rakshasa_claw",
+          "range": null,
+          "reach": 5,
+          "target_creature_only": false,
+          "to_hit_mod": 7
+        }
+      ]
+    }
+  ],
+  "typeLine": "Medium fiend, lawful evil",
+  "experiencePoints": 10000,
+  "sourcePages": [
+    341
+  ],
+  "reviewStatus": "reviewed",
+  "reviewEvidence": {
+    "source": {
+      "book": "SRD 5.1",
+      "sha256": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+      "pages": [
+        341
+      ],
+      "url": "https://media.wizards.com/2023/downloads/dnd/SRD_CC_v5.1.pdf"
+    },
+    "contentHash": "1b9649ef994ff46948e391fd6a6368051f44fac723f5e3194cacaf4d5f6c9675",
+    "method": "Complete field-by-field and ordered digital source comparison; source-image review of substantive differences and variants.",
+    "checks": [
+      "Every source stat block located independently by printed heading and column order.",
+      "All ability scores and printed modifiers, AC, HP/dice, movement, saves, skills, defenses, senses, languages, CR and XP compared.",
+      "Complete feature wording and usage limits retained in source order with separate action, reaction, and legendary-action sections.",
+      "Printed discrepancies checked on source images: bear attacks, dragon movement, Solar death threshold, devil CR/immunities, swarm skills, NPC HP/skills, Kraken attacks, Purple Worm attacks, Assassin damage and Harpy/Werewolf wording.",
+      "Structured attack hit bonuses, reach, ranges, and primary damage synchronized with source text."
+    ]
+  }
+}

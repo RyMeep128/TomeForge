@@ -4,7 +4,8 @@
   "name": "Weretiger",
   "edition": "2014",
   "source": {
-    "book": "SRD 5.1"
+    "book": "SRD 5.1",
+    "page": 328
   },
   "provenance": {
     "provider": "Open5e",
@@ -15,7 +16,7 @@
     "corrections": []
   },
   "size": "Medium",
-  "type": "Humanoid (Lycanthropes)",
+  "type": "Humanoid (human, shapechanger)",
   "alignment": "neutral",
   "cr": 4,
   "armorClass": 12,
@@ -47,10 +48,14 @@
     }
   ],
   "senses": "darkvision 60 ft., passive Perception 15",
-  "languages": "Common (can't speak in tiger form)",
+  "languages": "Common (can’t speak in tiger form)",
   "description": "",
   "legendaryDescription": "",
   "traits": [
+    {
+      "name": "Shapechanger",
+      "description": "The weretiger can use its action to polymorph into a tiger---humanoid hybrid or into a tiger, or back into its true form, which is humanoid. Its statistics, other than its size, are the same in each form. Any equipment it is wearing or carrying isn’t transformed. It reverts to its true form if it dies."
+    },
     {
       "name": "Keen Hearing and Smell",
       "description": "The weretiger has advantage on Wisdom (Perception) checks that rely on hearing or smell."
@@ -58,29 +63,25 @@
     {
       "name": "Pounce (Tiger or Hybrid Form Only)",
       "description": "If the weretiger moves at least 15 feet straight toward a creature and then hits it with a claw attack on the same turn, that target must succeed on a DC 14 Strength saving throw or be knocked prone. If the target is prone, the weretiger can make one bite attack against it as a bonus action."
-    },
-    {
-      "name": "Shapechanger",
-      "description": "The weretiger can use its action to polymorph into a tiger-humanoid hybrid or into a tiger, or back into its true form, which is humanoid. Its statistics, other than its size, are the same in each form. Any equipment it is wearing or carrying isn't transformed. It reverts to its true form if it dies."
     }
   ],
   "actions": [
     {
-      "name": "Multiattack",
-      "description": "In humanoid form, the weretiger makes two scimitar attacks or two longbow attacks. In hybrid form, it can attack like a humanoid or make two claw attacks.",
+      "name": "Multiattack (Humanoid or Hybrid Form Only)",
       "section": "ACTION",
       "order": 0,
+      "description": "In humanoid form, the weretiger makes two scimitar attacks or two longbow attacks. In hybrid form, it can attack like a humanoid or make two claw attacks.",
       "attacks": []
     },
     {
-      "name": "Bite",
-      "description": "Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 8 (1d10 + 3) piercing damage. If the target is a humanoid, it must succeed on a DC 13 Constitution saving throw or be cursed with weretiger lycanthropy.",
+      "name": "Bite (Tiger or Hybrid Form Only)",
       "section": "ACTION",
       "order": 1,
+      "description": "Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 8 (1d10 + 3) piercing damage. If the target is a humanoid, it must succeed on a DC 13 Constitution saving throw or be cursed with weretiger lycanthropy.",
       "attacks": [
         {
           "attack_type": "WEAPON",
-          "damage_bonus": null,
+          "damage_bonus": 3,
           "damage_die_count": 1,
           "damage_die_type": "D10",
           "damage_type": "piercing",
@@ -100,14 +101,14 @@
       ]
     },
     {
-      "name": "Claw",
-      "description": "Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 7 (1d8 + 3) slashing damage.",
+      "name": "Claw (Tiger or Hybrid Form Only)",
       "section": "ACTION",
       "order": 2,
+      "description": "Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 7 (1d8 + 3) slashing damage.",
       "attacks": [
         {
           "attack_type": "WEAPON",
-          "damage_bonus": null,
+          "damage_bonus": 3,
           "damage_die_count": 1,
           "damage_die_type": "D8",
           "damage_type": "slashing",
@@ -127,14 +128,14 @@
       ]
     },
     {
-      "name": "Scimitar",
-      "description": "Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 6 (1d6 + 3) slashing damage.",
+      "name": "Scimitar (Humanoid or Hybrid Form Only)",
       "section": "ACTION",
       "order": 3,
+      "description": "Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 6 (1d6 + 3) slashing damage.",
       "attacks": [
         {
           "attack_type": "WEAPON",
-          "damage_bonus": null,
+          "damage_bonus": 3,
           "damage_die_count": 1,
           "damage_die_type": "D6",
           "damage_type": "slashing",
@@ -154,14 +155,14 @@
       ]
     },
     {
-      "name": "Longbow",
-      "description": "Ranged Weapon Attack: +4 to hit, range 150/600 ft., one target. Hit: 6 (1d8 + 2) piercing damage.",
+      "name": "Longbow (Humanoid or Hybrid Form Only)",
       "section": "ACTION",
       "order": 4,
+      "description": "Ranged Weapon Attack: +4 to hit, range 150/600 ft., one target. Hit: 6 (1d8 + 2) piercing damage.",
       "attacks": [
         {
           "attack_type": "WEAPON",
-          "damage_bonus": null,
+          "damage_bonus": 2,
           "damage_die_count": 1,
           "damage_die_type": "D8",
           "damage_type": "piercing",
@@ -180,5 +181,31 @@
         }
       ]
     }
-  ]
+  ],
+  "typeLine": "Medium humanoid (human, shapechanger), neutral",
+  "speedText": "30 ft. (40 ft. in tiger form)",
+  "experiencePoints": 1100,
+  "sourcePages": [
+    328
+  ],
+  "reviewStatus": "reviewed",
+  "reviewEvidence": {
+    "source": {
+      "book": "SRD 5.1",
+      "sha256": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+      "pages": [
+        328
+      ],
+      "url": "https://media.wizards.com/2023/downloads/dnd/SRD_CC_v5.1.pdf"
+    },
+    "contentHash": "6272d4458eabcd0a3747671551504cfb9ea32832c28469ce58482fe1d4021452",
+    "method": "Complete field-by-field and ordered digital source comparison; source-image review of substantive differences and variants.",
+    "checks": [
+      "Every source stat block located independently by printed heading and column order.",
+      "All ability scores and printed modifiers, AC, HP/dice, movement, saves, skills, defenses, senses, languages, CR and XP compared.",
+      "Complete feature wording and usage limits retained in source order with separate action, reaction, and legendary-action sections.",
+      "Printed discrepancies checked on source images: bear attacks, dragon movement, Solar death threshold, devil CR/immunities, swarm skills, NPC HP/skills, Kraken attacks, Purple Worm attacks, Assassin damage and Harpy/Werewolf wording.",
+      "Structured attack hit bonuses, reach, ranges, and primary damage synchronized with source text."
+    ]
+  }
 }

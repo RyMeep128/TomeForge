@@ -1,0 +1,97 @@
+{
+  "id": "half-dragon-template-rules-srd51-2014-table-2",
+  "name": "Half-Dragon Template: table 2",
+  "type": "table",
+  "subtype": null,
+  "ruleset": "2014",
+  "schemaVersion": 1,
+  "source": {
+    "book": "SRD 5.1",
+    "bookCode": "SRD51",
+    "pages": [
+      320,
+      321
+    ],
+    "publisher": "Wizards of the Coast",
+    "publicationYear": null
+  },
+  "origin": "official",
+  "author": null,
+  "license": {
+    "type": "CC-BY-4.0",
+    "redistributable": true
+  },
+  "tags": null,
+  "aliases": [],
+  "relationships": [
+    {
+      "type": "belongs_to",
+      "targetId": "half-dragon-template-rules-srd51-2014",
+      "external": false,
+      "conditions": []
+    }
+  ],
+  "replaces": null,
+  "replacedBy": null,
+  "status": {
+    "transcribed": true,
+    "reviewed": true,
+    "verified": false
+  },
+  "unknowns": {
+    "content.caption": "not_extracted",
+    "source.publicationYear": "not_extracted",
+    "author": "not_extracted",
+    "subtype": "not_extracted",
+    "tags": "not_extracted",
+    "replaces": "not_extracted",
+    "replacedBy": "not_extracted"
+  },
+  "enrichment": {
+    "version": 1,
+    "inputHash": "1eb447bb94ff33ecf75389c0d89ca12e349085a5aa0dc450b19d25a9dc4277fe",
+    "verifiedFields": [],
+    "evidence": []
+  },
+  "provenance": {
+    "provider": "Official SRD PDF",
+    "upstreamId": "SRD 5.1:320:Half-Dragon Template",
+    "url": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf",
+    "revision": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+    "license": "CC-BY-4.0",
+    "corrections": [
+      "Normalized line wraps; reconstructed reading order. Machine extraction requires source-image review."
+    ]
+  },
+  "transcription": null,
+  "sections": [],
+  "tables": [],
+  "content": {
+    "caption": null,
+    "columns": [
+      "Size",
+      "Breath Weapon",
+      "Optional Prerequisite"
+    ],
+    "rows": [
+      [
+        "Large or smaller",
+        "As a wyrmling",
+        "Challenge 2 or higher"
+      ],
+      [
+        "Huge",
+        "As a young dragon",
+        "Challenge 7 or higher"
+      ],
+      [
+        "Gargantuan",
+        "As an adult dragon",
+        "Challenge 8 or higher"
+      ]
+    ],
+    "markdown": "| Size | Breath Weapon | Optional Prerequisite |\n| --- | --- | --- |\n| Large or smaller | As a wyrmling | Challenge 2 or higher |\n| Huge | As a young dragon | Challenge 7 or higher |\n| Gargantuan | As an adult dragon | Challenge 8 or higher |",
+    "parentSectionId": "half-dragon-template-rules-srd51-2014",
+    "description": "| Size | Breath Weapon | Optional Prerequisite |\n| --- | --- | --- |\n| Large or smaller | As a wyrmling | Challenge 2 or higher |\n| Huge | As a young dragon | Challenge 7 or higher |\n| Gargantuan | As an adult dragon | Challenge 8 or higher |"
+  }
+}

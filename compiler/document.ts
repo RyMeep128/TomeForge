@@ -6,21 +6,26 @@ export type DocumentNode = ({ kind: 'markdown'; markdown: string } |
   { kind: 'official'; source: string; pages: string } |
   { kind: 'sectionBreak' } | { kind: 'toc' } | { kind: 'index'; type: 'spells' | 'creatures' | 'magic-items' } |
   { kind: 'break'; break: 'page' | 'column'; raw?: string }) & Location;
-export interface Reference extends Location { id: string; type?: 'spell' | 'creature' | 'magic-item' | 'rules'; anchor?: string; repeated?: boolean }
+export interface Reference extends Location { id: string; type?: import('./model.js').Content['kind']; anchor?: string; repeated?: boolean }
 export interface Compilation {
   markdown: string;
   references: Reference[];
   nodes: DocumentNode[];
   includes: string[];
   warnings: string[];
+  /** Records actually rendered, including catalog-only entries. */
+  contentRecords?: import('./model.js').Content[];
 }
 export interface BookConfig {
+  /** Ordered publication codes/names used to resolve explicit equivalent versions. */
+  sourcePriority?: string[];
   title?: string;
   tocDepth?: 1 | 2;
   includeRoots?: string[];
   privateLibraryRoots?: string[];
   sourceRegistry?: string;
   inventory?: string;
+  /** @deprecated Source page insertions are always rejected. */
   allowOriginalPDF?: boolean;
 }
 

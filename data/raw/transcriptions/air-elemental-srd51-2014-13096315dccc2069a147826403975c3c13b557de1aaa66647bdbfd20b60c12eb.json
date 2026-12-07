@@ -1,0 +1,136 @@
+{
+  "kind": "creature",
+  "id": "air-elemental-srd51-2014",
+  "name": "Air Elemental",
+  "edition": "2014",
+  "source": {
+    "book": "SRD 5.1",
+    "page": 305
+  },
+  "provenance": {
+    "provider": "Open5e",
+    "upstreamId": "srd_air-elemental",
+    "url": "https://github.com/open5e/open5e-api/tree/7d21c969d9290259a04ab678addc6c758f4ffa03/data/v2/wizards-of-the-coast/srd-2014",
+    "revision": "7d21c969d9290259a04ab678addc6c758f4ffa03",
+    "license": "CC-BY-4.0",
+    "corrections": []
+  },
+  "size": "Large",
+  "type": "Elemental",
+  "alignment": "neutral",
+  "cr": 5,
+  "armorClass": 15,
+  "armorDetail": "",
+  "hitPoints": 90,
+  "hitDice": "12d10+24",
+  "speed": {
+    "walk": 0,
+    "fly": 90
+  },
+  "hover": true,
+  "swarm": false,
+  "abilities": {
+    "strength": 14,
+    "dexterity": 20,
+    "constitution": 14,
+    "intelligence": 6,
+    "wisdom": 10,
+    "charisma": 6
+  },
+  "saves": {},
+  "skills": {},
+  "defenses": [
+    {
+      "label": "Damage Resistances",
+      "text": "lightning, thunder; bludgeoning, piercing, and slashing from nonmagical attacks"
+    },
+    {
+      "label": "Damage Immunities",
+      "text": "poison"
+    },
+    {
+      "label": "Condition Immunities",
+      "text": "exhaustion, grappled, paralyzed, petrified, poisoned, prone, restrained, unconscious"
+    }
+  ],
+  "senses": "darkvision 60 ft., passive Perception 10",
+  "languages": "Auran",
+  "description": "",
+  "legendaryDescription": "",
+  "traits": [
+    {
+      "name": "Air Form",
+      "description": "The elemental can enter a hostile creature’s space and stop there. It can move through a space as narrow as 1 inch wide without squeezing."
+    }
+  ],
+  "actions": [
+    {
+      "name": "Multiattack",
+      "section": "ACTION",
+      "order": 0,
+      "description": "The elemental makes two slam attacks.",
+      "attacks": []
+    },
+    {
+      "name": "Slam",
+      "section": "ACTION",
+      "order": 1,
+      "description": "Melee Weapon Attack: +8 to hit, reach 5 ft., one target. Hit: 14 (2d8 + 5) bludgeoning damage.",
+      "attacks": [
+        {
+          "attack_type": "WEAPON",
+          "damage_bonus": 5,
+          "damage_die_count": 2,
+          "damage_die_type": "D8",
+          "damage_type": "bludgeoning",
+          "distance_unit": null,
+          "extra_damage_bonus": null,
+          "extra_damage_die_count": null,
+          "extra_damage_die_type": null,
+          "extra_damage_type": null,
+          "long_range": null,
+          "name": "Slam attack",
+          "parent": "srd_air-elemental_slam",
+          "range": null,
+          "reach": 5,
+          "target_creature_only": false,
+          "to_hit_mod": 8
+        }
+      ]
+    },
+    {
+      "name": "Whirlwind (Recharge 4–6)",
+      "section": "ACTION",
+      "order": 2,
+      "description": "Each creature in the elemental’s space must make a DC 13 Strength saving throw. On a failure, a target takes 15 (3d8 + 2) bludgeoning damage and is flung up 20 feet away from the elemental in a random direction and knocked prone. If a thrown target strikes an object, such as a wall or floor, the target takes 3 (1d6) bludgeoning damage for every 10 feet it was thrown. If the target is thrown at another creature, that creature must succeed on a DC 13 Dexterity saving throw or take the same damage and be knocked prone. If the saving throw is successful, the target takes half the bludgeoning damage and isn’t flung away or knocked prone.",
+      "attacks": []
+    }
+  ],
+  "typeLine": "Large elemental, neutral",
+  "experiencePoints": 1800,
+  "sourcePages": [
+    305,
+    306
+  ],
+  "reviewStatus": "reviewed",
+  "reviewEvidence": {
+    "source": {
+      "book": "SRD 5.1",
+      "sha256": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+      "pages": [
+        305,
+        306
+      ],
+      "url": "https://media.wizards.com/2023/downloads/dnd/SRD_CC_v5.1.pdf"
+    },
+    "contentHash": "4f90d7405ee836205d6daa842ab028d54d6eec38bfddb77607bff83275292e0a",
+    "method": "Complete field-by-field and ordered digital source comparison; source-image review of substantive differences and variants.",
+    "checks": [
+      "Every source stat block located independently by printed heading and column order.",
+      "All ability scores and printed modifiers, AC, HP/dice, movement, saves, skills, defenses, senses, languages, CR and XP compared.",
+      "Complete feature wording and usage limits retained in source order with separate action, reaction, and legendary-action sections.",
+      "Printed discrepancies checked on source images: bear attacks, dragon movement, Solar death threshold, devil CR/immunities, swarm skills, NPC HP/skills, Kraken attacks, Purple Worm attacks, Assassin damage and Harpy/Werewolf wording.",
+      "Structured attack hit bonuses, reach, ranges, and primary damage synchronized with source text."
+    ]
+  }
+}

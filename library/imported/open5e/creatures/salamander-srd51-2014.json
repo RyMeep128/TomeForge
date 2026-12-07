@@ -4,7 +4,8 @@
   "name": "Salamander",
   "edition": "2014",
   "source": {
-    "book": "SRD 5.1"
+    "book": "SRD 5.1",
+    "page": 344
   },
   "provenance": {
     "provider": "Open5e",
@@ -58,7 +59,7 @@
   "traits": [
     {
       "name": "Heated Body",
-      "description": "A creature that touches the salamander or hits it with a melee attack while within 5 ft. of it takes 7 (2d6) fire damage."
+      "description": "A creature that touches the salamander or hits it with a melee attack while within 5 feet of it takes 7 (2d6) fire damage."
     },
     {
       "name": "Heated Weapons",
@@ -68,29 +69,29 @@
   "actions": [
     {
       "name": "Multiattack",
-      "description": "The salamander makes two attacks: one with its spear and one with its tail.",
       "section": "ACTION",
       "order": 0,
+      "description": "The salamander makes two attacks: one with its spear and one with its tail.",
       "attacks": []
     },
     {
       "name": "Spear",
-      "description": "Melee or Ranged Weapon Attack: +7 to hit, reach 5 ft. or range 20/60 ft., one target. Hit: 11 (2d6 + 4) piercing damage, or 13 (2d8 + 4) piercing damage if used with two hands to make a melee attack, plus 3 (1d6) fire damage.",
       "section": "ACTION",
       "order": 1,
+      "description": "Melee or Ranged Weapon Attack: +7 to hit, reach 5 ft. or range 20 ft./60 ft., one target. Hit: 11 (2d6 + 4) piercing damage, or 13 (2d8 + 4) piercing damage if used with two hands to make a melee attack, plus 3 (1d6) fire damage.",
       "attacks": [
         {
           "attack_type": "WEAPON",
-          "damage_bonus": null,
+          "damage_bonus": 4,
           "damage_die_count": 2,
-          "damage_die_type": "D8",
+          "damage_die_type": "D6",
           "damage_type": "piercing",
           "distance_unit": null,
           "extra_damage_bonus": null,
           "extra_damage_die_count": null,
           "extra_damage_die_type": null,
           "extra_damage_type": "fire",
-          "long_range": 60,
+          "long_range": null,
           "name": "Spear Melee attack",
           "parent": "srd_salamander_spear",
           "range": 20,
@@ -100,7 +101,7 @@
         },
         {
           "attack_type": "WEAPON",
-          "damage_bonus": null,
+          "damage_bonus": 4,
           "damage_die_count": 2,
           "damage_die_type": "D6",
           "damage_type": "piercing",
@@ -109,11 +110,11 @@
           "extra_damage_die_count": null,
           "extra_damage_die_type": null,
           "extra_damage_type": "fire",
-          "long_range": 60,
+          "long_range": null,
           "name": "Spear Ranged attack",
           "parent": "srd_salamander_spear",
           "range": 20,
-          "reach": null,
+          "reach": 5,
           "target_creature_only": false,
           "to_hit_mod": 7
         }
@@ -121,13 +122,13 @@
     },
     {
       "name": "Tail",
-      "description": "Melee Weapon Attack: +7 to hit, reach 10 ft., one target. Hit: 11 (2d6 + 4) bludgeoning damage plus 7 (2d6) fire damage, and the target is grappled (escape DC 14). Until this grapple ends, the target is restrained, the salamander can automatically hit the target with its tail, and the salamander can't make tail attacks against other targets.",
       "section": "ACTION",
       "order": 2,
+      "description": "Melee Weapon Attack: +7 to hit, reach 10 ft., one target. Hit: 11 (2d6 + 4) bludgeoning damage plus 7 (2d6) fire damage, and the target is grappled (escape DC 14). Until this grapple ends, the target is restrained, the salamander can automatically hit the target with its tail, and the salamander can’t make tail attacks against other targets.",
       "attacks": [
         {
           "attack_type": "WEAPON",
-          "damage_bonus": null,
+          "damage_bonus": 4,
           "damage_die_count": 2,
           "damage_die_type": "D6",
           "damage_type": "bludgeoning",
@@ -146,5 +147,30 @@
         }
       ]
     }
-  ]
+  ],
+  "typeLine": "Large elemental, neutral evil",
+  "experiencePoints": 1800,
+  "sourcePages": [
+    344
+  ],
+  "reviewStatus": "reviewed",
+  "reviewEvidence": {
+    "source": {
+      "book": "SRD 5.1",
+      "sha256": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+      "pages": [
+        344
+      ],
+      "url": "https://media.wizards.com/2023/downloads/dnd/SRD_CC_v5.1.pdf"
+    },
+    "contentHash": "a50c173266e8241e22b4a445e39acbb4a775f818fd20f9d759b6e23246697a27",
+    "method": "Complete field-by-field and ordered digital source comparison; source-image review of substantive differences and variants.",
+    "checks": [
+      "Every source stat block located independently by printed heading and column order.",
+      "All ability scores and printed modifiers, AC, HP/dice, movement, saves, skills, defenses, senses, languages, CR and XP compared.",
+      "Complete feature wording and usage limits retained in source order with separate action, reaction, and legendary-action sections.",
+      "Printed discrepancies checked on source images: bear attacks, dragon movement, Solar death threshold, devil CR/immunities, swarm skills, NPC HP/skills, Kraken attacks, Purple Worm attacks, Assassin damage and Harpy/Werewolf wording.",
+      "Structured attack hit bonuses, reach, ranges, and primary damage synchronized with source text."
+    ]
+  }
 }

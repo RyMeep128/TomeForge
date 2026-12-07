@@ -4,7 +4,8 @@
   "name": "Fire Giant",
   "edition": "2014",
   "source": {
-    "book": "SRD 5.1"
+    "book": "SRD 5.1",
+    "page": 312
   },
   "provenance": {
     "provider": "Open5e",
@@ -15,7 +16,7 @@
     "corrections": []
   },
   "size": "Huge",
-  "type": "Giant (Giants)",
+  "type": "Giant",
   "alignment": "lawful evil",
   "cr": 9,
   "armorClass": 18,
@@ -58,20 +59,20 @@
   "actions": [
     {
       "name": "Multiattack",
-      "description": "The giant makes two greatsword attacks.",
       "section": "ACTION",
       "order": 0,
+      "description": "The giant makes two greatsword attacks.",
       "attacks": []
     },
     {
       "name": "Greatsword",
-      "description": "Melee Weapon Attack: +11 to hit, reach 10 ft., one target. Hit: 28 (6d6 + 7) slashing damage.",
       "section": "ACTION",
       "order": 1,
+      "description": "Melee Weapon Attack: +11 to hit, reach 10 ft., one target. Hit: 28 (6d6 + 7) slashing damage.",
       "attacks": [
         {
           "attack_type": "WEAPON",
-          "damage_bonus": null,
+          "damage_bonus": 7,
           "damage_die_count": 6,
           "damage_die_type": "D6",
           "damage_type": "slashing",
@@ -92,13 +93,13 @@
     },
     {
       "name": "Rock",
-      "description": "Ranged Weapon Attack: +11 to hit, range 60/240 ft., one target. Hit: 29 (4d10 + 7) bludgeoning damage.",
       "section": "ACTION",
       "order": 2,
+      "description": "Ranged Weapon Attack: +11 to hit, range 60/240 ft., one target. Hit: 29 (4d10 + 7) bludgeoning damage.",
       "attacks": [
         {
           "attack_type": "WEAPON",
-          "damage_bonus": null,
+          "damage_bonus": 7,
           "damage_die_count": 4,
           "damage_die_type": "D10",
           "damage_type": "bludgeoning",
@@ -117,5 +118,32 @@
         }
       ]
     }
-  ]
+  ],
+  "typeLine": "Huge giant, lawful evil",
+  "experiencePoints": 5000,
+  "sourcePages": [
+    312,
+    313
+  ],
+  "reviewStatus": "reviewed",
+  "reviewEvidence": {
+    "source": {
+      "book": "SRD 5.1",
+      "sha256": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+      "pages": [
+        312,
+        313
+      ],
+      "url": "https://media.wizards.com/2023/downloads/dnd/SRD_CC_v5.1.pdf"
+    },
+    "contentHash": "2df0ec40a5351112d4620c210f57897c72cff9afb83414bee35597b84a1ec939",
+    "method": "Complete field-by-field and ordered digital source comparison; source-image review of substantive differences and variants.",
+    "checks": [
+      "Every source stat block located independently by printed heading and column order.",
+      "All ability scores and printed modifiers, AC, HP/dice, movement, saves, skills, defenses, senses, languages, CR and XP compared.",
+      "Complete feature wording and usage limits retained in source order with separate action, reaction, and legendary-action sections.",
+      "Printed discrepancies checked on source images: bear attacks, dragon movement, Solar death threshold, devil CR/immunities, swarm skills, NPC HP/skills, Kraken attacks, Purple Worm attacks, Assassin damage and Harpy/Werewolf wording.",
+      "Structured attack hit bonuses, reach, ranges, and primary damage synchronized with source text."
+    ]
+  }
 }

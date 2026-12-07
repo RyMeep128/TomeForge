@@ -1,0 +1,178 @@
+{
+  "kind": "creature",
+  "id": "balor-srd51-2014",
+  "name": "Balor",
+  "edition": "2014",
+  "source": {
+    "book": "SRD 5.1",
+    "page": 270
+  },
+  "provenance": {
+    "provider": "Open5e",
+    "upstreamId": "srd_balor",
+    "url": "https://github.com/open5e/open5e-api/tree/7d21c969d9290259a04ab678addc6c758f4ffa03/data/v2/wizards-of-the-coast/srd-2014",
+    "revision": "7d21c969d9290259a04ab678addc6c758f4ffa03",
+    "license": "CC-BY-4.0",
+    "corrections": []
+  },
+  "size": "Huge",
+  "type": "Fiend (demon)",
+  "alignment": "chaotic evil",
+  "cr": 19,
+  "armorClass": 19,
+  "armorDetail": "natural armor",
+  "hitPoints": 262,
+  "hitDice": "21d12+126",
+  "speed": {
+    "walk": 40,
+    "fly": 80
+  },
+  "hover": false,
+  "swarm": false,
+  "abilities": {
+    "strength": 26,
+    "dexterity": 15,
+    "constitution": 22,
+    "intelligence": 20,
+    "wisdom": 16,
+    "charisma": 22
+  },
+  "saves": {
+    "Strength": 14,
+    "Constitution": 12,
+    "Wisdom": 9,
+    "Charisma": 12
+  },
+  "skills": {},
+  "defenses": [
+    {
+      "label": "Damage Resistances",
+      "text": "cold, lightning; bludgeoning, piercing, and slashing from nonmagical attacks"
+    },
+    {
+      "label": "Damage Immunities",
+      "text": "fire, poison"
+    },
+    {
+      "label": "Condition Immunities",
+      "text": "poisoned"
+    }
+  ],
+  "senses": "truesight 120 ft., passive Perception 13",
+  "languages": "Abyssal, telepathy 120 ft.",
+  "description": "",
+  "legendaryDescription": "",
+  "traits": [
+    {
+      "name": "Death Throes",
+      "description": "When the balor dies, it explodes, and each creature within 30 feet of it must make a DC 20 Dexterity saving throw, taking 70 (20d6) fire damage on a failed save, or half as much damage on a successful one. The explosion ignites flammable objects in that area that aren’t being worn or carried, and it destroys the balor’s weapons."
+    },
+    {
+      "name": "Fire Aura",
+      "description": "At the start of each of the balor’s turns, each creature within 5 feet of it takes 10 (3d6) fire damage, and flammable objects in the aura that aren’t being worn or carried ignite. A creature that touches the balor or hits it with a melee attack while within 5 feet of it takes 10 (3d6) fire damage."
+    },
+    {
+      "name": "Magic Resistance",
+      "description": "The balor has advantage on saving throws against spells and other magical effects."
+    },
+    {
+      "name": "Magic Weapons",
+      "description": "The balor’s weapon attacks are magical."
+    }
+  ],
+  "actions": [
+    {
+      "name": "Multiattack",
+      "section": "ACTION",
+      "order": 0,
+      "description": "The balor makes two attacks: one with its longsword and one with its whip.",
+      "attacks": []
+    },
+    {
+      "name": "Longsword",
+      "section": "ACTION",
+      "order": 1,
+      "description": "Melee Weapon Attack: +14 to hit, reach 10 ft., one target. Hit: 21 (3d8 + 8) slashing damage plus 13 (3d8) lightning damage. If the balor scores a critical hit, it rolls damage dice three times, instead of twice.",
+      "attacks": [
+        {
+          "attack_type": "WEAPON",
+          "damage_bonus": 8,
+          "damage_die_count": 3,
+          "damage_die_type": "D8",
+          "damage_type": "slashing",
+          "distance_unit": null,
+          "extra_damage_bonus": null,
+          "extra_damage_die_count": null,
+          "extra_damage_die_type": null,
+          "extra_damage_type": "lightning",
+          "long_range": null,
+          "name": "Longsword attack",
+          "parent": "srd_balor_longsword",
+          "range": null,
+          "reach": 10,
+          "target_creature_only": false,
+          "to_hit_mod": 14
+        }
+      ]
+    },
+    {
+      "name": "Whip",
+      "section": "ACTION",
+      "order": 2,
+      "description": "Melee Weapon Attack: +14 to hit, reach 30 ft., one target. Hit: 15 (2d6 + 8) slashing damage plus 10 (3d6) fire damage, and the target must succeed on a DC 20 Strength saving throw or be pulled up to 25 feet toward the balor.",
+      "attacks": [
+        {
+          "attack_type": "WEAPON",
+          "damage_bonus": 8,
+          "damage_die_count": 2,
+          "damage_die_type": "D6",
+          "damage_type": "slashing",
+          "distance_unit": null,
+          "extra_damage_bonus": null,
+          "extra_damage_die_count": null,
+          "extra_damage_die_type": null,
+          "extra_damage_type": "fire",
+          "long_range": null,
+          "name": "Whip attack",
+          "parent": "srd_balor_whip",
+          "range": null,
+          "reach": 30,
+          "target_creature_only": false,
+          "to_hit_mod": 14
+        }
+      ]
+    },
+    {
+      "name": "Teleport",
+      "section": "ACTION",
+      "order": 3,
+      "description": "The balor magically teleports, along with any equipment it is wearing or carrying, up to 120 feet to an unoccupied space it can see.",
+      "attacks": []
+    }
+  ],
+  "typeLine": "Huge fiend (demon), chaotic evil",
+  "experiencePoints": 22000,
+  "sourcePages": [
+    270
+  ],
+  "reviewStatus": "reviewed",
+  "reviewEvidence": {
+    "source": {
+      "book": "SRD 5.1",
+      "sha256": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+      "pages": [
+        270
+      ],
+      "url": "https://media.wizards.com/2023/downloads/dnd/SRD_CC_v5.1.pdf"
+    },
+    "contentHash": "6f993752e90bb21723d8b3cc450a50c8dc47ccf74bbc8114dcf35d6264cc86c0",
+    "method": "Complete field-by-field and ordered digital source comparison; source-image review of substantive differences and variants.",
+    "checks": [
+      "Every source stat block located independently by printed heading and column order.",
+      "All ability scores and printed modifiers, AC, HP/dice, movement, saves, skills, defenses, senses, languages, CR and XP compared.",
+      "Complete feature wording and usage limits retained in source order with separate action, reaction, and legendary-action sections.",
+      "Printed discrepancies checked on source images: bear attacks, dragon movement, Solar death threshold, devil CR/immunities, swarm skills, NPC HP/skills, Kraken attacks, Purple Worm attacks, Assassin damage and Harpy/Werewolf wording.",
+      "Structured attack hit bonuses, reach, ranges, and primary damage synchronized with source text."
+    ]
+  }
+}

@@ -1,0 +1,102 @@
+{
+  "id": "oath-of-devotion-subclass-srd51-2014-table-1",
+  "name": "Oath of Devotion: table 1",
+  "type": "table",
+  "subtype": null,
+  "ruleset": "2014",
+  "schemaVersion": 1,
+  "source": {
+    "book": "SRD 5.1",
+    "bookCode": "SRD51",
+    "pages": [
+      32,
+      33,
+      34
+    ],
+    "publisher": "Wizards of the Coast",
+    "publicationYear": null
+  },
+  "origin": "official",
+  "author": null,
+  "license": {
+    "type": "CC-BY-4.0",
+    "redistributable": true
+  },
+  "tags": null,
+  "aliases": [],
+  "relationships": [
+    {
+      "type": "belongs_to",
+      "targetId": "oath-of-devotion-subclass-srd51-2014",
+      "external": false,
+      "conditions": []
+    }
+  ],
+  "replaces": null,
+  "replacedBy": null,
+  "status": {
+    "transcribed": true,
+    "reviewed": true,
+    "verified": false
+  },
+  "unknowns": {
+    "content.caption": "not_extracted",
+    "source.publicationYear": "not_extracted",
+    "author": "not_extracted",
+    "subtype": "not_extracted",
+    "tags": "not_extracted",
+    "replaces": "not_extracted",
+    "replacedBy": "not_extracted"
+  },
+  "enrichment": {
+    "version": 1,
+    "inputHash": "7dbd861d09a6e416733b571436de52a5ecaa234f33025678d821cb4c7e7e0dd6",
+    "verifiedFields": [],
+    "evidence": []
+  },
+  "provenance": {
+    "provider": "Official SRD PDF",
+    "upstreamId": "SRD 5.1:32:Oath of Devotion",
+    "url": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf",
+    "revision": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+    "license": "CC-BY-4.0",
+    "corrections": [
+      "Normalized line wraps; reconstructed reading order. Machine extraction requires source-image review."
+    ]
+  },
+  "transcription": null,
+  "sections": [],
+  "tables": [],
+  "content": {
+    "caption": null,
+    "columns": [
+      "Paladin Level",
+      "Spells"
+    ],
+    "rows": [
+      [
+        "3rd",
+        "protection from evil and good, sanctuary"
+      ],
+      [
+        "5th",
+        "lesser restoration, zone of truth"
+      ],
+      [
+        "9th",
+        "beacon of hope, dispel magic"
+      ],
+      [
+        "13th",
+        "freedom of movement, guardian of faith"
+      ],
+      [
+        "17th",
+        "commune, flame strike"
+      ]
+    ],
+    "markdown": "| Paladin Level | Spells |\n| --- | --- |\n| 3rd | protection from evil and good, sanctuary |\n| 5th | lesser restoration, zone of truth |\n| 9th | beacon of hope, dispel magic |\n| 13th | freedom of movement, guardian of faith |\n| 17th | commune, flame strike |\n",
+    "parentSectionId": "oath-of-devotion-subclass-srd51-2014",
+    "description": "| Paladin Level | Spells |\n| --- | --- |\n| 3rd | protection from evil and good, sanctuary |\n| 5th | lesser restoration, zone of truth |\n| 9th | beacon of hope, dispel magic |\n| 13th | freedom of movement, guardian of faith |\n| 17th | commune, flame strike |\n"
+  }
+}

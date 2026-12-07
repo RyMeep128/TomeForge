@@ -20,7 +20,7 @@
   "aliases": [],
   "reprints": [],
   "srd51Status": "SRD/SKIP",
-  "reviewStatus": "transcribed",
+  "reviewStatus": "reviewed",
   "provenance": {
     "provider": "Open5e",
     "upstreamId": "bead-of-force",
@@ -33,5 +33,24 @@
     "url": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf",
     "page": 211,
     "method": "Official metadata and normalized full-entry token comparison; documented corrections applied."
+  },
+  "sourcePages": [
+    211
+  ],
+  "reviewEvidence": {
+    "source": {
+      "book": "SRD 5.1",
+      "sha256": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+      "pages": [
+        211
+      ],
+      "url": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf"
+    },
+    "contentHash": "a02519cf92f7dd1fba7f5bd7a2be574d8e18d67acda89779a1ba597b733e1b45",
+    "method": "Whole-entry source comparison with separate image review of non-linear tables and stat panels.",
+    "checks": [
+      "Category, rarity, and attunement compared to complete official metadata.",
+      "Complete ordered source wording, quantities, dice, and signs compared."
+    ]
   }
 }

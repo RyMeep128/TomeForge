@@ -1,0 +1,42 @@
+{
+  "kind": "feat",
+  "id": "grappler-feat-srd51-2014",
+  "name": "Grappler",
+  "edition": "2014",
+  "source": {
+    "book": "SRD 5.1",
+    "page": 75
+  },
+  "sourcePages": [
+    75
+  ],
+  "reviewStatus": "reviewed",
+  "body": "Prerequisite: Strength 13 or higher You’ve developed the skills necessary to hold your own in close--quarters grappling. You gain the following benefits:\n\n- You have advantage on attack rolls against a\n\ncreature you are grappling.\n\n- You can use your action to try to pin a creature\n\ngrappled by you. To do so, make another grapple check. If you succeed, you and the creature are both restrained until the grapple ends.",
+  "provenance": {
+    "provider": "Official SRD PDF",
+    "upstreamId": "SRD 5.1:75:Grappler",
+    "url": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf",
+    "revision": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+    "license": "CC-BY-4.0",
+    "corrections": [
+      "Normalized line wraps; reconstructed reading order. Machine extraction requires source-image review."
+    ]
+  },
+  "reviewEvidence": {
+    "source": {
+      "book": "SRD 5.1",
+      "sha256": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+      "pages": [
+        75
+      ],
+      "url": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf"
+    },
+    "contentHash": "cfcaa65b305fd16da29f17819414ff2c6c6edc0cefa341e56afc3a99defbc15f",
+    "method": "Complete ordered digital source comparison for an entry without non-linear tables.",
+    "checks": [
+      "Full source heading and exact section boundaries checked.",
+      "Complete ordered wording, numbers, dice, and arithmetic signs match the official source.",
+      "No table cells are inferred or excluded from this entry."
+    ]
+  }
+}

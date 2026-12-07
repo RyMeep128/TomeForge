@@ -4,7 +4,8 @@
   "name": "Ancient Silver Dragon",
   "edition": "2014",
   "source": {
-    "book": "SRD 5.1"
+    "book": "SRD 5.1",
+    "page": 301
   },
   "provenance": {
     "provider": "Open5e",
@@ -15,7 +16,7 @@
     "corrections": []
   },
   "size": "Gargantuan",
-  "type": "Dragon (Dragons, Metallic)",
+  "type": "Dragon",
   "alignment": "lawful good",
   "cr": 23,
   "armorClass": 22,
@@ -57,7 +58,7 @@
   "senses": "blindsight 60 ft., darkvision 120 ft., passive Perception 26",
   "languages": "Common, Draconic",
   "description": "",
-  "legendaryDescription": "The dragon can take 3 legendary actions, choosing from the options below. Only one legendary action option can be used at a time and only at the end of another creature's turn. The dragon regains spent legendary actions at the start of its turn.",
+  "legendaryDescription": "The dragon can take 3 legendary actions, choosing from the options below. Only one legendary action option can be used at a time and only at the end of another creature’s turn. The dragon regains spent legendary actions at the start of its turn.",
   "traits": [
     {
       "name": "Legendary Resistance (3/Day)",
@@ -66,29 +67,21 @@
   ],
   "actions": [
     {
-      "name": "Detect",
-      "description": "The dragon makes a Wisdom (Perception) check.",
-      "section": "LEGENDARY_ACTION",
-      "order": 0,
-      "cost": 1,
-      "attacks": []
-    },
-    {
       "name": "Multiattack",
-      "description": "The dragon can use its Frightful Presence. It then makes three attacks: one with its bite and two with its claws.",
       "section": "ACTION",
       "order": 0,
+      "description": "The dragon can use its Frightful Presence. It then makes three attacks: one with its bite and two with its claws.",
       "attacks": []
     },
     {
       "name": "Bite",
-      "description": "Melee Weapon Attack: +17 to hit, reach 15 ft., one target. Hit: 21 (2d10 + 10) piercing damage.",
       "section": "ACTION",
       "order": 1,
+      "description": "Melee Weapon Attack: +17 to hit, reach 15 ft., one target. Hit: 21 (2d10 + 10) piercing damage.",
       "attacks": [
         {
           "attack_type": "WEAPON",
-          "damage_bonus": null,
+          "damage_bonus": 10,
           "damage_die_count": 2,
           "damage_die_type": "D10",
           "damage_type": "piercing",
@@ -108,22 +101,14 @@
       ]
     },
     {
-      "name": "Tail Attack",
-      "description": "The dragon makes a tail attack.",
-      "section": "LEGENDARY_ACTION",
-      "order": 1,
-      "cost": 1,
-      "attacks": []
-    },
-    {
       "name": "Claw",
-      "description": "Melee Weapon Attack: +17 to hit, reach 10 ft., one target. Hit: 17 (2d6 + 10) slashing damage.",
       "section": "ACTION",
       "order": 2,
+      "description": "Melee Weapon Attack: +17 to hit, reach 10 ft., one target. Hit: 17 (2d6 + 10) slashing damage.",
       "attacks": [
         {
           "attack_type": "WEAPON",
-          "damage_bonus": null,
+          "damage_bonus": 10,
           "damage_die_count": 2,
           "damage_die_type": "D6",
           "damage_type": "slashing",
@@ -143,22 +128,14 @@
       ]
     },
     {
-      "name": "Wing Attack",
-      "description": "The dragon beats its wings. Each creature within 15 ft. of the dragon must succeed on a DC 25 Dexterity saving throw or take 17 (2d6 + 10) bludgeoning damage and be knocked prone. The dragon can then fly up to half its flying speed.",
-      "section": "LEGENDARY_ACTION",
-      "order": 2,
-      "cost": 2,
-      "attacks": []
-    },
-    {
       "name": "Tail",
-      "description": "Melee Weapon Attack: +17 to hit, reach 20 ft., one target. Hit: 19 (2d8 + 10) bludgeoning damage.",
       "section": "ACTION",
       "order": 3,
+      "description": "Melee Weapon Attack: +17 to hit, reach 20 ft., one target. Hit: 19 (2d8 + 10) bludgeoning damage.",
       "attacks": [
         {
           "attack_type": "WEAPON",
-          "damage_bonus": null,
+          "damage_bonus": 10,
           "damage_die_count": 2,
           "damage_die_type": "D8",
           "damage_type": "bludgeoning",
@@ -179,24 +156,73 @@
     },
     {
       "name": "Frightful Presence",
-      "description": "Each creature of the dragon's choice that is within 120 feet of the dragon and aware of it must succeed on a DC 21 Wisdom saving throw or become frightened for 1 minute. A creature can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success. If a creature's saving throw is successful or the effect ends for it, the creature is immune to the dragon's Frightful Presence for the next 24 hours.",
       "section": "ACTION",
       "order": 4,
+      "description": "Each creature of the dragon’s choice that is within 120 feet of the dragon and aware of it must succeed on a DC 21 Wisdom saving throw or become frightened for 1 minute. A creature can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success. If a creature’s saving throw is successful or the effect ends for it, the creature is immune to the dragon’s Frightful Presence for the next 24 hours.",
       "attacks": []
     },
     {
-      "name": "Breath Weapons",
-      "description": "The dragon uses one of the following breath weapons.\n\n**Cold Breath.** The dragon exhales an icy blast in a 90-foot cone. Each creature in that area must make a DC 24 Constitution saving throw, taking 67 (15d8) cold damage on a failed save, or half as much damage on a successful one.\n\n **Paralyzing Breath.** The dragon exhales paralyzing gas in a 90-foot cone. Each creature in that area must succeed on a DC 24 Constitution saving throw or be paralyzed for 1 minute. A creature can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success.",
+      "name": "Breath Weapons (Recharge 5–6)",
       "section": "ACTION",
       "order": 5,
+      "description": "The dragon uses one of the following breath weapons. Cold Breath. The dragon exhales an icy blast in a 90--- foot cone. Each creature in that area must make a DC 24 Constitution saving throw, taking 67 (15d8) cold damage on a failed save, or half as much damage on a successful one. Paralyzing Breath. The dragon exhales paralyzing gas in a 90---foot cone. Each creature in that area must succeed on a DC 24 Constitution saving throw or be paralyzed for 1 minute. A creature can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success.",
       "attacks": []
     },
     {
       "name": "Change Shape",
-      "description": "The dragon magically polymorphs into a humanoid or beast that has a challenge rating no higher than its own, or back into its true form. It reverts to its true form if it dies. Any equipment it is wearing or carrying is absorbed or borne by the new form (the dragon's choice).\nIn a new form, the dragon retains its alignment, hit points, Hit Dice, ability to speak, proficiencies, Legendary Resistance, lair actions, and Intelligence, Wisdom, and Charisma scores, as well as this action. Its statistics and capabilities are otherwise replaced by those of the new form, except any class features or legendary actions of that form.",
       "section": "ACTION",
       "order": 6,
+      "description": "The dragon magically polymorphs into a humanoid or beast that has a challenge rating no higher than its own, or back into its true form. It reverts to its true form if it dies. Any equipment it is wearing or carrying is absorbed or borne by the new form (the dragon’s choice). In a new form, the dragon retains its alignment, hit points, Hit Dice, ability to speak, proficiencies, Legendary Resistance, lair actions, and Intelligence, Wisdom, and Charisma scores, as well as this action. Its statistics and capabilities are otherwise replaced by those of the new form, except any class features or legendary actions of that form.",
+      "attacks": []
+    },
+    {
+      "name": "Detect",
+      "section": "LEGENDARY_ACTION",
+      "order": 0,
+      "description": "The dragon makes a Wisdom (Perception) check.",
+      "attacks": []
+    },
+    {
+      "name": "Tail Attack",
+      "section": "LEGENDARY_ACTION",
+      "order": 1,
+      "description": "The dragon makes a tail attack.",
+      "attacks": []
+    },
+    {
+      "name": "Wing Attack",
+      "section": "LEGENDARY_ACTION",
+      "order": 2,
+      "cost": 2,
+      "description": "The dragon beats its wings. Each creature within 15 feet of the dragon must succeed on a DC 25 Dexterity saving throw or take 17 (2d6 + 10) bludgeoning damage and be knocked prone. The dragon can then fly up to half its flying speed.",
       "attacks": []
     }
-  ]
+  ],
+  "typeLine": "Gargantuan dragon, lawful good",
+  "experiencePoints": 50000,
+  "sourcePages": [
+    301,
+    302
+  ],
+  "reviewStatus": "reviewed",
+  "reviewEvidence": {
+    "source": {
+      "book": "SRD 5.1",
+      "sha256": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+      "pages": [
+        301,
+        302
+      ],
+      "url": "https://media.wizards.com/2023/downloads/dnd/SRD_CC_v5.1.pdf"
+    },
+    "contentHash": "02b08f5a65b904a47645b0fc745cb526f036d18add23c324ecce012d53b8a9ea",
+    "method": "Complete field-by-field and ordered digital source comparison; source-image review of substantive differences and variants.",
+    "checks": [
+      "Every source stat block located independently by printed heading and column order.",
+      "All ability scores and printed modifiers, AC, HP/dice, movement, saves, skills, defenses, senses, languages, CR and XP compared.",
+      "Complete feature wording and usage limits retained in source order with separate action, reaction, and legendary-action sections.",
+      "Printed discrepancies checked on source images: bear attacks, dragon movement, Solar death threshold, devil CR/immunities, swarm skills, NPC HP/skills, Kraken attacks, Purple Worm attacks, Assassin damage and Harpy/Werewolf wording.",
+      "Structured attack hit bonuses, reach, ranges, and primary damage synchronized with source text."
+    ]
+  }
 }

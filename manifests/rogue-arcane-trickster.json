@@ -3150,7 +3150,11 @@
         "pages": "201-205"
       },
       "status": "source-reviewed",
-      "category": "rules"
+      "category": "rules",
+      "recordIds": [
+        "what-is-a-spell-rules-srd51-2014",
+        "casting-a-spell-rules-srd51-2014"
+      ]
     },
     {
       "kind": "rules",
@@ -3160,7 +3164,10 @@
         "pages": "210-211"
       },
       "status": "source-reviewed",
-      "category": "rules"
+      "category": "rules",
+      "recordIds": [
+        "wizard-spell-list-rules-phb-2014"
+      ]
     },
     {
       "kind": "rules",
@@ -3170,7 +3177,10 @@
         "pages": "75"
       },
       "status": "source-reviewed",
-      "category": "rules"
+      "category": "rules",
+      "recordIds": [
+        "optional-class-features-rules-tcoe-2014-p75"
+      ]
     }
   ]
 }

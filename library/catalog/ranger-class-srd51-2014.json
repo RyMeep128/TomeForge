@@ -1,0 +1,1004 @@
+{
+  "id": "ranger-class-srd51-2014",
+  "name": "Ranger",
+  "type": "class",
+  "subtype": null,
+  "ruleset": "2014",
+  "schemaVersion": 1,
+  "source": {
+    "book": "SRD 5.1",
+    "bookCode": "SRD51",
+    "pages": [
+      35,
+      36,
+      37
+    ],
+    "publisher": "Wizards of the Coast",
+    "publicationYear": null
+  },
+  "origin": "official",
+  "author": null,
+  "license": {
+    "type": "CC-BY-4.0",
+    "redistributable": true
+  },
+  "tags": null,
+  "aliases": null,
+  "relationships": [
+    {
+      "type": "references",
+      "targetId": "multiclassing-rules-srd51-2014",
+      "conditions": [],
+      "external": false
+    },
+    {
+      "type": "grants",
+      "targetId": "ranger-class-srd51-2014-feature-1-favored-enemy",
+      "conditions": [],
+      "external": false
+    },
+    {
+      "type": "grants",
+      "targetId": "ranger-class-srd51-2014-feature-1-natural-explorer",
+      "conditions": [],
+      "external": false
+    },
+    {
+      "type": "grants",
+      "targetId": "ranger-class-srd51-2014-feature-2-fighting-style",
+      "conditions": [],
+      "external": false
+    },
+    {
+      "type": "grants",
+      "targetId": "ranger-class-srd51-2014-feature-2-spellcasting",
+      "conditions": [],
+      "external": false
+    },
+    {
+      "type": "grants",
+      "targetId": "ranger-class-srd51-2014-feature-3-ranger-archetype",
+      "conditions": [],
+      "external": false
+    },
+    {
+      "type": "grants",
+      "targetId": "ranger-class-srd51-2014-feature-3-primeval-awareness",
+      "conditions": [],
+      "external": false
+    },
+    {
+      "type": "grants",
+      "targetId": "ranger-class-srd51-2014-feature-4-ability-score-improvement",
+      "conditions": [],
+      "external": false
+    },
+    {
+      "type": "grants",
+      "targetId": "ranger-class-srd51-2014-feature-8-ability-score-improvement",
+      "conditions": [],
+      "external": false
+    },
+    {
+      "type": "grants",
+      "targetId": "ranger-class-srd51-2014-feature-12-ability-score-improvement",
+      "conditions": [],
+      "external": false
+    },
+    {
+      "type": "grants",
+      "targetId": "ranger-class-srd51-2014-feature-16-ability-score-improvement",
+      "conditions": [],
+      "external": false
+    },
+    {
+      "type": "grants",
+      "targetId": "ranger-class-srd51-2014-feature-19-ability-score-improvement",
+      "conditions": [],
+      "external": false
+    },
+    {
+      "type": "grants",
+      "targetId": "ranger-class-srd51-2014-feature-5-extra-attack",
+      "conditions": [],
+      "external": false
+    },
+    {
+      "type": "grants",
+      "targetId": "ranger-class-srd51-2014-feature-8-land-s-stride",
+      "conditions": [],
+      "external": false
+    },
+    {
+      "type": "grants",
+      "targetId": "ranger-class-srd51-2014-feature-10-hide-in-plain-sight",
+      "conditions": [],
+      "external": false
+    },
+    {
+      "type": "grants",
+      "targetId": "ranger-class-srd51-2014-feature-14-vanish",
+      "conditions": [],
+      "external": false
+    },
+    {
+      "type": "grants",
+      "targetId": "ranger-class-srd51-2014-feature-18-feral-senses",
+      "conditions": [],
+      "external": false
+    },
+    {
+      "type": "grants",
+      "targetId": "ranger-class-srd51-2014-feature-20-foe-slayer",
+      "conditions": [],
+      "external": false
+    },
+    {
+      "type": "references",
+      "targetId": "ranger-class-srd51-2014-table-1",
+      "conditions": [],
+      "external": false
+    }
+  ],
+  "replaces": null,
+  "replacedBy": null,
+  "status": {
+    "transcribed": true,
+    "reviewed": true,
+    "verified": false
+  },
+  "unknowns": {
+    "content.primaryAbilities": "not_extracted",
+    "content.spellcastingType": "not_extracted",
+    "source.publicationYear": "not_extracted",
+    "author": "not_extracted",
+    "subtype": "not_extracted",
+    "tags": "not_extracted",
+    "aliases": "not_extracted",
+    "replaces": "not_extracted",
+    "replacedBy": "not_extracted"
+  },
+  "enrichment": {
+    "version": 1,
+    "inputHash": "6ed0aa9bb202fd7c21b4a5a909741eba0a93873e990b1eb6f79d83e634a1f892",
+    "verifiedFields": [],
+    "evidence": []
+  },
+  "provenance": {
+    "provider": "Official SRD PDF",
+    "upstreamId": "SRD 5.1:35:Ranger",
+    "url": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf",
+    "revision": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+    "license": "CC-BY-4.0",
+    "corrections": [
+      "Normalized line wraps; reconstructed reading order. Machine extraction requires source-image review."
+    ]
+  },
+  "transcription": {
+    "kind": "class",
+    "id": "ranger-class-srd51-2014",
+    "name": "Ranger",
+    "edition": "2014",
+    "source": {
+      "book": "SRD 5.1",
+      "page": 35
+    },
+    "sourcePages": [
+      35,
+      36,
+      37
+    ],
+    "reviewStatus": "reviewed",
+    "body": "#### Class Features\n\nAs a ranger, you gain the following class features.\n\n#### Hit Points\n\n**Hit Dice:** 1d10 per ranger level\n\n**Hit Points at 1st Level:** 10 + your Constitution modifier\n\n**Hit Points at Higher Levels:** 1d10 (or 6) + your Constitution modifier per ranger level after 1st\n\n#### Proficiencies\n\n**Armor:** Light armor, medium armor, shields\n\n**Weapons:** Simple weapons, martial weapons\n\n**Tools:** None\n\n**Saving Throws:** Strength, Dexterity\n\n**Skills:** Choose three from Animal Handling, Athletics, Insight, Investigation, Nature, Perception, Stealth, and Survival\n\n#### Equipment\n\nYou start with the following equipment, in addition to the equipment granted by your background:\n\n- (a) scale mail or (b) leather armor\n- (a) two shortswords or (b) two simple melee weapons\n- (a) a dungeoneer’s pack or (b) an explorer’s pack\n- A longbow and a quiver of 20 arrows\n\n| Level | Proficiency Bonus | Features | Spells Known | 1st | 2nd | 3rd | 4th | 5th |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- |\n| 1st | +2 | Favored Enemy, Natural Explorer | — | — | — | — | — | — |\n| 2nd | +2 | Fighting Style, Spellcasting | 2 | 2 | — | — | — | — |\n| 3rd | +2 | Ranger Archetype, Primeval Awareness | 3 | 3 | — | — | — | — |\n| 4th | +2 | Ability Score Improvement | 3 | 3 | — | — | — | — |\n| 5th | +3 | Extra Attack | 4 | 4 | 2 | — | — | — |\n| 6th | +3 | Favored Enemy and Natural Explorer improvements | 4 | 4 | 2 | — | — | — |\n| 7th | +3 | Ranger Archetype feature | 5 | 4 | 3 | — | — | — |\n| 8th | +3 | Ability Score Improvement, Land’s Stride | 5 | 4 | 3 | — | — | — |\n| 9th | +4 | — | 6 | 4 | 3 | 2 | — | — |\n| 10th | +4 | Natural Explorer improvement, Hide in Plain Sight | 6 | 4 | 3 | 2 | — | — |\n| 11th | +4 | Ranger Archetype feature | 7 | 4 | 3 | 3 | — | — |\n| 12th | +4 | Ability Score Improvement | 7 | 4 | 3 | 3 | — | — |\n| 13th | +5 | — | 8 | 4 | 3 | 3 | 1 | — |\n| 14th | +5 | Favored Enemy improvement, Vanish | 8 | 4 | 3 | 3 | 1 | — |\n| 15th | +5 | Ranger Archetype feature | 9 | 4 | 3 | 3 | 2 | — |\n| 16th | +5 | Ability Score Improvement | 9 | 4 | 3 | 3 | 2 | — |\n| 17th | +6 | — | 10 | 4 | 3 | 3 | 3 | 1 |\n| 18th | +6 | Feral Senses | 10 | 4 | 3 | 3 | 3 | 1 |\n| 19th | +6 | Ability Score Improvement | 11 | 4 | 3 | 3 | 3 | 2 |\n| 20th | +6 | Foe Slayer | 11 | 4 | 3 | 3 | 3 | 2 |\n\n#### Favored Enemy\n\nBeginning at 1st level, you have significant experience studying, tracking, hunting, and even talking to a certain type of enemy. Choose a type of favored enemy: aberrations, beasts, celestials, constructs, dragons, elementals, fey, fiends, giants, monstrosities, oozes, plants, or undead. Alternatively, you can select two races of\n\nhumanoid (such as gnolls and orcs) as favored enemies. You have advantage on Wisdom (Survival) checks to track your favored enemies, as well as on Intelligence checks to recall information about them. When you gain this feature, you also learn one language of your choice that is spoken by your favored enemies, if they speak one at all. You choose one additional favored enemy, as well as an associated language, at 6th and 14th level. As you gain levels, your choices should reflect the types of monsters you have encountered on your adventures.\n\n#### Natural Explorer\n\nYou are particularly familiar with one type of natural environment and are adept at traveling and surviving in such regions. Choose one type of favored terrain: arctic, coast, desert, forest, grassland, mountain, or swamp. When you make an Intelligence or Wisdom check related to your favored terrain, your proficiency bonus is doubled if you are using a skill that you’re proficient in. While traveling for an hour or more in your favored terrain, you gain the following benefits:\n\n- Difficult terrain doesn’t slow your group’s travel.\n\n- Your group can’t become lost except by magical\n\nmeans.\n\n- Even when you are engaged in another activity\n\nwhile traveling (such as foraging, navigating, or tracking), you remain alert to danger.\n\n- If you are traveling alone, you can move stealthily\n\nat a normal pace.\n\n- When you forage, you find twice as much food as\n\nyou normally would.\n\n- While tracking other creatures, you also learn\n\ntheir exact number, their sizes, and how long ago they passed through the area. You choose additional favored terrain types at 6th and 10th level.\n\n#### Fighting Style\n\nAt 2nd level, you adopt a particular style of fighting as your specialty. Choose one of the following options. You can’t take a Fighting Style option more than once, even if you later get to choose again.\n\n#### Archery\n\nYou gain a +2 bonus to attack rolls you make with ranged weapons.\n\n#### Defense\n\nWhile you are wearing armor, you gain a +1 bonus to AC.\n\n#### Dueling\n\nWhen you are wielding a melee weapon in one hand and no other weapons, you gain a +2 bonus to damage rolls with that weapon.\n\n#### Two-Weapon Fighting\n\nWhen you engage in two--weapon fighting, you can add your ability modifier to the damage of the second attack.\n\n#### Spellcasting\n\nBy the time you reach 2nd level, you have learned to use the magical essence of nature to cast spells, much as a druid does.\n\n#### Spell Slots\n\nThe Ranger table shows how many spell slots you have to cast your spells of 1st level and higher. To cast one of these spells, you must expend a slot of the spell’s level or higher. You regain all expended spell slots when you finish a long rest. For example, if you know the 1st--level spell animal friendship and have a 1st--level and a 2nd--level spell slot available, you can cast animal friendship using either slot.\n\n#### Spells Known of 1st Level and Higher\n\nYou know two 1st--level spells of your choice from the ranger spell list. The Spells Known column of the Ranger table shows when you learn more ranger spells of your choice. Each of these spells must be of a level for which you have spell slots. For instance, when you reach 5th level in this class, you can learn one new spell of 1st or 2nd level. Additionally, when you gain a level in this class, you can choose one of the ranger spells you know and replace it with another spell from the ranger spell list, which also must be of a level for which you have spell slots.\n\n#### Spellcasting Ability\n\nWisdom is your spellcasting ability for your ranger spells, since your magic draws on your attunement to nature. You use your Wisdom whenever a spell refers to your spellcasting ability. In addition, you use your Wisdom modifier when setting the saving throw DC for a ranger spell you cast and when making an attack roll with one.\n\nSpell save DC = 8 + your proficiency bonus + your Wisdom modifier\n\nSpell attack modifier = your proficiency bonus + your Wisdom modifier\n\n#### Ranger Archetype\n\nAt 3rd level, you choose an archetype that you strive to emulate, such as the Hunter. Your choice grants you features at 3rd level and again at 7th, 11th, and 15th level.\n\n#### Primeval Awareness\n\nBeginning at 3rd level, you can use your action and expend one ranger spell slot to focus your awareness on the region around you. For 1 minute per level of the spell slot you expend, you can sense whether the following types of creatures are present within 1 mile of you (or within up to 6 miles if you are in your favored terrain): aberrations, celestials, dragons, elementals, fey, fiends, and undead. This feature doesn’t reveal the creatures’ location or number.\n\n#### Ability Score Improvement\n\nWhen you reach 4th level, and again at 8th, 12th, 16th, and 19th level, you can increase one ability score of your choice by 2, or you can increase two ability scores of your choice by 1. As normal, you can’t increase an ability score above 20 using this feature.\n\n#### Extra Attack\n\nBeginning at 5th level, you can attack twice, instead of once, whenever you take the Attack action on your turn.\n\n#### Land’s Stride\n\nStarting at 8th level, moving through nonmagical difficult terrain costs you no extra movement. You can also pass through nonmagical plants without being slowed by them and without taking damage from them if they have thorns, spines, or a similar hazard. In addition, you have advantage on saving throws against plants that are magically created or manipulated to impede movement, such those created by the entangle spell.\n\n#### Hide in Plain Sight\n\nStarting at 10th level, you can spend 1 minute creating camouflage for yourself. You must have access to fresh mud, dirt, plants, soot, and other naturally occurring materials with which to create your camouflage. Once you are camouflaged in this way, you can try to hide by pressing yourself up against a solid surface, such as a tree or wall, that is at least as tall and wide as you are. You gain a +10 bonus to Dexterity (Stealth) checks as long as you remain there without moving or taking actions. Once you move or take an action or a reaction, you must camouflage yourself again to gain this benefit.\n\n#### Vanish\n\nStarting at 14th level, you can use the Hide action as a bonus action on your turn. Also, you can’t be tracked by nonmagical means, unless you choose to leave a trail.\n\n#### Feral Senses\n\nAt 18th level, you gain preternatural senses that help you fight creatures you can’t see. When you attack a creature you can’t see, your inability to see it doesn’t impose disadvantage on your attack rolls against it. You are also aware of the location of any invisible creature within 30 feet of you, provided that the creature isn’t hidden from you and you aren’t blinded or deafened.\n\n#### Foe Slayer\n\nAt 20th level, you become an unparalleled hunter of your enemies. Once on each of your turns, you can add your Wisdom modifier to the attack roll or the damage roll of an attack you make against one of your favored enemies. You can choose to use this feature before or after the roll, but before any effects of the roll are applied.\n\n#### Ranger Archetypes\n\nA classic expression of the ranger ideal is the Hunter.",
+    "provenance": {
+      "provider": "Official SRD PDF",
+      "upstreamId": "SRD 5.1:35:Ranger",
+      "url": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf",
+      "revision": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+      "license": "CC-BY-4.0",
+      "corrections": [
+        "Normalized line wraps; reconstructed reading order. Machine extraction requires source-image review."
+      ]
+    },
+    "reviewEvidence": {
+      "source": {
+        "book": "SRD 5.1",
+        "sha256": "2504d2a0abb0a4d491a939be4f17910a2dde0312570ab8d208080225ccf0a1f0",
+        "pages": [
+          35,
+          36,
+          37
+        ],
+        "url": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf"
+      },
+      "contentHash": "0a1a390492735acab3dbe05b58b20d6407961c34b32478bdf2bb8512727adbb5",
+      "method": "Full ordered source wording comparison and source-image checked class table cells. Class starting-feature reading order reconstructed across wide tables.",
+      "checks": [
+        "Complete ordered non-table wording compared separately against the official PDF.",
+        "All twenty level rows, feature cells, proficiency bonuses, caster slots, known spells/cantrips, class resources and usage limits checked on source page images.",
+        "Full-width Monk and Warlock columns reconstructed; no column contents may accumulate in level twenty.",
+        "Destroy Undead, Beast Shapes and Creating Spell Slots headers and wrapped cells checked separately on source images.",
+        "Generic Your Spellbook and Sacred Plants/Druids and the Gods sidebars retained with their base classes.",
+        "Reassembled complete hit point, proficiency, and equipment sections before later features; every moved source phrase matched exactly once and character-content conservation was checked."
+      ]
+    }
+  },
+  "sections": [
+    {
+      "heading": "Class Features",
+      "depth": 4,
+      "markdown": "As a ranger, you gain the following class features."
+    },
+    {
+      "heading": "Hit Points",
+      "depth": 4,
+      "markdown": "**Hit Dice:** 1d10 per ranger level\n\n**Hit Points at 1st Level:** 10 + your Constitution modifier\n\n**Hit Points at Higher Levels:** 1d10 (or 6) + your Constitution modifier per ranger level after 1st"
+    },
+    {
+      "heading": "Proficiencies",
+      "depth": 4,
+      "markdown": "**Armor:** Light armor, medium armor, shields\n\n**Weapons:** Simple weapons, martial weapons\n\n**Tools:** None\n\n**Saving Throws:** Strength, Dexterity\n\n**Skills:** Choose three from Animal Handling, Athletics, Insight, Investigation, Nature, Perception, Stealth, and Survival"
+    },
+    {
+      "heading": "Equipment",
+      "depth": 4,
+      "markdown": "You start with the following equipment, in addition to the equipment granted by your background:\n\n- (a) scale mail or (b) leather armor\n- (a) two shortswords or (b) two simple melee weapons\n- (a) a dungeoneer’s pack or (b) an explorer’s pack\n- A longbow and a quiver of 20 arrows\n\n| Level | Proficiency Bonus | Features | Spells Known | 1st | 2nd | 3rd | 4th | 5th |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- |\n| 1st | +2 | Favored Enemy, Natural Explorer | — | — | — | — | — | — |\n| 2nd | +2 | Fighting Style, Spellcasting | 2 | 2 | — | — | — | — |\n| 3rd | +2 | Ranger Archetype, Primeval Awareness | 3 | 3 | — | — | — | — |\n| 4th | +2 | Ability Score Improvement | 3 | 3 | — | — | — | — |\n| 5th | +3 | Extra Attack | 4 | 4 | 2 | — | — | — |\n| 6th | +3 | Favored Enemy and Natural Explorer improvements | 4 | 4 | 2 | — | — | — |\n| 7th | +3 | Ranger Archetype feature | 5 | 4 | 3 | — | — | — |\n| 8th | +3 | Ability Score Improvement, Land’s Stride | 5 | 4 | 3 | — | — | — |\n| 9th | +4 | — | 6 | 4 | 3 | 2 | — | — |\n| 10th | +4 | Natural Explorer improvement, Hide in Plain Sight | 6 | 4 | 3 | 2 | — | — |\n| 11th | +4 | Ranger Archetype feature | 7 | 4 | 3 | 3 | — | — |\n| 12th | +4 | Ability Score Improvement | 7 | 4 | 3 | 3 | — | — |\n| 13th | +5 | — | 8 | 4 | 3 | 3 | 1 | — |\n| 14th | +5 | Favored Enemy improvement, Vanish | 8 | 4 | 3 | 3 | 1 | — |\n| 15th | +5 | Ranger Archetype feature | 9 | 4 | 3 | 3 | 2 | — |\n| 16th | +5 | Ability Score Improvement | 9 | 4 | 3 | 3 | 2 | — |\n| 17th | +6 | — | 10 | 4 | 3 | 3 | 3 | 1 |\n| 18th | +6 | Feral Senses | 10 | 4 | 3 | 3 | 3 | 1 |\n| 19th | +6 | Ability Score Improvement | 11 | 4 | 3 | 3 | 3 | 2 |\n| 20th | +6 | Foe Slayer | 11 | 4 | 3 | 3 | 3 | 2 |"
+    },
+    {
+      "heading": "Favored Enemy",
+      "depth": 4,
+      "markdown": "Beginning at 1st level, you have significant experience studying, tracking, hunting, and even talking to a certain type of enemy. Choose a type of favored enemy: aberrations, beasts, celestials, constructs, dragons, elementals, fey, fiends, giants, monstrosities, oozes, plants, or undead. Alternatively, you can select two races of\n\nhumanoid (such as gnolls and orcs) as favored enemies. You have advantage on Wisdom (Survival) checks to track your favored enemies, as well as on Intelligence checks to recall information about them. When you gain this feature, you also learn one language of your choice that is spoken by your favored enemies, if they speak one at all. You choose one additional favored enemy, as well as an associated language, at 6th and 14th level. As you gain levels, your choices should reflect the types of monsters you have encountered on your adventures."
+    },
+    {
+      "heading": "Natural Explorer",
+      "depth": 4,
+      "markdown": "You are particularly familiar with one type of natural environment and are adept at traveling and surviving in such regions. Choose one type of favored terrain: arctic, coast, desert, forest, grassland, mountain, or swamp. When you make an Intelligence or Wisdom check related to your favored terrain, your proficiency bonus is doubled if you are using a skill that you’re proficient in. While traveling for an hour or more in your favored terrain, you gain the following benefits:\n\n- Difficult terrain doesn’t slow your group’s travel.\n\n- Your group can’t become lost except by magical\n\nmeans.\n\n- Even when you are engaged in another activity\n\nwhile traveling (such as foraging, navigating, or tracking), you remain alert to danger.\n\n- If you are traveling alone, you can move stealthily\n\nat a normal pace.\n\n- When you forage, you find twice as much food as\n\nyou normally would.\n\n- While tracking other creatures, you also learn\n\ntheir exact number, their sizes, and how long ago they passed through the area. You choose additional favored terrain types at 6th and 10th level."
+    },
+    {
+      "heading": "Fighting Style",
+      "depth": 4,
+      "markdown": "At 2nd level, you adopt a particular style of fighting as your specialty. Choose one of the following options. You can’t take a Fighting Style option more than once, even if you later get to choose again."
+    },
+    {
+      "heading": "Archery",
+      "depth": 4,
+      "markdown": "You gain a +2 bonus to attack rolls you make with ranged weapons."
+    },
+    {
+      "heading": "Defense",
+      "depth": 4,
+      "markdown": "While you are wearing armor, you gain a +1 bonus to AC."
+    },
+    {
+      "heading": "Dueling",
+      "depth": 4,
+      "markdown": "When you are wielding a melee weapon in one hand and no other weapons, you gain a +2 bonus to damage rolls with that weapon."
+    },
+    {
+      "heading": "Two-Weapon Fighting",
+      "depth": 4,
+      "markdown": "When you engage in two--weapon fighting, you can add your ability modifier to the damage of the second attack."
+    },
+    {
+      "heading": "Spellcasting",
+      "depth": 4,
+      "markdown": "By the time you reach 2nd level, you have learned to use the magical essence of nature to cast spells, much as a druid does."
+    },
+    {
+      "heading": "Spell Slots",
+      "depth": 4,
+      "markdown": "The Ranger table shows how many spell slots you have to cast your spells of 1st level and higher. To cast one of these spells, you must expend a slot of the spell’s level or higher. You regain all expended spell slots when you finish a long rest. For example, if you know the 1st--level spell animal friendship and have a 1st--level and a 2nd--level spell slot available, you can cast animal friendship using either slot."
+    },
+    {
+      "heading": "Spells Known of 1st Level and Higher",
+      "depth": 4,
+      "markdown": "You know two 1st--level spells of your choice from the ranger spell list. The Spells Known column of the Ranger table shows when you learn more ranger spells of your choice. Each of these spells must be of a level for which you have spell slots. For instance, when you reach 5th level in this class, you can learn one new spell of 1st or 2nd level. Additionally, when you gain a level in this class, you can choose one of the ranger spells you know and replace it with another spell from the ranger spell list, which also must be of a level for which you have spell slots."
+    },
+    {
+      "heading": "Spellcasting Ability",
+      "depth": 4,
+      "markdown": "Wisdom is your spellcasting ability for your ranger spells, since your magic draws on your attunement to nature. You use your Wisdom whenever a spell refers to your spellcasting ability. In addition, you use your Wisdom modifier when setting the saving throw DC for a ranger spell you cast and when making an attack roll with one.\n\nSpell save DC = 8 + your proficiency bonus + your Wisdom modifier\n\nSpell attack modifier = your proficiency bonus + your Wisdom modifier"
+    },
+    {
+      "heading": "Ranger Archetype",
+      "depth": 4,
+      "markdown": "At 3rd level, you choose an archetype that you strive to emulate, such as the Hunter. Your choice grants you features at 3rd level and again at 7th, 11th, and 15th level."
+    },
+    {
+      "heading": "Primeval Awareness",
+      "depth": 4,
+      "markdown": "Beginning at 3rd level, you can use your action and expend one ranger spell slot to focus your awareness on the region around you. For 1 minute per level of the spell slot you expend, you can sense whether the following types of creatures are present within 1 mile of you (or within up to 6 miles if you are in your favored terrain): aberrations, celestials, dragons, elementals, fey, fiends, and undead. This feature doesn’t reveal the creatures’ location or number."
+    },
+    {
+      "heading": "Ability Score Improvement",
+      "depth": 4,
+      "markdown": "When you reach 4th level, and again at 8th, 12th, 16th, and 19th level, you can increase one ability score of your choice by 2, or you can increase two ability scores of your choice by 1. As normal, you can’t increase an ability score above 20 using this feature."
+    },
+    {
+      "heading": "Extra Attack",
+      "depth": 4,
+      "markdown": "Beginning at 5th level, you can attack twice, instead of once, whenever you take the Attack action on your turn."
+    },
+    {
+      "heading": "Land’s Stride",
+      "depth": 4,
+      "markdown": "Starting at 8th level, moving through nonmagical difficult terrain costs you no extra movement. You can also pass through nonmagical plants without being slowed by them and without taking damage from them if they have thorns, spines, or a similar hazard. In addition, you have advantage on saving throws against plants that are magically created or manipulated to impede movement, such those created by the entangle spell."
+    },
+    {
+      "heading": "Hide in Plain Sight",
+      "depth": 4,
+      "markdown": "Starting at 10th level, you can spend 1 minute creating camouflage for yourself. You must have access to fresh mud, dirt, plants, soot, and other naturally occurring materials with which to create your camouflage. Once you are camouflaged in this way, you can try to hide by pressing yourself up against a solid surface, such as a tree or wall, that is at least as tall and wide as you are. You gain a +10 bonus to Dexterity (Stealth) checks as long as you remain there without moving or taking actions. Once you move or take an action or a reaction, you must camouflage yourself again to gain this benefit."
+    },
+    {
+      "heading": "Vanish",
+      "depth": 4,
+      "markdown": "Starting at 14th level, you can use the Hide action as a bonus action on your turn. Also, you can’t be tracked by nonmagical means, unless you choose to leave a trail."
+    },
+    {
+      "heading": "Feral Senses",
+      "depth": 4,
+      "markdown": "At 18th level, you gain preternatural senses that help you fight creatures you can’t see. When you attack a creature you can’t see, your inability to see it doesn’t impose disadvantage on your attack rolls against it. You are also aware of the location of any invisible creature within 30 feet of you, provided that the creature isn’t hidden from you and you aren’t blinded or deafened."
+    },
+    {
+      "heading": "Foe Slayer",
+      "depth": 4,
+      "markdown": "At 20th level, you become an unparalleled hunter of your enemies. Once on each of your turns, you can add your Wisdom modifier to the attack roll or the damage roll of an attack you make against one of your favored enemies. You can choose to use this feature before or after the roll, but before any effects of the roll are applied."
+    },
+    {
+      "heading": "Ranger Archetypes",
+      "depth": 4,
+      "markdown": "A classic expression of the ranger ideal is the Hunter."
+    }
+  ],
+  "tables": [
+    {
+      "caption": null,
+      "columns": [
+        "Level",
+        "Proficiency Bonus",
+        "Features",
+        "Spells Known",
+        "1st",
+        "2nd",
+        "3rd",
+        "4th",
+        "5th"
+      ],
+      "rows": [
+        [
+          "1st",
+          "+2",
+          "Favored Enemy, Natural Explorer",
+          "—",
+          "—",
+          "—",
+          "—",
+          "—",
+          "—"
+        ],
+        [
+          "2nd",
+          "+2",
+          "Fighting Style, Spellcasting",
+          "2",
+          "2",
+          "—",
+          "—",
+          "—",
+          "—"
+        ],
+        [
+          "3rd",
+          "+2",
+          "Ranger Archetype, Primeval Awareness",
+          "3",
+          "3",
+          "—",
+          "—",
+          "—",
+          "—"
+        ],
+        [
+          "4th",
+          "+2",
+          "Ability Score Improvement",
+          "3",
+          "3",
+          "—",
+          "—",
+          "—",
+          "—"
+        ],
+        [
+          "5th",
+          "+3",
+          "Extra Attack",
+          "4",
+          "4",
+          "2",
+          "—",
+          "—",
+          "—"
+        ],
+        [
+          "6th",
+          "+3",
+          "Favored Enemy and Natural Explorer improvements",
+          "4",
+          "4",
+          "2",
+          "—",
+          "—",
+          "—"
+        ],
+        [
+          "7th",
+          "+3",
+          "Ranger Archetype feature",
+          "5",
+          "4",
+          "3",
+          "—",
+          "—",
+          "—"
+        ],
+        [
+          "8th",
+          "+3",
+          "Ability Score Improvement, Land’s Stride",
+          "5",
+          "4",
+          "3",
+          "—",
+          "—",
+          "—"
+        ],
+        [
+          "9th",
+          "+4",
+          "—",
+          "6",
+          "4",
+          "3",
+          "2",
+          "—",
+          "—"
+        ],
+        [
+          "10th",
+          "+4",
+          "Natural Explorer improvement, Hide in Plain Sight",
+          "6",
+          "4",
+          "3",
+          "2",
+          "—",
+          "—"
+        ],
+        [
+          "11th",
+          "+4",
+          "Ranger Archetype feature",
+          "7",
+          "4",
+          "3",
+          "3",
+          "—",
+          "—"
+        ],
+        [
+          "12th",
+          "+4",
+          "Ability Score Improvement",
+          "7",
+          "4",
+          "3",
+          "3",
+          "—",
+          "—"
+        ],
+        [
+          "13th",
+          "+5",
+          "—",
+          "8",
+          "4",
+          "3",
+          "3",
+          "1",
+          "—"
+        ],
+        [
+          "14th",
+          "+5",
+          "Favored Enemy improvement, Vanish",
+          "8",
+          "4",
+          "3",
+          "3",
+          "1",
+          "—"
+        ],
+        [
+          "15th",
+          "+5",
+          "Ranger Archetype feature",
+          "9",
+          "4",
+          "3",
+          "3",
+          "2",
+          "—"
+        ],
+        [
+          "16th",
+          "+5",
+          "Ability Score Improvement",
+          "9",
+          "4",
+          "3",
+          "3",
+          "2",
+          "—"
+        ],
+        [
+          "17th",
+          "+6",
+          "—",
+          "10",
+          "4",
+          "3",
+          "3",
+          "3",
+          "1"
+        ],
+        [
+          "18th",
+          "+6",
+          "Feral Senses",
+          "10",
+          "4",
+          "3",
+          "3",
+          "3",
+          "1"
+        ],
+        [
+          "19th",
+          "+6",
+          "Ability Score Improvement",
+          "11",
+          "4",
+          "3",
+          "3",
+          "3",
+          "2"
+        ],
+        [
+          "20th",
+          "+6",
+          "Foe Slayer",
+          "11",
+          "4",
+          "3",
+          "3",
+          "3",
+          "2"
+        ]
+      ],
+      "markdown": "| Level | Proficiency Bonus | Features | Spells Known | 1st | 2nd | 3rd | 4th | 5th |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- |\n| 1st | +2 | Favored Enemy, Natural Explorer | — | — | — | — | — | — |\n| 2nd | +2 | Fighting Style, Spellcasting | 2 | 2 | — | — | — | — |\n| 3rd | +2 | Ranger Archetype, Primeval Awareness | 3 | 3 | — | — | — | — |\n| 4th | +2 | Ability Score Improvement | 3 | 3 | — | — | — | — |\n| 5th | +3 | Extra Attack | 4 | 4 | 2 | — | — | — |\n| 6th | +3 | Favored Enemy and Natural Explorer improvements | 4 | 4 | 2 | — | — | — |\n| 7th | +3 | Ranger Archetype feature | 5 | 4 | 3 | — | — | — |\n| 8th | +3 | Ability Score Improvement, Land’s Stride | 5 | 4 | 3 | — | — | — |\n| 9th | +4 | — | 6 | 4 | 3 | 2 | — | — |\n| 10th | +4 | Natural Explorer improvement, Hide in Plain Sight | 6 | 4 | 3 | 2 | — | — |\n| 11th | +4 | Ranger Archetype feature | 7 | 4 | 3 | 3 | — | — |\n| 12th | +4 | Ability Score Improvement | 7 | 4 | 3 | 3 | — | — |\n| 13th | +5 | — | 8 | 4 | 3 | 3 | 1 | — |\n| 14th | +5 | Favored Enemy improvement, Vanish | 8 | 4 | 3 | 3 | 1 | — |\n| 15th | +5 | Ranger Archetype feature | 9 | 4 | 3 | 3 | 2 | — |\n| 16th | +5 | Ability Score Improvement | 9 | 4 | 3 | 3 | 2 | — |\n| 17th | +6 | — | 10 | 4 | 3 | 3 | 3 | 1 |\n| 18th | +6 | Feral Senses | 10 | 4 | 3 | 3 | 3 | 1 |\n| 19th | +6 | Ability Score Improvement | 11 | 4 | 3 | 3 | 3 | 2 |\n| 20th | +6 | Foe Slayer | 11 | 4 | 3 | 3 | 3 | 2 |\n"
+    }
+  ],
+  "content": {
+    "hitDie": 10,
+    "primaryAbilities": null,
+    "savingThrowProficiencies": [
+      "Strength",
+      "Dexterity"
+    ],
+    "armorProficiencies": [
+      "Light armor",
+      "medium armor",
+      "shields"
+    ],
+    "weaponProficiencies": [
+      "Simple weapons",
+      "martial weapons"
+    ],
+    "toolProficiencies": [],
+    "skillProficiencies": {
+      "count": 3,
+      "options": [
+        "Animal Handling",
+        "Athletics",
+        "Insight",
+        "Investigation",
+        "Nature",
+        "Perception",
+        "Stealth",
+        "Survival"
+      ],
+      "description": "Skills: Choose three from Animal Handling, Athletics, Insight, Investigation, Nature, Perception, Stealth, and Survival"
+    },
+    "spellcastingAbility": "wisdom",
+    "spellcastingType": null,
+    "subclassSelectionLevel": 3,
+    "subclassIds": [
+      "hunter-subclass-srd51-2014"
+    ],
+    "features": [
+      {
+        "level": 1,
+        "featureId": "ranger-class-srd51-2014-feature-1-favored-enemy"
+      },
+      {
+        "level": 1,
+        "featureId": "ranger-class-srd51-2014-feature-1-natural-explorer"
+      },
+      {
+        "level": 2,
+        "featureId": "ranger-class-srd51-2014-feature-2-fighting-style"
+      },
+      {
+        "level": 2,
+        "featureId": "ranger-class-srd51-2014-feature-2-spellcasting"
+      },
+      {
+        "level": 3,
+        "featureId": "ranger-class-srd51-2014-feature-3-ranger-archetype"
+      },
+      {
+        "level": 3,
+        "featureId": "ranger-class-srd51-2014-feature-3-primeval-awareness"
+      },
+      {
+        "level": 4,
+        "featureId": "ranger-class-srd51-2014-feature-4-ability-score-improvement"
+      },
+      {
+        "level": 8,
+        "featureId": "ranger-class-srd51-2014-feature-8-ability-score-improvement"
+      },
+      {
+        "level": 12,
+        "featureId": "ranger-class-srd51-2014-feature-12-ability-score-improvement"
+      },
+      {
+        "level": 16,
+        "featureId": "ranger-class-srd51-2014-feature-16-ability-score-improvement"
+      },
+      {
+        "level": 19,
+        "featureId": "ranger-class-srd51-2014-feature-19-ability-score-improvement"
+      },
+      {
+        "level": 5,
+        "featureId": "ranger-class-srd51-2014-feature-5-extra-attack"
+      },
+      {
+        "level": 8,
+        "featureId": "ranger-class-srd51-2014-feature-8-land-s-stride"
+      },
+      {
+        "level": 10,
+        "featureId": "ranger-class-srd51-2014-feature-10-hide-in-plain-sight"
+      },
+      {
+        "level": 14,
+        "featureId": "ranger-class-srd51-2014-feature-14-vanish"
+      },
+      {
+        "level": 18,
+        "featureId": "ranger-class-srd51-2014-feature-18-feral-senses"
+      },
+      {
+        "level": 20,
+        "featureId": "ranger-class-srd51-2014-feature-20-foe-slayer"
+      }
+    ],
+    "startingEquipment": [
+      "You start with the following equipment, in addition to the equipment granted by your background:",
+      "- (a) scale mail or (b) leather armor\n- (a) two shortswords or (b) two simple melee weapons\n- (a) a dungeoneer’s pack or (b) an explorer’s pack\n- A longbow and a quiver of 20 arrows"
+    ],
+    "multiclassRequirements": [
+      {
+        "op": "all",
+        "conditions": [
+          {
+            "op": "ability",
+            "ability": "dexterity",
+            "minimum": 13
+          },
+          {
+            "op": "ability",
+            "ability": "wisdom",
+            "minimum": 13
+          }
+        ]
+      }
+    ],
+    "progressionTable": [
+      {
+        "level": 1,
+        "cells": {
+          "Level": "1st",
+          "Proficiency Bonus": "+2",
+          "Features": "Favored Enemy, Natural Explorer",
+          "Spells Known": "—",
+          "1st": "—",
+          "2nd": "—",
+          "3rd": "—",
+          "4th": "—",
+          "5th": "—"
+        }
+      },
+      {
+        "level": 2,
+        "cells": {
+          "Level": "2nd",
+          "Proficiency Bonus": "+2",
+          "Features": "Fighting Style, Spellcasting",
+          "Spells Known": "2",
+          "1st": "2",
+          "2nd": "—",
+          "3rd": "—",
+          "4th": "—",
+          "5th": "—"
+        }
+      },
+      {
+        "level": 3,
+        "cells": {
+          "Level": "3rd",
+          "Proficiency Bonus": "+2",
+          "Features": "Ranger Archetype, Primeval Awareness",
+          "Spells Known": "3",
+          "1st": "3",
+          "2nd": "—",
+          "3rd": "—",
+          "4th": "—",
+          "5th": "—"
+        }
+      },
+      {
+        "level": 4,
+        "cells": {
+          "Level": "4th",
+          "Proficiency Bonus": "+2",
+          "Features": "Ability Score Improvement",
+          "Spells Known": "3",
+          "1st": "3",
+          "2nd": "—",
+          "3rd": "—",
+          "4th": "—",
+          "5th": "—"
+        }
+      },
+      {
+        "level": 5,
+        "cells": {
+          "Level": "5th",
+          "Proficiency Bonus": "+3",
+          "Features": "Extra Attack",
+          "Spells Known": "4",
+          "1st": "4",
+          "2nd": "2",
+          "3rd": "—",
+          "4th": "—",
+          "5th": "—"
+        }
+      },
+      {
+        "level": 6,
+        "cells": {
+          "Level": "6th",
+          "Proficiency Bonus": "+3",
+          "Features": "Favored Enemy and Natural Explorer improvements",
+          "Spells Known": "4",
+          "1st": "4",
+          "2nd": "2",
+          "3rd": "—",
+          "4th": "—",
+          "5th": "—"
+        }
+      },
+      {
+        "level": 7,
+        "cells": {
+          "Level": "7th",
+          "Proficiency Bonus": "+3",
+          "Features": "Ranger Archetype feature",
+          "Spells Known": "5",
+          "1st": "4",
+          "2nd": "3",
+          "3rd": "—",
+          "4th": "—",
+          "5th": "—"
+        }
+      },
+      {
+        "level": 8,
+        "cells": {
+          "Level": "8th",
+          "Proficiency Bonus": "+3",
+          "Features": "Ability Score Improvement, Land’s Stride",
+          "Spells Known": "5",
+          "1st": "4",
+          "2nd": "3",
+          "3rd": "—",
+          "4th": "—",
+          "5th": "—"
+        }
+      },
+      {
+        "level": 9,
+        "cells": {
+          "Level": "9th",
+          "Proficiency Bonus": "+4",
+          "Features": "—",
+          "Spells Known": "6",
+          "1st": "4",
+          "2nd": "3",
+          "3rd": "2",
+          "4th": "—",
+          "5th": "—"
+        }
+      },
+      {
+        "level": 10,
+        "cells": {
+          "Level": "10th",
+          "Proficiency Bonus": "+4",
+          "Features": "Natural Explorer improvement, Hide in Plain Sight",
+          "Spells Known": "6",
+          "1st": "4",
+          "2nd": "3",
+          "3rd": "2",
+          "4th": "—",
+          "5th": "—"
+        }
+      },
+      {
+        "level": 11,
+        "cells": {
+          "Level": "11th",
+          "Proficiency Bonus": "+4",
+          "Features": "Ranger Archetype feature",
+          "Spells Known": "7",
+          "1st": "4",
+          "2nd": "3",
+          "3rd": "3",
+          "4th": "—",
+          "5th": "—"
+        }
+      },
+      {
+        "level": 12,
+        "cells": {
+          "Level": "12th",
+          "Proficiency Bonus": "+4",
+          "Features": "Ability Score Improvement",
+          "Spells Known": "7",
+          "1st": "4",
+          "2nd": "3",
+          "3rd": "3",
+          "4th": "—",
+          "5th": "—"
+        }
+      },
+      {
+        "level": 13,
+        "cells": {
+          "Level": "13th",
+          "Proficiency Bonus": "+5",
+          "Features": "—",
+          "Spells Known": "8",
+          "1st": "4",
+          "2nd": "3",
+          "3rd": "3",
+          "4th": "1",
+          "5th": "—"
+        }
+      },
+      {
+        "level": 14,
+        "cells": {
+          "Level": "14th",
+          "Proficiency Bonus": "+5",
+          "Features": "Favored Enemy improvement, Vanish",
+          "Spells Known": "8",
+          "1st": "4",
+          "2nd": "3",
+          "3rd": "3",
+          "4th": "1",
+          "5th": "—"
+        }
+      },
+      {
+        "level": 15,
+        "cells": {
+          "Level": "15th",
+          "Proficiency Bonus": "+5",
+          "Features": "Ranger Archetype feature",
+          "Spells Known": "9",
+          "1st": "4",
+          "2nd": "3",
+          "3rd": "3",
+          "4th": "2",
+          "5th": "—"
+        }
+      },
+      {
+        "level": 16,
+        "cells": {
+          "Level": "16th",
+          "Proficiency Bonus": "+5",
+          "Features": "Ability Score Improvement",
+          "Spells Known": "9",
+          "1st": "4",
+          "2nd": "3",
+          "3rd": "3",
+          "4th": "2",
+          "5th": "—"
+        }
+      },
+      {
+        "level": 17,
+        "cells": {
+          "Level": "17th",
+          "Proficiency Bonus": "+6",
+          "Features": "—",
+          "Spells Known": "10",
+          "1st": "4",
+          "2nd": "3",
+          "3rd": "3",
+          "4th": "3",
+          "5th": "1"
+        }
+      },
+      {
+        "level": 18,
+        "cells": {
+          "Level": "18th",
+          "Proficiency Bonus": "+6",
+          "Features": "Feral Senses",
+          "Spells Known": "10",
+          "1st": "4",
+          "2nd": "3",
+          "3rd": "3",
+          "4th": "3",
+          "5th": "1"
+        }
+      },
+      {
+        "level": 19,
+        "cells": {
+          "Level": "19th",
+          "Proficiency Bonus": "+6",
+          "Features": "Ability Score Improvement",
+          "Spells Known": "11",
+          "1st": "4",
+          "2nd": "3",
+          "3rd": "3",
+          "4th": "3",
+          "5th": "2"
+        }
+      },
+      {
+        "level": 20,
+        "cells": {
+          "Level": "20th",
+          "Proficiency Bonus": "+6",
+          "Features": "Foe Slayer",
+          "Spells Known": "11",
+          "1st": "4",
+          "2nd": "3",
+          "3rd": "3",
+          "4th": "3",
+          "5th": "2"
+        }
+      }
+    ],
+    "description": "#### Class Features\n\nAs a ranger, you gain the following class features.\n\n#### Hit Points\n\n**Hit Dice:** 1d10 per ranger level\n\n**Hit Points at 1st Level:** 10 + your Constitution modifier\n\n**Hit Points at Higher Levels:** 1d10 (or 6) + your Constitution modifier per ranger level after 1st\n\n#### Proficiencies\n\n**Armor:** Light armor, medium armor, shields\n\n**Weapons:** Simple weapons, martial weapons\n\n**Tools:** None\n\n**Saving Throws:** Strength, Dexterity\n\n**Skills:** Choose three from Animal Handling, Athletics, Insight, Investigation, Nature, Perception, Stealth, and Survival\n\n#### Equipment\n\nYou start with the following equipment, in addition to the equipment granted by your background:\n\n- (a) scale mail or (b) leather armor\n- (a) two shortswords or (b) two simple melee weapons\n- (a) a dungeoneer’s pack or (b) an explorer’s pack\n- A longbow and a quiver of 20 arrows\n\n| Level | Proficiency Bonus | Features | Spells Known | 1st | 2nd | 3rd | 4th | 5th |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- |\n| 1st | +2 | Favored Enemy, Natural Explorer | — | — | — | — | — | — |\n| 2nd | +2 | Fighting Style, Spellcasting | 2 | 2 | — | — | — | — |\n| 3rd | +2 | Ranger Archetype, Primeval Awareness | 3 | 3 | — | — | — | — |\n| 4th | +2 | Ability Score Improvement | 3 | 3 | — | — | — | — |\n| 5th | +3 | Extra Attack | 4 | 4 | 2 | — | — | — |\n| 6th | +3 | Favored Enemy and Natural Explorer improvements | 4 | 4 | 2 | — | — | — |\n| 7th | +3 | Ranger Archetype feature | 5 | 4 | 3 | — | — | — |\n| 8th | +3 | Ability Score Improvement, Land’s Stride | 5 | 4 | 3 | — | — | — |\n| 9th | +4 | — | 6 | 4 | 3 | 2 | — | — |\n| 10th | +4 | Natural Explorer improvement, Hide in Plain Sight | 6 | 4 | 3 | 2 | — | — |\n| 11th | +4 | Ranger Archetype feature | 7 | 4 | 3 | 3 | — | — |\n| 12th | +4 | Ability Score Improvement | 7 | 4 | 3 | 3 | — | — |\n| 13th | +5 | — | 8 | 4 | 3 | 3 | 1 | — |\n| 14th | +5 | Favored Enemy improvement, Vanish | 8 | 4 | 3 | 3 | 1 | — |\n| 15th | +5 | Ranger Archetype feature | 9 | 4 | 3 | 3 | 2 | — |\n| 16th | +5 | Ability Score Improvement | 9 | 4 | 3 | 3 | 2 | — |\n| 17th | +6 | — | 10 | 4 | 3 | 3 | 3 | 1 |\n| 18th | +6 | Feral Senses | 10 | 4 | 3 | 3 | 3 | 1 |\n| 19th | +6 | Ability Score Improvement | 11 | 4 | 3 | 3 | 3 | 2 |\n| 20th | +6 | Foe Slayer | 11 | 4 | 3 | 3 | 3 | 2 |\n\n#### Favored Enemy\n\nBeginning at 1st level, you have significant experience studying, tracking, hunting, and even talking to a certain type of enemy. Choose a type of favored enemy: aberrations, beasts, celestials, constructs, dragons, elementals, fey, fiends, giants, monstrosities, oozes, plants, or undead. Alternatively, you can select two races of\n\nhumanoid (such as gnolls and orcs) as favored enemies. You have advantage on Wisdom (Survival) checks to track your favored enemies, as well as on Intelligence checks to recall information about them. When you gain this feature, you also learn one language of your choice that is spoken by your favored enemies, if they speak one at all. You choose one additional favored enemy, as well as an associated language, at 6th and 14th level. As you gain levels, your choices should reflect the types of monsters you have encountered on your adventures.\n\n#### Natural Explorer\n\nYou are particularly familiar with one type of natural environment and are adept at traveling and surviving in such regions. Choose one type of favored terrain: arctic, coast, desert, forest, grassland, mountain, or swamp. When you make an Intelligence or Wisdom check related to your favored terrain, your proficiency bonus is doubled if you are using a skill that you’re proficient in. While traveling for an hour or more in your favored terrain, you gain the following benefits:\n\n- Difficult terrain doesn’t slow your group’s travel.\n\n- Your group can’t become lost except by magical\n\nmeans.\n\n- Even when you are engaged in another activity\n\nwhile traveling (such as foraging, navigating, or tracking), you remain alert to danger.\n\n- If you are traveling alone, you can move stealthily\n\nat a normal pace.\n\n- When you forage, you find twice as much food as\n\nyou normally would.\n\n- While tracking other creatures, you also learn\n\ntheir exact number, their sizes, and how long ago they passed through the area. You choose additional favored terrain types at 6th and 10th level.\n\n#### Fighting Style\n\nAt 2nd level, you adopt a particular style of fighting as your specialty. Choose one of the following options. You can’t take a Fighting Style option more than once, even if you later get to choose again.\n\n#### Archery\n\nYou gain a +2 bonus to attack rolls you make with ranged weapons.\n\n#### Defense\n\nWhile you are wearing armor, you gain a +1 bonus to AC.\n\n#### Dueling\n\nWhen you are wielding a melee weapon in one hand and no other weapons, you gain a +2 bonus to damage rolls with that weapon.\n\n#### Two-Weapon Fighting\n\nWhen you engage in two--weapon fighting, you can add your ability modifier to the damage of the second attack.\n\n#### Spellcasting\n\nBy the time you reach 2nd level, you have learned to use the magical essence of nature to cast spells, much as a druid does.\n\n#### Spell Slots\n\nThe Ranger table shows how many spell slots you have to cast your spells of 1st level and higher. To cast one of these spells, you must expend a slot of the spell’s level or higher. You regain all expended spell slots when you finish a long rest. For example, if you know the 1st--level spell animal friendship and have a 1st--level and a 2nd--level spell slot available, you can cast animal friendship using either slot.\n\n#### Spells Known of 1st Level and Higher\n\nYou know two 1st--level spells of your choice from the ranger spell list. The Spells Known column of the Ranger table shows when you learn more ranger spells of your choice. Each of these spells must be of a level for which you have spell slots. For instance, when you reach 5th level in this class, you can learn one new spell of 1st or 2nd level. Additionally, when you gain a level in this class, you can choose one of the ranger spells you know and replace it with another spell from the ranger spell list, which also must be of a level for which you have spell slots.\n\n#### Spellcasting Ability\n\nWisdom is your spellcasting ability for your ranger spells, since your magic draws on your attunement to nature. You use your Wisdom whenever a spell refers to your spellcasting ability. In addition, you use your Wisdom modifier when setting the saving throw DC for a ranger spell you cast and when making an attack roll with one.\n\nSpell save DC = 8 + your proficiency bonus + your Wisdom modifier\n\nSpell attack modifier = your proficiency bonus + your Wisdom modifier\n\n#### Ranger Archetype\n\nAt 3rd level, you choose an archetype that you strive to emulate, such as the Hunter. Your choice grants you features at 3rd level and again at 7th, 11th, and 15th level.\n\n#### Primeval Awareness\n\nBeginning at 3rd level, you can use your action and expend one ranger spell slot to focus your awareness on the region around you. For 1 minute per level of the spell slot you expend, you can sense whether the following types of creatures are present within 1 mile of you (or within up to 6 miles if you are in your favored terrain): aberrations, celestials, dragons, elementals, fey, fiends, and undead. This feature doesn’t reveal the creatures’ location or number.\n\n#### Ability Score Improvement\n\nWhen you reach 4th level, and again at 8th, 12th, 16th, and 19th level, you can increase one ability score of your choice by 2, or you can increase two ability scores of your choice by 1. As normal, you can’t increase an ability score above 20 using this feature.\n\n#### Extra Attack\n\nBeginning at 5th level, you can attack twice, instead of once, whenever you take the Attack action on your turn.\n\n#### Land’s Stride\n\nStarting at 8th level, moving through nonmagical difficult terrain costs you no extra movement. You can also pass through nonmagical plants without being slowed by them and without taking damage from them if they have thorns, spines, or a similar hazard. In addition, you have advantage on saving throws against plants that are magically created or manipulated to impede movement, such those created by the entangle spell.\n\n#### Hide in Plain Sight\n\nStarting at 10th level, you can spend 1 minute creating camouflage for yourself. You must have access to fresh mud, dirt, plants, soot, and other naturally occurring materials with which to create your camouflage. Once you are camouflaged in this way, you can try to hide by pressing yourself up against a solid surface, such as a tree or wall, that is at least as tall and wide as you are. You gain a +10 bonus to Dexterity (Stealth) checks as long as you remain there without moving or taking actions. Once you move or take an action or a reaction, you must camouflage yourself again to gain this benefit.\n\n#### Vanish\n\nStarting at 14th level, you can use the Hide action as a bonus action on your turn. Also, you can’t be tracked by nonmagical means, unless you choose to leave a trail.\n\n#### Feral Senses\n\nAt 18th level, you gain preternatural senses that help you fight creatures you can’t see. When you attack a creature you can’t see, your inability to see it doesn’t impose disadvantage on your attack rolls against it. You are also aware of the location of any invisible creature within 30 feet of you, provided that the creature isn’t hidden from you and you aren’t blinded or deafened.\n\n#### Foe Slayer\n\nAt 20th level, you become an unparalleled hunter of your enemies. Once on each of your turns, you can add your Wisdom modifier to the attack roll or the damage roll of an attack you make against one of your favored enemies. You can choose to use this feature before or after the roll, but before any effects of the roll are applied.\n\n#### Ranger Archetypes\n\nA classic expression of the ranger ideal is the Hunter."
+  }
+}
