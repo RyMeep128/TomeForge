@@ -11,13 +11,14 @@ import { newProject, ProjectStore, resolveProject, validateProject } from '../ed
 import { startGui } from '../editor/server.js';
 import type { BookProject, BuildJob, Resolution } from '../editor/types.js';
 import type { Relations } from '../compiler/filters.js';
+import { coverImageInfo } from '../editor/covers.js';
 
 const temporary = await mkdtemp(path.join(os.tmpdir(), 'tomeforge-gui-'));
 const catalog = await loadCatalog();
 const relations = await readJson<Relations>(path.join(ROOT, 'data/research/druid-relations.json'));
 const compiled = spawnSync(process.execPath, [path.join(ROOT,'node_modules/typescript/bin/tsc'), '-p', path.join(ROOT,'editor/tsconfig.json')], { encoding:'utf8', windowsHide:true });
 assert.equal(compiled.status,0,compiled.stdout+compiled.stderr);
-const gui = await startGui({ projectDirectory: path.join(temporary,'projects') });
+const gui = await startGui({ homebrewDirectory:path.join(temporary,'homebrew'), projectDirectory: path.join(temporary,'projects') });
 after(async()=>{await gui.close();});
 const home = await fetch(gui.url), cookie = home.headers.get('set-cookie')!.split(';')[0]!;
 async function request(route: string, data?: unknown, method?: string) {
@@ -71,6 +72,14 @@ test('project API creates, duplicates and detects conflicting revisions',async()
   const copy=await request('/api/projects',{copy:saved.value});assert.equal(copy.status,201);assert.notEqual(copy.value.id,p.id);assert.equal(copy.value.blocks.length,p.blocks.length);
 });
 
+test('cover upload accepts raster artwork and rejects PDFs, invalid images and unsafe IDs',async()=>{
+  const bytes=await readFile(path.join(ROOT,'assets/covers/druid-woodland.png'));
+  const info=coverImageInfo(bytes);assert.equal(info.extension,'png');assert(info.width>0&&info.height>0);
+  const invalid=await fetch(gui.url+'/api/covers',{method:'POST',headers:{Cookie:cookie,Origin:gui.url},body:Buffer.from('%PDF-1.7 not an image')});assert.equal(invalid.status,400);
+  const corrupt=await fetch(gui.url+'/api/covers',{method:'POST',headers:{Cookie:cookie,Origin:gui.url},body:bytes.subarray(0,24)});assert.equal(corrupt.status,400);
+  assert.throws(()=>validateProject({...newProject(),settings:{...newProject().settings,cover:{imageId:'../../secret.png',title:'Druid',subtitle:''}}}));
+});
+
 test('browser creates a book, edits filters, reorders, saves, reopens, previews and downloads a generated PDF',{timeout:180000},async()=>{
   const browser=await chromium.launch({headless:true});
   try{
@@ -80,6 +89,14 @@ test('browser creates a book, edits filters, reorders, saves, reopens, previews 
     await page.getByRole('button',{name:'New',exact:true}).click();
     await page.waitForFunction(()=>document.querySelector('#book-title')?.getAttribute('value')!==null&&document.querySelector('#save-status')?.textContent==='All changes saved');
     await page.locator('#book-title').fill('Browser acceptance book');
+    await page.locator('#settings').click();
+    await page.locator('#cover-image').setInputFiles(path.join(ROOT,'assets/covers/druid-woodland.png'));
+    await page.waitForFunction(()=>document.querySelector('#cover-upload-status')?.textContent?.includes('Ready to use'));
+    await page.locator('#cover-title').fill('DRUID');
+    await page.locator('#cover-subtitle').fill('Spells, wild shape & the ancient ways');
+    assert(await page.locator('#cover-thumbnail').isVisible());
+    await page.screenshot({path:path.join(ROOT,'output/gui-cover-settings.png'),fullPage:true});
+    await page.locator('#save-settings').click();
     await page.getByRole('button',{name:'Start a Druid handbook',exact:true}).click();
     await page.waitForFunction(()=>document.querySelectorAll('.block-card').length===4);
     await page.waitForFunction(()=>!document.querySelector('#book-count')?.textContent?.includes('…'));
@@ -96,6 +113,7 @@ test('browser creates a book, edits filters, reorders, saves, reopens, previews 
     const id=await page.evaluate(()=>localStorage.getItem('tomeforge-project'));
     const saved=(await request(`/api/projects/${id}`)).value as BookProject;
     assert.equal(saved.title,'Browser acceptance book');assert.equal(saved.blocks[2]!.type,'bestiary');
+    assert(saved.settings.cover?.imageId.endsWith('.png'));assert.equal(saved.settings.cover?.title,'DRUID');
     await page.reload();await page.waitForSelector('.block-card');assert.equal(await page.locator('.block-card').count(),4);
     assert.equal(await page.locator('#book-title').inputValue(),'Browser acceptance book');
     await page.locator('#generate').click();
@@ -111,6 +129,9 @@ test('browser creates a book, edits filters, reorders, saves, reopens, previews 
     await page.waitForFunction(()=>document.querySelector('#build-status')?.textContent?.includes('pages'));
     await page.screenshot({path:path.join(ROOT,'output/gui-acceptance.png'),fullPage:true});
     const frame=page.frameLocator('#book-preview');await frame.locator('#pages > .page').first().waitFor();
+    assert(await frame.locator('#pages > .page').first().evaluate(el=>el.classList.contains('cover-page')));
+    assert.equal(await frame.locator('#pages .cover-imprint').innerText(),'TOMEFORGE');
+    assert.equal(await frame.locator('#pages .custom-cover h1').innerText(),'DRUID');
     assert.equal(await frame.locator('#pages > .page').count(),data.layout.pages);
     const assetStatus=await frame.locator('#pages').evaluate(async()=>{await document.fonts.ready;return [...document.images].every(i=>i.complete&&i.naturalWidth>0);});
     assert(assetStatus,'preview images load through the approved asset routes');
@@ -162,7 +183,7 @@ test('browser renders library details and supports both library and outline drag
 test('successful builds survive a fresh GUI server session',{timeout:30000},async()=>{
   const history=JSON.parse(await readFile(path.join(temporary,'jobs.json'),'utf8')) as BuildJob[];
   const success=history.find(j=>j.state==='succeeded');assert(success);
-  const restarted=await startGui({projectDirectory:path.join(temporary,'projects')});
+  const restarted=await startGui({homebrewDirectory:path.join(temporary,'homebrew'),projectDirectory:path.join(temporary,'projects')});
   try{
     const home=await fetch(restarted.url),session=home.headers.get('set-cookie')!.split(';')[0]!;
     const response=await fetch(`${restarted.url}/api/project-builds/${success.projectId}`,{headers:{Cookie:session}});
@@ -199,4 +220,32 @@ test('GUI reports current Paladin coverage and disables subclasses whose text is
     const pub=(await request('/api/bootstrap?private=false')).value;
     assert.equal(pub.classCoverage.find((c:any)=>c.className==='Paladin').expected,1);
   }finally{await browser.close();}
+});
+
+test('browser authors, previews, saves and adds a homebrew subclass',{timeout:90000},async()=>{
+ const browser=await chromium.launch({headless:true});
+ try{
+  const page=await browser.newPage({viewport:{width:1440,height:1000}}),errors:string[]=[];page.on('pageerror',e=>errors.push(e.message));
+  await page.goto(gui.url);await page.waitForSelector('.library-row');await page.locator('#new-project').click();await page.waitForFunction(()=>document.querySelector('#save-status')?.textContent==='All changes saved');await page.locator('#homebrew-open').click();
+  await page.locator('#hb-name').fill('Circle of Lanterns');await page.locator('#hb-author').fill('Woodland author');await page.locator('#hb-description').fill('Protect the lights of the ancient woods.');
+  await page.locator('[data-feature-name="0"]').fill('Lantern Light');await page.locator('[data-feature-description="0"]').fill('You kindle a brilliant lantern.');
+  await page.locator('#hb-add-feature').click();await page.locator('[data-feature-name="1"]').fill('Forest Beacon');await page.locator('[data-feature-description="1"]').fill('You guide companions through the trees.');
+  await page.locator('#hb-add-grant').click();await page.locator('[data-spell-search="0"]').fill('Guidance');
+  const option=page.locator('[data-spell-picker="0"] option').filter({hasText:'Guidance'}).first();const spellId=await option.getAttribute('value');await page.locator('[data-spell-picker="0"]').selectOption(spellId!);
+  await page.locator('#homebrew-preview').click();await page.frameLocator('#homebrew-preview-frame').getByText('You kindle a brilliant lantern.').waitFor();
+  await page.locator('#homebrew-edit-tab').click();await page.screenshot({path:path.join(ROOT,'output/gui-homebrew-editor.png'),fullPage:true});
+  await page.locator('#homebrew-save').click();await page.getByText('Saved to your local homebrew library.',{exact:true}).waitFor();
+  const saved=(await request('/api/homebrew/subclasses')).value.find((r:any)=>r.name==='Circle of Lanterns');assert(saved);
+  const original=(await request(`/api/homebrew/subclasses/${saved.id}`)).value;
+  await page.locator('[data-feature-description="0"]').fill('You kindle a silver lantern.');await page.locator('#homebrew-save').click();await page.getByText('Saved to your local homebrew library.',{exact:true}).waitFor();
+  const updated=(await request(`/api/homebrew/subclasses/${saved.id}`)).value;assert.equal(updated.features[0].id,original.features[0].id);
+  await page.locator('#homebrew-add-book').click();await page.locator('#homebrew-dialog').waitFor({state:'hidden'});await page.locator('.card-title').filter({hasText:'Circle of Lanterns'}).waitFor();
+  const detail=await request(`/api/records/${saved.id}?private=true`);assert.equal(detail.status,200);
+  await page.locator('#generate').click();
+  await page.waitForFunction(()=>document.querySelector('#download')?.hasAttribute('href'),undefined,{timeout:60000});
+  const href=await page.locator('#download').getAttribute('href');
+  const html=await page.request.get(gui.url+href!.replace('.pdf','.html'));assert.match(await html.text(),/You kindle a silver lantern/);assert.match(await html.text(),/Forest Beacon/);
+  const manifest=await page.request.get(gui.url+href!.replace('.pdf','.manifest.json'));const built=await manifest.json();assert(built.references.some((r:any)=>r.id===saved.id));
+  assert.deepEqual(errors,[]);
+ }finally{await browser.close();}
 });

@@ -1,0 +1,30 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { mkdtemp } from 'node:fs/promises';
+import os from 'node:os';
+import path from 'node:path';
+import { loadCatalog, toLegacyContent } from '../compiler/catalog-io.js';
+import { HomebrewSubclassStore, bundleDraft, templateDraft } from '../compiler/homebrew-subclasses.js';
+import type { SubclassDraft } from '../compiler/homebrew-subclass-types.js';
+
+test('homebrew subclasses preserve identities, validate facts, resolve relationships and render reusable content',async()=>{
+ const base=await loadCatalog(),parent=[...base.records.values()].find(r=>r.type==='class'&&r.name==='Druid')!;
+ const spell=[...base.records.values()].find(r=>r.type==='spell'&&r.name==='Guidance')!;
+ const directory=await mkdtemp(path.join(os.tmpdir(),'tomeforge-homebrew-')),store=new HomebrewSubclassStore(directory);
+ const draft:SubclassDraft={revision:0,name:'Circle of Lanterns',author:'Test author',parentClassId:parent.id,selectionLevel:2,description:'Keep the woodland lights.',tags:['woodland'],features:[{name:'Lantern Light',level:2,description:'You kindle a tiny light.'},{name:'Forest Beacon',level:6,description:'You guide your companions.'}],spellGrants:[{level:2,spellIds:[spell.id],alwaysPrepared:true,condition:''}],expandedSpellList:[]};
+ const first=await store.save(draft,base.records);assert.equal(first.subclass.origin,'homebrew');assert.equal(first.features.length,2);
+ const edited=bundleDraft(first);edited.features[0]!.description='You kindle a brilliant light.';
+ const second=await store.save(edited,base.records);assert.equal(second.subclass.id,first.subclass.id);assert.equal(second.features[0]!.id,first.features[0]!.id);assert.equal(second.revision,1);
+ await assert.rejects(store.save(edited,base.records),/changed in another tab/);
+ await assert.rejects(store.save({...draft,parentClassId:'missing'},base.records),/parent class/);
+ await assert.rejects(store.save({...draft,features:[{name:'Too early',level:1,description:'Text'}]},base.records),/before/);
+ await assert.rejects(store.save({...draft,description:'<Include file="secret" />'},base.records),/publishing components/);
+ const catalog=await loadCatalog({privateRoots:['private/content'],homebrewDirectory:directory});
+ assert(catalog.records.has(first.subclass.id));assert(!base.records.has(first.subclass.id));
+ assert(!catalog.selectClass('Druid','all',['PHB','SRD51'],false).some(r=>r.id===first.subclass.id));
+ assert(catalog.selectClass('Druid','all',['PHB','SRD51'],true).some(r=>r.id===first.subclass.id));
+ const rendered=JSON.stringify(toLegacyContent(second.subclass,catalog.records));assert.match(rendered,/brilliant light/);assert.match(rendered,/Forest Beacon/);assert.match(rendered,/Guidance/);
+ const copied=templateDraft(second.subclass,catalog.records);copied.author='Another author';
+ const third=await store.save(copied,catalog.records);assert.notEqual(third.subclass.id,second.subclass.id);assert.notEqual(third.features[0]!.id,second.features[0]!.id);
+ assert.equal((await store.get(second.subclass.id)).features[0]!.content.description,'You kindle a brilliant light.');
+});

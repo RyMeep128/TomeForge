@@ -123,7 +123,7 @@ export function expandTokens(tokens: SourceToken[], library: Map<string, Content
         if (!attrs.class) throw new Error('Class requires id or class');
         if (attrs.includeHomebrew !== undefined && !['true', 'false'].includes(attrs.includeHomebrew)) throw new Error('includeHomebrew must be true or false');
         const catalog = options.catalog ?? new Catalog(enrichLibrary([...library.values()].map(r => normalizeRecord(r))).values());
-        for (const record of catalog.selectClass(attrs.class, attrs.subclass ?? 'none', options.sourcePriority, attrs.includeHomebrew === 'true')) insert(toLegacyContent(record), token);
+        for (const record of catalog.selectClass(attrs.class, attrs.subclass ?? 'none', options.sourcePriority, attrs.includeHomebrew === 'true')) insert(toLegacyContent(record,catalog.records), token);
         if (attrs.subclass === 'all') warnings.push(`${token.file}:${token.line}: ${classCoverageMessage(catalog.classCoverage(attrs.class)) ?? 'all selects available subclasses; consult metadata coverage for source completeness'}`);
       } else if (name === 'ContentRef') {
         const record = library.get(attrs.id ?? '');
@@ -232,7 +232,7 @@ export async function compileFile(input: string, root = ROOT, config?: BookConfi
   const frozen = new Set(selectedRecords.map(r => r.id));
   for (const token of tokens) if (token.kind === 'component' && ['Entry', 'ContentRef', 'Subclass'].includes(token.name) && token.attrs.id && !frozen.has(token.attrs.id) &&
     (token.name !== 'ContentRef' || !library.has(token.attrs.id)) && catalog?.records.has(token.attrs.id)) {
-    library.set(token.attrs.id, toLegacyContent(catalog.get(token.attrs.id)));
+    library.set(token.attrs.id, toLegacyContent(catalog.get(token.attrs.id),catalog.records));
   }
   const result = expandTokens(tokens, library, template, { creatureTemplate, relations, catalog, sourcePriority: config.sourcePriority });
   result.includes = [...new Set(includes)]; return result;

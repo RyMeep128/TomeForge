@@ -5,5 +5,5 @@
     "outDir": "../output/gui-app", "rootDir": ".", "skipLibCheck": true,
     "types": []
   },
-  "include": ["app.ts", "types.ts"]
+  "include": ["app.ts", "types.ts", "homebrew-app.ts"]
 }

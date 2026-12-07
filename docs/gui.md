@@ -27,6 +27,12 @@ unsupported relationship research produce visible errors or coverage notes.
 
 **Book settings** controls the contents page, configured private library, and
 publication preference. The default source order is PHB, TCoE, XGtE, then SRD51.
+It also accepts a custom cover image (PNG, JPEG, or WebP, up to 12 MB). The image
+fills the cover as a background; TomeForge's imprint, editable title/subtitle,
+handbook label, and 2014 edition line remain overlaid in the Druid cover style.
+Uploads stay in local private storage. Removing the image restores the text
+title page. Covers are saved with projects and copied into each generated build,
+so replacing an image does not alter a previously successful PDF.
 Official subclasses are selected by default; homebrew inclusion is explicit.
 The subclass selector shows available versus inventoried counts and lists
 missing subclasses as disabled choices. For example, incomplete sourcebook
@@ -59,8 +65,20 @@ remain transcription/review inputs. The app serves only its own generated
 artifacts and approved renderer artwork/fonts. Library details and book previews
 use restricted iframes.
 
-This first pass supports 2014 content and compatible supplements. It does not
-include subclass authoring, metadata editing, or character-sheet management.
+This first pass supports 2014 content and compatible supplements. General metadata
+editing and character-sheet management remain outside this pass.
+
+Open **Homebrew subclasses** in the content library to create a subclass or copy
+an existing template. Set its parent class, selection level, author, tags, features
+and spell grants. Preview unsaved edits, save to your local library, then choose
+**Add to book**. Saved subclasses can also be selected in a class section when
+**Include homebrew subclasses** is enabled.
+
+Draft edits stay in this browser until saved. Saved subclasses and their linked
+features use stable IDs and are stored together in versioned bundles under
+`private/homebrew/subclasses/`. Official source records remain unchanged.
+Templates retain source licensing metadata. This editor stores your design; it
+does not automatically balance subclass mechanics.
 
 Run `npm run typecheck` and `npm test` for validation. The GUI test file compiles
 browser assets and exercises search, saved projects, filter exclusions, ordering,

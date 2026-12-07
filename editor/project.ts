@@ -20,7 +20,8 @@ const base = { id, title: str, front: bool };
 const filters = (fields: string[]) => ({ type: 'object', properties: Object.fromEntries(fields.map(k => [k, str])), additionalProperties: false });
 export const projectSchema = { $id: 'tomeforge-book-project-v1', ...object({
   schemaVersion: { const: 1 }, ruleset: { const: '2014' }, id, revision: { type: 'integer', minimum: 0 }, title: { type: 'string', minLength: 1, maxLength: 200 },
-  settings: object({ toc: bool, includePrivate: bool, sourcePriority: { type: 'array', items: { type: 'string', minLength: 1, maxLength: 100 }, uniqueItems: true, maxItems: 50 } }),
+  settings: { ...object({ toc: bool, includePrivate: bool, sourcePriority: { type: 'array', items: { type: 'string', minLength: 1, maxLength: 100 }, uniqueItems: true, maxItems: 50 },
+    cover:object({imageId:{type:'string',pattern:'^[a-z0-9-]+\\.(png|jpg|webp)$'},title:{type:'string',minLength:1,maxLength:100},subtitle:{type:'string',maxLength:180}}) }),required:['toc','includePrivate','sourcePriority'] },
   blocks: { type: 'array', maxItems: 500, items: { oneOf: [
     object({ ...base, type: { const: 'intro' }, guideId: { enum: introductions.map(g => g.id) } }),
     object({ ...base, type: { const: 'class' }, className: str, subclass: str, includeHomebrew: bool }),
@@ -42,18 +43,24 @@ export function newProject(title = 'Untitled handbook'): BookProject {
 }
 export function summarize(record: CatalogRecord): RecordSummary {
   return { id: record.id, name: record.name, type: record.type, source: record.source.book, reviewed: record.status.reviewed, verified: record.status.verified,
+    origin:record.origin,author:record.author,
     ...(record.type === 'spell' && record.content.level !== null ? { level: record.content.level } : {}),
     ...(record.type === 'creature' && record.content.challengeRating !== null ? { cr: record.content.challengeRating } : {}) };
 }
 export function publishingRecords(catalog: Catalog): Map<string, Content> {
   const result = new Map<string, Content>();
-  for (const r of catalog.records.values()) { try { result.set(r.id, toLegacyContent(r)); } catch { /* Drafts remain browsable; selecting one reports the concrete error. */ } }
+  for (const r of catalog.records.values()) { try { result.set(r.id, toLegacyContent(r,catalog.records)); } catch { /* Drafts remain browsable; selecting one reports the concrete error. */ } }
   return result;
 }
 export function resolveProject(project: BookProject, catalog: Catalog, relations: Relations) {
   validateProject(project);
   const legacy = publishingRecords(catalog), selected = new Map<string, Content>(), result: Resolution = { blocks: [], count: 0, warnings: [], valid: project.blocks.length > 0 };
-  const markup: string[] = [`# ${htmlEscape(project.title.replace(/[\r\n]/g, ' '))}`, project.settings.toc ? '<TableOfContents />' : ''];
+  const cover=project.settings.cover;
+  const markup: string[] = [cover ? `<section class="book-cover custom-cover${cover.title.length>18?' cover-long-title':''}" data-cover="custom" aria-label="Book cover">
+<img class="cover-art" src="cover.${cover.imageId.split('.').at(-1)}" alt="Custom cover artwork" />
+<div class="cover-shade"></div><div class="cover-titles"><p class="cover-imprint">TOMEFORGE</p><p class="cover-the">THE</p>
+<h1>${htmlEscape(cover.title)}</h1><p class="cover-handbook">HANDBOOK</p><div class="cover-rule"></div><p class="cover-subtitle">${htmlEscape(cover.subtitle)}</p></div>
+<p class="cover-edition">A CLASS COMPANION · 2014 RULES</p></section>` : `# ${htmlEscape(project.title.replace(/[\r\n]/g, ' '))}`, project.settings.toc ? '<TableOfContents />' : ''];
   for (const block of project.blocks) {
     const item: Resolution['blocks'][number] = { id: block.id, records: [], warnings: [] }; result.blocks.push(item);
     try {
@@ -83,7 +90,7 @@ export function resolveProject(project: BookProject, catalog: Catalog, relations
       } else {
         let group = '';
         for (const record of records) {
-          const content = legacy.get(record.id) ?? toLegacyContent(record); selected.set(record.id, content);
+          const content = legacy.get(record.id) ?? toLegacyContent(record,catalog.records); selected.set(record.id, content);
           if (block.type === 'spells' && block.filters.groupBy === 'level' && record.type === 'spell') {
             const label = record.content.level === 0 ? 'Cantrips' : `Level ${record.content.level}`;
             if (label !== group) { markup.push(`### ${label}`); group = label; }

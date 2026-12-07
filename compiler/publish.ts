@@ -1,5 +1,5 @@
 import { createServer } from 'node:http';
-import { readFile, mkdir, writeFile, rename, rm, mkdtemp, readdir } from 'node:fs/promises';
+import { readFile, mkdir, writeFile, rename, rm, mkdtemp, readdir, realpath } from 'node:fs/promises';
 import path from 'node:path';
 import { chromium, type Page } from 'playwright';
 import { PDFDocument } from 'pdf-lib';
@@ -88,7 +88,7 @@ export function insertedIndexEntries(pageMap: PageMap | undefined, requests: Off
   }
   return result;
 }
-export async function build(input: string, options: { outDir?: string; root?: string; contentRecords?: import('./model.js').Content[] } = {}) {
+export async function build(input: string, options: { outDir?: string; root?: string; contentRecords?: import('./model.js').Content[]; imageAssets?:string[] } = {}) {
   const root = options.root ?? ROOT, outDir = options.outDir ?? path.join(root, 'output/pdf');
   const name = path.basename(input, path.extname(input));
   const sourceHashes = await verifySources(root);
@@ -103,6 +103,11 @@ export async function build(input: string, options: { outDir?: string; root?: st
   await mkdir(outDir, { recursive: true });
   const assets = new Map(Object.keys(sourceHashes).filter(p => p.startsWith('vendor/')).map(p => ['/' + p, path.join(root, p)]));
   const imageFiles = await projectImages(path.join(root, 'assets'));
+  for(const asset of options.imageAssets??[]){
+    const file=await realpath(asset),relative=path.relative(await realpath(outDir),file);
+    if(relative.startsWith('..')||path.isAbsolute(relative)||!/^cover\.(png|jpg|webp)$/.test(path.basename(file)))throw new Error('Build cover artwork must be a raster image inside the build directory');
+    imageFiles.push(file);
+  }
   for (const file of imageFiles) assets.set('/' + path.relative(root, file).split(path.sep).join('/'), file);
   const htmlPath = '/' + path.relative(root, path.join(outDir, `${name}.html`)).split(path.sep).join('/');
   const server = createServer((req, res) => {

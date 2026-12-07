@@ -10,6 +10,7 @@
   <main class="workspace" inert>
     <aside class="library pane">
       <div class="pane-heading"><div><p class="eyebrow">THE COLLECTION</p><h1>Content library</h1></div><button id="refresh" class="icon" title="Refresh library" aria-label="Refresh library">↻</button></div>
+      <button id="homebrew-open" class="homebrew-launch">✧ Homebrew subclasses</button>
       <label class="search-label"><span class="sr-only">Search library</span><input id="search" type="search" placeholder="Find a spell, creature, rule…"></label>
       <div class="library-filters"><label><span>Type</span><select id="library-type"><option value="">All content</option></select></label><label><span>Source</span><select id="library-source"><option value="">All sources</option></select></label></div>
       <div class="library-caption"><span id="library-count"></span><button id="add-selected" disabled>Add selected</button></div>
@@ -31,5 +32,6 @@
   </main>
   <div id="notice" class="notice" role="alert" hidden></div>
   <dialog id="dialog"><div class="dialog-heading"><h2 id="dialog-title"></h2><button id="close-dialog" aria-label="Close dialog">×</button></div><div id="dialog-body"></div></dialog>
+  <dialog id="homebrew-dialog" class="homebrew-dialog"><div class="homebrew-header"><div><p class="eyebrow">TOMEFORGE WORKSHOP</p><h2 id="homebrew-heading">Create a homebrew subclass</h2></div><button id="homebrew-close" aria-label="Close homebrew editor">×</button></div><div class="homebrew-shell"><aside class="homebrew-sidebar"><button id="homebrew-new" class="primary">+ New subclass</button><h3>Your subclasses</h3><div id="homebrew-list"></div></aside><main class="homebrew-main"><button id="homebrew-edit-tab" class="homebrew-edit-tab">Edit subclass</button><div id="homebrew-editor-view"></div><div id="homebrew-preview-view" hidden><iframe id="homebrew-preview-frame" title="Homebrew subclass preview" sandbox></iframe></div></main></div><footer class="homebrew-footer"><span id="homebrew-status" role="status"></span><button id="homebrew-preview">Preview subclass</button><button id="homebrew-save" class="primary">Save subclass</button><button id="homebrew-add-book" disabled>Add to book</button></footer></dialog>
   <script type="module" src="/app/app.js"></script>
 </body></html>

@@ -1,6 +1,6 @@
 import { createServer, type IncomingMessage, type ServerResponse } from 'node:http';
 import { randomBytes, randomUUID } from 'node:crypto';
-import { readFile, writeFile, mkdir, realpath, rename } from 'node:fs/promises';
+import { readFile, writeFile, mkdir, realpath, rename, copyFile } from 'node:fs/promises';
 import { existsSync } from 'node:fs';
 import { spawn } from 'node:child_process';
 import path from 'node:path';
@@ -14,13 +14,19 @@ import type { Relations } from '../compiler/filters.js';
 import { ProjectStore, newProject, validateProject, resolveProject, writeComposition, summarize } from './project.js';
 import { introductions, type BookProject, type BuildJob } from './types.js';
 import { subclassDefinition } from '../compiler/class-metadata.js';
+import { validateCoverImage, MAX_COVER_BYTES } from './covers.js';
+import { HomebrewSubclassStore, bundleDraft, templateDraft } from '../compiler/homebrew-subclasses.js';
+import type { SubclassDraft } from '../compiler/homebrew-subclass-types.js';
 
-export async function startGui(options: { root?: string; port?: number; projectDirectory?: string; appDirectory?: string } = {}) {
+export async function startGui(options: { root?: string; port?: number; projectDirectory?: string; appDirectory?: string; homebrewDirectory?:string } = {}) {
   const root = options.root ?? ROOT, token = randomBytes(32).toString('hex');
   const store = new ProjectStore(options.projectDirectory ?? path.join(root, 'private/gui/projects'));
+  const coverDirectory=path.join(path.dirname(store.directory),'covers');
   const appDirectory = options.appDirectory ?? path.join(root, 'output/gui-app');
-  const privateAvailable = existsSync(path.join(root, 'private/content'));
-  let publicCatalog = await loadCatalog({ root }), privateCatalog = privateAvailable ? await loadCatalog({ root, privateRoots: ['private/content'] }) : publicCatalog;
+  const homebrew=new HomebrewSubclassStore(options.homebrewDirectory??path.join(root,'private/homebrew/subclasses'));
+  let privateAvailable = existsSync(path.join(root, 'private/content'))||existsSync(homebrew.directory);
+  let publicCatalog = await loadCatalog({ root }), privateCatalog = privateAvailable ? await loadCatalog({ root, privateRoots: ['private/content'],homebrewDirectory:homebrew.directory }) : publicCatalog;
+  const authoringPreviews=new Map<string,string>();
   // A restarted server conservatively marks earlier previews out of date.
   let catalogVersion = Date.now();
   const relations = await readJson<Relations>(path.join(root, 'data/research/druid-relations.json'));
@@ -50,8 +56,10 @@ export async function startGui(options: { root?: string; port?: number; projectD
       await persistJobs();
       const resolved = resolveProject(project, catalogFor(project.settings.includePrivate), relations);
       await writeComposition(project, resolved, directory, root);
+      const coverFile=project.settings.cover?`cover.${project.settings.cover.imageId.split('.').at(-1)}`:undefined;
+      if(project.settings.cover)await copyFile(path.join(coverDirectory,project.settings.cover.imageId),path.join(directory,coverFile!));
       await writeFile(path.join(directory, 'project.json'), JSON.stringify(project));
-      await writeFile(path.join(directory, 'snapshot.json'), JSON.stringify({ root, records: resolved.selected }));
+      await writeFile(path.join(directory, 'snapshot.json'), JSON.stringify({ root, records: resolved.selected, coverFile }));
       let stderr = '';
       const code = await new Promise<number>((resolve, reject) => {
         child = spawn(process.execPath, ['--import', 'tsx', path.join(ROOT, 'editor/build-worker.ts'), directory], { cwd: root, stdio: ['ignore','ignore','pipe'], windowsHide: true });
@@ -87,11 +95,56 @@ export async function startGui(options: { root?: string; port?: number; projectD
       return sendFile(res, path.join(ROOT, 'editor/index.html'));
     }
     if (pathname.startsWith('/app/') && req.method === 'GET') {
-      const name = pathname.slice(5); if (!['app.js','types.js','style.css'].includes(name)) return json(res, { error: 'Not found' }, 404);
+      const name = pathname.slice(5); if (!['app.js','types.js','homebrew-app.js','style.css'].includes(name)) return json(res, { error: 'Not found' }, 404);
       return sendFile(res, path.join(name === 'style.css' ? path.join(ROOT, 'editor') : appDirectory, name));
     }
     if (!req.headers.cookie?.split(';').some(c => c.trim() === `${cookieName}=${token}`)) return json(res, { error: 'Open the local TomeForge home page first' }, 403);
     if (!['GET','HEAD'].includes(req.method ?? '') && req.headers.origin !== origin) return json(res, { error: 'Invalid request origin' }, 403);
+    if(pathname==='/api/homebrew/options'&&req.method==='GET'){
+      const records=[...privateCatalog.records.values()];
+      return json(res,{
+        classes:records.filter(r=>r.type==='class'&&r.origin==='official').map(r=>{
+          const levels=r.type==='class'?(r.content.progressionTable??[]).filter(row=>Object.entries(row.cells).some(([k,v])=>/^features$/i.test(k)&&/\b(archetype|circle|oath|domain|college|tradition|patron|origin|specialist|path)\b/i.test(v))).map(row=>row.level):[];
+          return {...summarize(r),selectionLevel:r.type==='class'?r.content.subclassSelectionLevel:null,featureLevels:[...new Set(levels)]};
+        }).sort((a,b)=>a.name.localeCompare(b.name)||a.source.localeCompare(b.source)),
+        templates:records.filter(r=>r.type==='subclass').map(summarize).sort((a,b)=>a.name.localeCompare(b.name)),
+        spells:records.filter(r=>r.type==='spell').map(summarize).sort((a,b)=>a.name.localeCompare(b.name)||a.source.localeCompare(b.source)),
+      });
+    }
+    if(pathname==='/api/homebrew/subclasses'&&req.method==='GET')return json(res,(await homebrew.list()).map(bundle=>({...summarize(bundle.subclass),revision:bundle.revision,parentClassId:bundle.subclass.content.parentClassId})));
+    const homebrewTemplate=/^\/api\/homebrew\/templates\/([a-z0-9-]+)$/.exec(pathname);
+    if(homebrewTemplate&&req.method==='GET')return json(res,templateDraft(privateCatalog.get(homebrewTemplate[1]!),privateCatalog.records));
+    const homebrewRecord=/^\/api\/homebrew\/subclasses\/(homebrew-[a-z0-9-]+)$/.exec(pathname);
+    if(homebrewRecord&&req.method==='GET')return json(res,bundleDraft(await homebrew.get(homebrewRecord[1]!)));
+    if((pathname==='/api/homebrew/subclasses'&&req.method==='POST')||(homebrewRecord&&req.method==='PUT')){
+      const draft=await body(req) as SubclassDraft;
+      if(homebrewRecord&&draft.id!==homebrewRecord[1])throw new Error('Subclass ID mismatch');
+      if(req.method==='POST'&&draft.id)throw new Error('Use Save to update an existing subclass.');
+      const bundle=await homebrew.save(draft,privateCatalog.records);
+      privateAvailable=true;privateCatalog=await loadCatalog({root,privateRoots:['private/content'],homebrewDirectory:homebrew.directory});catalogVersion++;
+      return json(res,{draft:bundleDraft(bundle),record:summarize(bundle.subclass),catalogVersion},req.method==='POST'?201:200);
+    }
+    if(pathname==='/api/homebrew/preview'&&req.method==='POST'){
+      const bundle=await homebrew.preview(await body(req),privateCatalog.records),records=new Map(privateCatalog.records);
+      for(const record of [bundle.subclass,...bundle.features])records.set(record.id,record);
+      const content=toLegacyContent(bundle.subclass,records),compiled=expandTokens(scanSource(`<Entry id="${content.id}" />`,'Homebrew preview'),new Map([[content.id,content]]),template);
+      const id=randomUUID(),html=`<!doctype html><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'"><style>body{padding:24px;color:#243c33;font:16px/1.7 Georgia,serif}h3{font-size:28px}h4{font-size:20px;margin-top:26px}table{border-collapse:collapse;width:100%;font:13px/1.5 system-ui}td,th{border-bottom:1px solid #ddd;padding:8px;text-align:left}</style>${hbfm.render(compiled.markdown,0)}`;
+      authoringPreviews.set(id,html);while(authoringPreviews.size>20)authoringPreviews.delete(authoringPreviews.keys().next().value!);
+      return json(res,{url:`/api/homebrew/previews/${id}`});
+    }
+    const homebrewPreview=/^\/api\/homebrew\/previews\/([a-z0-9-]+)$/.exec(pathname);
+    if(homebrewPreview&&req.method==='GET'){const html=authoringPreviews.get(homebrewPreview[1]!);if(!html)return json(res,{error:'Generate the preview again.'},404);res.writeHead(200,{'Content-Type':'text/html; charset=utf-8','Cache-Control':'no-store'});return res.end(html);}
+    if(pathname==='/api/covers'&&req.method==='POST'){
+      const chunks:Buffer[]=[];let size=0;
+      for await(const chunk of req){const bytes=Buffer.from(chunk);size+=bytes.length;if(size>MAX_COVER_BYTES)throw new Error('Choose an image smaller than 12 MB.');chunks.push(bytes);}
+      const bytes=Buffer.concat(chunks),info=await validateCoverImage(bytes),imageId=`${randomUUID()}.${info.extension}`;
+      await mkdir(coverDirectory,{recursive:true});await writeFile(path.join(coverDirectory,imageId),bytes,{flag:'wx'});
+      return json(res,{imageId,width:info.width,height:info.height},201);
+    }
+    if(pathname.startsWith('/api/covers/')&&req.method==='GET'){
+      const imageId=pathname.slice('/api/covers/'.length);if(!/^[a-z0-9-]+\.(png|jpg|webp)$/.test(imageId))throw new Error('Invalid cover image');
+      return sendFile(res,path.join(coverDirectory,imageId));
+    }
     if (pathname === '/api/bootstrap') {
       const usePrivate = url.searchParams.get('private') !== 'false';
       const current = catalogFor(usePrivate), coverage = current.inventoryCoverage();
@@ -103,7 +156,7 @@ export async function startGui(options: { root?: string; port?: number; projectD
       classIds: [...current.records.values()].filter(r => r.type === 'class').map(r => ({ id: r.id, name: r.name })) });
     }
     if (pathname === '/api/library/refresh' && req.method === 'POST') {
-      const pub = await loadCatalog({ root }), priv = privateAvailable ? await loadCatalog({ root, privateRoots: ['private/content'] }) : pub;
+      const pub = await loadCatalog({ root }), priv = privateAvailable ? await loadCatalog({ root, privateRoots: ['private/content'],homebrewDirectory:homebrew.directory }) : pub;
       publicCatalog = pub; privateCatalog = priv; catalogVersion++; return json(res, { catalogVersion });
     }
     if (pathname === '/api/library') {
@@ -119,7 +172,7 @@ export async function startGui(options: { root?: string; port?: number; projectD
       const catalog = catalogFor(url.searchParams.get('private') === 'true'), record = catalog.get(recordId);
       let html: string;
       try {
-        const legacy = toLegacyContent(record), compiled = expandTokens(scanSource(`<Entry id="${record.id}" />`, 'Library'), new Map([[record.id,legacy]]), template);
+        const legacy = toLegacyContent(record,catalog.records), compiled = expandTokens(scanSource(`<Entry id="${record.id}" />`, 'Library'), new Map([[record.id,legacy]]), template);
         html = hbfm.render(compiled.markdown, 0);
       } catch { html = `<p>${htmlEscape(record.content.description)}</p>`; }
       const document = `<!doctype html><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'"><style>body{font:16px/1.6 Georgia,serif;color:#293d36;padding:18px}table{border-collapse:collapse;font:13px system-ui;width:100%}td,th{padding:5px;border-bottom:1px solid #ddd}h3{font-size:24px}a{color:inherit}</style>${html}`;
@@ -149,7 +202,7 @@ export async function startGui(options: { root?: string; port?: number; projectD
       jobs.set(job.id, job); queue.push({ job, project: structuredClone(project) }); await persistJobs(); void nextJob(); return json(res, job, 202);
     }
     if (pathname.startsWith('/api/builds/')) { const job = jobs.get(pathname.slice('/api/builds/'.length)); if (!job) return json(res,{error:'Build not found'},404); return json(res, job); }
-    const artifact = /^\/artifacts\/([a-z0-9-]+)\/([a-z0-9-]+)\/(book\.(?:html|pdf|png|md|manifest\.json))$/.exec(pathname);
+    const artifact = /^\/artifacts\/([a-z0-9-]+)\/([a-z0-9-]+)\/((?:book\.(?:html|pdf|png|md|manifest\.json))|(?:cover\.(?:png|jpg|webp)))$/.exec(pathname);
     if (artifact) {
       const job = jobs.get(artifact[2]!); if (!job || job.projectId !== artifact[1] || job.state !== 'succeeded') return json(res,{error:'Artifact unavailable'},404);
       return sendFile(res, path.join(root,'output/gui',artifact[1]!,artifact[2]!,artifact[3]!));

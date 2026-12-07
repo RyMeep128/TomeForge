@@ -123,6 +123,8 @@ body { color: #2a231b; }
 }
 
 /* Standalone illustrated covers remain one physical page in every composition. */
+.page.cover-page .custom-cover h1 { overflow-wrap: anywhere; text-transform: uppercase; }
+.page.cover-page .cover-long-title h1 { font-size: 40pt; line-height: 1.15; letter-spacing: .02em; }
 .page.cover-page { padding: 0; background: #102b25; }
 .page.cover-page .columns { display: block; }
 .page.cover-page .column, .page.cover-page .column-content { height: 100%; padding: 0; }

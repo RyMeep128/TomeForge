@@ -1,4 +1,5 @@
 import { introductions, type BookProject, type BookBlock, type BlockType, type RecordSummary, type Resolution, type BuildJob } from './types.js';
+import { setupHomebrew } from './homebrew-app.js';
 
 const $ = <T extends HTMLElement = HTMLElement>(id: string) => document.getElementById(id) as T;
 const input = (id: string) => $<HTMLInputElement>(id);
@@ -138,11 +139,12 @@ function renderInspector(preserveInput = false) {
   if (block.type==='class') {
     html+=field('className','Class',block.className,bootstrap.classes.map((c:string)=>{const coverage=bootstrap.classCoverage?.find((v:any)=>v.className===c);return {value:c,label:c+(coverage?.classAvailable===false?' — class text missing':''),disabled:coverage?.classAvailable===false};}));
     const ids=new Set(bootstrap.classIds.filter((c:any)=>c.name===block.className).map((c:any)=>c.id));
-    const children=[...new Set<string>(bootstrap.subclasses.filter((s:any)=>ids.has(s.parentClassId)).map((s:any)=>s.canonicalName??s.name))].sort();
+    const children=[...new Set<string>(bootstrap.subclasses.filter((s:any)=>ids.has(s.parentClassId)&&s.origin!=='homebrew').map((s:any)=>s.canonicalName??s.name))].sort();
+    const custom=bootstrap.subclasses.filter((s:any)=>ids.has(s.parentClassId)&&s.origin==='homebrew');
     const coverage=bootstrap.classCoverage?.find((c:any)=>c.className===block.className);
     const currentChild=bootstrap.subclasses.find((s:any)=>s.name===block.subclass||s.id===block.subclass);
-    const chosen=currentChild?.canonicalName??block.subclass;
-    html+=field('subclass','Subclasses',chosen,[{value:'none',label:'None — core class only'},{value:'all',label:`All available official subclasses${coverage?.expected!=null?` (${coverage.available} of ${coverage.expected})`:''}`},...children.map(c=>({value:c,label:c})),...(coverage?.missing??[]).map((c:any)=>({value:c.name,label:`${c.name} — text not imported`,disabled:true}))]);
+    const chosen=currentChild?.origin==='homebrew'?currentChild.id:currentChild?.canonicalName??block.subclass;
+    html+=field('subclass','Subclasses',chosen,[{value:'none',label:'None — core class only'},{value:'all',label:`All available ${block.includeHomebrew?'official and homebrew':'official'} subclasses${coverage?.expected!=null?` (${coverage.available} of ${coverage.expected} official)`:''}`},...children.map(c=>({value:c,label:c})),...custom.map((c:any)=>({value:c.id,label:`${c.name} · Homebrew`,disabled:!block.includeHomebrew})),...(coverage?.missing??[]).map((c:any)=>({value:c.name,label:`${c.name} — text not imported`,disabled:true}))]);
     if(coverage)html+=`<p class="help">${coverage.available} of ${coverage.expected??'?'} inventoried subclasses have text. Scope: ${esc(coverage.scope.join(', '))}. Missing entries are listed above but cannot be printed.</p>`;
     html+=checkbox('includeHomebrew','Include homebrew subclasses',block.includeHomebrew);
   }
@@ -204,7 +206,7 @@ async function loadLibrary() {
   const sequence=++librarySequence;
   try{const result=await api(`/api/library?${new URLSearchParams({search:input('search').value,type:select('library-type').value,source:select('library-source').value,private:String(project.settings.includePrivate),offset:String(offset)})}`);if(sequence!==librarySequence)return;
     pageRecords=result.records;total=result.total;$('library-count').textContent=`${total.toLocaleString()} entries`;
-    $('library-results').innerHTML=pageRecords.map(r=>`<div class="library-row" data-record="${r.id}" draggable="true"><input type="checkbox" aria-label="Select ${esc(r.name)}" ${checked.has(r.id)?'checked':''}><button class="record-button"><span class="record-name">${esc(r.name)}</span><span class="record-meta">${esc(nice(r.type))}${r.level!==undefined?' · '+(r.level===0?'Cantrip':'Level '+r.level):''}${r.cr!==undefined?' · CR '+r.cr:''} · ${esc(r.source)}${!r.reviewed?'<span class="badge pending">Review pending</span>':''}</span></button></div>`).join('')||'<p class="help">No entries match these filters.</p>';
+    $('library-results').innerHTML=pageRecords.map(r=>`<div class="library-row" data-record="${r.id}" draggable="true"><input type="checkbox" aria-label="Select ${esc(r.name)}" ${checked.has(r.id)?'checked':''}><button class="record-button"><span class="record-name">${esc(r.name)}</span><span class="record-meta">${esc(nice(r.type))}${r.level!==undefined?' · '+(r.level===0?'Cantrip':'Level '+r.level):''}${r.cr!==undefined?' · CR '+r.cr:''} · ${esc(r.source)}${r.origin==='homebrew'?'<span class="badge">Homebrew</span>':''}${!r.reviewed?'<span class="badge pending">Review pending</span>':''}</span></button></div>`).join('')||'<p class="help">No entries match these filters.</p>';
     $('library-results').querySelectorAll<HTMLElement>('[data-record]').forEach(row=>{
       const r=pageRecords.find(r=>r.id===row.dataset.record)!;
       row.querySelector('button')!.onclick=()=>void showRecord(r);
@@ -217,8 +219,47 @@ async function loadLibrary() {
 function updateSelected(){const b=$<HTMLButtonElement>('add-selected');b.disabled=!checked.size;b.textContent=checked.size?`Add ${checked.size} selected`:'Add selected';}
 function showDialog(title: string, html: string){$('dialog-title').textContent=title;$('dialog-body').innerHTML=html;if(!dialog.open)dialog.showModal();}
 function showSettings(){
-  showDialog('Book settings',`${checkbox('toc','Include a table of contents',project.settings.toc)}${checkbox('includePrivate','Include configured local private library',project.settings.includePrivate)}<label class="field"><span>Source priority · first preferred</span><input id="source-priority" value="${esc(project.settings.sourcePriority.join(', '))}"></label><p class="help">Publication codes or names, separated by commas. This resolves equivalent versions of the same content. Unresolved ambiguity will appear in the section settings.</p><p class="help">Library metadata is read-only. All pages are generated from reusable content; original PDF pages are never inserted.</p><button id="save-settings" class="primary">Save settings</button>`);
-  $('save-settings').onclick=()=>void(async()=>{try{project.settings.toc=($('dialog-body').querySelector('[data-field="toc"]') as HTMLInputElement).checked;project.settings.includePrivate=($('dialog-body').querySelector('[data-field="includePrivate"]') as HTMLInputElement).checked;project.settings.sourcePriority=[...new Set(input('source-priority').value.split(',').map(s=>s.trim()).filter(Boolean))];bootstrap=await api(`/api/bootstrap?private=${project.settings.includePrivate}`);dialog.close();markDirty();void loadLibrary();renderInspector();}catch(e){notice((e as Error).message);}})();
+  let cover=project.settings.cover?structuredClone(project.settings.cover):undefined;
+  const defaultTitle=project.title.replace(/^the\s+/i,'').replace(/\s+handbook$/i,'')||project.title;
+  showDialog('Book settings',`<section id="cover-settings"><h3>Cover image</h3><p class="help">Your image is the background. The TomeForge imprint, title, and handbook details are overlaid like the Druid cover.</p>
+    <label class="field"><span>Upload cover artwork</span><input id="cover-image" type="file" accept="image/png,image/jpeg,image/webp"></label>
+    <p id="cover-upload-status" class="help" role="status">PNG, JPEG, or WebP · up to 12 MB. Portrait artwork works best; the image fills the page.</p>
+    <div id="cover-thumbnail" class="cover-thumbnail" hidden><img id="cover-thumbnail-image" alt="Your cover artwork"><div class="cover-mini-shade"></div><div class="cover-mini-text"><p class="cover-mini-imprint">TOMEFORGE</p><p class="cover-mini-the">THE</p><p id="cover-mini-title" class="cover-mini-title"></p><p class="cover-mini-handbook">HANDBOOK</p><hr><p id="cover-mini-subtitle" class="cover-mini-subtitle"></p></div><p class="cover-mini-edition">A CLASS COMPANION · 2014 RULES</p></div>
+    <label class="field"><span>Cover title</span><input id="cover-title" maxlength="100" value="${esc(cover?.title??defaultTitle)}"></label>
+    <label class="field"><span>Cover subtitle</span><input id="cover-subtitle" maxlength="180" value="${esc(cover?.subtitle??'')}" placeholder="Spells, wild shape & the ancient ways"></label>
+    <button id="remove-cover" type="button">Remove cover image</button><p class="help">Generate a new book preview to see the final typography and page layout.</p></section>
+    ${checkbox('toc','Include a table of contents',project.settings.toc)}${checkbox('includePrivate','Include configured local private library',project.settings.includePrivate)}<label class="field"><span>Source priority · first preferred</span><input id="source-priority" value="${esc(project.settings.sourcePriority.join(', '))}"></label><p class="help">Publication codes or names, separated by commas. This resolves equivalent versions of the same content. Unresolved ambiguity will appear in the section settings.</p><p class="help">Library metadata is read-only. All pages are generated from reusable content; original PDF pages are never inserted.</p><button id="save-settings" class="primary">Save settings</button>`);
+  const panel=$('cover-settings'),image=$<HTMLImageElement>('cover-thumbnail-image'),fileInput=$<HTMLInputElement>('cover-image'),status=$('cover-upload-status'),saveButton=$<HTMLButtonElement>('save-settings');
+  const coverTitle=input('cover-title'),coverSubtitle=input('cover-subtitle'),thumbnail=$('cover-thumbnail'),remove=$<HTMLButtonElement>('remove-cover');
+  function update(){
+    thumbnail.hidden=!cover;remove.disabled=!cover;
+    if(cover&&image.getAttribute('src')!==`/api/covers/${cover.imageId}`)image.src=`/api/covers/${cover.imageId}`;
+    $('cover-mini-title').textContent=coverTitle.value;$('cover-mini-subtitle').textContent=coverSubtitle.value;
+    thumbnail.classList.toggle('cover-mini-wide',coverTitle.value.length>18);
+  }
+  coverTitle.oninput=coverSubtitle.oninput=update;update();
+  remove.onclick=()=>{cover=undefined;status.textContent='No custom cover image. Your book will use its text title page.';update();};
+  fileInput.onchange=()=>void(async()=>{
+    const file=fileInput.files?.[0];if(!file)return;
+    if(file.size>12*1024*1024){status.textContent='Choose an image smaller than 12 MB.';fileInput.value='';return;}
+    saveButton.disabled=true;fileInput.disabled=true;status.textContent='Uploading and checking your cover image…';
+    try{
+      const response=await fetch('/api/covers',{method:'POST',headers:{'Content-Type':file.type||'application/octet-stream'},body:file});
+      const data=await response.json();if(!response.ok)throw new Error(data.error??'Image upload failed');
+      if(!panel.isConnected)return;
+      cover={imageId:data.imageId,title:coverTitle.value,subtitle:coverSubtitle.value};status.textContent=`${data.width.toLocaleString()} × ${data.height.toLocaleString()} pixels · Ready to use`;update();
+    }catch(e){if(panel.isConnected)status.textContent=(e as Error).message;}
+    finally{saveButton.disabled=false;fileInput.disabled=false;}
+  })();
+  saveButton.onclick=()=>void(async()=>{try{
+    if(cover&&!coverTitle.value.trim())throw new Error('Enter a title for your cover.');
+    if(cover&&coverTitle.value.length>100)throw new Error('Use a cover title with 100 characters or fewer.');
+    if(cover)project.settings.cover={...cover,title:coverTitle.value.trim(),subtitle:coverSubtitle.value.trim()};else delete project.settings.cover;
+    project.settings.toc=($('dialog-body').querySelector('[data-field="toc"]') as HTMLInputElement).checked;
+    project.settings.includePrivate=($('dialog-body').querySelector('[data-field="includePrivate"]') as HTMLInputElement).checked;
+    project.settings.sourcePriority=[...new Set(input('source-priority').value.split(',').map(s=>s.trim()).filter(Boolean))];
+    bootstrap=await api(`/api/bootstrap?private=${project.settings.includePrivate}`);dialog.close();markDirty();void loadLibrary();renderInspector();
+  }catch(e){notice((e as Error).message);}})();
 }
 function renderPreviewStatus(){
   if(!project)return;
@@ -257,6 +298,16 @@ $('previous-page').onclick=()=>{offset=Math.max(0,offset-50);void loadLibrary();
 $('add-selected').onclick=()=>{for(const r of selectedRecords.values())addRecord(r);checked.clear();selectedRecords.clear();void loadLibrary();};
 for(const id of ['outline','empty-book']){$(id).ondragover=e=>{e.preventDefault();$('outline').classList.add('drag-over');};$(id).ondrop=e=>{e.preventDefault();drop();};}
 window.addEventListener('beforeunload',e=>{if(editVersion!==savedVersion){e.preventDefault();e.returnValue='';}});
+function refreshLibraryChoices(){
+  const type=select('library-type').value,source=select('library-source').value;
+  select('library-type').innerHTML='<option value="">All content</option>'+bootstrap.types.map((t:string)=>`<option value="${esc(t)}">${esc(nice(t))}</option>`).join('');
+  select('library-source').innerHTML='<option value="">All sources</option>'+bootstrap.sources.map((s:string)=>`<option>${esc(s)}</option>`).join('');
+  select('library-type').value=type;select('library-source').value=source;
+}
+setupHomebrew({api,notice,preferredSources:()=>project?.settings.sourcePriority??[],
+  saved:async version=>{catalogVersion=version;bootstrap=await api(`/api/bootstrap?private=${project.settings.includePrivate}`);refreshLibraryChoices();await loadLibrary();await resolve();renderPreviewStatus();},
+  add:async record=>{const enabled=!project.settings.includePrivate;project.settings.includePrivate=true;bootstrap=await api('/api/bootstrap?private=true');refreshLibraryChoices();addRecord(record);await loadLibrary();notice(enabled?'Subclass added. Your local private library is now enabled.':'Homebrew subclass added to your book.');}
+});
 async function start(){
   setTransition(true,'Loading library…');
   bootstrap=await api('/api/bootstrap');catalogVersion=bootstrap.catalogVersion;

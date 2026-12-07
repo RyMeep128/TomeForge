@@ -7,8 +7,9 @@ import { normalizeRecord, enrichLibrary, fingerprint } from './catalog-enrich.js
 import { markUnknowns, validateCatalogRecord, type CatalogRecord } from './catalog-schema.js';
 import { Catalog, auditReferences, type SummoningRule } from './catalog.js';
 import { classInventory } from './class-metadata.js';
+import { readSubclassBundles, renderHomebrewSubclass } from './homebrew-subclasses.js';
 
-export interface CatalogOptions { root?: string; privateRoots?: string[] }
+export interface CatalogOptions { root?: string; privateRoots?: string[]; homebrewDirectory?:string }
 interface SourceRecord { record: CatalogRecord; raw: unknown; file: string; private: boolean }
 async function optionalFiles(dir: string) {
   try { return await jsonFiles(dir); } catch (e) { if ((e as NodeJS.ErrnoException).code === 'ENOENT') return []; throw e; }
@@ -27,6 +28,10 @@ async function sourceRecords(options: CatalogOptions): Promise<SourceRecord[]> {
       if (!isPrivate && record.license.redistributable === false) throw new Error(`${file}: nonredistributable content must use a private root`);
       result.push({ record, raw, file, private: isPrivate });
     }
+  }
+  if(options.privateRoots?.length){
+    const directory=options.homebrewDirectory??path.join(root,'private/homebrew/subclasses');
+    for(const bundle of await readSubclassBundles(directory))for(const record of [bundle.subclass,...bundle.features])result.push({record,raw:record,file:path.join(directory,`${bundle.subclass.id}.json`),private:true});
   }
   return result;
 }
@@ -191,7 +196,7 @@ export async function materializeCatalog(options: CatalogOptions & { dryRun?: bo
 }
 
 /** Bridge existing publishing components to the new catalog without changing IDs. */
-export function toLegacyContent(record: CatalogRecord): Content {
+export function toLegacyContent(record: CatalogRecord, related?:ReadonlyMap<string,CatalogRecord>): Content {
   if (record.transcription) {
     const original = validateContent(record.transcription, record.id);
     if (record.type === 'subclass' && original.kind === 'rules') return validateContent({ ...original, kind: 'subclass' }, record.id);
@@ -204,6 +209,7 @@ export function toLegacyContent(record: CatalogRecord): Content {
     reviewStatus: record.status.reviewed ? 'reviewed' : 'transcribed', provenance: record.provenance ?? {
       provider: record.author ?? 'Homebrew', upstreamId: record.id, url: 'local:homebrew', revision: fingerprint(record.content), license: record.license.type ?? 'Unspecified', corrections: [],
     } };
+  if(record.type==='subclass'&&record.origin==='homebrew'&&related)legacy.body=renderHomebrewSubclass(record,related);
   if (record.type === 'spell') Object.assign(legacy, { ...c, description: c.description, classes: [], higherLevel: c.higherLevelDescription ?? '',
     components: { verbal: c.components?.verbal, somatic: c.components?.somatic, material: c.components?.material, description: c.components?.materialDescription ?? '' } });
   if (record.type === 'creature') Object.assign(legacy, { size: c.size, type: c.creatureType, alignment: c.alignment, cr: c.challengeRating,

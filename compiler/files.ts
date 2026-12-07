@@ -46,17 +46,27 @@ export async function loadContent(root = ROOT, extraRoots: string[] = []): Promi
   const reviews = await loadSourceReviews(root, extraRoots.length > 0);
   const records = new Map<string, Content>();
   const origins = new Map<string, string>();
+  const native: {record:import('./catalog-types.js').CatalogRecord;file:string}[]=[];
   for (const dir of [path.join(root, 'library/imported'), path.join(root, 'library/custom'), path.join(root, 'library/homebrew'), ...extraRoots]) {
     let files: string[];
     try { files = await jsonFiles(dir); } catch (e) { if ((e as NodeJS.ErrnoException).code === 'ENOENT') continue; throw e; }
     for (const file of files) {
       const raw: any = await readJson(file);
-      const record = raw.schemaVersion === undefined
-        ? validateContent(applySourceReview(validateContent(raw, file), reviews), file)
-        : (await import('./catalog-io.js')).toLegacyContent((await import('./catalog-schema.js')).validateCatalogRecord(raw, file));
+      if(raw.schemaVersion!==undefined){native.push({record:(await import('./catalog-schema.js')).validateCatalogRecord(raw,file),file});continue;}
+      const record = validateContent(applySourceReview(validateContent(raw, file), reviews), file);
       if (records.has(record.id)) throw new Error(`${file}: duplicate id ${record.id}; also defined in ${origins.get(record.id)}`);
       records.set(record.id, record); origins.set(record.id, file);
     }
+  }
+  if(extraRoots.length){
+    const {readSubclassBundles}=await import('./homebrew-subclasses.js');
+    for(const bundle of await readSubclassBundles(path.join(root,'private/homebrew/subclasses')))for(const record of [bundle.subclass,...bundle.features])native.push({record,file:`homebrew/${bundle.subclass.id}`});
+  }
+  if(native.length){
+    const {normalizeRecord}=await import('./catalog-enrich.js'),{toLegacyContent}=await import('./catalog-io.js');
+    const related=new Map([...records.values()].map(r=>[r.id,normalizeRecord(r)]));
+    for(const {record,file} of native){if(related.has(record.id))throw new Error(`${file}: duplicate id ${record.id}`);related.set(record.id,record);}
+    for(const {record,file} of native){records.set(record.id,toLegacyContent(record,related));origins.set(record.id,file);}
   }
   return records;
 }

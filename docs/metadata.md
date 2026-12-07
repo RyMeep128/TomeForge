@@ -185,6 +185,8 @@ records with unconfirmed redistribution permission under a private content root.
 Public snapshot export requires explicit redistribution permission; origin alone
 does not grant it. The authoring API does not claim balance or campaign approval.
 
-The book-builder GUI and custom subclass editor are subsequent milestones. They
-can use the catalog, authoring API, and class components without depending on
-the renderer's internal models.
+The GUI subclass editor uses this schema and saves subclass/feature bundles in
+`private/homebrew/subclasses/`. Each bundle has a format version and revision;
+edits preserve record IDs and stale writes are rejected. The catalog expands
+bundles into independent, reusable records. The publishing adapter combines
+linked features and spell grants for display without duplicating their text.
