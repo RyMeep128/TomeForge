@@ -1,3 +1,4 @@
+import {buildSync} from 'esbuild';
 import test, { after } from 'node:test';
 import assert from 'node:assert/strict';
 import { mkdtemp, readFile } from 'node:fs/promises';
@@ -18,6 +19,7 @@ const catalog = await loadCatalog();
 const relations = await readJson<Relations>(path.join(ROOT, 'data/research/druid-relations.json'));
 const compiled = spawnSync(process.execPath, [path.join(ROOT,'node_modules/typescript/bin/tsc'), '-p', path.join(ROOT,'editor/tsconfig.json')], { encoding:'utf8', windowsHide:true });
 assert.equal(compiled.status,0,compiled.stdout+compiled.stderr);
+buildSync({entryPoints:[path.join(ROOT,'editor/app.ts')],bundle:true,format:'esm',target:'es2023',outfile:path.join(ROOT,'output/gui-app/app.js')});
 const gui = await startGui({ homebrewDirectory:path.join(temporary,'homebrew'), projectDirectory: path.join(temporary,'projects') });
 after(async()=>{await gui.close();});
 const home = await fetch(gui.url), cookie = home.headers.get('set-cookie')!.split(';')[0]!;
@@ -227,9 +229,9 @@ test('browser authors, previews, saves and adds a homebrew subclass',{timeout:90
  try{
   const page=await browser.newPage({viewport:{width:1440,height:1000}}),errors:string[]=[];page.on('pageerror',e=>errors.push(e.message));
   await page.goto(gui.url);await page.waitForSelector('.library-row');await page.locator('#new-project').click();await page.waitForFunction(()=>document.querySelector('#save-status')?.textContent==='All changes saved');await page.locator('#homebrew-open').click();
-  await page.locator('#hb-name').fill('Circle of Lanterns');await page.locator('#hb-author').fill('Woodland author');await page.locator('#hb-description').fill('Protect the lights of the ancient woods.');
-  await page.locator('[data-feature-name="0"]').fill('Lantern Light');await page.locator('[data-feature-description="0"]').fill('You kindle a brilliant lantern.');
-  await page.locator('#hb-add-feature').click();await page.locator('[data-feature-name="1"]').fill('Forest Beacon');await page.locator('[data-feature-description="1"]').fill('You guide companions through the trees.');
+  await page.locator('#hb-name').fill('Circle of Lanterns');await page.locator('#hb-author').fill('Woodland author');await page.locator('#hb-description .tiptap').fill('Protect the lights of the ancient woods.');
+  await page.locator('[data-feature-name="0"]').fill('Lantern Light');await page.locator('[data-feature-description="0"] .tiptap').fill('You kindle a brilliant lantern.');
+  await page.locator('#hb-add-feature').click();await page.locator('[data-feature-name="1"]').fill('Forest Beacon');await page.locator('[data-feature-description="1"] .tiptap').fill('You guide companions through the trees.');
   await page.locator('#hb-add-grant').click();await page.locator('[data-spell-search="0"]').fill('Guidance');
   const option=page.locator('[data-spell-picker="0"] option').filter({hasText:'Guidance'}).first();const spellId=await option.getAttribute('value');await page.locator('[data-spell-picker="0"]').selectOption(spellId!);
   await page.locator('#homebrew-preview').click();await page.frameLocator('#homebrew-preview-frame').getByText('You kindle a brilliant lantern.').waitFor();
@@ -237,7 +239,7 @@ test('browser authors, previews, saves and adds a homebrew subclass',{timeout:90
   await page.locator('#homebrew-save').click();await page.getByText('Saved to your local homebrew library.',{exact:true}).waitFor();
   const saved=(await request('/api/homebrew/subclasses')).value.find((r:any)=>r.name==='Circle of Lanterns');assert(saved);
   const original=(await request(`/api/homebrew/subclasses/${saved.id}`)).value;
-  await page.locator('[data-feature-description="0"]').fill('You kindle a silver lantern.');await page.locator('#homebrew-save').click();await page.getByText('Saved to your local homebrew library.',{exact:true}).waitFor();
+  await page.locator('[data-feature-description="0"] .tiptap').fill('You kindle a silver lantern.');await page.locator('#homebrew-save').click();await page.getByText('Saved to your local homebrew library.',{exact:true}).waitFor();
   const updated=(await request(`/api/homebrew/subclasses/${saved.id}`)).value;assert.equal(updated.features[0].id,original.features[0].id);
   await page.locator('#homebrew-add-book').click();await page.locator('#homebrew-dialog').waitFor({state:'hidden'});await page.locator('.card-title').filter({hasText:'Circle of Lanterns'}).waitFor();
   const detail=await request(`/api/records/${saved.id}?private=true`);assert.equal(detail.status,200);
@@ -248,4 +250,28 @@ test('browser authors, previews, saves and adds a homebrew subclass',{timeout:90
   const manifest=await page.request.get(gui.url+href!.replace('.pdf','.manifest.json'));const built=await manifest.json();assert(built.references.some((r:any)=>r.id===saved.id));
   assert.deepEqual(errors,[]);
  }finally{await browser.close();}
+});
+
+test('visual editor preserves formatting, tables, feature copies, legacy content and recovered drafts',{timeout:60000},async()=>{
+ const browser=await chromium.launch({headless:true});try{
+ const page=await browser.newPage({viewport:{width:1440,height:1000}});await page.goto(gui.url);await page.waitForSelector('.library-row');await page.locator('#homebrew-open').click();
+ await page.locator('#hb-name').fill('Circle of Visual Tests');await page.locator('#hb-author').fill('Visual author');await page.locator('#hb-description .tiptap').fill('A formatted introduction.');await page.locator('[data-feature-name="0"]').fill('Guardian');
+ const body=page.locator('[data-feature-description="0"] .tiptap');await body.click();await page.keyboard.press('Control+b');await page.keyboard.type('Bright guardian');await page.keyboard.press('Control+b');await page.keyboard.type(' protects the wood.');
+ const catalogOptions=(await request('/api/homebrew/options')).value,reference=catalogOptions.spells.find((r:any)=>r.name==='Guidance');await page.locator('[data-feature-description="0"] [aria-label="Find inline reference"]').fill('Guidance');await page.locator('[data-feature-description="0"] [aria-label="Insert inline content reference"]').selectOption(reference.id);
+ await page.locator('[data-content-blocks="0"] > select').selectOption('table');await page.locator('[data-content-blocks="0"] > button').click();await page.getByRole('textbox',{name:'Row 1 column 1',exact:true}).fill('2');await page.getByRole('textbox',{name:'Row 1 column 2',exact:true}).fill('Radiant light');
+ await page.locator('[data-feature-duplicate="0"]').click();await page.locator('[data-feature-name="1"]').fill('Second guardian');await page.locator('[data-feature-level="1"]').fill('5');await page.locator('[data-feature-level="1"]').press('Tab');await page.locator('#hb-level-5').waitFor();
+ await page.locator('[data-feature-level="1"]').fill('2');await page.locator('[data-feature-level="1"]').press('Tab');await page.locator('[data-feature-up="1"]').click();assert.equal(await page.locator('[data-feature-name="0"]').inputValue(),'Second guardian');
+ const options=(await request('/api/homebrew/options')).value;const fighter=options.classes.find((c:any)=>c.name==='Fighter');await page.locator('#hb-parent').selectOption(fighter.id);assert.equal(await page.locator('[data-feature-name]').count(),2);assert.equal(await page.locator('[data-feature-level="0"]').inputValue(),'2');await page.locator('#hb-level-18').waitFor();
+ await page.reload();await page.waitForSelector('.library-row');await page.locator('#homebrew-open').click();assert.equal(await page.locator('#hb-name').inputValue(),'Circle of Visual Tests');
+ await page.locator('#homebrew-save').click();await page.getByText('Saved to your local homebrew library.',{exact:true}).waitFor();const saved=(await request('/api/homebrew/subclasses')).value.find((r:any)=>r.name==='Circle of Visual Tests');const d=(await request(`/api/homebrew/subclasses/${saved.id}`)).value;assert.match(d.features[0].description,/\*\*Bright guardian\*\*/);assert.match(d.features[0].description,new RegExp('tomeforge:'+reference.id));assert.equal(d.features[0].blocks[0].rows[0][1],'Radiant light');assert.notEqual(d.features[0].id,d.features[1].id);
+ await page.locator('#homebrew-close').click();const legacy='{{note\nKeep this exact legacy content.\n}}\n\n<div class="wide">More legacy</div>';d.description=legacy;const update=await request(`/api/homebrew/subclasses/${saved.id}`,d,'PUT');assert.equal(update.status,200);
+ await page.locator('#homebrew-open').click();await page.locator(`[data-subclass="${saved.id}"]`).click();await page.locator('#hb-description details').waitFor();await page.locator('#hb-description .tiptap').fill('New visual paragraph.');await page.locator('#homebrew-save').click();await page.getByText('Saved to your local homebrew library.',{exact:true}).waitFor();const reopened=(await request(`/api/homebrew/subclasses/${saved.id}`)).value;assert.equal(reopened.description,legacy+'\n\nNew visual paragraph.');assert.equal(reopened.features[0].id,d.features[0].id);
+ await page.screenshot({path:path.join(ROOT,'output/gui-homebrew-visual.png'),fullPage:true});
+ await page.setViewportSize({width:680,height:900});await page.screenshot({path:path.join(ROOT,'output/gui-homebrew-mobile.png'),fullPage:true});assert(await page.locator('#homebrew-dialog').evaluate(el=>el.scrollWidth<=el.clientWidth+1));
+ }finally{await browser.close();}
+});
+
+
+test('homebrew menu accepts options from a running server without reference metadata',{timeout:30000},async()=>{
+ const browser=await chromium.launch({headless:true});try{const page=await browser.newPage();const errors:string[]=[];page.on('pageerror',error=>errors.push(error.message));await page.route('**/api/homebrew/options',async route=>{const response=await route.fetch();const value=await response.json();delete value.references;await route.fulfill({response,json:value});});await page.goto(gui.url);await page.waitForSelector('.library-row');await page.locator('#homebrew-open').click();await page.locator('#hb-name').waitFor();await page.locator('#hb-name').fill('Compatible editor');await page.locator('#hb-live-body').getByRole('heading',{name:'Compatible editor'}).waitFor();assert.deepEqual(errors,[]);}finally{await browser.close();}
 });

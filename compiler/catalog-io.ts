@@ -29,7 +29,7 @@ async function sourceRecords(options: CatalogOptions): Promise<SourceRecord[]> {
       result.push({ record, raw, file, private: isPrivate });
     }
   }
-  if(options.privateRoots?.length){
+  if(options.privateRoots?.length&&(options.homebrewDirectory||options.privateRoots.some(dir=>path.resolve(root,dir)===path.resolve(root,'private/content')))){
     const directory=options.homebrewDirectory??path.join(root,'private/homebrew/subclasses');
     for(const bundle of await readSubclassBundles(directory))for(const record of [bundle.subclass,...bundle.features])result.push({record,raw:record,file:path.join(directory,`${bundle.subclass.id}.json`),private:true});
   }
@@ -196,7 +196,7 @@ export async function materializeCatalog(options: CatalogOptions & { dryRun?: bo
 }
 
 /** Bridge existing publishing components to the new catalog without changing IDs. */
-export function toLegacyContent(record: CatalogRecord, related?:ReadonlyMap<string,CatalogRecord>): Content {
+function legacyContent(record: CatalogRecord, related?:ReadonlyMap<string,CatalogRecord>): Content {
   if (record.transcription) {
     const original = validateContent(record.transcription, record.id);
     if (record.type === 'subclass' && original.kind === 'rules') return validateContent({ ...original, kind: 'subclass' }, record.id);
@@ -206,8 +206,8 @@ export function toLegacyContent(record: CatalogRecord, related?:ReadonlyMap<stri
   const kind = ({ rule: 'rules', introduction: 'rules', condition: 'rules', language: 'rules', subrace: 'race', species: 'race', tool: 'equipment', vehicle: 'equipment', weapon: 'equipment', armor: 'equipment', table: 'rules', feature: 'rules', magic_item: 'magic-item' } as Record<string, string>)[record.type] ?? record.type;
   const legacy: any = { id: record.id, name: record.name, edition: '2014', kind, body: record.content.description,
     source: { book: record.source.book || 'Homebrew', ...(record.source.pages?.length ? { page: record.source.pages[0] } : {}) },
-    reviewStatus: record.status.reviewed ? 'reviewed' : 'transcribed', provenance: record.provenance ?? {
-      provider: record.author ?? 'Homebrew', upstreamId: record.id, url: 'local:homebrew', revision: fingerprint(record.content), license: record.license.type ?? 'Unspecified', corrections: [],
+    reviewStatus: record.status.reviewed ? 'reviewed' : 'transcribed', provenance: {
+      provider: record.author ?? 'Homebrew', upstreamId: record.id, url: 'local:homebrew', revision: fingerprint(record.content), license: record.license.type ?? 'Unspecified', corrections: [], ...record.provenance,
     } };
   if(record.type==='subclass'&&record.origin==='homebrew'&&related)legacy.body=renderHomebrewSubclass(record,related);
   if (record.type === 'spell') Object.assign(legacy, { ...c, description: c.description, classes: [], higherLevel: c.higherLevelDescription ?? '',
@@ -222,4 +222,20 @@ export function toLegacyContent(record: CatalogRecord, related?:ReadonlyMap<stri
     attunement: { required: c.requiresAttunement, requirement: c.attunementRequirements?.map((e: any) => e.op === 'text' ? e.text : JSON.stringify(e)).join('; ') ?? '' },
     aliases: record.aliases ?? [], reprints: [], srd51Status: 'NON-SRD' });
   return validateContent(legacy, record.id);
+}
+
+/** Derive homebrew spell access from the catalog visible to this caller. */
+export function toLegacyContent(record:CatalogRecord,related?:ReadonlyMap<string,CatalogRecord>):Content{
+ const content=legacyContent(record,related);
+ if(record.type!=='spell'||!related||!('classes' in content))return content;
+ const spell=content as import('./model.js').Spell;
+ const availability=[...(spell.availability??spell.classes.map(className=>({class:className,kind:'base' as const})))];
+ for(const subclass of related.values()){
+   if(subclass.type!=='subclass'||subclass.origin!=='homebrew')continue;
+   if(!subclass.content.spellGrants?.some(g=>g.spellIds.includes(record.id))&&!subclass.content.expandedSpellList?.includes(record.id))continue;
+   const parent=related.get(subclass.content.parentClassId??'');if(parent?.type!=='class')continue;
+   if(availability.some(a=>a.class===parent.name&&a.kind==='base'))continue;
+   if(!availability.some(a=>a.class===parent.name&&a.kind==='subclass'&&a.grant===subclass.name))availability.push({class:parent.name,kind:'subclass',grant:subclass.name});
+ }
+ return {...spell,availability};
 }

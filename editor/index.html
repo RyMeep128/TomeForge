@@ -32,6 +32,52 @@
   </main>
   <div id="notice" class="notice" role="alert" hidden></div>
   <dialog id="dialog"><div class="dialog-heading"><h2 id="dialog-title"></h2><button id="close-dialog" aria-label="Close dialog">×</button></div><div id="dialog-body"></div></dialog>
-  <dialog id="homebrew-dialog" class="homebrew-dialog"><div class="homebrew-header"><div><p class="eyebrow">TOMEFORGE WORKSHOP</p><h2 id="homebrew-heading">Create a homebrew subclass</h2></div><button id="homebrew-close" aria-label="Close homebrew editor">×</button></div><div class="homebrew-shell"><aside class="homebrew-sidebar"><button id="homebrew-new" class="primary">+ New subclass</button><h3>Your subclasses</h3><div id="homebrew-list"></div></aside><main class="homebrew-main"><button id="homebrew-edit-tab" class="homebrew-edit-tab">Edit subclass</button><div id="homebrew-editor-view"></div><div id="homebrew-preview-view" hidden><iframe id="homebrew-preview-frame" title="Homebrew subclass preview" sandbox></iframe></div></main></div><footer class="homebrew-footer"><span id="homebrew-status" role="status"></span><button id="homebrew-preview">Preview subclass</button><button id="homebrew-save" class="primary">Save subclass</button><button id="homebrew-add-book" disabled>Add to book</button></footer></dialog>
+  <dialog id="homebrew-dialog" class="homebrew-dialog" aria-labelledby="homebrew-heading">
+    <header class="homebrew-header">
+      <div class="homebrew-title"><p class="eyebrow">SUBCLASS WORKSHOP · 2014</p><h2 id="homebrew-heading">New subclass</h2></div>
+      <div class="homebrew-header-actions">
+        <button id="homebrew-toggle-preview" aria-pressed="true">Hide preview</button>
+        <details class="hb-menu" id="homebrew-more"><summary>More</summary><div class="menu-panel">
+          <button id="homebrew-duplicate">Duplicate subclass</button>
+          <button id="homebrew-source">View generated Markdown</button>
+          <button id="homebrew-export">Export Markdown</button>
+          <button id="homebrew-publish">Preview handbook &amp; PDF</button>
+          <p class="help">Saves this subclass, adds it to your current handbook, and generates the handbook PDF.</p>
+        </div></details>
+        <button id="homebrew-close" aria-label="Close subclass editor">×</button>
+      </div>
+    </header>
+    <div class="homebrew-shell" id="homebrew-shell" data-view="editor">
+      <aside class="homebrew-sidebar">
+        <label class="field"><span>Your library</span><select id="homebrew-library"><option value="">Choose a saved subclass…</option></select></label>
+        <button id="homebrew-new">+ New subclass</button>
+        <nav id="hb-navigation" aria-label="Subclass sections">
+          <button data-section="overview" aria-current="page"><span>01</span> Overview</button>
+          <button data-section="features"><span>02</span> Features <small id="hb-feature-count"></small></button>
+          <button data-section="spells"><span>03</span> Spells <small id="hb-spell-count"></small></button>
+          <button data-section="review"><span>04</span> Review <small id="hb-review-count"></small></button>
+        </nav>
+        <nav id="hb-feature-outline" aria-label="Feature outline" hidden></nav>
+        <p class="local-first-note">Saved to your computer.<br>No account needed.</p>
+      </aside>
+      <main class="homebrew-main" id="homebrew-main">
+        <div id="homebrew-recovery" class="recovery-banner" hidden role="region" aria-label="Recovered draft">
+          <div><strong>You have an unfinished subclass</strong><p id="homebrew-recovery-name"></p></div>
+          <button id="homebrew-resume" class="primary">Resume draft</button><button id="homebrew-discard">Discard draft</button>
+        </div>
+        <div class="homebrew-view-switch" role="group" aria-label="Workspace view"><button id="homebrew-view-editor" aria-pressed="true">Editor</button><button id="homebrew-view-preview" aria-pressed="false">Preview</button></div>
+        <section id="homebrew-markdown" class="generated-panel" hidden><div class="section-heading"><h3>Generated Markdown</h3><button id="homebrew-source-close">Close</button></div><p class="help">Generated automatically from your subclass. Editing here is not required.</p><pre id="hb-generated"></pre></section>
+        <div id="homebrew-editor-view"></div>
+      </main>
+      <aside id="hb-live-preview" aria-label="Subclass preview">
+        <div class="preview-heading"><div><p class="eyebrow">YOUR SUBCLASS</p><h3 id="hb-preview-title">Live preview</h3></div><button id="homebrew-preview">Print layout</button><button id="homebrew-edit-tab" hidden>Back to live preview</button></div>
+        <div id="hb-live-body"></div>
+        <div id="homebrew-preview-view" hidden><iframe id="homebrew-preview-frame" title="Subclass print layout" sandbox></iframe></div>
+        <p class="preview-footnote">Live preview updates as you write. Print layout uses TomeForge’s publishing adapter.</p>
+      </aside>
+    </div>
+    <footer class="homebrew-footer"><span id="homebrew-status" role="status">Start with a name and parent class.</span><button id="homebrew-add-book">Add to handbook</button><button id="homebrew-save" class="primary">Save subclass</button></footer>
+    <div id="homebrew-toast" class="homebrew-toast" role="status" hidden><span></span><button id="homebrew-undo" hidden>Undo</button></div>
+  </dialog>
   <script type="module" src="/app/app.js"></script>
 </body></html>

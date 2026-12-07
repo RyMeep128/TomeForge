@@ -7,7 +7,7 @@
     "node": ">=24 <25"
   },
   "scripts": {
-    "gui:build": "tsc -p editor/tsconfig.json",
+    "gui:build": "tsc -p editor/tsconfig.json && esbuild editor/app.ts --bundle --format=esm --target=es2023 --outfile=output/gui-app/app.js",
     "gui": "npm run gui:build && tsx editor/server.ts",
     "import:sample": "tsx scripts/import-and-catalog.ts sample",
     "compile": "tsx compiler/cli.ts compile",
@@ -34,6 +34,10 @@
     "audit:metadata": "tsx scripts/audit-metadata.ts"
   },
   "dependencies": {
+    "@tiptap/core": "3.35.2",
+    "@tiptap/extension-table": "3.35.2",
+    "@tiptap/markdown": "3.35.2",
+    "@tiptap/starter-kit": "3.35.2",
     "ajv": "8.20.0",
     "less": "4.9.1",
     "marked-hbfm": "1.0.3",
@@ -43,6 +47,7 @@
   "devDependencies": {
     "@types/less": "3.0.8",
     "@types/node": "24.19.4",
+    "esbuild": "0.28.2",
     "json-schema-to-typescript": "16.0.0",
     "pdfjs-dist": "6.5.438",
     "tsx": "4.23.15",

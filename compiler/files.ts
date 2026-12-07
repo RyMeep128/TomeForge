@@ -58,7 +58,8 @@ export async function loadContent(root = ROOT, extraRoots: string[] = []): Promi
       records.set(record.id, record); origins.set(record.id, file);
     }
   }
-  if(extraRoots.length){
+  // A scoped private import must not also pull in unrelated homebrew bundles.
+  if(extraRoots.some(dir=>path.resolve(root,dir)===path.resolve(root,'private/content'))){
     const {readSubclassBundles}=await import('./homebrew-subclasses.js');
     for(const bundle of await readSubclassBundles(path.join(root,'private/homebrew/subclasses')))for(const record of [bundle.subclass,...bundle.features])native.push({record,file:`homebrew/${bundle.subclass.id}`});
   }
@@ -67,6 +68,8 @@ export async function loadContent(root = ROOT, extraRoots: string[] = []): Promi
     const related=new Map([...records.values()].map(r=>[r.id,normalizeRecord(r)]));
     for(const {record,file} of native){if(related.has(record.id))throw new Error(`${file}: duplicate id ${record.id}`);related.set(record.id,record);}
     for(const {record,file} of native){records.set(record.id,toLegacyContent(record,related));origins.set(record.id,file);}
+    // Existing legacy spells also need visible homebrew access in CLI SpellList queries.
+    if(native.some(({record})=>record.type==='subclass'&&record.origin==='homebrew'))for(const record of related.values())if(record.type==='spell')records.set(record.id,toLegacyContent(record,related));
   }
   return records;
 }

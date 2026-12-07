@@ -107,6 +107,7 @@ export function expandTokens(tokens: SourceToken[], library: Map<string, Content
         markdown = markdown.replace('</div>', `<p class="form-note">Minimum Druid level — ordinary: ${ordinary}; Moon: ${moon}. Requires having seen the Beast and DM approval of its availability.</p>\n</div>`);
       }
     }
+    if(record.kind==='subclass')for(const match of markdown.matchAll(/data-page-ref="entry-([a-z0-9-]+)-1"/g))inlineReferences.push({id:match[1]!,token});
     nodes.push({ kind: 'markdown', markdown, file: token.file, line: token.line });
   }
   for (const token of tokens) {

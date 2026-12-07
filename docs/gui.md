@@ -68,17 +68,72 @@ use restricted iframes.
 This first pass supports 2014 content and compatible supplements. General metadata
 editing and character-sheet management remain outside this pass.
 
-Open **Homebrew subclasses** in the content library to create a subclass or copy
-an existing template. Set its parent class, selection level, author, tags, features
-and spell grants. Preview unsaved edits, save to your local library, then choose
-**Add to book**. Saved subclasses can also be selected in a class section when
-**Include homebrew subclasses** is enabled.
+Open **Homebrew subclasses** for the focused subclass workshop. Move freely between
+**Overview**, **Features**, **Spells**, and **Review**. The header shows your subclass
+name; the library chooser opens saved subclasses. Optional source, artwork, tags,
+and selection-level settings live under **Additional details**. Each parent class
+appears once, with its source edition preserved for existing subclasses.
 
-Draft edits stay in this browser until saved. Saved subclasses and their linked
-features use stable IDs and are stored together in versioned bundles under
-`private/homebrew/subclasses/`. Official source records remain unchanged.
-Templates retain source licensing metadata. This editor stores your design; it
-does not automatically balance subclass mechanics.
+Start with a name, parent class, author, and lore. The smaller rich-text toolbar
+provides text styles, bold, italic, lists, links, and undo/redo. **Insert** offers
+tables and catalog references; row, column, and alignment controls appear when
+you are editing a table. Markdown is generated automatically; find its view and
+export commands in the header's **More** menu.
+
+Feature cards are grouped by recommended level. Open a card to edit it, or use
+**Add feature** to create one with its name field focused. Card **More** menus
+contain same-level ordering, duplication, deletion, and editable starter templates.
+Changing a level moves that feature; changing the parent class preserves features.
+Recommendations use verified metadata and 2014 defaults for thirteen classes.
+Parent choices still require an existing catalog record; this checkout has no
+Artificer class record. Nonstandard levels remain allowed.
+
+**Add content** inserts text, headings, lists, tables, spell tables, and references.
+Blocks have their own action menus. The visual table builder has contextual row
+and column menus and accepts pasted spreadsheet cells. Existing editor instances
+stay mounted during section changes and feature reordering to retain text history.
+
+In **Spells**, add a group, choose its class level and grant behavior, then check
+spells to select them. Selected spells appear as removable chips; no Ctrl/Command
+selection gesture is required. Search by name, expand secondary filters, or read
+a formatted description. Additional class-list spells are separate from automatic
+grants. Catalog IDs continue to drive spell access and references. Page references
+require a full entry in the handbook; ordinary mentions do not.
+
+Required errors appear after field interaction or an attempted save. **Review**
+separates required fixes from optional suggestions; selecting a fix takes you to
+the relevant field. **Save subclass** and Ctrl/Command+S save valid records to the
+local library. Browser recovery drafts are separate: reopening after a reload
+offers **Resume draft** or **Discard draft**. **Add to handbook** saves pending
+valid changes first. **More → Preview handbook & PDF** also starts the existing
+publishing worker for the current handbook, including its other sections.
+
+The live preview stays alongside the editor on wide screens. Below 1100 pixels,
+switch between **Editor** and **Preview**; below 760 pixels, navigation becomes
+compact. **Print layout** uses the publishing adapter without generating a PDF.
+The full paginated handbook and PDF still use the normal publishing engine.
+Subtle section, menu, and feature transitions respect reduced-motion preferences.
+Motion does not delay focus or saving, and text input is not animated.
+
+Deleting a feature, block, table row/column, artwork, or spell group offers an
+eight-second **Undo** inside the editor. Undo expires when saving, switching
+documents, or making another structural change. Removing a spell group used by
+spell tables offers to remove the group and linked tables together; Undo restores
+both.
+
+Saved subclasses remain version-1 bundles under `private/homebrew/subclasses/`,
+with stable IDs, revision checks, licensing, and private boundaries preserved.
+Canonical catalog Markdown remains the publishing input. No migration or new
+storage service is required. Unsupported legacy constructs remain in a protected
+source section with a visual area for additions. Artwork stays local in the bundle
+(PNG/JPEG/WebP, up to 1.2 MB). There are no external editor assets or accounts.
+
+After updating the editor, restart `npm run gui` to load the new authoring API.
+The menu also tolerates older running servers that omit reference metadata.
+The browser build bundles Tiptap's core, starter kit, Markdown and table
+extensions with esbuild. Tiptap was selected for its reusable rich text commands
+and maintained extensions; the Markdown adapter is isolated behind
+`editor/rich-text.ts` because it does not support every publishing dialect.
 
 Run `npm run typecheck` and `npm test` for validation. The GUI test file compiles
 browser assets and exercises search, saved projects, filter exclusions, ordering,

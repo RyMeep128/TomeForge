@@ -304,9 +304,9 @@ function refreshLibraryChoices(){
   select('library-source').innerHTML='<option value="">All sources</option>'+bootstrap.sources.map((s:string)=>`<option>${esc(s)}</option>`).join('');
   select('library-type').value=type;select('library-source').value=source;
 }
-setupHomebrew({api,notice,preferredSources:()=>project?.settings.sourcePriority??[],
+setupHomebrew({api,notice,publish:async()=>{$('generate').click();},preferredSources:()=>project?.settings.sourcePriority??[],
   saved:async version=>{catalogVersion=version;bootstrap=await api(`/api/bootstrap?private=${project.settings.includePrivate}`);refreshLibraryChoices();await loadLibrary();await resolve();renderPreviewStatus();},
-  add:async record=>{const enabled=!project.settings.includePrivate;project.settings.includePrivate=true;bootstrap=await api('/api/bootstrap?private=true');refreshLibraryChoices();addRecord(record);await loadLibrary();notice(enabled?'Subclass added. Your local private library is now enabled.':'Homebrew subclass added to your book.');}
+  add:async record=>{const enabled=!project.settings.includePrivate;project.settings.includePrivate=true;bootstrap=await api('/api/bootstrap?private=true');refreshLibraryChoices();if(!project.blocks.some(b=>b.type==='entry'&&b.recordId===record.id))addRecord(record);await loadLibrary();notice(enabled?'Subclass added. Your local private library is now enabled.':'Homebrew subclass added to your book.');}
 });
 async function start(){
   setTransition(true,'Loading library…');

@@ -13,6 +13,7 @@ import { scanSource } from '../compiler/document.js';
 import type { Relations } from '../compiler/filters.js';
 import { ProjectStore, newProject, validateProject, resolveProject, writeComposition, summarize } from './project.js';
 import { introductions, type BookProject, type BuildJob } from './types.js';
+import { featureProgressions } from './authoring-model.js';
 import { subclassDefinition } from '../compiler/class-metadata.js';
 import { validateCoverImage, MAX_COVER_BYTES } from './covers.js';
 import { HomebrewSubclassStore, bundleDraft, templateDraft } from '../compiler/homebrew-subclasses.js';
@@ -95,7 +96,7 @@ export async function startGui(options: { root?: string; port?: number; projectD
       return sendFile(res, path.join(ROOT, 'editor/index.html'));
     }
     if (pathname.startsWith('/app/') && req.method === 'GET') {
-      const name = pathname.slice(5); if (!['app.js','types.js','homebrew-app.js','style.css'].includes(name)) return json(res, { error: 'Not found' }, 404);
+      const name = pathname.slice(5); if (!['app.js','types.js','homebrew-app.js','authoring-model.js','style.css'].includes(name)) return json(res, { error: 'Not found' }, 404);
       return sendFile(res, path.join(name === 'style.css' ? path.join(ROOT, 'editor') : appDirectory, name));
     }
     if (!req.headers.cookie?.split(';').some(c => c.trim() === `${cookieName}=${token}`)) return json(res, { error: 'Open the local TomeForge home page first' }, 403);
@@ -105,10 +106,11 @@ export async function startGui(options: { root?: string; port?: number; projectD
       return json(res,{
         classes:records.filter(r=>r.type==='class'&&r.origin==='official').map(r=>{
           const levels=r.type==='class'?(r.content.progressionTable??[]).filter(row=>Object.entries(row.cells).some(([k,v])=>/^features$/i.test(k)&&/\b(archetype|circle|oath|domain|college|tradition|patron|origin|specialist|path)\b/i.test(v))).map(row=>row.level):[];
-          return {...summarize(r),selectionLevel:r.type==='class'?r.content.subclassSelectionLevel:null,featureLevels:[...new Set(levels)]};
+          return {...summarize(r),selectionLevel:r.type==='class'?(r.content.subclassSelectionLevel??featureProgressions[r.name]?.[0]??1):null,featureLevels:r.status.verified&&levels.length?[...new Set(levels)]:featureProgressions[r.name]??[...new Set(levels)]};
         }).sort((a,b)=>a.name.localeCompare(b.name)||a.source.localeCompare(b.source)),
         templates:records.filter(r=>r.type==='subclass').map(summarize).sort((a,b)=>a.name.localeCompare(b.name)),
-        spells:records.filter(r=>r.type==='spell').map(summarize).sort((a,b)=>a.name.localeCompare(b.name)||a.source.localeCompare(b.source)),
+        spells:records.filter(r=>r.type==='spell').map(r=>({...summarize(r),school:r.type==='spell'?r.content.school:null,description:r.content.description})).sort((a,b)=>a.name.localeCompare(b.name)||a.source.localeCompare(b.source)),
+        references:records.filter(r=>['spell','creature','magic_item','condition','rule','feature'].includes(r.type)).map(summarize),
       });
     }
     if(pathname==='/api/homebrew/subclasses'&&req.method==='GET')return json(res,(await homebrew.list()).map(bundle=>({...summarize(bundle.subclass),revision:bundle.revision,parentClassId:bundle.subclass.content.parentClassId})));
