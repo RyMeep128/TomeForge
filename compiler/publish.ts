@@ -1,3 +1,4 @@
+import { verifyPdfReferences, referenceAuditText } from './reference-pdf.js';
 import { createServer } from 'node:http';
 import { readFile, mkdir, writeFile, rename, rm, mkdtemp, readdir, realpath } from 'node:fs/promises';
 import path from 'node:path';
@@ -6,7 +7,7 @@ import { PDFDocument } from 'pdf-lib';
 import { ROOT, jsonFiles, loadContent, readJson, sha256, verifySources } from './files.js';
 import { compileFile, loadBookConfig } from './compile.js';
 import { renderHtml } from './render.js';
-import { paginateInBrowser, type PageMap } from './paginate.js';
+import { paginateInBrowser, stabilizePagination, type PageMap } from './paginate.js';
 import { resolveOfficial, assemblePdf, type OfficialRequest } from './sourcebooks.js';
 export { compileFile } from './compile.js';
 
@@ -88,12 +89,22 @@ export function insertedIndexEntries(pageMap: PageMap | undefined, requests: Off
   }
   return result;
 }
-export async function build(input: string, options: { outDir?: string; root?: string; contentRecords?: import('./model.js').Content[]; imageAssets?:string[] } = {}) {
+export async function build(input: string, options: { outDir?: string; root?: string; contentRecords?: import('./model.js').Content[]; imageAssets?:string[]; bookConfig?: Partial<import('./document.js').BookConfig> } = {}) {
   const root = options.root ?? ROOT, outDir = options.outDir ?? path.join(root, 'output/pdf');
   const name = path.basename(input, path.extname(input));
   const sourceHashes = await verifySources(root);
-  const config = await loadBookConfig(input, root);
-  const compilation = await compileFile(input, root, config, options.contentRecords);
+  const config = {...await loadBookConfig(input, root),...options.bookConfig};
+  await mkdir(outDir,{recursive:true});
+  let compilation: Awaited<ReturnType<typeof compileFile>>;
+  try { compilation = await compileFile(input, root, config, options.contentRecords, 'strict'); }
+  catch(error) {
+    let references:import('./references.js').PageReference[]=[];
+    try { references=(await compileFile(input,root,config,options.contentRecords,'report')).pageReferences??[]; } catch { /* Preserve original compiler diagnostic. */ }
+    const report={version:1,verified:false,phase:'preflight',message:(error as Error).message,references};
+    await writeFile(path.join(outDir,`${name}.reference-audit.json`),JSON.stringify(report,null,2)+'\n');
+    await writeFile(path.join(outDir,`${name}.reference-audit.txt`),`REFERENCE INTEGRITY AUDIT\nResult: FAIL (preflight)\n${report.message}\n`);
+    throw error;
+  }
   const { requests, documents } = await resolveOfficial(compilation, path.resolve(root, config.sourceRegistry ?? 'sourcebooks/registry.local.json'), root);
   const library = await loadContent(root, (config.privateLibraryRoots ?? []).map(p => path.resolve(root, p)));
   for (const record of compilation.contentRecords ?? []) library.set(record.id, record);
@@ -152,16 +163,15 @@ export async function build(input: string, options: { outDir?: string; root?: st
       await document.fonts.ready;
     });
     if (networkErrors.length) throw new Error(networkErrors.join('\n'));
-    let pageMap: PageMap | undefined, previous: PageMap | undefined, passes = 0;
-    for (; passes < 8; passes++) {
-      pageMap = await page.evaluate(paginateInBrowser, { previous, tocDepth: config.tocDepth, names: Object.fromEntries([...library].map(([id, r]) => [id, r.name])), inventoryEntries: insertedIndexEntries(previous, requests, inventory) });
-      if (JSON.stringify(pageMap) === JSON.stringify(previous)) break;
-      previous = pageMap;
-    }
-    if (!pageMap || passes === 8) throw new Error('Pagination did not converge after eight navigation passes');
+    const stabilized = await stabilizePagination<PageMap>(previous => page.evaluate(paginateInBrowser, {
+      previous, tocDepth: config.tocDepth, names: Object.fromEntries([...library].map(([id,r])=>[id,r.name])), inventoryEntries: insertedIndexEntries(previous, requests, inventory),
+    }));
+    const pageMap=stabilized.value, passes=stabilized.passes;
     await page.evaluate(() => {
+      document.getElementById('flow-source')?.remove();
+      if(document.querySelector('#pages contentref,#pages a[href^="tomeforge:"]'))throw new Error('Unresolved authored content reference remains in publication HTML');
       for (const ref of document.querySelectorAll<HTMLElement>('#pages [data-page-ref]')) {
-        if (!document.getElementById(ref.dataset.pageRef!) || !/^page \d+$/.test(ref.textContent ?? '')) {
+        if (!document.getElementById(ref.dataset.pageRef!) || ref.closest<HTMLAnchorElement>('a')?.getAttribute('href')!=='#'+ref.dataset.pageRef || !/^pages? \d+(?:–\d+)?$/.test(ref.textContent ?? '')) {
           throw new Error(`Unresolved handbook page reference: ${ref.dataset.pageRef}`);
         }
       }
@@ -171,7 +181,12 @@ export async function build(input: string, options: { outDir?: string; root?: st
     if (networkErrors.length) throw new Error(networkErrors.join('\n'));
     const layout = await validateLayout(page);
     const generated = await page.pdf({ printBackground: true, preferCSSPageSize: true, displayHeaderFooter: false });
-    const pdf = await assemblePdf(generated, pageMap.pages, requests, documents, pageMap.headings, config.title ?? `Tomeforge — ${name}`);
+    const pdf = await assemblePdf(generated, pageMap.pages, requests, documents, pageMap.headings.map(h=>({...h,destination:pageMap!.destinations[h.id]?.destination})), config.title ?? `Tomeforge — ${name}`);
+    const referenceAudit = await verifyPdfReferences(pdf, pageMap);
+    await writeFile(path.join(outDir, `${name}.reference-audit.json`), JSON.stringify(referenceAudit,null,2)+'\n');
+    await writeFile(path.join(outDir, `${name}.reference-audit.txt`), referenceAuditText(referenceAudit));
+    if(!referenceAudit.verified) await writeFile(path.join(outDir, `${name}.failed.pdf`), pdf);
+    if(!referenceAudit.verified) throw new Error(`Final PDF reference integrity failed: ${referenceAudit.issues.length} issue(s); ${referenceAudit.issues.slice(0,3).map(i=>i.category+': '+i.anchorId).join('; ')}. See ${name}.reference-audit.json`);
     const parsed = await PDFDocument.load(pdf);
     if (parsed.getPageCount() !== pageMap.pages.length || parsed.getPages().some(p => Math.abs(p.getWidth() - 612) > 0.1 || Math.abs(p.getHeight() - 792) > 0.1)) throw new Error('final PDF page count/Letter dimensions differ from physical page map');
     await writeFile(path.join(tempDir, `${name}.pdf`), pdf);
@@ -196,6 +211,9 @@ export async function build(input: string, options: { outDir?: string; root?: st
       try { await readFile(privateReviews); inputs.push(privateReviews); }
       catch (e) { if ((e as NodeJS.ErrnoException).code !== 'ENOENT') throw e; }
     }
+    for(const relative of ['data/reference-resolutions.json', config.sourceRegistry??'sourcebooks/registry.local.json', ...(config.privateLibraryRoots?.length?['private/reference/reference-resolutions.json']:[])]) {
+      const file=path.resolve(root,relative);try{await readFile(file);inputs.push(file);}catch(e){if((e as NodeJS.ErrnoException).code!=='ENOENT')throw e;}
+    }
     const hashes: Record<string, string> = { ...sourceHashes };
     for (const file of [...inputs, ...imageFiles]) hashes[path.relative(root, file).split(path.sep).join('/')] = sha256(await readFile(file));
     for (const r of requests) hashes[path.relative(root, r.file).split(path.sep).join('/')] = r.hash;
@@ -203,8 +221,10 @@ export async function build(input: string, options: { outDir?: string; root?: st
       ...(options.contentRecords ? { selectionSnapshotHash: sha256(JSON.stringify(options.contentRecords)) } : {}),
       node: process.version, chromium: browser.version(), edition: '2014', externalNetwork: 'blocked',
       inputHashes: Object.fromEntries(Object.entries(hashes).sort(([a], [b]) => a.localeCompare(b))),
+      pdfHash: sha256(pdf),
       expandedMarkdownHash: sha256(compilation.markdown), htmlHash: sha256(await page.content()),
-      references: compilation.references, warnings: compilation.warnings, layout, pageMap, paginationPasses: passes + 1,
+      referenceAudit, pageReferences: compilation.pageReferences, includedDependencies: compilation.includedDependencies,
+      references: compilation.references, warnings: compilation.warnings, layout, pageMap, paginationPasses: passes,
       contentReview: [...new Set(compilation.references.map(r => r.id))].map(id => {
         const record = library.get(id)!;
         return { id, source: record.source, sourcePages: record.sourcePages, status: record.reviewStatus ?? 'unverified', evidence: record.reviewEvidence, provenance: record.provenance };
@@ -212,7 +232,18 @@ export async function build(input: string, options: { outDir?: string; root?: st
       official: requests.map(r => ({ source: r.source, printedPages: r.printedPages, pdfPages: r.pdfPages, hash: r.hash, paperColor: r.paperColor, folioBottom: r.folioBottom, folioAlignment: r.folioAlignment })),
     };
     await writeFile(path.join(tempDir, `${name}.manifest.json`), JSON.stringify(manifest, null, 2) + '\n');
-    for (const suffix of ['pdf', 'png', 'html', 'md', 'manifest.json']) await rename(path.join(tempDir, `${name}.${suffix}`), path.join(outDir, `${name}.${suffix}`));
+    const promoted:string[]=[],backups:string[]=[];
+    try {
+      for(const suffix of ['png','html','md','manifest.json','pdf']) {
+        const target=path.join(outDir,`${name}.${suffix}`);
+        try{await rename(target,path.join(tempDir,`previous.${suffix}`));backups.push(suffix);}catch(e){if((e as NodeJS.ErrnoException).code!=='ENOENT')throw e;}
+        await rename(path.join(tempDir,`${name}.${suffix}`),target);promoted.push(suffix);
+      }
+    }catch(error){
+      for(const suffix of promoted)await rm(path.join(outDir,`${name}.${suffix}`),{force:true});
+      for(const suffix of backups)await rename(path.join(tempDir,`previous.${suffix}`),path.join(outDir,`${name}.${suffix}`));
+      throw error;
+    }
     await rm(path.join(outDir, `${name}.failed.png`), { force: true });
     return { outDir, name, manifest };
   } catch (error) {

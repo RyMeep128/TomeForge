@@ -267,3 +267,7 @@ New-Item -ItemType Directory -Force tmp/pdfs | Out-Null
 pdftoppm -f 1 -l 4 -scale-to 1000 -png output/pdf/druid.pdf tmp/pdfs/review
 pdfinfo output/pdf/druid.pdf
 ```
+
+## Reference integrity
+
+Normal PDF builds now require reference preflight, bounded pagination convergence, and independent final-PDF navigation checks. See [reference integrity](docs/reference-integrity.md) for discovery, private-library migration, manual review, dependency policies, GUI controls, and audit commands. [Implementation results](docs/reference-integrity-results.md) record the actual migration, tests, successful books, and remaining review work.

@@ -69,7 +69,15 @@ content('armor', { ...equipment, baseArmorClass: number, addsDexterityModifier: 
 const rule = { category: string, parentSectionId: id, relatedClassIds: ids, relatedRecordIds: ids, sections: array(section), tables: array(table) };
 for (const t of ['rule', 'introduction', 'condition', 'language']) content(t, rule);
 content('table', { ...table.properties, parentSectionId: id });
+const pageReference = object({
+  id: string, originContentId: string, fieldPath: string, start: {type:'integer',minimum:0}, end:{type:'integer',minimum:0}, line:{type:'integer',minimum:1},
+  originalText:string,context:string,originRevision:string,originContentRevision:string,
+  sourceReference:object({sourceId:string,edition:string,printedPageStart:{type:'integer',minimum:1},printedPageEnd:{type:'integer',minimum:1},chapter:string,section:string},['sourceId','edition']),
+  targetContentIds:ids,candidateIds:ids,status:{enum:['resolved','unresolved','ambiguous','external','stale','missing-target']},relationship:{const:'rules-reference'},
+  resolutionMethod:string,reviewStatus:{enum:['pending','verified']},targetRevisions:map(string),notes:string,occurrence:{type:'integer',minimum:1},
+},['id','originContentId','fieldPath','start','end','line','originalText','context','originRevision','sourceReference','targetContentIds','candidateIds','status','relationship','resolutionMethod','reviewStatus']);
 const common = object({
+  pageReferences: array(ref('pageReference')),
   id, name: { type: 'string', minLength: 1 }, type: { enum: Object.keys(properties) }, subtype: nullable(string), ruleset: { const: '2014' }, schemaVersion: { const: 1 },
   source: object({ book: string, bookCode: nullable(string), pages: nullable(array({ type: 'integer', minimum: 1 })), publisher: nullable(string), publicationYear: nullable({ type: 'integer', minimum: 1900 }) }),
   origin: { enum: ['official', 'homebrew', 'unknown'] }, author: nullable(string),
@@ -83,9 +91,10 @@ const common = object({
   transcription: nullable({ type: 'object', additionalProperties: true }),
   sections: array(section), tables: array(table), content: {},
 });
+common.required = common.required.filter((key: string) => key !== 'pageReferences');
 // A discriminated union makes generated TypeScript narrow content by record.type.
 const schema = { $schema: 'http://json-schema.org/draft-07/schema#', $id: 'https://tomeforge.local/schemas/content-v1',
-  title: 'CatalogRecord', $defs: { expression }, oneOf: Object.entries(properties).map(([type, fields]) => ({
+  title: 'CatalogRecord', $defs: { expression, pageReference }, oneOf: Object.entries(properties).map(([type, fields]) => ({
     ...common, title: `${type.replace(/(^|_)(\w)/g, (_, _p, c) => c.toUpperCase())}Record`,
     properties: { ...common.properties, type: { const: type }, content: fields },
   })) };

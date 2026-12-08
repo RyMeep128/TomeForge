@@ -32,7 +32,9 @@
     "metadata:migrate": "tsx scripts/migrate-metadata.ts",
     "metadata:subclasses": "python scripts/seed-subclass-metadata.py",
     "metadata:feature-identities": "tsx scripts/seed-feature-identities.ts",
-    "audit:metadata": "tsx scripts/audit-metadata.ts"
+    "audit:metadata": "tsx scripts/audit-metadata.ts",
+    "audit:references": "tsx scripts/audit-references.ts",
+    "references:migrate": "tsx scripts/audit-references.ts --migrate"
   },
   "dependencies": {
     "@tiptap/core": "3.35.2",
@@ -43,14 +45,14 @@
     "less": "4.9.1",
     "marked-hbfm": "1.0.3",
     "pdf-lib": "1.17.1",
-    "playwright": "1.65.1"
+    "playwright": "1.65.1",
+    "pdfjs-dist": "6.5.438"
   },
   "devDependencies": {
     "@types/less": "3.0.8",
     "@types/node": "24.19.4",
     "esbuild": "0.28.2",
     "json-schema-to-typescript": "16.0.0",
-    "pdfjs-dist": "6.5.438",
     "tsx": "4.23.15",
     "typescript": "6.0.3"
   },

@@ -1,4 +1,6 @@
+import { validateReferenceMetadata } from './references.js';
 export interface Spell {
+  pageReferences?: import('./references.js').PageReference[];
   kind?: 'spell';
   id: string;
   name: string;
@@ -34,7 +36,7 @@ export interface Spell {
 }
 
 export type Provenance = Spell['provenance'];
-export interface Creature extends Pick<Spell, 'id' | 'name' | 'edition' | 'source' | 'provenance' | 'reviewStatus' | 'reviewEvidence' | 'sourcePages' | 'equivalentSources'> {
+export interface Creature extends Pick<Spell, 'id' | 'name' | 'edition' | 'source' | 'provenance' | 'reviewStatus' | 'reviewEvidence' | 'sourcePages' | 'equivalentSources' | 'pageReferences'> {
   kind: 'creature';
   size: string;
   type: string;
@@ -64,11 +66,11 @@ export interface Creature extends Pick<Spell, 'id' | 'name' | 'edition' | 'sourc
   actions: { name: string; description: string; section: string; order: number; cost?: number; attacks: Record<string, unknown>[] }[];
 }
 export type MarkdownKind = 'subclass' | 'rules' | 'class' | 'race' | 'background' | 'feat' | 'equipment';
-export interface MarkdownContent extends Pick<Spell, 'id' | 'name' | 'edition' | 'source' | 'provenance' | 'reviewStatus' | 'reviewEvidence' | 'sourcePages' | 'equivalentSources'> {
+export interface MarkdownContent extends Pick<Spell, 'id' | 'name' | 'edition' | 'source' | 'provenance' | 'reviewStatus' | 'reviewEvidence' | 'sourcePages' | 'equivalentSources' | 'pageReferences'> {
   kind: MarkdownKind;
   body: string;
 }
-export interface MagicItem extends Pick<Spell, 'id' | 'name' | 'edition' | 'source' | 'provenance' | 'reviewEvidence' | 'sourcePages' | 'equivalentSources'> {
+export interface MagicItem extends Pick<Spell, 'id' | 'name' | 'edition' | 'source' | 'provenance' | 'reviewEvidence' | 'sourcePages' | 'equivalentSources' | 'pageReferences'> {
   kind: 'magic-item';
   category: string;
   rarity: string;
@@ -90,6 +92,7 @@ export const isCreature = (record: Content): record is Creature => record.kind =
 export function validateContent(value: unknown, file: string): Content {
   const c = value as Content;
   if (!c || typeof c !== 'object') throw new Error(`${file}: expected a content record`);
+  if(c.pageReferences)validateReferenceMetadata(c.pageReferences,`${file}: pageReferences`);
   if (!c.kind || c.kind === 'spell') return validateSpell(value, file);
   const fail = (message: string): never => { throw new Error(`${file}: ${message}`); };
   if (!c.id || !/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(c.id) || !c.name) fail('invalid id or name');

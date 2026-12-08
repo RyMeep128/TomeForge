@@ -1,6 +1,23 @@
 import type { PhysicalPage } from './sourcebooks.js';
 
+export interface ReferenceDestination {
+  contentId?: string; occurrenceId: string; sectionId?: string; heading: string;
+  physicalPageIndex: number; physicalPageNumber: number; displayedPageNumber: string; physicalPageEndNumber?: number;
+  anchorId: string;
+  /** PDF points, origin bottom-left; physicalPageIndex is zero-based. */
+  destination: { x: number; y: number };
+}
+export interface PublicationLink {
+  originContentId?: string; pageIndex: number; anchorId: string; text: string;
+  category: 'toc' | 'index' | 'inline' | 'repeated';
+  /** PDF points, bottom-left origin. */
+  rects: number[][];
+  displayedPages: number[]; indexPage?: boolean;
+}
 export interface PageMap {
+  destinations: Record<string, ReferenceDestination>;
+  links: PublicationLink[];
+  citations: {pageIndex:number;text:string;sourceId:string;rect:number[]}[];
   pages: PhysicalPage[];
   anchors: Record<string, number>;
   headings: { id: string; title: string; level: number; page: number }[];
@@ -33,6 +50,7 @@ export function paginateInBrowser(input: PaginationInput): PageMap {
   }
   let sectionSerial = 0;
   let tableSerial = 0;
+  const headingIds = new Map<string, number>();
   const headingNames = new Map<string, { title: string; level: number }>();
   const reserved = (globalThis as typeof globalThis & { __navigationReserve?: Record<string, number> }).__navigationReserve ??= {};
   function footer(number: number): HTMLElement {
@@ -194,6 +212,20 @@ export function paginateInBrowser(input: PaginationInput): PageMap {
     }
     for (const row of rows) {
       const p = document.createElement('p'); p.className = `navigation-row${row.level === 2 ? ' nested' : ''}`;
+      const sortedPages=[...new Set(row.pages)].sort((a,b)=>a-b);
+      if(kind!=='toc'&&sortedPages.length>1) {
+        p.classList.add('index-reference-row');
+        const name=document.createElement('a');name.href='#'+row.anchor;name.textContent=row.title;p.append(name);
+        const numbers=document.createElement('span');numbers.className='index-pages';p.append(numbers);
+        const contentId=input.previous?.destinations[row.anchor]?.contentId;
+        for(const [i,number] of sortedPages.entries()) {
+          const target=Object.values(input.previous?.destinations??{}).find(d=>d.contentId===contentId&&d.physicalPageNumber===number);
+          if(!target)throw new Error(`Missing index occurrence ${row.title} on page ${number}`);
+          if(i)numbers.append(document.createTextNode(', '));
+          const link=document.createElement('a');link.href='#'+target.anchorId;link.dataset.indexPage=String(number);link.textContent=String(number);numbers.append(link);
+        }
+        place(p);continue;
+      }
       const a = document.createElement('a'); a.href = '#' + row.anchor;
       const label = document.createElement('span'); label.textContent = row.title;
       const number = document.createElement('span'); number.className = 'page-number'; number.textContent = [...new Set(row.pages)].sort((a, b) => a - b).join(', ');
@@ -219,6 +251,15 @@ export function paginateInBrowser(input: PaginationInput): PageMap {
   }
   for (const original of Array.from(source.children) as HTMLElement[]) {
     const el = original.cloneNode(true) as HTMLElement;
+    // Homebrewery derives identical heading IDs for repeated spells. The content
+    // occurrence anchors remain authoritative; retain the first heading alias.
+    for(const heading of [el,...el.querySelectorAll<HTMLElement>('[id]')].filter(h=>/^H[1-6]$/.test(h.tagName)&&h.id)) {
+      const id=heading.id,n=(headingIds.get(id)??0)+1;headingIds.set(id,n);if(n>1)heading.id=`${id}-occurrence-${n}`;
+    }
+    for (const a of [el, ...el.querySelectorAll<HTMLElement>('[data-page-ref]')].filter(a=>a.hasAttribute('data-page-ref'))) {
+      const anchor=a.dataset.pageRef!,start=input.previous?.anchors[anchor],end=input.previous?.destinations[anchor]?.physicalPageEndNumber;
+      a.textContent = a.dataset.pageRange==='true'&&start&&end&&end>start?`pages ${start}–${end}`:'page '+(start??'…');
+    }
     if (el.dataset.break) {
       // Trailing explicit breaks do not create empty sheets.
       if (el.dataset.break === 'section') {
@@ -267,15 +308,12 @@ export function paginateInBrowser(input: PaginationInput): PageMap {
       if (current && target().childElementCount) newPage(); header(el); continue;
     }
     if (/^H[2-6]$/.test(el.tagName) || el.matches('.section-label')) { pending.push(el); continue; }
-    // Cross references are resolved from the previous complete physical page map.
-    for (const a of el.querySelectorAll<HTMLElement>('[data-page-ref]')) {
-      a.textContent = 'page ' + (input.previous?.anchors[a.dataset.pageRef!] ?? '…');
-    }
     place(el);
   }
   if (pending.length) { for (const h of pending) header(h); pending = []; }
   if (current && !hasContent()) current.remove();
-  const result: PageMap = { pages: [], anchors: {}, headings: [], entries: {} };
+  const result: PageMap = { pages: [], anchors: {}, headings: [], entries: {}, destinations: {}, links: [], citations: [] };
+  let currentSectionId: string | undefined;
   for (const [index, sheet] of (Array.from(sheets.children) as HTMLElement[]).entries()) {
     const number = index + 1;
     sheet.dataset.page = String(number); sheet.id = `p${number}`;
@@ -283,14 +321,51 @@ export function paginateInBrowser(input: PaginationInput): PageMap {
     if (page.kind === 'official') { page.request = Number(sheet.dataset.request); page.index = Number(sheet.dataset.index); }
     result.pages.push(page); result.anchors[sheet.id] = number;
     for (const el of sheet.querySelectorAll<HTMLElement>('[id]')) {
+      if (result.destinations[el.id]) throw new Error(`Duplicate destination anchor ${el.id}`);
       result.anchors[el.id] = number;
+      const box = el.getBoundingClientRect(), sheetBox = sheet.getBoundingClientRect();
+      const owner = el.closest<HTMLElement>('[data-content-id]');
+      const headingText = el.matches('h1,h2,h3,h4,h5,h6') ? el.textContent : el.querySelector('h1,h2,h3,h4,h5,h6')?.textContent;
+      if(headingNames.has(el.id))currentSectionId=el.id;
+      result.destinations[el.id] = { sectionId:currentSectionId, contentId: owner?.dataset.contentId, occurrenceId: owner?.dataset.continuationOf ?? owner?.id ?? el.id,
+        heading: headingText?.trim() ?? el.textContent?.trim().slice(0,100) ?? '', anchorId: el.id,
+        physicalPageIndex: index, physicalPageNumber: number, displayedPageNumber: String(number),
+        destination: { x: Math.round((box.left-sheetBox.left)*0.75*100)/100, y: Math.round((1056-(box.top-sheetBox.top))*0.75*100)/100 } };
       const heading = headingNames.get(el.id); if (heading) result.headings.push({ id: el.id, ...heading, page: number });
+    }
+    for(const citation of sheet.querySelectorAll<HTMLElement>('[data-external-citation]')) {
+      const r=citation.getBoundingClientRect(),b=sheet.getBoundingClientRect();
+      result.citations.push({pageIndex:index,text:citation.textContent??'',sourceId:citation.dataset.sourceBook??'',rect:[(r.left-b.left)*.75,(1056-r.bottom+b.top)*.75,(r.right-b.left)*.75,(1056-r.top+b.top)*.75]});
+    }
+    for (const a of sheet.querySelectorAll<HTMLAnchorElement>('a[href^="#"]')) {
+      const sheetBox=sheet.getBoundingClientRect();
+      const displayedPages = a.dataset.indexPage?[Number(a.dataset.indexPage)]:a.querySelector('.page-number')?.textContent?.match(/\d+/g)?.map(Number) ?? Array.from(a.querySelectorAll<HTMLElement>('[data-page-ref]')).flatMap(el=>el.textContent?.match(/\d+/g)?.map(Number)??[]);
+      if(a.hasAttribute('data-page-ref'))displayedPages.push(...(a.textContent?.match(/\d+/g)?.map(Number)??[]));
+      const nav=a.closest('.navigation-row');
+      result.links.push({originContentId:a.closest<HTMLElement>('[data-content-id]')?.dataset.contentId,pageIndex:index,anchorId:decodeURIComponent(a.getAttribute('href')!.slice(1)),text:a.textContent??'',
+        category:nav?(a.closest('.page')?.querySelector('h1')?.textContent==='Contents'?'toc':'index'):a.closest('.cross-reference')?'repeated':'inline',
+        displayedPages, ...(a.dataset.indexPage?{indexPage:true}:{}), rects:Array.from(a.getClientRects()).filter(r=>r.width&&r.height).map(r=>[(r.left-sheetBox.left)*.75,(1056-(r.bottom-sheetBox.top))*.75,(r.right-sheetBox.left)*.75,(1056-(r.top-sheetBox.top))*.75])});
     }
     for (const el of sheet.querySelectorAll<HTMLElement>('[data-content-id]')) {
       const id = el.dataset.contentId!;
+      const primary=result.destinations[el.dataset.continuationOf??el.id];
+      if(primary)primary.physicalPageEndNumber=number;
       const entry = result.entries[id] ??= { name: input.names[id] ?? id, type: el.dataset.kind ?? (el.classList.contains('creature') ? 'creature' : 'spell'), anchor: el.dataset.continuationOf ?? el.id, pages: [] };
       if (!entry.pages.includes(number)) entry.pages.push(number);
     }
   }
   return result;
+}
+
+/** Compare complete measured geometry and link labels, not just page counts. */
+export async function stabilizePagination<T>(measure:(previous:T|undefined)=>Promise<T>,limit=8):Promise<{value:T;passes:number}> {
+  let previous:T|undefined;
+  const seen=new Map<string,number>();
+  for(let pass=1;pass<=limit;pass++) {
+    const value=await measure(previous),signature=JSON.stringify(value);
+    if(previous!==undefined&&signature===JSON.stringify(previous))return {value,passes:pass};
+    if(seen.has(signature))throw new Error(`Pagination did not converge: layout cycle between passes ${seen.get(signature)} and ${pass}; inspect reference text widths, contents/index expansion and explicit breaks`);
+    seen.set(signature,pass);previous=value;
+  }
+  throw new Error(`Pagination did not converge after ${limit} navigation passes; inspect reference text widths, contents/index expansion and explicit breaks`);
 }

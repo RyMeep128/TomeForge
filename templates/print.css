@@ -162,3 +162,11 @@ body { color: #2a231b; }
 .page .magic-item .item-source { font-size: 8pt; color: #645944; margin-top: 0.06in; }
 .page .magic-item table, .page .rules table { font-size: 8.5pt; margin: 0.08in 0; }
 .page .magic-item th, .page .magic-item td, .page .rules th, .page .rules td { padding: 3px; vertical-align: top; }
+
+/* Sourcebook folios are external citations, never handbook navigation. */
+.external-source-citation { font-style: italic; }
+
+.page .index-reference-row { display: flex; justify-content: space-between; gap: 0.1in; }
+.page .index-reference-row > a { display: block; flex: 1; }
+.page .index-pages { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 0.15em; max-width: 45%; }
+.page .index-pages a { display: inline; }

@@ -226,7 +226,8 @@ function legacyContent(record: CatalogRecord, related?:ReadonlyMap<string,Catalo
 
 /** Derive homebrew spell access from the catalog visible to this caller. */
 export function toLegacyContent(record:CatalogRecord,related?:ReadonlyMap<string,CatalogRecord>):Content{
- const content=legacyContent(record,related);
+ const content={...legacyContent(record,related)};
+ if(record.pageReferences)content.pageReferences=record.pageReferences as unknown as import('./references.js').PageReference[];
  if(record.type!=='spell'||!related||!('classes' in content))return content;
  const spell=content as import('./model.js').Spell;
  const availability=[...(spell.availability??spell.classes.map(className=>({class:className,kind:'base' as const})))];

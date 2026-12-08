@@ -1,0 +1,374 @@
+{
+  "ref-06300a75c89bdc17f0d4792a": {
+    "id": "ref-06300a75c89bdc17f0d4792a",
+    "originContentId": "movement-rules-srd51-2014",
+    "fieldPath": "body",
+    "start": 2167,
+    "end": 2182,
+    "line": 11,
+    "originalText": "see appendix PH",
+    "context": " On a failed saving throw, a character suffers one level of exhaustion (see appendix PH--A)",
+    "originRevision": "26ee4f1a465b203e87998289481136d631b5abeed8eb2a274fb35f012ed62dd1",
+    "sourceReference": {
+      "sourceId": "SRD 5.1",
+      "edition": "2014",
+      "section": "Appendix PH"
+    },
+    "targetContentIds": [
+      "conditions-rules-srd51-2014-condition-exhaustion"
+    ],
+    "candidateIds": [],
+    "status": "resolved",
+    "relationship": "rules-reference",
+    "resolutionMethod": "source-and-name",
+    "reviewStatus": "verified",
+    "originContentRevision": "f27226980c2a660266e14369504696ef3593f837b8bef420dcf23b895bed8ff5",
+    "targetRevisions": {
+      "conditions-rules-srd51-2014-condition-exhaustion": "de9c8b569ab49bf69926c772f1e55ca37bea1faf97b1ba71355dc09c621ce8d8"
+    }
+  },
+  "ref-12214b60c2edd1c26b2b72a3": {
+    "id": "ref-12214b60c2edd1c26b2b72a3",
+    "originContentId": "what-is-a-spell-rules-srd51-2014",
+    "fieldPath": "body",
+    "start": 554,
+    "end": 569,
+    "line": 1,
+    "originalText": "see appendix PH",
+    "context": " They can deal damage or undo it, impose or remove conditions (see appendix PH--A), drain life energy away, and restore life to the dead",
+    "originRevision": "17c1ef81659835f837859b6ef80b1cc785f45395127616d365e52644dc496311",
+    "sourceReference": {
+      "sourceId": "SRD 5.1",
+      "edition": "2014",
+      "section": "Appendix PH"
+    },
+    "targetContentIds": [
+      "conditions-rules-srd51-2014"
+    ],
+    "candidateIds": [],
+    "status": "resolved",
+    "relationship": "rules-reference",
+    "resolutionMethod": "source-and-name",
+    "reviewStatus": "verified",
+    "originContentRevision": "3b7d7063648031b8866c3946bbd32dff2a644b3d697e8c695bd6132ce17b38f7",
+    "targetRevisions": {
+      "conditions-rules-srd51-2014": "89b95e7d4e9503edfe131b43e60033698b6850cee82e2eb716bdacb70544f5d8"
+    }
+  },
+  "ref-269f967ac441a4cad4c65d74": {
+    "id": "ref-269f967ac441a4cad4c65d74",
+    "originContentId": "path-of-the-berserker-subclass-srd51-2014-feature-3-frenzy",
+    "fieldPath": "body",
+    "start": 288,
+    "end": 315,
+    "line": 1,
+    "originalText": "as described in appendix PH",
+    "context": " When your rage ends, you suffer one level of exhaustion (as described in appendix PH--A)",
+    "originRevision": "d2c11bbea6bf6260bf242852d8dc0efb2c219843589d5d122bb643a6dfa60592",
+    "sourceReference": {
+      "sourceId": "SRD 5.1",
+      "edition": "2014",
+      "section": "Appendix PH"
+    },
+    "targetContentIds": [],
+    "candidateIds": [],
+    "status": "ambiguous",
+    "relationship": "rules-reference",
+    "resolutionMethod": "discovery",
+    "reviewStatus": "pending",
+    "originContentRevision": "c852833228a968393d2c6acabbc4d5c382d66f30c4121894f83a59689adaf3e1"
+  },
+  "ref-2c703f7f62a63a20a3300735": {
+    "id": "ref-2c703f7f62a63a20a3300735",
+    "originContentId": "the-environment-rules-srd51-2014",
+    "fieldPath": "body",
+    "start": 1803,
+    "end": 1818,
+    "line": 13,
+    "originalText": "see appendix PH",
+    "context": " A creature effectively suffers from the blinded condition (see appendix PH--A) when trying to see something in that area",
+    "originRevision": "31471ea8db459015cd58bb81670c6252c0a5e53bffb9411eaf69d03b7f84b591",
+    "sourceReference": {
+      "sourceId": "SRD 5.1",
+      "edition": "2014",
+      "section": "Appendix PH"
+    },
+    "targetContentIds": [
+      "conditions-rules-srd51-2014-condition-blinded"
+    ],
+    "candidateIds": [],
+    "status": "resolved",
+    "relationship": "rules-reference",
+    "resolutionMethod": "source-and-name",
+    "reviewStatus": "verified",
+    "originContentRevision": "26f90b2e4e6358c3cf3fe9a755056a2de342b316dca7bdf6a65663aba91714f1",
+    "targetRevisions": {
+      "conditions-rules-srd51-2014-condition-blinded": "580789868fa88e34c301d093e380882157f38fe992a22b8b0ee48bdc8ec083b2"
+    }
+  },
+  "ref-5b62fcfe734ef9260aeedf3b": {
+    "id": "ref-5b62fcfe734ef9260aeedf3b",
+    "originContentId": "tools-equipment-srd51-2014",
+    "fieldPath": "body",
+    "start": 1949,
+    "end": 1986,
+    "line": 47,
+    "originalText": "See the “Mounts and Vehicles” section",
+    "context": "*See the “Mounts and Vehicles” section",
+    "originRevision": "7939bb076478a864cc9861d6618b5c5cbc2ad32da429c10e203522cfe323aa7b",
+    "sourceReference": {
+      "sourceId": "SRD 5.1",
+      "edition": "2014",
+      "section": "Mounts and Vehicles"
+    },
+    "targetContentIds": [
+      "mounts-and-vehicles-equipment-srd51-2014"
+    ],
+    "candidateIds": [],
+    "status": "resolved",
+    "relationship": "rules-reference",
+    "resolutionMethod": "source-and-name",
+    "reviewStatus": "verified",
+    "originContentRevision": "1ed475d64d6d744014e1b6841d7bf8caf76e8943f902302ce540e8f828e30fce",
+    "targetRevisions": {
+      "mounts-and-vehicles-equipment-srd51-2014": "1a201322aab29b9872ad2808d67643359f1c0bdff06a4a59c5f46fcbcc3e72ec"
+    }
+  },
+  "ref-6db5c0a77921c03ca2391b2a": {
+    "id": "ref-6db5c0a77921c03ca2391b2a",
+    "originContentId": "actions-in-combat-rules-srd51-2014",
+    "fieldPath": "body",
+    "start": 3046,
+    "end": 3104,
+    "line": 29,
+    "originalText": "as described in the “Unseen Attackers and Targets” section",
+    "context": " If you succeed, you gain certain benefits, as described in the “Unseen Attackers and Targets” section",
+    "originRevision": "361b6f2867e816735670c19b579a5f867df321701cc04a7c6f3b3f574ebeb329",
+    "sourceReference": {
+      "sourceId": "SRD 5.1",
+      "edition": "2014",
+      "section": "Unseen Attackers and Targets"
+    },
+    "targetContentIds": [],
+    "candidateIds": [],
+    "status": "ambiguous",
+    "relationship": "rules-reference",
+    "resolutionMethod": "discovery",
+    "reviewStatus": "pending",
+    "originContentRevision": "24e39d81afef6c7663b0dabd6820959af52c65d5bbf49827a513ae27c4df03b9"
+  },
+  "ref-70b33261a55cc9da2a6ce2ee": {
+    "id": "ref-70b33261a55cc9da2a6ce2ee",
+    "originContentId": "actions-in-combat-rules-srd51-2014",
+    "fieldPath": "body",
+    "start": 667,
+    "end": 701,
+    "line": 5,
+    "originalText": "See the “Making an Attack” section",
+    "context": " See the “Making an Attack” section for the rules that govern attacks",
+    "originRevision": "361b6f2867e816735670c19b579a5f867df321701cc04a7c6f3b3f574ebeb329",
+    "sourceReference": {
+      "sourceId": "SRD 5.1",
+      "edition": "2014",
+      "section": "Making an Attack"
+    },
+    "targetContentIds": [
+      "making-an-attack-rules-srd51-2014"
+    ],
+    "candidateIds": [],
+    "status": "resolved",
+    "relationship": "rules-reference",
+    "resolutionMethod": "source-and-name",
+    "reviewStatus": "verified",
+    "originContentRevision": "24e39d81afef6c7663b0dabd6820959af52c65d5bbf49827a513ae27c4df03b9",
+    "targetRevisions": {
+      "making-an-attack-rules-srd51-2014": "f8cee0f37182e2a00a337112f06a68cfc5438e2083717046d8a637f0ba792c40"
+    }
+  },
+  "ref-814e92d069d1279949025bb3": {
+    "id": "ref-814e92d069d1279949025bb3",
+    "originContentId": "the-order-of-combat-rules-srd51-2014",
+    "fieldPath": "body",
+    "start": 3357,
+    "end": 3401,
+    "line": 23,
+    "originalText": "described in the “Actions in Combat” section",
+    "context": " The most common actions you can take are described in the “Actions in Combat” section",
+    "originRevision": "0c1eb35b8a30a5802ebe6261060e4013487242bed86740ddcbb2d5b7e3f0e883",
+    "sourceReference": {
+      "sourceId": "SRD 5.1",
+      "edition": "2014",
+      "section": "Actions in Combat"
+    },
+    "targetContentIds": [],
+    "candidateIds": [],
+    "status": "ambiguous",
+    "relationship": "rules-reference",
+    "resolutionMethod": "discovery",
+    "reviewStatus": "pending",
+    "originContentRevision": "50c878b9f448daf34036a933cf95937a30ee50e36fad10a83f4c93bcd7e4fbc4"
+  },
+  "ref-942fbc1e420e0344e3ba47cc": {
+    "id": "ref-942fbc1e420e0344e3ba47cc",
+    "originContentId": "making-an-attack-rules-srd51-2014",
+    "fieldPath": "body",
+    "start": 7153,
+    "end": 7168,
+    "line": 55,
+    "originalText": "see appendix PH",
+    "context": " If you succeed, you subject the target to the grappled condition (see appendix PH--A)",
+    "originRevision": "ce13b5734eaf67467654badc61f6ce5cdcd2d9ff3b22c59dde6ee657d45850eb",
+    "sourceReference": {
+      "sourceId": "SRD 5.1",
+      "edition": "2014",
+      "section": "Appendix PH"
+    },
+    "targetContentIds": [
+      "conditions-rules-srd51-2014-condition-grappled"
+    ],
+    "candidateIds": [],
+    "status": "resolved",
+    "relationship": "rules-reference",
+    "resolutionMethod": "source-and-name",
+    "reviewStatus": "verified",
+    "originContentRevision": "f8cee0f37182e2a00a337112f06a68cfc5438e2083717046d8a637f0ba792c40",
+    "targetRevisions": {
+      "conditions-rules-srd51-2014-condition-grappled": "5bbf58df376627745887ce014435a1570aa2a5eee3999b31a4c548d1d4d844bc"
+    }
+  },
+  "ref-aae953ab82a8d75198a4107e": {
+    "id": "ref-aae953ab82a8d75198a4107e",
+    "originContentId": "the-environment-rules-srd51-2014",
+    "fieldPath": "body",
+    "start": 3833,
+    "end": 3848,
+    "line": 35,
+    "originalText": "see appendix PH",
+    "context": "Characters who don’t eat or drink suffer the effects of exhaustion (see appendix PH--A)",
+    "originRevision": "31471ea8db459015cd58bb81670c6252c0a5e53bffb9411eaf69d03b7f84b591",
+    "sourceReference": {
+      "sourceId": "SRD 5.1",
+      "edition": "2014",
+      "section": "Appendix PH"
+    },
+    "targetContentIds": [
+      "conditions-rules-srd51-2014-condition-exhaustion"
+    ],
+    "candidateIds": [],
+    "status": "resolved",
+    "relationship": "rules-reference",
+    "resolutionMethod": "source-and-name",
+    "reviewStatus": "verified",
+    "originContentRevision": "26f90b2e4e6358c3cf3fe9a755056a2de342b316dca7bdf6a65663aba91714f1",
+    "targetRevisions": {
+      "conditions-rules-srd51-2014-condition-exhaustion": "de9c8b569ab49bf69926c772f1e55ca37bea1faf97b1ba71355dc09c621ce8d8"
+    }
+  },
+  "ref-c5631327e52c67e62fbe821e": {
+    "id": "ref-c5631327e52c67e62fbe821e",
+    "originContentId": "path-of-the-berserker-subclass-srd51-2014",
+    "fieldPath": "body",
+    "start": 564,
+    "end": 591,
+    "line": 5,
+    "originalText": "as described in appendix PH",
+    "context": " When your rage ends, you suffer one level of exhaustion (as described in appendix PH--A)",
+    "originRevision": "2b42c0714dfc21b5ac1257b39d04722c3c28a6fa0f319378f5633fb113c236a3",
+    "sourceReference": {
+      "sourceId": "SRD 5.1",
+      "edition": "2014",
+      "section": "Appendix PH"
+    },
+    "targetContentIds": [],
+    "candidateIds": [],
+    "status": "ambiguous",
+    "relationship": "rules-reference",
+    "resolutionMethod": "discovery",
+    "reviewStatus": "pending",
+    "originContentRevision": "ab6cb224413666dd87d5e02e666d77f1fd9c779a8cad6d9e3154d5b3b041ea94"
+  },
+  "ref-c90dd8b1780add878e2d18bb": {
+    "id": "ref-c90dd8b1780add878e2d18bb",
+    "originContentId": "backgrounds-rules-srd51-2014",
+    "fieldPath": "body",
+    "start": 2383,
+    "end": 2420,
+    "line": 21,
+    "originalText": "as described in the equipment section",
+    "context": " You can either use the equipment package from your background or spend coin on gear as described in the equipment section",
+    "originRevision": "54d5bc0e5795c68864661d061d2489558392940f752c46e9a4470c3955034024",
+    "sourceReference": {
+      "sourceId": "SRD 5.1",
+      "edition": "2014",
+      "section": "equipment"
+    },
+    "targetContentIds": [
+      "equipment-rules-srd51-2014"
+    ],
+    "candidateIds": [],
+    "status": "resolved",
+    "relationship": "rules-reference",
+    "resolutionMethod": "source-and-name",
+    "reviewStatus": "verified",
+    "originContentRevision": "e84c3b11521fd5e04270a07e4fe3a88ecd26d68ea14c133eddd96eec587483c2",
+    "targetRevisions": {
+      "equipment-rules-srd51-2014": "8abeb1f1d36c2c79b71e9f9a33bd447ef6dbbb6b0e2ab851cbfe5c1de79134c4"
+    }
+  },
+  "ref-f484c44bd2e35382332fdcd8": {
+    "id": "ref-f484c44bd2e35382332fdcd8",
+    "originContentId": "damage-and-healing-rules-srd51-2014",
+    "fieldPath": "body",
+    "start": 6588,
+    "end": 6603,
+    "line": 67,
+    "originalText": "see appendix PH",
+    "context": "If damage reduces you to 0 hit points and fails to kill you, you fall unconscious (see appendix PH--A)",
+    "originRevision": "6bb9d4697dacfc2e1d0502a2875d8216442aaa3cbe2d05045d61956970d52d88",
+    "sourceReference": {
+      "sourceId": "SRD 5.1",
+      "edition": "2014",
+      "section": "Appendix PH"
+    },
+    "targetContentIds": [
+      "conditions-rules-srd51-2014-condition-unconscious"
+    ],
+    "candidateIds": [],
+    "status": "resolved",
+    "relationship": "rules-reference",
+    "resolutionMethod": "source-and-name",
+    "reviewStatus": "verified",
+    "originContentRevision": "45aed9b7de8f5c905d824c07f2dc09cd15c1ae9d1b73de3f7c09bfd81713ba6f",
+    "targetRevisions": {
+      "conditions-rules-srd51-2014-condition-unconscious": "2d5708dcf7be74ec2408eccc9cf2e39a7fe5089e5f0f324a1ce273d927cfc6b9"
+    }
+  },
+  "ref-f60ed2d4b377a07245fe0499": {
+    "id": "ref-f60ed2d4b377a07245fe0499",
+    "originContentId": "movement-and-position-rules-srd51-2014",
+    "fieldPath": "body",
+    "start": 2514,
+    "end": 2538,
+    "line": 21,
+    "originalText": "described in appendix PH",
+    "context": " In the game, they are prone, a condition described in appendix PH--A",
+    "originRevision": "8356077c44b90df1edd3aa2e4dea618e1a63ca916de1316d74aa398246729c6f",
+    "sourceReference": {
+      "sourceId": "SRD 5.1",
+      "edition": "2014",
+      "section": "Appendix PH"
+    },
+    "targetContentIds": [
+      "conditions-rules-srd51-2014-condition-prone"
+    ],
+    "candidateIds": [],
+    "status": "resolved",
+    "relationship": "rules-reference",
+    "resolutionMethod": "source-and-name",
+    "reviewStatus": "verified",
+    "originContentRevision": "a22ad06346456bcfafad752612e281df0d0eb3c54317fde5b04317465b820b0a",
+    "targetRevisions": {
+      "conditions-rules-srd51-2014-condition-prone": "5e6c33af1259341e0ca2f08fe17609624db7450c472b3252209a9b8b79060173"
+    }
+  }
+}

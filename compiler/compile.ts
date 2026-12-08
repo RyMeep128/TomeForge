@@ -1,3 +1,5 @@
+import { loadReferenceAliases } from './sourcebooks.js';
+import { validateReferenceMetadata, auditRecord, normalizeProse, referenceMarkup, dependencyClosure, discoverReferences, resolveReference, type PageReference, type ReferenceDecisions, type ReferencePolicy } from './references.js';
 import { readFileSync } from 'node:fs';
 import { readFile, realpath } from 'node:fs/promises';
 import path from 'node:path';
@@ -64,23 +66,31 @@ export function renderCreature(c: Creature, template: string): string {
 const allowed: Record<string, string[]> = {
   Class: ['id', 'class', 'subclass', 'includeHomebrew'], Subclass: ['id'], Race: ['id'], Background: ['id'], Feat: ['id'], Equipment: ['id'],
   MagicItem: ['id'], Rules: ['id'], MagicItemList: ['edition', 'source', 'rarity', 'category', 'attunement', 'sortBy', 'groupBy'],
-  Entry: ['id'], Spell: ['id'], Creature: ['id'], Include: ['file'], ContentRef: ['id'],
+  Entry: ['id'], Spell: ['id'], Creature: ['id'], Include: ['file'], ContentRef: ['id', 'format', 'occurrence'],
   SpellList: ['class', 'level', 'maxLevel', 'edition', 'source', 'includeSubclasses', 'includeOptional', 'groupBy', 'sortBy', 'ritual', 'concentration'],
   Bestiary: ['type', 'minCR', 'maxCR', 'edition', 'source', 'allowSwim', 'allowFly', 'wildShapeLevel', 'circle', 'summonableBy', 'groupBy', 'sortBy'],
   OfficialPDF: ['source', 'pages'], TableOfContents: [], SectionBreak: [], Index: ['type'],
 };
-export interface CompileOptions { creatureTemplate?: string; relations?: Relations; catalog?: Catalog; sourcePriority?: string[] }
+export interface CompileOptions { creatureTemplate?: string; relations?: Relations; catalog?: Catalog; sourcePriority?: string[]; referenceIntegrity?: boolean; sourceAliases?:Record<string,string>; referenceValidation?: 'strict' | 'report'; referencePolicy?: ReferencePolicy; referenceDecisions?: ReferenceDecisions; referenceDependencyLimit?: number }
 
 export function expandTokens(tokens: SourceToken[], library: Map<string, Content>, template: string, options: CompileOptions = {}): Compilation {
   const nodes: DocumentNode[] = [], references: Reference[] = [], warnings: string[] = [];
   const seenCreatures = new Map<string, string>();
   const counts = new Map<string, number>();
   const inlineReferences: { id: string; token: SourceToken }[] = [];
+  const pageReferences: PageReference[] = [];
+  const includedDependencies: string[] = [];
+  const embeddedIds = new Set<string>();
   const contentRecords = new Map<string, Content>();
   const relations = options.relations ?? JSON.parse(readFileSync(path.join(ROOT, 'data/research/druid-relations.json'), 'utf8')) as Relations;
   const creatureTemplate = options.creatureTemplate ?? readFileSync(path.join(ROOT, 'templates/creature.md'), 'utf8');
   function insert(record: Content, token: SourceToken) {
     contentRecords.set(record.id, record);
+    if (options.referenceIntegrity) {
+      const refs = auditRecord(record, library, options.referenceDecisions, options.sourceAliases);
+      pageReferences.push(...refs.filter(r => !pageReferences.some(saved => saved.id === r.id)));
+      record = normalizeProse(record, library, options.referenceValidation === 'report' ? refs.filter(r=>['resolved','external'].includes(r.status)) : refs);
+    }
     const type = record.kind ?? 'spell';
     const occurrence = (counts.get(record.id) ?? 0) + 1; counts.set(record.id, occurrence);
     const anchor = `entry-${record.id}-${occurrence}`;
@@ -107,11 +117,45 @@ export function expandTokens(tokens: SourceToken[], library: Map<string, Content
         markdown = markdown.replace('</div>', `<p class="form-note">Minimum Druid level — ordinary: ${ordinary}; Moon: ${moon}. Requires having seen the Beast and DM approval of its availability.</p>\n</div>`);
       }
     }
+    if(options.referenceIntegrity) {
+      if(!first && options.catalog)for(const feature of options.catalog.records.values()) {
+        if(feature.type!=='feature'||!feature.relationships.some(r=>r.type==='belongs_to'&&r.targetId===record.id))continue;
+        const pattern=new RegExp(`^(#{1,6})[ \t]+${feature.name.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')}[ \t]*$`,'m');
+        if(pattern.test(markdown)&&!counts.has(feature.id)) {
+          const anchor=`entry-${feature.id}-1`;
+          markdown=markdown.replace(pattern,(_match,marks:string)=>`<h${marks.length} id="${anchor}" data-content-id="${feature.id}" data-kind="rules">${htmlEscape(feature.name)}</h${marks.length}>`);
+          embeddedIds.add(feature.id);counts.set(feature.id,1);seenCreatures.set(feature.id,anchor);
+        }
+      }
+      markdown = markdown.replace(/\[([^\]]+)\]\(tomeforge:([a-z0-9-]+)\)/g, (_match, _label, id: string) => {
+        const target=library.get(id);if(!target)throw new Error(`Unresolved content reference ${id}`);
+        inlineReferences.push({id,token});return referenceMarkup(id,target.name);
+      }).replace(/<span data-catalog-id="([a-z0-9-]+)">[^<]*<\/span>/g,(_match,id:string)=>{
+        const target=library.get(id);if(!target)throw new Error(`Unresolved content reference ${id}`);
+        inlineReferences.push({id,token});return referenceMarkup(id,target.name);
+      }).replace(/<ContentRef\s+id=["']([a-z0-9-]+)["']\s*\/>/g,(_match,id:string)=>{
+        const target=library.get(id);if(!target)throw new Error(`Unresolved content reference ${id}`);
+        inlineReferences.push({id,token});return referenceMarkup(id,target.name);
+      });
+    }
     if(record.kind==='subclass')for(const match of markdown.matchAll(/data-page-ref="entry-([a-z0-9-]+)-1"/g))inlineReferences.push({id:match[1]!,token});
     nodes.push({ kind: 'markdown', markdown, file: token.file, line: token.line });
   }
   for (const token of tokens) {
-    if (token.kind === 'text') { nodes.push({ kind: 'markdown', markdown: token.text, file: token.file, line: token.line }); continue; }
+    if (token.kind === 'text') {
+      let text = token.text;
+      if (options.referenceIntegrity) {
+        const origin = { id: `document-${token.file.replace(/[^a-z0-9]+/gi,'-').toLowerCase()}-${token.line}`, name: token.file, source: { book: '' }, edition: '2014' as const };
+        const refs = discoverReferences(text, origin, 'body', options.sourceAliases).map(r => resolveReference(r, library, options.referenceDecisions?.[r.id]));
+        pageReferences.push(...refs);
+        text = (normalizeProse({ ...origin, kind: 'rules', body: text } as Content, library, options.referenceValidation === 'report' ? refs.filter(r=>['resolved','external'].includes(r.status)) : refs) as import('./model.js').MarkdownContent).body;
+      }
+      text=text.replace(/\[([^\]]+)\]\(tomeforge:([a-z0-9-]+)\)/g,(_match,_label,id:string)=>{
+        const target=library.get(id);if(!target)throw new Error(`Unresolved content reference ${id}`);
+        inlineReferences.push({id,token});return referenceMarkup(id,target.name);
+      });
+      nodes.push({ kind: 'markdown', markdown: text, file: token.file, line: token.line }); continue;
+    }
     if (token.kind === 'break') { nodes.push(token); continue; }
     try {
       const { name, attrs } = token;
@@ -131,8 +175,9 @@ export function expandTokens(tokens: SourceToken[], library: Map<string, Content
         if (!record) throw new Error(`unresolved ContentRef ${attrs.id ?? '(missing id)'}`);
         if (record.edition !== '2014') throw new Error(`edition conflict for ${record.id}`);
         inlineReferences.push({ id: record.id, token });
-        const anchor = `entry-${record.id}-1`;
-        nodes.push({ kind: 'markdown', markdown: `<a class="content-reference" href="#${anchor}">${htmlEscape(record.name)} (<span data-page-ref="${anchor}">page …</span>)</a>`, file: token.file, line: token.line });
+        if(attrs.format&&!['page','named'].includes(attrs.format))throw new Error('ContentRef format must be page or named');
+        if(attrs.occurrence&&!/^[1-9]\d*$/.test(attrs.occurrence))throw new Error('ContentRef occurrence must be a positive integer');
+        nodes.push({kind:'markdown',markdown:referenceMarkup(record.id,record.name,attrs.format,Number(attrs.occurrence??1)),file:token.file,line:token.line});
       } else if (['Entry', 'Spell', 'Creature', 'MagicItem', 'Rules', 'Class', 'Subclass', 'Race', 'Background', 'Feat', 'Equipment'].includes(name)) {
         if (name === 'Class' && Object.keys(attrs).some(k => k !== 'id')) throw new Error('Class id cannot be combined with class-selection attributes');
         if (!attrs.id || !/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(attrs.id)) throw new Error(`expected <${name} id="stable-id" />`);
@@ -181,12 +226,27 @@ export function expandTokens(tokens: SourceToken[], library: Map<string, Content
       }
     } catch (e) { throw new Error(`${token.file}:${token.line}: ${(e as Error).message}`); }
   }
+  if (options.referenceIntegrity && options.referencePolicy === 'include-dependency') {
+    const initial = [...contentRecords.keys(), ...inlineReferences.map(r=>r.id), ...pageReferences.flatMap(r=>r.targetContentIds)];
+    const added = dependencyClosure(initial, library, options.referenceDecisions, options.referenceDependencyLimit ?? 50, options.sourceAliases);
+    const missing = [...new Set([...initial, ...added])].filter(id => !contentRecords.has(id)&&!embeddedIds.has(id));
+    if(missing.length>(options.referenceDependencyLimit??50))throw new Error(`Reference dependency limit ${options.referenceDependencyLimit??50} exceeded; review ${missing.length} missing targets`);
+    if (missing.length) {
+      const token = tokens[0] ?? { kind: 'text' as const, text: '', file: 'dependencies', line: 1 };
+      nodes.push({kind:'break',break:'page',file:token.file,line:token.line},{kind:'markdown',markdown:'\n# Referenced Content\n\n',file:token.file,line:token.line});
+      for(const id of missing) { includedDependencies.push(id); insert(library.get(id)!, token); }
+      warnings.push(`Explicit reference dependency policy included ${missing.length} records in Referenced Content: ${missing.join(', ')}`);
+    }
+  }
+  for(const ref of pageReferences) if(options.referenceValidation !== 'report' && ref.status==='resolved') for(const id of ref.targetContentIds) {
+    if(!contentRecords.has(id)&&!embeddedIds.has(id))throw new Error(`Reference integrity: ${ref.originContentId} ${ref.id}: target ${id} exists in library but is not included; include it or explicitly review an external citation`);
+  }
   for (const { id, token } of inlineReferences) {
-    if (!references.some(r => r.id === id)) throw new Error(`${token.file}:${token.line}: ContentRef ${id} has no full entry in this book`);
+    if (!references.some(r => r.id === id) && !embeddedIds.has(id)) throw new Error(`${token.file}:${token.line}: ContentRef ${id} has no full entry in this book`);
   }
   const markdown = nodes.map(n => n.kind === 'markdown' ? n.markdown : n.kind === 'break' ? n.raw ?? `\n\\${n.break}\n` :
     `\n<!-- Tomeforge ${n.kind}${n.kind === 'official' ? ` ${n.source} ${n.pages}` : n.kind === 'index' ? ` ${n.type}` : ''}; resolved during publishing -->\n`).join('');
-  return { markdown, references, nodes, includes: [], warnings: [...new Set(warnings)], contentRecords: [...contentRecords.values()] };
+  return { markdown, references, nodes, includes: [], warnings: [...new Set(warnings)], contentRecords: [...contentRecords.values()], pageReferences, includedDependencies };
 }
 /** Original synchronous API, retained for callers compiling in-memory spell markup. */
 export function compile(source: string, file: string, library: Map<string, Spell> | Map<string, Content>, template: string): Compilation {
@@ -198,7 +258,7 @@ export async function loadBookConfig(input: string, root = ROOT): Promise<BookCo
   catch (e) { if ((e as NodeJS.ErrnoException).code === 'ENOENT') return {}; throw e; }
 }
 
-export async function compileFile(input: string, root = ROOT, config?: BookConfig, selectedRecords: Content[] = []): Promise<Compilation> {
+export async function compileFile(input: string, root = ROOT, config?: BookConfig, selectedRecords: Content[] = [], validation: 'strict' | 'report' = 'report'): Promise<Compilation> {
   config ??= await loadBookConfig(input, root);
   const roots = await Promise.all([path.dirname(input), path.join(root, 'guides'), path.join(root, 'library/custom'),
     ...(config.includeRoots ?? []).map(p => path.resolve(root, p))].map(async p => {
@@ -235,6 +295,20 @@ export async function compileFile(input: string, root = ROOT, config?: BookConfi
     (token.name !== 'ContentRef' || !library.has(token.attrs.id)) && catalog?.records.has(token.attrs.id)) {
     library.set(token.attrs.id, toLegacyContent(catalog.get(token.attrs.id),catalog.records));
   }
-  const result = expandTokens(tokens, library, template, { creatureTemplate, relations, catalog, sourcePriority: config.sourcePriority });
+  // Resolve against all catalog identities, including separately addressable features.
+  const referenceCatalog = catalog ?? await loadCatalog({ root, privateRoots: config.privateLibraryRoots });
+  for (const record of referenceCatalog.records.values()) if (!library.has(record.id)) {
+    try { library.set(record.id, toLegacyContent(record, referenceCatalog.records)); } catch { /* Draft metadata remains auditable without making it publishable. */ }
+  }
+  const decisions: ReferenceDecisions = {};
+  for(const file of ['data/reference-resolutions.json', ...(config.privateLibraryRoots?.length ? ['private/reference/reference-resolutions.json'] : [])]) {
+    try { Object.assign(decisions, await readJson(path.join(root,file))); } catch(e) { if((e as NodeJS.ErrnoException).code!=='ENOENT')throw e; }
+  }
+  Object.assign(decisions, config.referenceResolutions);
+  validateReferenceMetadata(Object.values(decisions),'reference resolutions');
+  if(config.referencePolicy && !['strict','include-dependency','external-citation'].includes(config.referencePolicy))throw new Error('Invalid referencePolicy');
+  const result = expandTokens(tokens, library, template, { creatureTemplate, relations, catalog: referenceCatalog, sourcePriority: config.sourcePriority,
+    sourceAliases: await loadReferenceAliases(root, config.sourceRegistry), referenceIntegrity: true, referenceValidation: validation, referencePolicy: config.referencePolicy ?? 'strict', referenceDecisions: decisions, referenceDependencyLimit: config.referenceDependencyLimit });
+  if(validation==='report')for(const ref of result.pageReferences??[])if(!['resolved','external'].includes(ref.status))result.warnings.push(`Reference ${ref.id} ${ref.status}; strict publication requires review`);
   result.includes = [...new Set(includes)]; return result;
 }

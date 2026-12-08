@@ -119,12 +119,154 @@
           "additionalProperties": false
         }
       ]
+    },
+    "pageReference": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "originContentId": {
+          "type": "string"
+        },
+        "fieldPath": {
+          "type": "string"
+        },
+        "start": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "end": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "line": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "originalText": {
+          "type": "string"
+        },
+        "context": {
+          "type": "string"
+        },
+        "originRevision": {
+          "type": "string"
+        },
+        "originContentRevision": {
+          "type": "string"
+        },
+        "sourceReference": {
+          "type": "object",
+          "properties": {
+            "sourceId": {
+              "type": "string"
+            },
+            "edition": {
+              "type": "string"
+            },
+            "printedPageStart": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "printedPageEnd": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "chapter": {
+              "type": "string"
+            },
+            "section": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "sourceId",
+            "edition"
+          ],
+          "additionalProperties": false
+        },
+        "targetContentIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+          }
+        },
+        "candidateIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+          }
+        },
+        "status": {
+          "enum": [
+            "resolved",
+            "unresolved",
+            "ambiguous",
+            "external",
+            "stale",
+            "missing-target"
+          ]
+        },
+        "relationship": {
+          "const": "rules-reference"
+        },
+        "resolutionMethod": {
+          "type": "string"
+        },
+        "reviewStatus": {
+          "enum": [
+            "pending",
+            "verified"
+          ]
+        },
+        "targetRevisions": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "string"
+          }
+        },
+        "notes": {
+          "type": "string"
+        },
+        "occurrence": {
+          "type": "integer",
+          "minimum": 1
+        }
+      },
+      "required": [
+        "id",
+        "originContentId",
+        "fieldPath",
+        "start",
+        "end",
+        "line",
+        "originalText",
+        "context",
+        "originRevision",
+        "sourceReference",
+        "targetContentIds",
+        "candidateIds",
+        "status",
+        "relationship",
+        "resolutionMethod",
+        "reviewStatus"
+      ],
+      "additionalProperties": false
     }
   },
   "oneOf": [
     {
       "type": "object",
       "properties": {
+        "pageReferences": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/pageReference"
+          }
+        },
         "id": {
           "type": "string",
           "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
@@ -855,6 +997,12 @@
     {
       "type": "object",
       "properties": {
+        "pageReferences": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/pageReference"
+          }
+        },
         "id": {
           "type": "string",
           "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
@@ -1451,6 +1599,12 @@
     {
       "type": "object",
       "properties": {
+        "pageReferences": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/pageReference"
+          }
+        },
         "id": {
           "type": "string",
           "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
@@ -2064,6 +2218,12 @@
     {
       "type": "object",
       "properties": {
+        "pageReferences": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/pageReference"
+          }
+        },
         "id": {
           "type": "string",
           "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
@@ -2771,6 +2931,12 @@
     {
       "type": "object",
       "properties": {
+        "pageReferences": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/pageReference"
+          }
+        },
         "id": {
           "type": "string",
           "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
@@ -3911,6 +4077,12 @@
     {
       "type": "object",
       "properties": {
+        "pageReferences": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/pageReference"
+          }
+        },
         "id": {
           "type": "string",
           "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
@@ -4621,6 +4793,12 @@
     {
       "type": "object",
       "properties": {
+        "pageReferences": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/pageReference"
+          }
+        },
         "id": {
           "type": "string",
           "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
@@ -5331,6 +5509,12 @@
     {
       "type": "object",
       "properties": {
+        "pageReferences": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/pageReference"
+          }
+        },
         "id": {
           "type": "string",
           "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
@@ -6041,6 +6225,12 @@
     {
       "type": "object",
       "properties": {
+        "pageReferences": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/pageReference"
+          }
+        },
         "id": {
           "type": "string",
           "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
@@ -6658,6 +6848,12 @@
     {
       "type": "object",
       "properties": {
+        "pageReferences": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/pageReference"
+          }
+        },
         "id": {
           "type": "string",
           "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
@@ -7337,6 +7533,12 @@
     {
       "type": "object",
       "properties": {
+        "pageReferences": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/pageReference"
+          }
+        },
         "id": {
           "type": "string",
           "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
@@ -8028,6 +8230,12 @@
     {
       "type": "object",
       "properties": {
+        "pageReferences": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/pageReference"
+          }
+        },
         "id": {
           "type": "string",
           "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
@@ -8534,6 +8742,12 @@
     {
       "type": "object",
       "properties": {
+        "pageReferences": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/pageReference"
+          }
+        },
         "id": {
           "type": "string",
           "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
@@ -9040,6 +9254,12 @@
     {
       "type": "object",
       "properties": {
+        "pageReferences": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/pageReference"
+          }
+        },
         "id": {
           "type": "string",
           "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
@@ -9546,6 +9766,12 @@
     {
       "type": "object",
       "properties": {
+        "pageReferences": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/pageReference"
+          }
+        },
         "id": {
           "type": "string",
           "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
@@ -10118,6 +10344,12 @@
     {
       "type": "object",
       "properties": {
+        "pageReferences": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/pageReference"
+          }
+        },
         "id": {
           "type": "string",
           "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
@@ -10679,6 +10911,12 @@
     {
       "type": "object",
       "properties": {
+        "pageReferences": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/pageReference"
+          }
+        },
         "id": {
           "type": "string",
           "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
@@ -11273,6 +11511,12 @@
     {
       "type": "object",
       "properties": {
+        "pageReferences": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/pageReference"
+          }
+        },
         "id": {
           "type": "string",
           "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
@@ -11867,6 +12111,12 @@
     {
       "type": "object",
       "properties": {
+        "pageReferences": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/pageReference"
+          }
+        },
         "id": {
           "type": "string",
           "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
@@ -12461,6 +12711,12 @@
     {
       "type": "object",
       "properties": {
+        "pageReferences": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/pageReference"
+          }
+        },
         "id": {
           "type": "string",
           "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
@@ -13055,6 +13311,12 @@
     {
       "type": "object",
       "properties": {
+        "pageReferences": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/pageReference"
+          }
+        },
         "id": {
           "type": "string",
           "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"

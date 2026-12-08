@@ -8,5 +8,5 @@ try {
   const records = snapshot.records.map((r: unknown) => validateContent(r, 'build snapshot'));
   const result = await build(path.join(directory, 'book.brew'), { root: snapshot.root, outDir: directory, contentRecords: records,
     imageAssets:snapshot.coverFile?[path.join(directory,snapshot.coverFile)]:[] });
-  await writeFile(path.join(directory, 'result.json'), JSON.stringify({ pages: result.manifest.layout.pages, warnings: result.manifest.warnings }));
+  await writeFile(path.join(directory, 'result.json'), JSON.stringify({ referenceAudit: result.manifest.referenceAudit, pages: result.manifest.layout.pages, warnings: result.manifest.warnings }));
 } catch (e) { console.error((e as Error).message); process.exitCode = 1; }

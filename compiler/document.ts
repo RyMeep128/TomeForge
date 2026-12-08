@@ -13,10 +13,16 @@ export interface Compilation {
   nodes: DocumentNode[];
   includes: string[];
   warnings: string[];
+  pageReferences?: import('./references.js').PageReference[];
+  includedDependencies?: string[];
   /** Records actually rendered, including catalog-only entries. */
   contentRecords?: import('./model.js').Content[];
 }
 export interface BookConfig {
+  referencePolicy?: import('./references.js').ReferencePolicy;
+  referenceDependencyLimit?: number;
+  referenceResolutions?: import('./references.js').ReferenceDecisions;
+
   /** Ordered publication codes/names used to resolve explicit equivalent versions. */
   sourcePriority?: string[];
   title?: string;

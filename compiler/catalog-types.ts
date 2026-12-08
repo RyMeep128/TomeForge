@@ -47,6 +47,7 @@ export type Expression =
     };
 
 export interface ClassRecord {
+  pageReferences?: PageReference[];
   id: string;
   name: string;
   type: 'class';
@@ -157,7 +158,39 @@ export interface ClassRecord {
     description: string;
   };
 }
+export interface PageReference {
+  id: string;
+  originContentId: string;
+  fieldPath: string;
+  start: number;
+  end: number;
+  line: number;
+  originalText: string;
+  context: string;
+  originRevision: string;
+  originContentRevision?: string;
+  sourceReference: {
+    sourceId: string;
+    edition: string;
+    printedPageStart?: number;
+    printedPageEnd?: number;
+    chapter?: string;
+    section?: string;
+  };
+  targetContentIds: string[];
+  candidateIds: string[];
+  status: 'resolved' | 'unresolved' | 'ambiguous' | 'external' | 'stale' | 'missing-target';
+  relationship: 'rules-reference';
+  resolutionMethod: string;
+  reviewStatus: 'pending' | 'verified';
+  targetRevisions?: {
+    [k: string]: string;
+  };
+  notes?: string;
+  occurrence?: number;
+}
 export interface SubclassRecord {
+  pageReferences?: PageReference[];
   id: string;
   name: string;
   type: 'subclass';
@@ -255,6 +288,7 @@ export interface SubclassRecord {
   };
 }
 export interface FeatureRecord {
+  pageReferences?: PageReference[];
   id: string;
   name: string;
   type: 'feature';
@@ -349,6 +383,7 @@ export interface FeatureRecord {
   };
 }
 export interface SpellRecord {
+  pageReferences?: PageReference[];
   id: string;
   name: string;
   type: 'spell';
@@ -452,6 +487,7 @@ export interface SpellRecord {
   };
 }
 export interface CreatureRecord {
+  pageReferences?: PageReference[];
   id: string;
   name: string;
   type: 'creature';
@@ -628,6 +664,7 @@ export interface CreatureRecord {
   };
 }
 export interface RaceRecord {
+  pageReferences?: PageReference[];
   id: string;
   name: string;
   type: 'race';
@@ -736,6 +773,7 @@ export interface RaceRecord {
   };
 }
 export interface SubraceRecord {
+  pageReferences?: PageReference[];
   id: string;
   name: string;
   type: 'subrace';
@@ -844,6 +882,7 @@ export interface SubraceRecord {
   };
 }
 export interface SpeciesRecord {
+  pageReferences?: PageReference[];
   id: string;
   name: string;
   type: 'species';
@@ -952,6 +991,7 @@ export interface SpeciesRecord {
   };
 }
 export interface FeatRecord {
+  pageReferences?: PageReference[];
   id: string;
   name: string;
   type: 'feat';
@@ -1052,6 +1092,7 @@ export interface FeatRecord {
   };
 }
 export interface MagicItemRecord {
+  pageReferences?: PageReference[];
   id: string;
   name: string;
   type: 'magic_item';
@@ -1152,6 +1193,7 @@ export interface MagicItemRecord {
   };
 }
 export interface BackgroundRecord {
+  pageReferences?: PageReference[];
   id: string;
   name: string;
   type: 'background';
@@ -1259,6 +1301,7 @@ export interface BackgroundRecord {
   };
 }
 export interface EquipmentRecord {
+  pageReferences?: PageReference[];
   id: string;
   name: string;
   type: 'equipment';
@@ -1343,6 +1386,7 @@ export interface EquipmentRecord {
   };
 }
 export interface ToolRecord {
+  pageReferences?: PageReference[];
   id: string;
   name: string;
   type: 'tool';
@@ -1427,6 +1471,7 @@ export interface ToolRecord {
   };
 }
 export interface VehicleRecord {
+  pageReferences?: PageReference[];
   id: string;
   name: string;
   type: 'vehicle';
@@ -1511,6 +1556,7 @@ export interface VehicleRecord {
   };
 }
 export interface WeaponRecord {
+  pageReferences?: PageReference[];
   id: string;
   name: string;
   type: 'weapon';
@@ -1601,6 +1647,7 @@ export interface WeaponRecord {
   };
 }
 export interface ArmorRecord {
+  pageReferences?: PageReference[];
   id: string;
   name: string;
   type: 'armor';
@@ -1690,6 +1737,7 @@ export interface ArmorRecord {
   };
 }
 export interface RuleRecord {
+  pageReferences?: PageReference[];
   id: string;
   name: string;
   type: 'rule';
@@ -1789,6 +1837,7 @@ export interface RuleRecord {
   };
 }
 export interface IntroductionRecord {
+  pageReferences?: PageReference[];
   id: string;
   name: string;
   type: 'introduction';
@@ -1888,6 +1937,7 @@ export interface IntroductionRecord {
   };
 }
 export interface ConditionRecord {
+  pageReferences?: PageReference[];
   id: string;
   name: string;
   type: 'condition';
@@ -1987,6 +2037,7 @@ export interface ConditionRecord {
   };
 }
 export interface LanguageRecord {
+  pageReferences?: PageReference[];
   id: string;
   name: string;
   type: 'language';
@@ -2086,6 +2137,7 @@ export interface LanguageRecord {
   };
 }
 export interface TableRecord {
+  pageReferences?: PageReference[];
   id: string;
   name: string;
   type: 'table';

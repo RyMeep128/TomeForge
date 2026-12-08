@@ -1,3 +1,7 @@
+import { auditRecord, revision, type ReferenceDecisions } from '../compiler/references.js';
+import { loadReferenceDecisions } from '../compiler/reference-audit.js';
+import { loadReferenceAliases } from '../compiler/sourcebooks.js';
+import { publishingRecords } from './project.js';
 import { createServer, type IncomingMessage, type ServerResponse } from 'node:http';
 import { randomBytes, randomUUID } from 'node:crypto';
 import { readFile, writeFile, mkdir, realpath, rename, copyFile } from 'node:fs/promises';
@@ -70,8 +74,8 @@ export async function startGui(options: { root?: string; port?: number; projectD
         child.on('error', reject); child.on('exit', code => resolve(code ?? 1));
       });
       if (code) throw new Error(stderr.trim() || 'The publishing worker failed');
-      const result = await readJson<{ pages: number; warnings: string[] }>(path.join(directory, 'result.json'));
-      job.pages = result.pages; job.warnings = [...resolved.resolution.warnings, ...result.warnings]; job.state = 'succeeded';
+      const result = await readJson<{ referenceAudit?: BuildJob['referenceAudit']; pages: number; warnings: string[] }>(path.join(directory, 'result.json'));
+      job.referenceAudit=result.referenceAudit; job.pages = result.pages; job.warnings = [...resolved.resolution.warnings, ...result.warnings]; job.state = 'succeeded';
     } catch (e) { job.state = 'failed'; job.error = (e as Error).message; }
     finally { try { await persistJobs(); } catch(e) { job.state='failed';job.error=`Unable to save build status: ${(e as Error).message}`; } child = undefined; busy = false; void nextJob(); }
   }
@@ -208,6 +212,23 @@ export async function startGui(options: { root?: string; port?: number; projectD
       if (req.method === 'GET') return json(res, await store.get(id));
       if (req.method === 'PUT') { const p = validateProject(await body(req)); if (p.id !== id) throw new Error('Project ID mismatch'); return json(res, await store.save(p)); }
     }
+    if ((pathname === '/api/references' || pathname === '/api/reference-resolution') && req.method === 'POST') {
+      const data=await body(req),p=validateProject(data.project??data),catalog=catalogFor(p.settings.includePrivate);
+      const records=publishingRecords(catalog),selected=resolveProject(p,catalog,relations).selected;
+      const decisions:ReferenceDecisions={...await loadReferenceDecisions(root,p.settings.includePrivate),...p.settings.referenceResolutions};
+      const sourceAliases=await loadReferenceAliases(root);
+      const refs=selected.flatMap(record=>auditRecord(record,records,decisions,sourceAliases).map(ref=>({...ref,originName:record.name})));
+      if(pathname==='/api/reference-resolution'){
+        const ref=refs.find(r=>r.id===data.referenceId);if(!ref)throw new Error('Reference origin changed; refresh the audit');
+        const ids=data.external?[]:data.targetIds;
+        if(!Array.isArray(ids)||(!data.external&&!ids.length)||ids.some((id:unknown)=>typeof id!=='string'||!records.has(id)))throw new Error('Choose existing reference targets');
+        if(data.external&&!ref.sourceReference.sourceId)throw new Error('This reference has no sourcebook identity; configure its source before externalizing it');
+        if(ids.some((id:string)=>records.get(id)!.edition!==ref.sourceReference.edition))throw new Error('Reference target edition conflict');
+        return json(res,{...ref,targetContentIds:ids,status:data.external?'external':'resolved',resolutionMethod:'manual-review',reviewStatus:'verified',targetRevisions:Object.fromEntries(ids.map((id:string)=>[id,revision(records.get(id)!)]))});
+      }
+      const included=new Set(selected.map(r=>r.id));
+      return json(res,{references:refs.map(ref=>({...ref,missingIds:ref.targetContentIds.filter(id=>!included.has(id)),candidates:ref.candidateIds.map(id=>catalog.records.get(id)).filter(Boolean).map(r=>summarize(r!))})),records:selected.length});
+    }
     if (pathname === '/api/resolve' && req.method === 'POST') {
       const p = validateProject(await body(req)); return json(res, resolveProject(p, catalogFor(p.settings.includePrivate), relations).resolution);
     }
@@ -219,9 +240,9 @@ export async function startGui(options: { root?: string; port?: number; projectD
       jobs.set(job.id, job); queue.push({ job, project: structuredClone(project) }); await persistJobs(); void nextJob(); return json(res, job, 202);
     }
     if (pathname.startsWith('/api/builds/')) { const job = jobs.get(pathname.slice('/api/builds/'.length)); if (!job) return json(res,{error:'Build not found'},404); return json(res, job); }
-    const artifact = /^\/artifacts\/([a-z0-9-]+)\/([a-z0-9-]+)\/((?:book\.(?:html|pdf|png|md|manifest\.json))|(?:cover\.(?:png|jpg|webp)))$/.exec(pathname);
+    const artifact = /^\/artifacts\/([a-z0-9-]+)\/([a-z0-9-]+)\/((?:book\.(?:html|pdf|png|md|manifest\.json|reference-audit\.json|reference-audit\.txt))|(?:cover\.(?:png|jpg|webp)))$/.exec(pathname);
     if (artifact) {
-      const job = jobs.get(artifact[2]!); if (!job || job.projectId !== artifact[1] || job.state !== 'succeeded') return json(res,{error:'Artifact unavailable'},404);
+      const job = jobs.get(artifact[2]!); if (!job || job.projectId !== artifact[1] || !(job.state==='succeeded'||job.state==='failed'&&/reference-audit\.(?:json|txt)$/.test(artifact[3]!))) return json(res,{error:'Artifact unavailable'},404);
       return sendFile(res, path.join(root,'output/gui',artifact[1]!,artifact[2]!,artifact[3]!));
     }
     // Saved HTML rebases its vendor/art URLs relative to its build directory.

@@ -1,6 +1,6 @@
 import path from 'node:path';
 import { readFile } from 'node:fs/promises';
-import { PDFDocument, PDFArray, PDFDict, PDFName, PDFNumber, PDFString, StandardFonts, rgb } from 'pdf-lib';
+import { PDFDocument, PDFArray, PDFDict, PDFName, PDFNumber, PDFString, PDFHexString, StandardFonts, rgb } from 'pdf-lib';
 import { ROOT, readJson, sha256 } from './files.js';
 import type { Compilation } from './document.js';
 
@@ -8,6 +8,7 @@ export interface SourceBook {
   file: string;
   edition: '2014';
   label?: string;
+  aliases?: string[];
   paperColor?: string;
   /** Badge bottom inset in PDF points; source footers vary by book. */
   folioBottom?: number;
@@ -83,7 +84,7 @@ export async function resolveOfficial(compilation: Compilation, registryFile: st
   return { requests, documents };
 }
 export interface PhysicalPage { number: number; kind: 'generated' | 'official' | 'blank'; request?: number; index?: number; wide?: boolean }
-export interface Bookmark { title: string; page: number; level: number }
+export interface Bookmark { title: string; page: number; level: number; destination?: {x:number;y:number} }
 
 export async function assemblePdf(bytes: Uint8Array, pages: PhysicalPage[], requests: OfficialRequest[], documents: Map<string, PDFDocument>, bookmarks: Bookmark[], title = 'Tomeforge Reference'): Promise<Uint8Array> {
   const pdf = await PDFDocument.load(bytes);
@@ -148,7 +149,7 @@ export async function assemblePdf(bytes: Uint8Array, pages: PhysicalPage[], requ
     const roots: Item[] = [], stack: Item[] = [];
     for (const b of bookmarks) {
       if (b.page < 1 || b.page > pages.length) throw new Error(`bookmark destination out of range: ${b.title}`);
-      const dict = pdf.context.obj({ Title: PDFString.of(b.title), Dest: [pdf.getPage(b.page - 1).ref, PDFName.of('Fit')] });
+      const dict = pdf.context.obj({ Title: PDFHexString.fromText(b.title), Dest: [pdf.getPage(b.page - 1).ref, PDFName.of('XYZ'), b.destination?.x ?? 54, b.destination?.y ?? 738, null] });
       const item: Item = { ref: pdf.context.register(dict), dict, children: [], level: b.level };
       while (stack.length && stack.at(-1)!.level >= b.level) stack.pop();
       (stack.at(-1)?.children ?? roots).push(item); stack.push(item);
@@ -172,4 +173,10 @@ export async function assemblePdf(bytes: Uint8Array, pages: PhysicalPage[], requ
   }
   pdf.setTitle(title);
   return pdf.save();
+}
+
+export async function loadReferenceAliases(root=ROOT,registryFile='sourcebooks/registry.local.json'):Promise<Record<string,string>> {
+  let registry:import('./sourcebooks.js').Registry;
+  try{registry=await readJson(path.resolve(root,registryFile));}catch(e){if((e as NodeJS.ErrnoException).code==='ENOENT')return {};throw e;}
+  return Object.fromEntries(Object.entries(registry).flatMap(([id,book])=>[id,book.label,...(book.aliases??[])].filter((name):name is string=>!!name).map(name=>[name,id])));
 }

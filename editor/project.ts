@@ -21,7 +21,7 @@ const base = { id, title: str, front: bool };
 const filters = (fields: string[]) => ({ type: 'object', properties: Object.fromEntries(fields.map(k => [k, str])), additionalProperties: false });
 export const projectSchema = { $id: 'tomeforge-book-project-v1', ...object({
   schemaVersion: { const: 1 }, ruleset: { const: '2014' }, id, revision: { type: 'integer', minimum: 0 }, title: { type: 'string', minLength: 1, maxLength: 200 },
-  settings: { ...object({ toc: bool, includePrivate: bool, sourcePriority: { type: 'array', items: { type: 'string', minLength: 1, maxLength: 100 }, uniqueItems: true, maxItems: 50 },
+  settings: { ...object({ referencePolicy:{enum:['strict','include-dependency','external-citation']}, referenceResolutions:{type:'object',additionalProperties:{type:'object'}}, toc: bool, includePrivate: bool, sourcePriority: { type: 'array', items: { type: 'string', minLength: 1, maxLength: 100 }, uniqueItems: true, maxItems: 50 },
     cover:object({imageId:{type:'string',pattern:'^[a-z0-9-]+\\.(png|jpg|webp)$'},title:{type:'string',minLength:1,maxLength:100},subtitle:{type:'string',maxLength:180}}) }),required:['toc','includePrivate','sourcePriority'] },
   blocks: { type: 'array', maxItems: 500, items: { oneOf: [
     object({ ...base, type: { const: 'intro' }, guideId: { enum: introductions.map(g => g.id) } }),
@@ -158,7 +158,7 @@ export async function writeComposition(project: BookProject, resolved: ReturnTyp
   let markup = resolved.markup;
   for (const guide of introductions) markup = markup.replaceAll(`{{GUI_GUIDE:${guide.id}}}`, `<Include file="${path.relative(directory, path.join(root, guide.file)).replaceAll('\\', '/')}" />`);
   const input = path.join(directory, 'book.brew'); await writeFile(input, markup);
-  await writeFile(path.join(directory, 'book.book.json'), JSON.stringify({ title: project.title, sourcePriority: project.settings.sourcePriority, privateLibraryRoots: project.settings.includePrivate ? ['private/content'] : [] }, null, 2));
+  await writeFile(path.join(directory, 'book.book.json'), JSON.stringify({ referencePolicy: project.settings.referencePolicy, referenceResolutions: project.settings.referenceResolutions, title: project.title, sourcePriority: project.settings.sourcePriority, privateLibraryRoots: project.settings.includePrivate ? ['private/content'] : [] }, null, 2));
   return input;
 }
 export class ProjectStore {

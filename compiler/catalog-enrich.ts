@@ -51,7 +51,7 @@ export function normalizeRecord(record: Content, origin: CatalogRecord['origin']
     tags: null, aliases: r.aliases ?? (r.equivalentSources?.length ? [...new Set(r.equivalentSources.map((s: any) => s.name).filter((s: string) => s !== r.name))] : null), relationships: [], replaces: null, replacedBy: null,
     status: { transcribed: true, reviewed: r.reviewStatus === 'reviewed', verified: false }, unknowns: {},
     enrichment: { version: 1, inputHash: fingerprint(r), verifiedFields: [], evidence: [] },
-    provenance: structuredClone(r.provenance), transcription: structuredClone(r), sections: sections(body), tables: tables(body), content,
+    ...(r.pageReferences ? { pageReferences: structuredClone(r.pageReferences) } : {}), provenance: structuredClone(r.provenance), transcription: structuredClone(r), sections: sections(body), tables: tables(body), content,
   } as unknown as CatalogRecord;
   if (type === 'subclass' && subclass) c.aliases = [...new Set([...(c.aliases ?? []), subclass.name, ...subclass.aliases])].filter(name => name !== c.name);
   if (type === 'spell') Object.assign(content, { level: r.level, school: r.school, castingTime: r.castingTime, range: r.range,

@@ -271,6 +271,35 @@ async function loadLibrary() {
   }catch(e){notice((e as Error).message);}
 }
 function updateSelected(){const b=$<HTMLButtonElement>('add-selected');b.disabled=!checked.size;b.textContent=checked.size?`Add ${checked.size} selected`:'Add selected';}
+
+async function showReferenceIntegrity() {
+  const report=await api<any>('/api/references',project);
+  showDialog('Reference integrity',`<p>${report.records} selected records · ${report.references.length} discovered references. Final PDF verification runs on every build. Guide includes are also checked during compilation.</p>
+    <label class="field"><span>Missing content policy</span><select id="reference-policy">${options([{value:'strict',label:'Strict: require all targets'},{value:'include-dependency',label:'Include dependencies (maximum 50)'}],project.settings.referencePolicy??'strict')}</select></label>
+    <p class="help">Review missing entries below. Dependency inclusion creates a Referenced Content appendix and reports all additions in the build manifest.</p>
+    <div id="reference-list"></div><button id="reference-save">Save reference settings</button>`);
+  $('reference-save').onclick=()=>{project.settings.referencePolicy=select('reference-policy').value as 'strict'|'include-dependency';markDirty();dialog.close();};
+  const holder=$('reference-list');
+  for(const ref of report.references){
+    const card=document.createElement('section');card.className='reference-review';
+    card.innerHTML=`<h3>${esc(ref.originName)}</h3><p>${esc(ref.fieldPath)}:${ref.line} · ${esc(ref.status)}</p><blockquote>${esc(ref.originalText)}</blockquote><p>${esc(ref.sourceReference.sourceId)} · ${esc(ref.sourceReference.printedPageStart??ref.sourceReference.section??ref.sourceReference.chapter??'')}</p>
+      <button data-origin>Inspect origin</button><label class="field"><span>Find destination in the library</span><input data-search placeholder="Search by name"></label><select data-target multiple aria-label="Reference destinations" size="4"></select><button data-resolve>Use selected destinations</button><button data-external>Use explicit external source citation</button><button data-include ${ref.missingIds.length?'':'hidden'}>Include missing destinations (${ref.missingIds.length})</button><p data-status role="status"></p>`;
+    holder.append(card);
+    const target=card.querySelector<HTMLSelectElement>('[data-target]')!,search=card.querySelector<HTMLInputElement>('[data-search]')!,status=card.querySelector<HTMLElement>('[data-status]')!;
+    const fill=(records:RecordSummary[])=>target.innerHTML=records.map(r=>`<option value="${esc(r.id)}" ${ref.targetContentIds.includes(r.id)?'selected':''}>${esc(r.name)} · ${esc(r.type)} · ${esc(r.source)}</option>`).join('');
+    fill(ref.candidates);
+    search.oninput=()=>void api<any>(`/api/library?private=${project.settings.includePrivate}&search=${encodeURIComponent(search.value)}`).then(r=>fill(r.records)).catch(e=>notice(e.message));
+    card.querySelector<HTMLButtonElement>('[data-origin]')!.onclick=()=>window.open(`/api/records/${ref.originContentId}/preview?private=${project.settings.includePrivate}`,'_blank','noopener');
+    const review=async(external:boolean)=>{try{
+      const decision=await api<any>('/api/reference-resolution',{project,referenceId:ref.id,targetIds:[...target.selectedOptions].map(o=>o.value),external});
+      (project.settings.referenceResolutions??={})[ref.id]=decision;markDirty();status.textContent='Resolution saved in this book. Generate a preview to verify its destination.';
+    }catch(e){status.textContent=(e as Error).message;}};
+    card.querySelector<HTMLButtonElement>('[data-resolve]')!.onclick=()=>void review(false);
+    card.querySelector<HTMLButtonElement>('[data-external]')!.onclick=()=>void review(true);
+    card.querySelector<HTMLButtonElement>('[data-include]')!.onclick=()=>{for(const id of ref.missingIds)if(!project.blocks.some(b=>b.type==='entry'&&b.recordId===id))project.blocks.push({...newBlock('entry'),type:'entry',recordId:id,title:''} as BookBlock);markDirty();renderOutline();status.textContent='Missing destinations added to the book outline.';};
+  }
+}
+
 function showDialog(title: string, html: string){$('dialog-title').textContent=title;$('dialog-body').innerHTML=html;if(!dialog.open)dialog.showModal();}
 $('printables-open').onclick=()=>void(async()=>{
   try {
@@ -288,7 +317,8 @@ function showSettings(){
     <label class="field"><span>Cover title</span><input id="cover-title" maxlength="100" value="${esc(cover?.title??defaultTitle)}"></label>
     <label class="field"><span>Cover subtitle</span><input id="cover-subtitle" maxlength="180" value="${esc(cover?.subtitle??'')}" placeholder="Spells, wild shape & the ancient ways"></label>
     <button id="remove-cover" type="button">Remove cover image</button><p class="help">Generate a new book preview to see the final typography and page layout.</p></section>
-    ${checkbox('toc','Include a table of contents',project.settings.toc)}${checkbox('includePrivate','Include configured local private library',project.settings.includePrivate)}<label class="field"><span>Source priority · first preferred</span><input id="source-priority" value="${esc(project.settings.sourcePriority.join(', '))}"></label><p class="help">Publication codes or names, separated by commas. This resolves equivalent versions of the same content. Unresolved ambiguity will appear in the section settings.</p><p class="help">Library metadata is read-only. All pages are generated from reusable content; original PDF pages are never inserted.</p><button id="save-settings" class="primary">Save settings</button>`);
+    ${checkbox('toc','Include a table of contents',project.settings.toc)}${checkbox('includePrivate','Include configured local private library',project.settings.includePrivate)}<label class="field"><span>Source priority · first preferred</span><input id="source-priority" value="${esc(project.settings.sourcePriority.join(', '))}"></label><p class="help">Publication codes or names, separated by commas. This resolves equivalent versions of the same content. Unresolved ambiguity will appear in the section settings.</p><p class="help">Library metadata is read-only. All pages are generated from reusable content; original PDF pages are never inserted.</p><button id="reference-integrity">Reference integrity</button><button id="save-settings" class="primary">Save settings</button>`);
+  $('reference-integrity').onclick=()=>void showReferenceIntegrity().catch(e=>notice(e.message));
   const panel=$('cover-settings'),image=$<HTMLImageElement>('cover-thumbnail-image'),fileInput=$<HTMLInputElement>('cover-image'),status=$('cover-upload-status'),saveButton=$<HTMLButtonElement>('save-settings');
   const coverTitle=input('cover-title'),coverSubtitle=input('cover-subtitle'),thumbnail=$('cover-thumbnail'),remove=$<HTMLButtonElement>('remove-cover');
   function update(){
@@ -324,10 +354,12 @@ function showSettings(){
 function renderPreviewStatus(){
   if(!project)return;
   const stale=lastSuccess&&(editVersion!==savedVersion||lastSuccess.revision!==project.revision||lastSuccess.catalogVersion!==catalogVersion);
-  let message=latestJob?.state==='queued'?'Queued — another book is building.':latestJob?.state==='building'?'Building your book. Measuring pages and preparing the PDF…':latestJob?.state==='failed'?`Build failed: ${latestJob.error}. Your previous successful preview is preserved.`:lastSuccess?`${lastSuccess.pages} pages · Generated by TomeForge${stale?' · Preview out of date':''}`:'Generate a preview to see your paginated book.';
+  let message=latestJob?.state==='queued'?'Queued — another book is building.':latestJob?.state==='building'?'Building your book. Measuring pages and preparing the PDF…':latestJob?.state==='failed'?`Build failed: ${latestJob.error}. Your previous successful preview is preserved.`:lastSuccess?`${lastSuccess.pages} pages · Generated by TomeForge${lastSuccess.referenceAudit?.verified?' · Reference integrity verified':''}${stale?' · Preview out of date':''}`:'Generate a preview to see your paginated book.';
   $('build-status').textContent=message;
   const running=!!latestJob&&['queued','building'].includes(latestJob.state);$<HTMLButtonElement>('generate').disabled=running||transitioning;
   const frame=$<HTMLIFrameElement>('book-preview'),download=$<HTMLAnchorElement>('download');frame.hidden=download.hidden=!lastSuccess;
+  const auditJob=latestJob?.state==='failed'&&/reference/i.test(latestJob.error??'')?latestJob:lastSuccess?.referenceAudit?lastSuccess:undefined;
+  const report=$<HTMLAnchorElement>('reference-report');report.hidden=!auditJob;if(auditJob)report.href=`/artifacts/${auditJob.projectId}/${auditJob.id}/book.reference-audit.txt`;
   if(lastSuccess){const base=`/artifacts/${lastSuccess.projectId}/${lastSuccess.id}/book`;if(frame.getAttribute('src')!==base+'.html')frame.src=base+'.html';download.href=base+'.pdf';}
 }
 function fitPreview(){
