@@ -2,6 +2,13 @@
 
 Define content once. Compose it anywhere. Publish it beautifully.
 
+Open **Printables** in the content library for the three-page, fillable 5e
+character sheet with TomeForge's parchment texture. It opens as a standalone PDF.
+Print at Actual size / 100% on Letter paper. To generate it from the CLI, run
+`npm run build:printables`; the result is `output/pdf/5e-character-sheet-parchment.pdf`.
+The supplied original is preserved under `assets/printables/` and its form fields
+remain editable in the parchment edition.
+
 Run `npm run gui` to open the [local visual book builder](docs/gui.md): browse the
 library, drag and arrange sections, filter spells and creatures, save projects,
 and generate a paginated preview and PDF. The GUI uses the same publishing engine

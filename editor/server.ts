@@ -18,6 +18,7 @@ import { subclassDefinition } from '../compiler/class-metadata.js';
 import { validateCoverImage, MAX_COVER_BYTES } from './covers.js';
 import { HomebrewSubclassStore, bundleDraft, templateDraft } from '../compiler/homebrew-subclasses.js';
 import type { SubclassDraft } from '../compiler/homebrew-subclass-types.js';
+import { buildPrintable, printables } from '../compiler/printables.js';
 
 export async function startGui(options: { root?: string; port?: number; projectDirectory?: string; appDirectory?: string; homebrewDirectory?:string } = {}) {
   const root = options.root ?? ROOT, token = randomBytes(32).toString('hex');
@@ -28,6 +29,7 @@ export async function startGui(options: { root?: string; port?: number; projectD
   let privateAvailable = existsSync(path.join(root, 'private/content'))||existsSync(homebrew.directory);
   let publicCatalog = await loadCatalog({ root }), privateCatalog = privateAvailable ? await loadCatalog({ root, privateRoots: ['private/content'],homebrewDirectory:homebrew.directory }) : publicCatalog;
   const authoringPreviews=new Map<string,string>();
+  const printablePdfs = new Map<string, Promise<Uint8Array>>();
   // A restarted server conservatively marks earlier previews out of date.
   let catalogVersion = Date.now();
   const relations = await readJson<Relations>(path.join(root, 'data/research/druid-relations.json'));
@@ -101,6 +103,16 @@ export async function startGui(options: { root?: string; port?: number; projectD
     }
     if (!req.headers.cookie?.split(';').some(c => c.trim() === `${cookieName}=${token}`)) return json(res, { error: 'Open the local TomeForge home page first' }, 403);
     if (!['GET','HEAD'].includes(req.method ?? '') && req.headers.origin !== origin) return json(res, { error: 'Invalid request origin' }, 403);
+    if (pathname === '/api/printables' && req.method === 'GET') return json(res, printables);
+    const printable = /^\/api\/printables\/([a-z0-9-]+)\.pdf$/.exec(pathname);
+    if (printable && req.method === 'GET') {
+      const item = printables.find(item => item.id === printable[1]);
+      if (!item) return json(res, { error: 'Printable not found' }, 404);
+      if (!printablePdfs.has(item.id)) printablePdfs.set(item.id, buildPrintable(item.id, root).catch(error => { printablePdfs.delete(item.id); throw error; }));
+      const bytes = await printablePdfs.get(item.id)!;
+      res.writeHead(200, { 'Content-Type': 'application/pdf', 'Content-Disposition': `inline; filename="${item.filename}"`, 'Cache-Control': 'no-store' });
+      return res.end(Buffer.from(bytes));
+    }
     if(pathname==='/api/homebrew/options'&&req.method==='GET'){
       const records=[...privateCatalog.records.values()];
       return json(res,{

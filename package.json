@@ -7,6 +7,7 @@
     "node": ">=24 <25"
   },
   "scripts": {
+    "build:printables": "tsx scripts/build-printables.ts",
     "gui:build": "tsc -p editor/tsconfig.json && esbuild editor/app.ts --bundle --format=esm --target=es2023 --outfile=output/gui-app/app.js",
     "gui": "npm run gui:build && tsx editor/server.ts",
     "import:sample": "tsx scripts/import-and-catalog.ts sample",

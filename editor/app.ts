@@ -272,6 +272,12 @@ async function loadLibrary() {
 }
 function updateSelected(){const b=$<HTMLButtonElement>('add-selected');b.disabled=!checked.size;b.textContent=checked.size?`Add ${checked.size} selected`:'Add selected';}
 function showDialog(title: string, html: string){$('dialog-title').textContent=title;$('dialog-body').innerHTML=html;if(!dialog.open)dialog.showModal();}
+$('printables-open').onclick=()=>void(async()=>{
+  try {
+    const items=await api<{id:string;name:string;description:string}[]>('/api/printables');
+    showDialog('Printables',items.map(item=>`<article><h3>${esc(item.name)}</h3><p>${esc(item.description)}</p><p><a class="button primary" href="/api/printables/${encodeURIComponent(item.id)}.pdf" target="_blank" rel="noopener">Open parchment PDF ↗</a></p></article>`).join('')+'<p class="help">Print at Actual size / 100% on Letter paper. Fill in the PDF before printing, or write on the printed sheets.</p>');
+  } catch(e) { notice((e as Error).message); }
+})();
 function showSettings(){
   let cover=project.settings.cover?structuredClone(project.settings.cover):undefined;
   const defaultTitle=project.title.replace(/^the\s+/i,'').replace(/\s+handbook$/i,'')||project.title;
