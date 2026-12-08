@@ -28,6 +28,49 @@ async function request(route: string, data?: unknown, method?: string) {
   return { status:response.status, value:await response.json() };
 }
 
+test('GUI feat and race sections save individual selections and automatically maintain spells',{timeout:60000},async()=>{
+  const browser=await chromium.launch({headless:true});
+  try {
+    const page=await browser.newPage({viewport:{width:1440,height:1000}});
+    const errors:string[]=[];page.on('pageerror',e=>errors.push(e.message));
+    await page.goto(gui.url);await page.waitForSelector('.library-row');
+    await page.locator('#new-project').click();
+    await page.waitForFunction(()=>document.querySelector('#save-status')?.textContent==='All changes saved');
+    await page.locator('#block-type').selectOption('feats');await page.locator('#add-block').click();
+    await page.locator('[data-selection-search]').fill('grappler');
+    await page.locator('[data-section-record="grappler-feat-srd51-2014"]').check();
+    await page.locator('#block-type').selectOption('races');await page.locator('#add-block').click();
+    const raceId=await page.locator('.block-card[data-block]').last().getAttribute('data-block');
+    await page.locator('[data-section-record="tiefling-race-srd51-2014"]').check();
+    await page.waitForFunction(()=>document.querySelector('#customize-granted-spells')?.closest('article')?.textContent?.includes('3 spells'));
+    await page.locator('#customize-granted-spells').click();
+    assert(await page.locator('[data-field="filter:grantedOnly"]').isChecked());
+    await page.locator('[data-exclude="darkness-srd51-2014"]').uncheck();
+    await page.waitForFunction(()=>document.querySelector('#inspector-content')?.textContent?.includes('2 included · 3 matching'));
+    await page.locator(`[data-block="${raceId}"]`).click();
+    await page.locator('[data-section-record="tiefling-race-srd51-2014"]').uncheck();
+    await page.locator('[data-section-record="elf-race-srd51-2014-subrace-high-elf"]').check();
+    await page.locator('summary').filter({hasText:'Choose optional spells'}).click();
+    await page.locator('[data-spell-choice-search]').fill('light');
+    await page.locator('[data-chosen-spell="light-srd51-2014"]').check();
+    await page.waitForFunction(()=>document.querySelector('#save-status')?.textContent==='All changes saved');
+    const projectId=await page.evaluate(()=>localStorage.getItem('tomeforge-project'));
+    const saved=(await request(`/api/projects/${projectId}`)).value;
+    assert.deepEqual(saved.blocks[0].recordIds,['grappler-feat-srd51-2014']);
+    assert.deepEqual(saved.blocks[1].recordIds,['elf-race-srd51-2014-subrace-high-elf']);
+    assert.deepEqual(saved.blocks[1].chosenSpellIds,['light-srd51-2014']);
+    const resolved=(await request('/api/resolve',saved)).value;
+    assert(resolved.valid);
+    assert.deepEqual(resolved.blocks[2].records.map((r:any)=>r.id),['light-srd51-2014']);
+    await page.reload();await page.waitForSelector('.block-card[data-block]');
+    await page.locator(`[data-block="${raceId}"]`).click();
+    assert(await page.locator('[data-section-record="elf-race-srd51-2014-subrace-high-elf"]').isChecked());
+    await page.locator('summary').filter({hasText:'Choose optional spells'}).click();
+    assert(await page.locator('[data-chosen-spell="light-srd51-2014"]').isChecked());
+    assert.deepEqual(errors,[]);
+  } finally {await browser.close();}
+});
+
 test('GUI projects validate, persist atomically, and reject concurrent stale saves',async()=>{
   const store = new ProjectStore(path.join(temporary,'store'));
   const p=await store.create();
@@ -194,7 +237,14 @@ test('successful builds survive a fresh GUI server session',{timeout:30000},asyn
   }finally{await restarted.close();}
 });
 
-test('GUI reports current Paladin coverage and disables subclasses whose text is missing',{timeout:45000},async()=>{
+test('GUI subclass checkboxes persist selections and toggle official and homebrew independently',{timeout:45000},async()=>{
+  const options=(await request('/api/homebrew/options')).value;
+  const parent=options.classes.find((c:any)=>c.name==='Paladin');
+  const homebrewIds:string[]=[];
+  for(const name of ['Oath of Embers','Oath of Lanterns']) {
+    const saved=await request('/api/homebrew/subclasses',{revision:0,name,author:'Test author',parentClassId:parent.id,selectionLevel:3,description:'A custom oath.',tags:[],features:[{name:'Oath Light',level:3,description:'You kindle a light.'}],spellGrants:[],expandedSpellList:[]});
+    assert.equal(saved.status,201);homebrewIds.push(saved.value.record.id);
+  }
   const bootstrap=(await request('/api/bootstrap')).value;
   const coverage=bootstrap.classCoverage.find((c:any)=>c.className==='Paladin');
   assert(coverage);assert.equal(coverage.expected,7);
@@ -204,20 +254,45 @@ test('GUI reports current Paladin coverage and disables subclasses whose text is
     await page.locator('#new-project').click();await page.waitForFunction(()=>document.querySelector('#save-status')?.textContent==='All changes saved');
     await page.locator('#block-type').selectOption('class');await page.locator('#add-block').click();
     await page.locator('[data-field="className"]').selectOption('Paladin');
-    const choices=page.locator('[data-field="subclass"]');
-    await page.waitForFunction(()=>document.querySelector('[data-field="subclass"] option[value="all"]')?.textContent?.includes('of 7'));
-    const allLabel=await choices.locator('option[value="all"]').textContent();assert(allLabel?.includes(`${coverage.available} of ${coverage.expected}`));
-    for(const missing of coverage.missing){
-      const option=choices.locator('option').filter({hasText:`${missing.name} — text not imported`});
-      assert(await option.isDisabled());
-    }
-    const conquest=choices.locator('option[value="Oath of Conquest"]');
-    assert.equal(await conquest.isDisabled(),coverage.missing.some((c:any)=>c.name==='Oath of Conquest'));
-    await choices.selectOption('Oath of the Ancients');
+    assert.equal(await page.locator('[data-field="subclass"]').count(),0);
+    const official=page.locator('[data-subclass-all="official"]'),homebrew=page.locator('[data-subclass-all="homebrew"]');
+    assert(await official.isChecked());assert(!await homebrew.isChecked());
+    for(const missing of coverage.missing)assert(await page.locator(`[data-subclass-choice="${missing.name}"]`).isDisabled());
+    await homebrew.check();
+    for(const id of homebrewIds)assert(await page.locator(`[data-subclass-choice="${id}"]`).isChecked());
+    await official.uncheck();
+    assert.equal(await page.locator('[data-subclass-group="official"]:checked').count(),0);
+    for(const id of homebrewIds)assert(await page.locator(`[data-subclass-choice="${id}"]`).isChecked());
     await page.waitForFunction(()=>document.querySelector('#save-status')?.textContent==='All changes saved');
-    await choices.selectOption('all');
-    if(coverage.missing.length)await page.waitForFunction(()=>[...document.querySelectorAll('.warning')].some(el=>el.textContent?.includes('Missing text:')));
-    else await page.waitForFunction(()=>[...document.querySelectorAll('.warning')].some(el=>el.textContent?.includes('Includes available subclasses')));
+    const onlyCustomId=await page.evaluate(()=>localStorage.getItem('tomeforge-project'));
+    const onlyCustom=(await request(`/api/projects/${onlyCustomId}`)).value;
+    assert.equal(onlyCustom.blocks[0].includeHomebrew,true);
+    const onlyCustomResolved=(await request('/api/resolve',onlyCustom)).value;
+    assert.deepEqual(onlyCustomResolved.blocks[0].records.filter((r:any)=>r.type==='subclass').map((r:any)=>r.id).sort(),homebrewIds.toSorted());
+    await official.check();
+    await homebrew.uncheck();
+    assert(await official.isChecked());
+    for(const id of homebrewIds)assert(!await page.locator(`[data-subclass-choice="${id}"]`).isChecked());
+    await official.uncheck();
+    const selected=['Oath of the Ancients','Oath of Devotion'];
+    for(const name of selected)await page.locator(`[data-subclass-choice="${name}"]`).check();
+    await page.waitForFunction(()=>document.querySelector('#save-status')?.textContent==='All changes saved');
+    const projectId=await page.evaluate(()=>localStorage.getItem('tomeforge-project'));
+    const saved=(await request(`/api/projects/${projectId}`)).value;
+    assert.deepEqual(saved.blocks[0].subclass.toSorted(),selected.toSorted());
+    assert.equal(saved.blocks[0].includeHomebrew,false);
+    assert(await official.evaluate((el:HTMLInputElement)=>el.indeterminate));
+    const resolved=(await request('/api/resolve',saved)).value;
+    assert.deepEqual(resolved.blocks[0].records.filter((r:any)=>r.type==='subclass').map((r:any)=>bootstrap.subclasses.find((s:any)=>s.id===r.id).canonicalName).sort(),selected.toSorted());
+    await page.reload();await page.waitForSelector('.block-card');
+    await page.locator('.block-card').first().click();
+    for(const name of selected)assert(await page.locator(`[data-subclass-choice="${name}"]`).isChecked());
+    await page.locator('[data-subclass-choice="Oath of Devotion"]').uncheck();
+    await page.locator('[data-subclass-choice="Oath of the Ancients"]').uncheck();
+    await page.waitForFunction(()=>document.querySelector('#save-status')?.textContent==='All changes saved');
+    const core=(await request(`/api/projects/${projectId}`)).value;
+    const coreResolved=(await request('/api/resolve',core)).value;
+    assert.deepEqual(coreResolved.blocks[0].records.map((r:any)=>r.type),['class']);
     await page.screenshot({path:path.join(ROOT,'output/gui-paladin-coverage.png'),fullPage:true});
     const pub=(await request('/api/bootstrap?private=false')).value;
     assert.equal(pub.classCoverage.find((c:any)=>c.className==='Paladin').expected,1);

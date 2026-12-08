@@ -1,9 +1,10 @@
-export type BlockType = 'intro' | 'class' | 'spells' | 'bestiary' | 'entry' | 'notes';
+export type BlockType = 'intro' | 'class' | 'spells' | 'bestiary' | 'feats' | 'races' | 'entry' | 'notes';
 export interface BaseBlock { id: string; type: BlockType; title: string; front: boolean }
 export type BookBlock = BaseBlock & (
   | { type: 'intro'; guideId: string }
-  | { type: 'class'; className: string; subclass: string; includeHomebrew: boolean }
+  | { type: 'class'; className: string; subclass: string | string[]; includeHomebrew: boolean }
   | { type: 'spells' | 'bestiary'; filters: Record<string, string>; excludedIds: string[] }
+  | { type: 'feats' | 'races'; recordIds: string[]; chosenSpellIds: string[] }
   | { type: 'entry'; recordId: string }
   | { type: 'notes'; markdown: string }
 );

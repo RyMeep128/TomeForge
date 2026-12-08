@@ -152,6 +152,9 @@ export async function startGui(options: { root?: string; port?: number; projectD
       const current = catalogFor(usePrivate), coverage = current.inventoryCoverage();
       return json(res, { introductions: introductions.map(({ id,name }) => ({ id,name })), privateAvailable, catalogVersion,
       classCoverage:coverage.classes, inventoryScope:coverage.scope,
+      feats: [...current.records.values()].filter(r => r.type === 'feat').map(summarize).sort((a,b)=>a.name.localeCompare(b.name)),
+      races: [...current.records.values()].filter(r => r.type === 'race' || r.type === 'subrace').map(summarize).sort((a,b)=>a.name.localeCompare(b.name)),
+      spellChoices: [...current.records.values()].filter(r => r.type === 'spell').map(summarize).sort((a,b)=>a.name.localeCompare(b.name)),
       types: [...new Set([...current.records.values()].map(r => r.type))].sort(), sources: [...new Set([...current.records.values()].map(r => r.source.book))].sort(),
       classes: [...new Set([...current.records.values()].filter(r => r.type === 'class').map(r => r.name).concat(coverage.classes.map(c=>c.className)))].sort(),
       subclasses: [...current.records.values()].filter(r => r.type === 'subclass').map(r => ({ ...summarize(r), canonicalName:subclassDefinition(r.name,r.source.book)?.name??r.name, parentClassId: r.content.parentClassId })),

@@ -15,9 +15,18 @@ and choose **Add selected**, or drag an entry into the book. Click an entry to
 read its text, source, and review state. Existing metadata remains read-only.
 
 The center pane contains the book's ordered sections. Add introductions, class
-rules, spell lists, bestiaries, individual records, or Markdown notes. Reorder
-sections by dragging or with their Up/Down buttons. The Druid starter creates
-an introduction, class/subclass section, spell list, and Wild Shape section.
+rules, feats, races, spell lists, bestiaries, individual records, or Markdown notes.
+Reorder sections by dragging or with their Up/Down buttons. The Druid starter
+creates an introduction, class/subclass section, spell list, and Wild Shape section.
+
+Feats and Races sections let you select individual feats, races, and subraces.
+Named spell grants and linked spell metadata automatically join each spell list,
+including spells outside its class or level filters. Explicit spell exclusions
+still apply. If the book has no spell list, one is generated at the end; use
+**Customize spell list** to move or filter it. Removing a feat or race removes
+spells that are no longer granted. Repeated grants appear once per spell list.
+For open choices such as Magic Initiate or a High Elf cantrip, use **Choose
+optional spells** in that section and follow the feature's restrictions.
 
 The right pane edits the selected section. Spell and creature selections are
 saved as filters, and individual matches can be excluded. Their actual

@@ -111,7 +111,16 @@ export class Catalog {
     }
     return result;
   }
-  selectClass(name: string, subclass = 'none', sourcePriority: string[] = [], includeHomebrew = false): CatalogRecord[] {
+  selectClass(name: string, subclass: string | string[] = 'none', sourcePriority: string[] = [], includeHomebrew = false): CatalogRecord[] {
+    if (Array.isArray(subclass)) {
+      const parent = this.selectClass(name, 'none', sourcePriority, includeHomebrew)[0]!;
+      const children = new Map<string, CatalogRecord>();
+      for (const choice of subclass) {
+        if (!choice.trim() || choice === 'all' || choice === 'none') throw new Error('Select individual subclasses by name or id');
+        for (const child of this.selectClass(name, choice, sourcePriority, includeHomebrew).slice(1)) children.set(child.id, child);
+      }
+      return [parent, ...[...children.values()].sort((a,b) => a.name.localeCompare(b.name, 'en') || a.id.localeCompare(b.id))];
+    }
     const classes = [...this.records.values()].filter(r => r.type === 'class' && r.origin === 'official' && (key(r.name) === key(name) || r.id === name || r.aliases?.some(a => key(a) === key(name))));
     if (!classes.length) throw new Error(`Unknown class ${name}`);
     const resolved = this.resolveVersions(classes, sourcePriority);

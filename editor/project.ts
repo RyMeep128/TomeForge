@@ -9,12 +9,13 @@ import { selectSpells, selectCreatures, crLabel, type Relations } from '../compi
 import { htmlEscape } from '../compiler/compile.js';
 import { scanSource } from '../compiler/document.js';
 import { classCoverageMessage } from '../compiler/class-metadata.js';
+import { grantedSpells } from '../compiler/granted-spells.js';
 import type { Content } from '../compiler/model.js';
 import { introductions, type BookProject, type RecordSummary, type Resolution, type BookBlock } from './types.js';
 
 const id = { type: 'string', pattern: '^[a-z0-9]+(?:-[a-z0-9]+)*$' }, str = { type: 'string', maxLength: 1000 }, bool = { type: 'boolean' };
 const object = (properties: Record<string, any>) => ({ type: 'object', properties, required: Object.keys(properties), additionalProperties: false });
-export const spellFields = ['class','level','maxLevel','source','ritual','concentration','includeSubclasses','includeOptional','groupBy'];
+export const spellFields = ['class','level','maxLevel','source','ritual','concentration','includeSubclasses','includeOptional','groupBy','grantedOnly'];
 export const beastFields = ['type','minCR','maxCR','source','allowSwim','allowFly','wildShapeLevel','circle','summonableBy','groupBy'];
 const base = { id, title: str, front: bool };
 const filters = (fields: string[]) => ({ type: 'object', properties: Object.fromEntries(fields.map(k => [k, str])), additionalProperties: false });
@@ -24,8 +25,9 @@ export const projectSchema = { $id: 'tomeforge-book-project-v1', ...object({
     cover:object({imageId:{type:'string',pattern:'^[a-z0-9-]+\\.(png|jpg|webp)$'},title:{type:'string',minLength:1,maxLength:100},subtitle:{type:'string',maxLength:180}}) }),required:['toc','includePrivate','sourcePriority'] },
   blocks: { type: 'array', maxItems: 500, items: { oneOf: [
     object({ ...base, type: { const: 'intro' }, guideId: { enum: introductions.map(g => g.id) } }),
-    object({ ...base, type: { const: 'class' }, className: str, subclass: str, includeHomebrew: bool }),
+    object({ ...base, type: { const: 'class' }, className: str, subclass: { anyOf: [str, { type: 'array', items: { ...str, minLength: 1, not: { enum: ['all', 'none'] } }, uniqueItems: true, maxItems: 500 }] }, includeHomebrew: bool }),
     ...(['spells','bestiary'] as const).map(type => object({ ...base, type: { const: type }, filters: filters(type === 'spells' ? spellFields : beastFields), excludedIds: { type: 'array', items: id, uniqueItems: true, maxItems: 5000 } })),
+    ...(['feats','races'] as const).map(type => object({ ...base, type: { const: type }, recordIds: { type: 'array', items: id, uniqueItems: true, maxItems: 500 }, chosenSpellIds: { type: 'array', items: id, uniqueItems: true, maxItems: 500 } })),
     object({ ...base, type: { const: 'entry' }, recordId: id }),
     object({ ...base, type: { const: 'notes' }, markdown: { type: 'string', maxLength: 100000 } }),
   ] } },
@@ -55,24 +57,62 @@ export function publishingRecords(catalog: Catalog): Map<string, Content> {
 export function resolveProject(project: BookProject, catalog: Catalog, relations: Relations) {
   validateProject(project);
   const legacy = publishingRecords(catalog), selected = new Map<string, Content>(), result: Resolution = { blocks: [], count: 0, warnings: [], valid: project.blocks.length > 0 };
+  const additions = new Map<string, CatalogRecord>();
+  const grantWarnings = new Map<string, string[]>();
+  function selection(block: Extract<BookBlock, {type: 'feats' | 'races'}>) {
+    return block.recordIds.map(id => {
+      const record = catalog.get(id);
+      if (!(block.type === 'feats' ? record.type === 'feat' : record.type === 'race' || record.type === 'subrace')) throw new Error(`Invalid ${block.type} selection: ${record.name}`);
+      return record;
+    });
+  }
+  const grantErrors = new Map<string, string>();
+  for (const block of project.blocks) {
+    try {
+      const roots = block.type === 'feats' || block.type === 'races' ? selection(block) : block.type === 'entry' && ['feat','race','subrace'].includes(catalog.get(block.recordId).type) ? [catalog.get(block.recordId)] : [];
+      if (!roots.length) continue;
+      const grants = grantedSpells(catalog, roots, project.settings.sourcePriority);
+      const chosen = block.type === 'feats' || block.type === 'races' ? block.chosenSpellIds.map(id => {
+        const spell = catalog.get(id); if (spell.type !== 'spell') throw new Error(`Not a spell: ${id}`); return spell;
+      }) : [];
+      for (const spell of [...grants.spells, ...chosen]) additions.set(spell.id, spell);
+      grantWarnings.set(block.id, grants.warnings);
+    } catch (e) { grantErrors.set(block.id, (e as Error).message); }
+  }
+  const blocks: BookBlock[] = [...project.blocks];
+  if (additions.size && !blocks.some(b => b.type === 'spells')) {
+    let id = 'automatic-spells'; while (blocks.some(b => b.id === id)) id += '-list';
+    blocks.push({id,type:'spells',title:'Spells from feats and races',front:true,filters:{grantedOnly:'true',groupBy:'level'},excludedIds:[]});
+  }
   const cover=project.settings.cover;
   const markup: string[] = [cover ? `<section class="book-cover custom-cover${cover.title.length>18?' cover-long-title':''}" data-cover="custom" aria-label="Book cover">
 <img class="cover-art" src="cover.${cover.imageId.split('.').at(-1)}" alt="Custom cover artwork" />
 <div class="cover-shade"></div><div class="cover-titles"><p class="cover-imprint">TOMEFORGE</p><p class="cover-the">THE</p>
 <h1>${htmlEscape(cover.title)}</h1><p class="cover-handbook">HANDBOOK</p><div class="cover-rule"></div><p class="cover-subtitle">${htmlEscape(cover.subtitle)}</p></div>
 <p class="cover-edition">A CLASS COMPANION · 2014 RULES</p></section>` : `# ${htmlEscape(project.title.replace(/[\r\n]/g, ' '))}`, project.settings.toc ? '<TableOfContents />' : ''];
-  for (const block of project.blocks) {
+  for (const block of blocks) {
     const item: Resolution['blocks'][number] = { id: block.id, records: [], warnings: [] }; result.blocks.push(item);
     try {
+      if (grantErrors.has(block.id)) throw new Error(grantErrors.get(block.id)!);
+      item.warnings.push(...grantWarnings.get(block.id) ?? []);
       let records: CatalogRecord[] = [];
       if (block.type === 'entry') records = [catalog.get(block.recordId)];
+      if (block.type === 'feats' || block.type === 'races') records = selection(block);
       if (block.type === 'class') records = catalog.selectClass(block.className, block.subclass, project.settings.sourcePriority, block.includeHomebrew);
       if (block.type === 'spells' || block.type === 'bestiary') {
         const attrs = Object.fromEntries(Object.entries(block.filters).filter(([, value]) => value !== ''));
         if (attrs.groupBy && attrs.groupBy !== (block.type === 'spells' ? 'level' : 'CR')) throw new Error('Unsupported grouping');
         if (attrs.level && attrs.maxLevel && Number(attrs.level) > Number(attrs.maxLevel)) throw new Error('Spell level exceeds the maximum spell level');
-        const matches = block.type === 'spells' ? selectSpells(legacy.values(), attrs, relations) : selectCreatures(legacy.values(), attrs, relations);
-        const candidates = catalog.resolveVersions(matches.map(r => catalog.get(r.id)), project.settings.sourcePriority);
+        if (attrs.grantedOnly && !['true','false'].includes(attrs.grantedOnly)) throw new Error('grantedOnly must be true or false');
+        const matches = block.type === 'spells' ? attrs.grantedOnly === 'true' ? [] : selectSpells(legacy.values(), attrs, relations) : selectCreatures(legacy.values(), attrs, relations);
+        let candidates = catalog.resolveVersions(matches.map(r => catalog.get(r.id)), project.settings.sourcePriority);
+        if (block.type === 'spells') {
+          if (attrs.grantedOnly === 'true') candidates = [];
+          const merged = new Map(candidates.map(r => [r.id,r]));
+          for (const spell of additions.values()) merged.set(spell.id,spell);
+          candidates = catalog.resolveVersions([...merged.values()], project.settings.sourcePriority).sort((a,b) =>
+            (attrs.groupBy === 'level' && a.type === 'spell' && b.type === 'spell' ? a.content.level! - b.content.level! : 0) || a.name.localeCompare(b.name));
+        }
         item.candidates = candidates.map(summarize);
         records = candidates.filter(r => !block.excludedIds.includes(r.id));
         if (block.type === 'bestiary' && attrs.wildShapeLevel) item.warnings.push('Wild Shape forms require seen-creature and campaign approval.');

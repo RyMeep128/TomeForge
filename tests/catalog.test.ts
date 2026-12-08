@@ -103,6 +103,22 @@ test('class selection is official-only by default with explicit homebrew opt-in'
   assert.equal(toLegacyContent(custom).kind, 'subclass');
 });
 
+test('class selection includes only chosen subclasses and resolves each choice independently', () => {
+  const parent=fixture('class','druid','Druid');
+  const moon=fixture('subclass','moon','Circle of the Moon',{parentClassId:parent.id});
+  const stars=fixture('subclass','stars','Circle of Stars',{parentClassId:parent.id});
+  const land=fixture('subclass','land','Circle of the Land',{parentClassId:parent.id});
+  const custom=fixture('subclass','custom','Circle of the Hearth',{parentClassId:parent.id});custom.origin='homebrew';
+  const catalog=new Catalog([parent,moon,stars,land,custom]);
+  assert.deepEqual(catalog.selectClass('Druid',['moon','Circle of Stars']).map(r=>r.id),['druid','stars','moon']);
+  assert.deepEqual(catalog.selectClass('Druid',[]).map(r=>r.id),['druid']);
+  assert.deepEqual(catalog.selectClass('Druid',['moon','Circle of the Moon']).map(r=>r.id),['druid','moon']);
+  assert.throws(()=>catalog.selectClass('Druid',['moon','missing']),/No available/);
+  assert.throws(()=>catalog.selectClass('Druid',['all']),/individual subclasses/);
+  assert.throws(()=>catalog.selectClass('Druid',['moon','custom']),/No available/);
+  assert.deepEqual(catalog.selectClass('Druid',['custom','moon'],[],true).map(r=>r.id),['druid','custom','moon']);
+});
+
 test('class component composes entries and keeps line diagnostics and existing id form', () => {
   const catalog = new Catalog([
     fixture('class', 'druid', 'Druid'), fixture('subclass', 'moon', 'Circle of the Moon', { parentClassId: 'druid' }),

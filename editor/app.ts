@@ -13,7 +13,7 @@ let saveTimer: ReturnType<typeof setTimeout> | undefined, resolveTimer: ReturnTy
 let savePromise: Promise<void> | undefined, editVersion = 0, savedVersion = 0, resolveSequence = 0, librarySequence = 0, detailSequence = 0, catalogVersion = 1;
 let latestJob: BuildJob | undefined, lastSuccess: BuildJob | undefined, tab: 'section'|'preview' = 'section', dragging: { type: 'record'|'block'; id: string } | undefined;
 let transitioning = true;
-const symbols: Record<BlockType,string> = { intro:'◈', class:'♜', spells:'✧', bestiary:'♞', entry:'▤', notes:'✎' };
+const symbols: Record<BlockType,string> = { intro:'◈', class:'♜', spells:'✧', bestiary:'♞', feats:'◆', races:'◉', entry:'▤', notes:'✎' };
 
 async function api<T = any>(path: string, data?: unknown, method?: string): Promise<T> {
   const response = await fetch(path, { method: method ?? (data === undefined ? 'GET' : 'POST'), ...(data === undefined ? {} : { headers: { 'Content-Type':'application/json' }, body: JSON.stringify(data) }) });
@@ -80,19 +80,33 @@ function setTransition(value: boolean, message?: string) {
 async function newBook() { setTransition(true,'Creating book…');try{await save();$('save-status').textContent='Creating book…';const p = await api<BookProject>('/api/projects', {}); await openProject(p.id);}finally{setTransition(false);} }
 async function duplicate() { const p = await api<BookProject>('/api/projects', { copy: project }); editVersion = savedVersion = 0; await openProject(p.id); }
 function newBlock(type: BlockType): BookBlock {
-  const base = { id: crypto.randomUUID(), title: ({ intro:'Introduction', class:'Class rules', spells:'Spells', bestiary:'Creatures', entry:'', notes:'Notes' })[type], front: !['entry','notes'].includes(type) };
+  const base = { id: crypto.randomUUID(), title: ({ intro:'Introduction', class:'Class rules', spells:'Spells', bestiary:'Creatures', feats:'Feats', races:'Races', entry:'', notes:'Notes' })[type], front: !['entry','notes'].includes(type) };
   if (type === 'intro') return { ...base, type, guideId:'general' };
   if (type === 'class') return { ...base, type, className:'Druid', subclass:'all', includeHomebrew:false };
   if (type === 'spells') return { ...base, type, filters: { class:'Druid', groupBy:'level' }, excludedIds:[] };
   if (type === 'bestiary') return { ...base, type, filters: { type:'Beast', maxCR:'1', groupBy:'CR' }, excludedIds:[] };
   if (type === 'notes') return { ...base, type, markdown:'' };
+  if (type === 'feats' || type === 'races') return { ...base, type, recordIds:[], chosenSpellIds:[] };
   return { ...base, type, recordId:'' };
 }
 function addBlock(block: BookBlock, beforeId?: string) {
   const index = project.blocks.findIndex(b => b.id === beforeId); project.blocks.splice(index < 0 ? project.blocks.length : index, 0, block);
   currentBlock = block.id; tab = 'section'; markDirty(); renderOutline(); renderInspector(); setTab('section');
 }
-function addRecord(record: RecordSummary, beforeId?: string) { addBlock({ ...newBlock('entry'), type:'entry', recordId:record.id, title:record.name }, beforeId); }
+function addRecord(record: RecordSummary, beforeId?: string) {
+  if (['feat','race','subrace'].includes(record.type)) {
+    const type = record.type === 'feat' ? 'feats' : 'races';
+    const active = project.blocks.find(b=>b.id===currentBlock);
+    if (!beforeId && active?.type === type) {
+      if (!active.recordIds.includes(record.id)) active.recordIds.push(record.id);
+      markDirty();renderOutline();renderInspector();return;
+    }
+    const block = newBlock(type);
+    if (block.type === 'feats' || block.type === 'races') block.recordIds = [record.id];
+    addBlock(block,beforeId);return;
+  }
+  addBlock({ ...newBlock('entry'), type:'entry', recordId:record.id, title:record.name }, beforeId);
+}
 function reorder(id: string, beforeId?: string) {
   if (id === beforeId) return; const from = project.blocks.findIndex(b => b.id === id); if (from < 0) return;
   const block = project.blocks.splice(from,1)[0]!; const index = project.blocks.findIndex(b => b.id === beforeId); project.blocks.splice(index < 0 ? project.blocks.length : index,0,block);
@@ -103,9 +117,12 @@ function renderOutline() {
   $('book-count').textContent = project.blocks.length ? `${project.blocks.length} sections · ${resolution?.count ?? '…'} selections` : 'Your book starts here';
   $('outline').innerHTML = project.blocks.map((b,index) => {
     const r = resolution?.blocks.find(r => r.id === b.id), count = r?.records.length ?? 0;
-    const label = b.type === 'spells' ? `${b.filters.class || 'All classes'} · ${count} spells` : b.type === 'bestiary' ? `${b.filters.type || 'All creature types'} · ${count} creatures` : b.type === 'class' ? `${b.className} · ${b.subclass === 'all' ? 'All available subclasses' : b.subclass === 'none' ? 'Core class only' : 'Selected subclass'}` : b.type === 'intro' ? introductions.find(g => g.id === b.guideId)?.name : b.type === 'entry' ? r?.records[0]?.source ?? 'Individual library entry' : 'Your own words';
+    const label = b.type === 'spells' ? `${b.filters.class || 'All classes'} · ${count} spells` : b.type === 'bestiary' ? `${b.filters.type || 'All creature types'} · ${count} creatures` : b.type === 'class' ? `${b.className} · ${b.subclass === 'all' ? 'All available subclasses' : b.subclass === 'none' ? 'Core class only' : Array.isArray(b.subclass) ? `${b.subclass.length} selected subclasses` : 'Selected subclass'}` : b.type === 'intro' ? introductions.find(g => g.id === b.guideId)?.name : b.type === 'entry' ? r?.records[0]?.source ?? 'Individual library entry' : 'Your own words';
     return `<article class="block-card ${b.id === currentBlock ? 'selected' : ''}" data-block="${b.id}" draggable="true" tabindex="0" aria-label="${esc(b.title || nice(b.type))}"><div class="card-main"><span class="handle" aria-hidden="true">⠿</span><span class="card-symbol" aria-hidden="true">${symbols[b.type]}</span><div class="card-text"><h2 class="card-title">${esc(b.title || nice(b.type))}</h2><div class="card-description">${esc(label)}${b.front ? ' · Front-facing section' : ''}${r?.error ? ' · Needs attention' : ''}</div></div></div><div class="card-buttons"><button data-action="up" ${index === 0 ? 'disabled' : ''} aria-label="Move ${esc(b.title)} up">↑ Up</button><button data-action="down" ${index === project.blocks.length-1 ? 'disabled' : ''} aria-label="Move ${esc(b.title)} down">↓ Down</button><button data-action="remove" aria-label="Remove ${esc(b.title)}">Remove</button></div></article>`;
   }).join('');
+  const automatic=resolution?.blocks.filter(r=>!project.blocks.some(b=>b.id===r.id))??[];
+  for(const r of automatic) $('outline').insertAdjacentHTML('beforeend',`<article class="block-card"><div class="card-main"><span class="card-symbol">✧</span><div class="card-text"><h2 class="card-title">Spells from feats and races</h2><div class="card-description">${r.records.length} spells · Added automatically</div></div></div><button id="customize-granted-spells">Customize spell list</button></article>`);
+  if($('customize-granted-spells'))$('customize-granted-spells').onclick=()=>{const block=newBlock('spells');if(block.type==='spells')block.filters={grantedOnly:'true',groupBy:'level'};addBlock(block);};
   $('outline').querySelectorAll<HTMLElement>('[data-block]').forEach(card => {
     const id = card.dataset.block!;
     card.onclick = event => {
@@ -136,21 +153,31 @@ function renderInspector(preserveInput = false) {
   if (!block) { $('inspector-content').innerHTML='<div class="inspector-empty"><p class="eyebrow">MAKE IT YOURS</p><h2>Every section has a story.</h2><p>Select a section to choose its content and filters, or open a library entry to read it.</p></div>';return; }
   let html=`<p class="eyebrow">${nice(block.type)} SECTION</p><h2>${esc(block.title || nice(block.type))}</h2>${field('title',block.type==='intro'?'Outline label':'Section title',block.title)}${block.type==='intro' ? '' : checkbox('front','Start on a front-facing page',block.front)}`;
   if (block.type==='intro') html+=field('guideId','Introduction',block.guideId,introductions.map(g=>({value:g.id,label:g.name})))+'<p class="help">Uses the existing beginner lessons, including their page breaks and diagrams.</p>';
+  if (block.type==='feats'||block.type==='races') {
+    const choices:RecordSummary[]=bootstrap[block.type]??[];
+    html+=`<p class="help">Select individual ${block.type==='feats'?'feats':'races or subraces'}. Granted spells are added to your spell list automatically, even when its class or level filters differ. You can still exclude a spell there.</p><label class="field"><span>Search ${block.type}</span><input data-selection-search type="search"></label><div class="match-list">${choices.map(r=>`<label class="match-row" data-selection-name="${esc(r.name.toLowerCase())}"><input type="checkbox" data-section-record="${r.id}" ${block.recordIds.includes(r.id)?'checked':''}><span>${esc(r.name)} <span class="record-meta">${esc(r.source)}${r.type==='subrace'?' · Subrace':''}</span></span></label>`).join('')}</div>`;
+    html+=`<details><summary>Choose optional spells (${block.chosenSpellIds.length} selected)</summary><p class="help">For choices such as Magic Initiate or a High Elf cantrip, select the spells allowed by the feature. Check its text for the class, level, school, and number allowed.</p><label class="field"><span>Search optional spells</span><input data-spell-choice-search type="search"></label><div class="match-list">${(bootstrap.spellChoices as RecordSummary[]).map(r=>`<label class="match-row" data-spell-choice-name="${esc(r.name.toLowerCase())}"><input type="checkbox" data-chosen-spell="${r.id}" ${block.chosenSpellIds.includes(r.id)?'checked':''}><span>${esc(r.name)} <span class="record-meta">${r.level===0?'Cantrip':`Level ${r.level}`} · ${esc(r.source)}</span></span></label>`).join('')}</div></details>`;
+  }
   if (block.type==='class') {
     html+=field('className','Class',block.className,bootstrap.classes.map((c:string)=>{const coverage=bootstrap.classCoverage?.find((v:any)=>v.className===c);return {value:c,label:c+(coverage?.classAvailable===false?' — class text missing':''),disabled:coverage?.classAvailable===false};}));
     const ids=new Set(bootstrap.classIds.filter((c:any)=>c.name===block.className).map((c:any)=>c.id));
     const children=[...new Set<string>(bootstrap.subclasses.filter((s:any)=>ids.has(s.parentClassId)&&s.origin!=='homebrew').map((s:any)=>s.canonicalName??s.name))].sort();
     const custom=bootstrap.subclasses.filter((s:any)=>ids.has(s.parentClassId)&&s.origin==='homebrew');
     const coverage=bootstrap.classCoverage?.find((c:any)=>c.className===block.className);
-    const currentChild=bootstrap.subclasses.find((s:any)=>s.name===block.subclass||s.id===block.subclass);
-    const chosen=currentChild?.origin==='homebrew'?currentChild.id:currentChild?.canonicalName??block.subclass;
-    html+=field('subclass','Subclasses',chosen,[{value:'none',label:'None — core class only'},{value:'all',label:`All available ${block.includeHomebrew?'official and homebrew':'official'} subclasses${coverage?.expected!=null?` (${coverage.available} of ${coverage.expected} official)`:''}`},...children.map(c=>({value:c,label:c})),...custom.map((c:any)=>({value:c.id,label:`${c.name} · Homebrew`,disabled:!block.includeHomebrew})),...(coverage?.missing??[]).map((c:any)=>({value:c.name,label:`${c.name} — text not imported`,disabled:true}))]);
-    if(coverage)html+=`<p class="help">${coverage.available} of ${coverage.expected??'?'} inventoried subclasses have text. Scope: ${esc(coverage.scope.join(', '))}. Missing entries are listed above but cannot be printed.</p>`;
-    html+=checkbox('includeHomebrew','Include homebrew subclasses',block.includeHomebrew);
+    const choices=[...children.map(c=>({value:c,label:c,group:'official',disabled:false})),...custom.map((c:any)=>({value:c.id,label:`${c.name} · Homebrew`,group:'homebrew',disabled:false})),...(coverage?.missing??[]).map((c:any)=>({value:c.name,label:`${c.name} — text not imported`,group:'official',disabled:true}))];
+    const saved=Array.isArray(block.subclass)?block.subclass:block.subclass==='none'?[]:block.subclass==='all'?choices.filter(c=>!c.disabled&&(c.group==='official'||block.includeHomebrew)).map(c=>c.value):[block.subclass];
+    const selected=saved.map(value=>{const child=bootstrap.subclasses.find((s:any)=>s.id===value||s.name===value);return child?.origin==='homebrew'?child.id:child?.canonicalName??value;});
+    html+=`<fieldset><legend>Subclasses</legend><p class="help">Check the subclasses to include. Leave all unchecked for the core class only.</p>${['official','homebrew'].map(group=>{
+      const available=choices.filter(c=>c.group===group&&!c.disabled),count=available.filter(c=>selected.includes(c.value)).length;
+      return `<label class="check-field"><input type="checkbox" data-subclass-all="${group}" ${available.length&&count===available.length?'checked':''} ${count&&count<available.length?'data-partial="true"':''} ${available.length?'':'disabled'}>Check all ${group}</label>`;
+    }).join('')}<div class="match-list">${choices.map(c=>`<label class="check-field"><input type="checkbox" data-subclass-choice="${esc(c.value)}" data-subclass-group="${c.group}" ${selected.includes(c.value)?'checked':''} ${c.disabled?'disabled':''}>${esc(c.label)}</label>`).join('')}</div></fieldset>`;
+    if(coverage)html+=`<p class="help">${coverage.available} of ${coverage.expected??'?'} inventoried subclasses have text. Scope: ${esc(coverage.scope.join(', '))}. Missing entries cannot be printed.</p>`;
+
   }
   if (block.type==='spells'||block.type==='bestiary') {
     const f=block.filters, any=[{value:'',label:'Any'}], booleans=[{value:'',label:'Any'},{value:'true',label:'Yes'},{value:'false',label:'No'}];
     if(block.type==='spells') {
+      html+=checkbox('filter:grantedOnly','Only spells granted by selected feats and races',f.grantedOnly==='true')+'<p class="help">Spells from your selected feats and races are included automatically. Uncheck individual spells below to exclude them.</p>';
       html+=field('filter:class','Class',f.class??'',[{value:'',label:'All classes'},...bootstrap.classes.map((c:string)=>({value:c,label:c}))]);
       const levels=Array.from({length:10},(_,i)=>({value:String(i),label:i===0?'Cantrip':String(i)}));
       html+=field('filter:level','Exact spell level',f.level??'',[...any,...levels])+field('filter:maxLevel','Maximum spell level',f.maxLevel??'',[...any,...levels]);
@@ -176,8 +203,19 @@ function renderInspector(preserveInput = false) {
     html+=`<h3>${matches.filter(m=>!excluded.includes(m.id)).length} included · ${matches.length} matching entries</h3><p class="help">Uncheck an entry to exclude it from this section.</p>`;
     if(excluded.length)html+=`<button id="reset-exclusions">Restore ${excluded.length} excluded entries</button>`;
     html+=`<div class="match-list">${matches.map(m=>`<label class="match-row"><input type="checkbox" data-exclude="${m.id}" ${excluded.includes(m.id)?'':'checked'}><span>${esc(m.name)}</span></label>`).join('')}</div>`;
-  } else if(r?.records.length)html+=`<div class="match-list">${r.records.map(m=>`<div class="match-row">${esc(m.name)} <span class="record-meta">${esc(m.source)}</span></div>`).join('')}</div>`;
+  } else if(block.type!=='class'&&r?.records.length)html+=`<div class="match-list">${r.records.map(m=>`<div class="match-row">${esc(m.name)} <span class="record-meta">${esc(m.source)}</span></div>`).join('')}</div>`;
   $('inspector-content').innerHTML=html;
+  $('inspector-content').querySelectorAll<HTMLInputElement>('[data-section-record],[data-chosen-spell]').forEach(control=>control.onchange=()=>{
+    if(block.type!=='feats'&&block.type!=='races')return;
+    const key=control.dataset.sectionRecord?'recordIds':'chosenSpellIds',id=control.dataset.sectionRecord??control.dataset.chosenSpell!;
+    block[key]=block[key].filter(value=>value!==id);if(control.checked)block[key].push(id);
+    if(!block.recordIds.length)block.chosenSpellIds=[];
+    control.blur();markDirty();renderOutline();
+  });
+  for(const [inputSelector,rowSelector,nameKey] of [['[data-selection-search]','[data-selection-name]','selectionName'],['[data-spell-choice-search]','[data-spell-choice-name]','spellChoiceName']]) {
+    const search=$('inspector-content').querySelector<HTMLInputElement>(inputSelector!);
+    if(search)search.oninput=()=>{$('inspector-content').querySelectorAll<HTMLElement>(rowSelector!).forEach(row=>row.hidden=!(row.dataset[nameKey!]??'').includes(search.value.toLowerCase()));};
+  }
   $('inspector-content').querySelectorAll<HTMLInputElement|HTMLSelectElement|HTMLTextAreaElement>('[data-field]').forEach(control=>{
     const update=()=>{
       const name=control.dataset.field!, value=control instanceof HTMLInputElement&&control.type==='checkbox'?control.checked:control.value;
@@ -188,6 +226,22 @@ function renderInspector(preserveInput = false) {
       if(control instanceof HTMLSelectElement||control instanceof HTMLInputElement&&control.type==='checkbox'){control.blur();renderInspector();}
     };
     control.addEventListener(control instanceof HTMLInputElement&&control.type!=='checkbox'||control instanceof HTMLTextAreaElement?'input':'change',update);
+  });
+  const subclassChoices=[...$('inspector-content').querySelectorAll<HTMLInputElement>('[data-subclass-choice]')];
+  const saveSubclassChoices=()=>{
+    if(block.type!=='class')return;
+    const selected=subclassChoices.filter(c=>c.checked&&!c.disabled);
+    block.subclass=selected.map(c=>c.dataset.subclassChoice!);
+    block.includeHomebrew=selected.some(c=>c.dataset.subclassGroup==='homebrew');
+    markDirty();renderOutline();renderInspector();
+  };
+  subclassChoices.forEach(c=>c.onchange=()=>{c.blur();saveSubclassChoices();});
+  $('inspector-content').querySelectorAll<HTMLInputElement>('[data-subclass-all]').forEach(c=>{
+    c.indeterminate=c.dataset.partial==='true';
+    c.onchange=()=>{
+      subclassChoices.filter(choice=>choice.dataset.subclassGroup===c.dataset.subclassAll&&!choice.disabled).forEach(choice=>choice.checked=c.checked);
+      c.blur();saveSubclassChoices();
+    };
   });
   $('inspector-content').querySelectorAll<HTMLInputElement>('[data-exclude]').forEach(c=>c.onchange=()=>{if(block.type==='spells'||block.type==='bestiary'){const id=c.dataset.exclude!;block.excludedIds=block.excludedIds.filter(v=>v!==id);if(!c.checked)block.excludedIds.push(id);c.blur();markDirty();renderInspector();}});
   if($('reset-exclusions'))$('reset-exclusions').onclick=()=>{if(block.type==='spells'||block.type==='bestiary'){block.excludedIds=[];markDirty();}};
